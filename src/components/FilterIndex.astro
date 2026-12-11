@@ -1,0 +1,118 @@
+---
+import { CATEGORIES } from '../lib/categories.js';
+import { ERAS, eraPath } from '../lib/eras.js';
+import { KANA_ROWS, kanaPath } from '../lib/kana.js';
+import { withBase } from '../lib/site.js';
+import { TAGS, tagPath } from '../lib/tags.js';
+import {
+  categoryCounts,
+  categoryPath,
+  eraCounts,
+  kanaRowCounts,
+  tagCounts,
+  words,
+} from '../lib/words.js';
+
+// 一覧ページ共通の静的フィルタ。JS なしで既存の一覧ページへ飛ぶ。
+// activeType / activeSlug を渡すと、その項目を灰階＋珊瑚で選択状態にする。
+const { activeType = '', activeSlug = '' } = Astro.props;
+
+const categories = categoryCounts();
+const eras = eraCounts();
+const kana = kanaRowCounts();
+const tags = tagCounts();
+const kanaRows = KANA_ROWS.filter((row) => (kana[row.slug] ?? 0) > 0);
+const isActive = (type, slug) => activeType === type && activeSlug === slug;
+---
+
+<nav class="filter-index" id="filters" aria-label="筛选词条">
+  <div class="filter-head">
+    <span class="filter-heading">筛选</span>
+    <a
+      class:list={['filter-all', { 'is-active': activeType === '' }]}
+      href={withBase('/words/')}
+    >全部 <span class="filter-count">{words.length}</span></a>
+  </div>
+
+  <div class="filter-groups">
+    <details class="filter-group" open={activeType === 'category'}>
+      <summary>
+        <span class="filter-title">分类</span>
+        <span class="filter-group-meta">{CATEGORIES.length}</span>
+      </summary>
+      <ul class="filter-options">
+        {CATEGORIES.map((category) => (
+          <li>
+            <a
+              class:list={['filter-option', { 'is-active': isActive('category', category.slug) }]}
+              href={withBase(categoryPath(category.slug))}
+            >
+              <span>{category.nameZh}</span>
+              <span class="filter-count">{categories[category.slug]}</span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </details>
+
+    <details class="filter-group" open={activeType === 'era'}>
+      <summary>
+        <span class="filter-title">年代</span>
+        <span class="filter-group-meta">{ERAS.length}</span>
+      </summary>
+      <ul class="filter-options">
+        {ERAS.map((era) => (
+          <li>
+            <a
+              class:list={['filter-option', { 'is-active': isActive('era', era.slug) }]}
+              href={withBase(eraPath(era.slug))}
+            >
+              <span>{era.label}</span>
+              <span class="filter-count">{eras[era.slug]}</span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </details>
+
+    <details class="filter-group" open={activeType === 'kana'}>
+      <summary>
+        <span class="filter-title">五十音行</span>
+        <span class="filter-group-meta">{kanaRows.length}</span>
+      </summary>
+      <ul class="filter-options">
+        {kanaRows.map((row) => (
+          <li>
+            <a
+              class:list={['filter-option', { 'is-active': isActive('kana', row.slug) }]}
+              href={withBase(kanaPath(row.slug))}
+            >
+              <span lang="ja">{row.label}</span>
+              <span class="filter-count">{kana[row.slug]}</span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </details>
+
+    <details class="filter-group" open={activeType === 'tag'}>
+      <summary>
+        <span class="filter-title">标签</span>
+        <span class="filter-group-meta">{TAGS.length}</span>
+      </summary>
+      <ul class="filter-options">
+        {TAGS.map((tag) => (
+          <li>
+            <a
+              class:list={['filter-option', { 'is-active': isActive('tag', tag.slug) }]}
+              href={withBase(tagPath(tag.slug))}
+            >
+              <span lang="ja">{tag.name}</span>
+              <span class="filter-count">{tags[tag.slug]}</span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </details>
+  </div>
+</nav>

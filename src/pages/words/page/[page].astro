@@ -3,7 +3,7 @@ import Breadcrumbs from '../../../components/Breadcrumbs.astro';
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import SearchBox from '../../../components/SearchBox.astro';
 import WordCard from '../../../components/WordCard.astro';
-import KanaRowIndex from '../../../components/KanaRowIndex.astro';
+import FilterIndex from '../../../components/FilterIndex.astro';
 import Pagination from '../../../components/Pagination.astro';
 import { absoluteUrl, withBase } from '../../../lib/site.js';
 import { kanaPath } from '../../../lib/kana.js';
@@ -70,9 +70,6 @@ const jsonLd = [
   <header class="page-header">
     <p class="page-eyebrow">全量索引 · 第 {page} 页</p>
     <h1>全部词条<span class="h1-sub">第 {page} / {wordPageTotal} 页</span></h1>
-    <p class="page-lead">
-      按五十音顺排列，每页 {PAGE_SIZE} 条。本页是{rangeLabel}区间（全库{rangeText}），共 {entries.length} 个词条。
-    </p>
     <p class="page-count">
       共 {meta.total} 词 · 第 {page}/{wordPageTotal} 页 · 本页 {entries.length} 条
     </p>
@@ -80,7 +77,7 @@ const jsonLd = [
 
   <SearchBox />
 
-  <KanaRowIndex rows={wordRows} compact />
+  <FilterIndex />
 
   <section class="word-list" aria-labelledby="word-list-title">
     <div class="section-head">
@@ -118,9 +115,5 @@ const jsonLd = [
     summary={`第 ${page} / ${wordPageTotal} 页 · 每页 ${PAGE_SIZE} 条`}
   />
 
-  <KanaRowIndex rows={wordRows} />
 
-  <p class="source-note">
-    想按分类或年代找？也可以从<a href={withBase('/#categories')}>分类</a>、<a href={withBase('/era/')}>年代</a>或<a href={withBase('/hot/')}>热度榜</a>进入。
-  </p>
 </BaseLayout>

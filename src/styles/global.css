@@ -3423,3 +3423,193 @@ a.kana-neighbor:hover,
 .kana-section-link {
   color: var(--text);
 }
+
+/* --------------------------------------------------------------------------
+   Filter index (/words/ and listing pages)
+   -------------------------------------------------------------------------- */
+
+.filter-index {
+  margin: 6px 0 16px;
+  padding: 10px 14px 4px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.filter-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 4px;
+}
+
+.filter-heading {
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  color: var(--muted);
+}
+
+.filter-all {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 32px;
+  font-size: 0.78rem;
+  color: var(--muted);
+  text-decoration: none;
+}
+
+.filter-all:hover {
+  color: var(--coral-ink);
+}
+
+.filter-all.is-active {
+  color: var(--coral-ink);
+  font-weight: 700;
+}
+
+.filter-all.is-active::before {
+  content: "";
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--coral);
+}
+
+.filter-groups {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0 22px;
+}
+
+.filter-group {
+  border-top: 1px solid var(--border);
+}
+
+.filter-group summary {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 34px;
+  list-style: none;
+  cursor: pointer;
+  font-size: 0.78rem;
+  color: var(--muted);
+}
+
+.filter-group summary::-webkit-details-marker {
+  display: none;
+}
+
+.filter-group summary::after {
+  content: "+";
+  margin-left: auto;
+  color: var(--faint);
+  font-size: 0.9rem;
+  line-height: 1;
+}
+
+.filter-group[open] summary::after {
+  content: "−";
+}
+
+.filter-title {
+  font-weight: 700;
+  color: var(--text);
+}
+
+.filter-group-meta {
+  color: var(--faint);
+  font-size: 0.72rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.filter-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1px 12px;
+  list-style: none;
+  margin: 0 0 8px;
+  padding: 0;
+}
+
+.filter-option {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 5px;
+  padding: 3px 0;
+  font-size: 0.78rem;
+  color: var(--text);
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+}
+
+.filter-option:hover {
+  color: var(--coral-ink);
+  border-bottom-color: var(--coral);
+}
+
+.filter-option.is-active {
+  color: var(--coral-ink);
+  font-weight: 700;
+  border-bottom-color: var(--coral);
+}
+
+.filter-option.is-active::before {
+  content: "";
+  align-self: center;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--coral);
+}
+
+.filter-count {
+  color: var(--faint);
+  font-size: 0.72rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.filter-index + .word-list {
+  margin-top: 18px;
+}
+
+@media (min-width: 680px) {
+  .filter-groups {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Home ranking layout
+   -------------------------------------------------------------------------- */
+
+.home-rankings {
+  display: grid;
+  gap: 30px;
+  margin-top: 34px;
+}
+
+.home-rankings .hot-section {
+  margin-block: 0;
+}
+
+.home-rankings .hot-grid {
+  grid-template-columns: 1fr;
+}
+
+@media (min-width: 680px) {
+  .home-rankings .hot-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 960px) {
+  .home-rankings {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 34px;
+  }
+}

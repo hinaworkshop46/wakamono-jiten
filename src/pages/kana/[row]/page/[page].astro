@@ -1,5 +1,6 @@
 ---
 import WordListPage from '../../../../components/WordListPage.astro';
+import FilterIndex from '../../../../components/FilterIndex.astro';
 import { absoluteUrl, BUILD_DATE, withBase } from '../../../../lib/site.js';
 import { KANA_ROWS, kanaPath } from '../../../../lib/kana.js';
 import { PAGE_SIZE, pagerPath, paginate } from '../../../../lib/pagination.js';
@@ -64,11 +65,12 @@ const pager = {
   eyebrow="五十音行"
   heading={row.label}
   headingSub={`${page} / ${totalPages} 页`}
-  lead={`假名以「${row.label}」开头的日本流行语词条，按五十音顺排列；本页是第 ${from}〜${to} 个。`}
   countText={`共 ${entries.length} 个词条 · 第 ${page}/${totalPages} 页`}
   entries={shown}
   pager={pager}
 >
+  <FilterIndex slot="before" activeType="kana" activeSlug={row.slug} />
+
   <nav class="era-nav" aria-label="五十音行">
     {KANA_ROWS.map((item) => (
       <a

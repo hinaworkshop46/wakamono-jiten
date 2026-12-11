@@ -1,10 +1,8 @@
 ---
 import Breadcrumbs from '../components/Breadcrumbs.astro';
 import BaseLayout from '../layouts/BaseLayout.astro';
-import { absoluteUrl, BUILD_DATE, SITE_NAME, withBase } from '../lib/site.js';
+import { absoluteUrl, BUILD_DATE, SITE_NAME } from '../lib/site.js';
 import { words } from '../lib/words.js';
-import { CATEGORIES } from '../lib/categories.js';
-import { ERAS } from '../lib/eras.js';
 
 const jsonLd = [
   {
@@ -20,7 +18,7 @@ const jsonLd = [
 
 <BaseLayout
   title="关于本站｜若者言葉ミニ辞典"
-  description="若者言葉ミニ辞典的编辑方针、词条结构与数据说明。"
+  description={`日本流行语词典，收录 ${words.length} 个词条。`}
   canonicalPath="/about/"
   current="about"
   jsonLd={jsonLd}
@@ -28,80 +26,23 @@ const jsonLd = [
   <Breadcrumbs items={[{ label: '首页', path: '/' }, { label: '关于本站' }]} showCurrent={false} />
 
   <header class="page-header">
-    <p class="page-eyebrow">About</p>
     <h1>关于本站</h1>
-    <p class="page-lead">
-      {SITE_NAME}（日本流行语词典）是面向中文读者的日本流行语速查站，目前收录 {words.length} 个词条。
-    </p>
   </header>
 
   <div class="prose">
-    <p class="about-intro">
-      <strong>这不是学术词典。</strong>
-      每个词条写清四件事：什么意思、中文怎么说、什么时候用、会不会翻车。
-    </p>
+    <p>{SITE_NAME}（日本流行语词典）收录 {words.length} 个词条。</p>
 
-    <h2>这个站怎么用</h2>
-    <p>
-      看到不懂的词，直接搜索，或从「今日热词」「热度榜」「全部词条」进入。
-    </p>
-    <p>
-      如果只是想随便逛逛，可以从「今日热词」开始，也可以看
-      <a href={withBase('/hot/')}>热度榜</a>、
-      <a href={withBase('/words/')}>全部词条</a>，或者按分类和年代翻。
-    </p>
-
-    <h2>一个词条里有什么</h2>
+    <h2>标注</h2>
     <dl>
-      <dt>什么意思</dt>
-      <dd>面向中文读者的释义，说明这个词指什么、怎么用；下面附一行日文原释义。</dd>
-      <dt>中文网感说法</dt>
-      <dd>意思相近的中文网络语，只是近似对照，语气和使用场合并不完全等同。</dd>
-      <dt>什么时候用</dt>
-      <dd>对谁用、什么场合用、会不会冒犯、是否已经过时。</dd>
-      <dt>例文</dt>
-      <dd>日文一句、中文一句，做成对话气泡。</dd>
-      <dt>年代</dt>
-      <dd>词条初出的年代档：1980s、1990s、2000s、2010s、2020s、2026。</dd>
-      <dt>旬 / 定番 / 死語</dt>
-      <dd>「旬」表示现在还在用，「定番」表示长期稳定，「死語」表示已经过时。这是编写时点的判断，会随时间变化。</dd>
-      <dt>初出与出处</dt>
-      <dd>词条最早出现的时间，以及可查的原始报道或资料。出处链接另开窗口，并标注 nofollow。</dd>
+      <dt>旬</dt>
+      <dd>现在还在用。</dd>
+      <dt>定番</dt>
+      <dd>长期稳定。</dd>
+      <dt>死語</dt>
+      <dd>已经过时。</dd>
     </dl>
 
-    <h2>分类与浏览方式</h2>
-    <p>
-      全站固定 {CATEGORIES.length} 个分类：
-      {CATEGORIES.map((category, index) => (
-        <>
-          {index > 0 && '、'}
-          <a href={withBase(`/c/${category.slug}/`)}>{category.nameZh}</a>
-        </>
-      ))}。除此之外还有初出年代（{ERAS[0].label}–2026）和 status（旬 / 定番 / 死語）两个维度。全部词条可按五十音行在
-      <a href={withBase('/words/')}>全部词条页</a> 浏览，也可以从分类页、年代页和五十音行页进入。
-    </p>
-
-    <h2>热度榜的口径</h2>
-    <p>
-      榜单是「编辑热度，不是搜索量」。我们综合小红书讨论样本、日本年度榜单与词龄来排，只代表编辑部关注度，不代表实际搜索量、销量或官方排名。
-    </p>
-
-    <h2>数据与局限</h2>
-    <ul>
-      <li>词条的日文原文、初出时间和出处来自各词条列出的公开资料；中文释义、中文网络语对照和语感说明由本站编辑整理，不是官方翻译。</li>
-      <li>流行语的用法变化很快，同一个词在不同圈子里的语气可能不同。词条里的说明是编写时点的观察，不保证覆盖所有用法。</li>
-      <li>本站不是任何奖项、机构或官方辞典的官方站点，榜单内容与评选标准请以出处原文为准。</li>
-    </ul>
-
-    <h2>搜索与隐私</h2>
-    <p>
-      搜索使用构建时生成的静态索引文件，在浏览器本地完成过滤，查询内容不会发送到服务器。本站不设置账号、不收集个人信息，也不加载第三方字体、图标或统计脚本。
-    </p>
-
-    <h2>更新方式</h2>
-    <p>
-      词条数据统一维护在一个 JSON 文件里，构建前会校验 slug 唯一性、必填字段、例文、出处链接、相关词引用，以及年代（era）和使用状态（status）是否属于固定枚举。校验通过才会生成页面和 sitemap。
-    </p>
+    <p>不收集个人信息。</p>
   </div>
 
   <p class="page-updated">最后更新：{BUILD_DATE}</p>

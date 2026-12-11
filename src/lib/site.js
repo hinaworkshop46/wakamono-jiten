@@ -29,4 +29,3 @@ export const BUILD_DATE = new Date().toISOString().slice(0, 10);
 
 export const SITE_NAME = '若者言葉ミニ辞典';
 export const SITE_NAME_ZH = '日本流行语词典';
-export const SITE_TAGLINE = '日本流行语速查';

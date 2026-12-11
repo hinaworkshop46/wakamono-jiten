@@ -24,9 +24,6 @@ export const HEAT_MAX = 20;
 
 export const HEAT_PATH = '/hot/';
 
-export const HEAT_METHOD_FALLBACK =
-  '编辑热度：综合小红书讨论样本、日本年度榜单与词龄，非搜索量';
-
 export const HEAT_UPDATED_FALLBACK = BUILD_DATE;
 
 /** first_seen（「2025年頃」「2010年代後半」など）を比較用の年号に落とす。 */
@@ -125,10 +122,6 @@ export const heat = {
     typeof data?.updated === 'string' && data.updated.trim() !== ''
       ? data.updated.trim()
       : HEAT_UPDATED_FALLBACK,
-  method:
-    typeof data?.method === 'string' && data.method.trim() !== ''
-      ? data.method.trim()
-      : HEAT_METHOD_FALLBACK,
   latest: latest.entries,
   popular: popular.entries,
   source,

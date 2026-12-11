@@ -3,6 +3,7 @@ import { CATEGORIES, getCategory, toCategorySlug } from './categories.js';
 import { ERAS, eraRank, getEra, isEra } from './eras.js';
 import { STATUSES, getStatus, isStatus } from './status.js';
 import { KANA_ROWS, getKanaRow, rowForKana } from './kana.js';
+import { TAGS, getTag, tagByName } from './tags.js';
 
 /**
  * 旧 schema（era/status なし）でもビルドできるよう、first_seen と tags から
@@ -67,6 +68,24 @@ export function wordsByEra(slug) {
 
 export function wordsByKanaRow(slug) {
   return words.filter((entry) => entry.kanaRow === slug);
+}
+
+export function wordsByTag(slug) {
+  const tag = getTag(slug);
+  if (!tag) return [];
+  return words.filter((entry) => (entry.tags ?? []).includes(tag.name));
+}
+
+export function tagCounts() {
+  const counts = {};
+  for (const tag of TAGS) counts[tag.slug] = 0;
+  for (const entry of words) {
+    for (const name of entry.tags ?? []) {
+      const tag = tagByName(name);
+      if (tag && tag.slug in counts) counts[tag.slug] += 1;
+    }
+  }
+  return counts;
 }
 
 export function categoryCounts() {

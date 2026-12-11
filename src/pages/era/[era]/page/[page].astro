@@ -1,6 +1,7 @@
 ---
 import WordListPage from '../../../../components/WordListPage.astro';
 import EraTimeline from '../../../../components/EraTimeline.astro';
+import FilterIndex from '../../../../components/FilterIndex.astro';
 import { absoluteUrl, BUILD_DATE, withBase } from '../../../../lib/site.js';
 import { ERAS, eraPath } from '../../../../lib/eras.js';
 import { PAGE_SIZE, pagerPath, paginate } from '../../../../lib/pagination.js';
@@ -63,17 +64,16 @@ const pager = {
   eyebrow={`${era.label} · 年代`}
   heading={`${era.name}的流行语`}
   headingSub={`${page} / ${totalPages} 页`}
-  lead={era.feature}
   countText={`共 ${entries.length} 个词条 · 第 ${page}/${totalPages} 页`}
   entries={shown}
   pager={pager}
 >
   <EraTimeline slot="before" variant="compact" current={era.slug} />
+  <FilterIndex slot="before" activeType="era" activeSlug={era.slug} />
 
   {era.slug === '2026' && (
     <p class="source-note">
-      2026 年的奖项与出处说明见
-      <a href={withBase('/2026/')}>2026 年度页</a>。
+      <a href={withBase('/2026/')}>2026 年度页 →</a>
     </p>
   )}
 
