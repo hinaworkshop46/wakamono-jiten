@@ -4,6 +4,14 @@
  */
 export const ERAS = [
   {
+    slug: '1980s',
+    label: '1980s',
+    name: '1980 年代',
+    feature: '泡沫经济前后，不良文化、ギャル語与电视造词最活跃的十年。',
+    color: '#c2452d',
+    bg: '#ffe9e2',
+  },
+  {
     slug: '1990s',
     label: '1990s',
     name: '1990 年代',

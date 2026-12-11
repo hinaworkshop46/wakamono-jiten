@@ -2,6 +2,8 @@
 
 为中文读者编写的日本流行语辞典。每个词都有日文原词、读音、中文意思、中文网络语对照、真实语感和出处。
 
+当前词库 **1,227 条**（1980s 143 / 1990s 259 / 2000s 259 / 2010s 184 / 2020s 310 / 2026 72）。
+
 Astro 5 静态站，无 React/Vue/Svelte 集成，无 CSS 框架，零外部请求。
 
 ## 技术栈
@@ -30,7 +32,10 @@ BASE_PATH= npm run dev
 npm run build
 ```
 
-构建前会自动运行 `scripts/validate-words.mjs`（即 `prebuild`），校验 `src/data/words.json`；不通过则构建失败并指出具体词条与字段。
+构建前会自动运行 `scripts/validate.mjs`（即 `prebuild`），校验 `src/data/words.json`；不通过则构建失败并指出具体词条与字段。
+
+> 本机 Astro telemetry 会尝试写 `~/Library/Preferences/astro`。如果构建报 `EPERM`，用
+> `ASTRO_TELEMETRY_DISABLED=1 npm run build`。
 
 单独跑校验：
 
@@ -78,7 +83,7 @@ SITE_URL=https://example.com BASE_PATH= npm run build
 | `/words/` | 全部词条入口：按五十音行分组，显示词条数与代表词；顶部有搜索 |
 | `/words/<slug>/` | 词条页（读音、中文意思、网络语对照、语感、例文、出处、相关词） |
 | `/kana/<row>/` | 五十音行页：`a` / `ka` / `sa` / `ta` / `na` / `ha` / `ma` / `ya` / `ra` / `wa` / `other` |
-| `/era/<era>/` | 年代页：`1990s` / `2000s` / `2010s` / `2020s` / `2026` |
+| `/era/<era>/` | 年代页：`1980s` / `1990s` / `2000s` / `2010s` / `2020s` / `2026` |
 | `/c/<category>/` | 分类页，固定 4 个：`emotion` / `aizuchi` / `sns` / `relation` |
 | `/2026/` | 初出年代为 2026 的词条集合与「モデルプレス流行語大賞2026」出处说明 |
 | `/about/` | 关于本站、编辑方针、数据说明 |
@@ -87,7 +92,30 @@ SITE_URL=https://example.com BASE_PATH= npm run build
 
 ## 如何扩充词条
 
-1. 在 `src/data/words.json` 追加一个对象，字段如下：
+**推荐走仓库内流水线**，不要直接手改 1,000 多条 JSON。完整操作见
+[`scripts/batch-template.md`](scripts/batch-template.md)，脚本说明见
+[`scripts/README.md`](scripts/README.md)。
+
+语料（zokugo-dict / haradaeigo 抓取结果与各波中间产物）放在仓库外：
+
+```
+/Users/licht/orca/projects/wakamono-corpus/
+```
+
+该目录有 `README.md` 说明每个文件来源与抓取日期，不参与部署。仓库只保存改写后的词条。
+
+最快的路径：
+
+```sh
+node scripts/select-candidates.mjs --source zokugo --era 2000s --limit 80 --out /tmp/cand.json
+# 读日文释义、写 scripts/batches/waveN-overrides.tsv
+node scripts/batches/build-wave3.mjs --selection ... --overrides ... --prefix waveN
+node scripts/qa-check.mjs scripts/batches/waveN-*.json --sample 0.1
+node scripts/merge.mjs scripts/batches/waveN-*.json
+node scripts/validate.mjs && node scripts/report.mjs
+```
+
+如果只要手工补一两条，字段如下：
 
    ```json
    {
@@ -114,16 +142,19 @@ SITE_URL=https://example.com BASE_PATH= npm run build
 2. 字段规则（由 `scripts/validate-words.mjs` 强制）：
 
    - `slug`：唯一，只含 `[a-z0-9-]`，决定词条 URL
-   - 必填字符串：`word` / `kana` / `romaji` / `pos` / `meaning_zh` / `meaning_ja` / `zh_equivalent` / `nuance` / `first_seen`
+   - 必填字符串：`word` / `kana` / `romaji` / `pos` / `meaning_zh` / `meaning_ja` / `zh_equivalent` / `nuance` / `first_seen` / `sourceUrl`
    - `categories`：至少 1 个，只能取 `emotion`、`aizuchi`、`sns`、`relation`（也接受对应的中文表记）
-   - `era`：`1990s` / `2000s` / `2010s` / `2020s` / `2026` 之一，决定年代页与首页「最新收录」排序
+   - `era`：`1980s` / `1990s` / `2000s` / `2010s` / `2020s` / `2026` 之一，决定年代页与首页「最新收录」排序
+   - `eraConfidence`（可选）：`exact`（源站有确切年份）/ `inferred`（按昭和/平成推定），供复核
    - `status`：`旬` / `定番` / `死語` 之一，显示在词条页与卡片徽标上
    - `examples`：至少 1 组，`ja` 与 `zh` 都不能为空
    - `sources`：至少 1 条，`url` 必须是 http(s)
-   - `related`：数组，其中的 slug 必须存在，且不能是自己
+   - `related`：数组，其中的 slug 必须存在，且不能是自己；新词可先留空数组
+   - `sourceUrl`：http(s) URL，指向该词的主要来源页
    - `tags`：自由字符串数组，仅作展示；`/2026/` 与年代页由 `era` 决定，不再看 `tags`
 
-   旧数据缺少 `era` / `status` 时，构建会按 `first_seen` 与 `tags` 暂定推导并给出警告；正式数据应显式写全。
+   旧数据缺少 `era` / `status` 时，`words.js` 仍会按 `first_seen` / `tags` 暂定推导，但
+   `validate.mjs` 已要求全件显式写全；新增数据不要依赖 fallback。
 
 3. 运行 `npm run validate`，或直接 `npm run build`（会自动先校验）。
 
@@ -134,7 +165,13 @@ SITE_URL=https://example.com BASE_PATH= npm run build
 ## 目录结构
 
 ```
-scripts/validate-words.mjs   数据校验（prebuild）
+scripts/validate.mjs         数据校验（prebuild；validate-words.mjs 为兼容 wrapper）
+scripts/normalize.mjs        去重键规范化
+scripts/merge.mjs            批次合并 + 冲突记录
+scripts/report.mjs           词库统计
+scripts/qa-check.mjs         结构 QA + 10% 抽样
+scripts/select-candidates.mjs 从语料挑未收录候选
+scripts/batches/             第三波 selection / overrides / 生成的 batch
 src/data/words.json          词条数据（唯一数据源）
 src/lib/site.js              SITE_URL / BASE_PATH / 链接与 canonical 助手
 src/lib/categories.js        固定 4 分类定义与颜色
