@@ -8,25 +8,22 @@ const status = primaryStatus(word);
 ---
 
 <li>
-  <a
-    class="word-card"
-    href={withBase(wordPath(word.slug))}
-    style={`--cat-color:${category.color};--cat-bg:${category.bg}`}
-  >
+  <a class="word-card" href={withBase(wordPath(word.slug))}>
     <span class="word-card-head">
       <span class="word-card-word" lang="ja">{word.word}</span>
       <span class="word-card-kana" lang="ja">{word.kana}</span>
     </span>
     <span class="word-card-equivalent">{word.zh_equivalent}</span>
     <span class="word-card-meaning">{word.meaning_zh}</span>
-    <span class="word-card-foot">
-      <span class="cat-chip">{category.nameZh}</span>
-      <span
-        class="status-badge"
-        style={`--status-color:${status.color};--status-bg:${status.bg}`}
-        title={status.description}
-      >{status.label}</span>
-      <span class="era-chip" title={`初出：${word.first_seen}`}>{word.era}</span>
+    <span class="word-card-foot meta-line">
+      <span class="meta-status" data-status={status.slug} title={status.description}>
+        <span class="meta-status-dot" aria-hidden="true"></span>{status.label}
+        <span class="visually-hidden">（{status.description}）</span>
+      </span>
+      <span class="meta-sep" aria-hidden="true">·</span>
+      <span class="meta-plain">{word.era}</span>
+      <span class="meta-sep" aria-hidden="true">·</span>
+      <span class="meta-plain">{category.nameZh}</span>
     </span>
   </a>
 </li>

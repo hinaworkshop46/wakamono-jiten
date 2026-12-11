@@ -1,0 +1,68 @@
+---
+/**
+ * LINE 風の例文カード。日文原句を相手の吹き出し、中文を「自分が残した訳メモ」として
+ * 右側の吹き出しに置く。外部画像・JS なし、すべて CSS で描く。
+ */
+const { ja, zh, seed = 'word' } = Astro.props;
+
+const CONTACTS = ['みお', 'はる', 'ゆい', 'あおい', 'さくら', 'ひなた', 'りん', 'かえ'];
+
+let hash = 0;
+for (const char of String(seed)) {
+  hash = (hash * 31 + (char.codePointAt(0) ?? 0)) >>> 0;
+}
+
+const contact = CONTACTS[hash % CONTACTS.length];
+const initial = Array.from(contact)[0];
+const hour = 19 + (hash % 4);
+const minute = (hash >> 5) % 60;
+const stamp = `${hour}:${String(minute).padStart(2, '0')}`;
+const replyHour = (hour + (minute > 57 ? 1 : 0)) % 24;
+const replyMinute = (minute + 3) % 60;
+const replyStamp = `${replyHour}:${String(replyMinute).padStart(2, '0')}`;
+---
+
+<figure class="example-ui line-chat">
+  <figcaption class="example-caption">
+    <span class="example-index" aria-hidden="true">01</span>
+    示例对话 · LINE
+    <span class="visually-hidden">（左侧是日文原句，右侧是我记下的中文译文）</span>
+  </figcaption>
+
+  <div class="line-window">
+    <div class="line-statusbar" aria-hidden="true">
+      <span>{stamp}</span>
+      <span class="line-signal"><i></i><i></i><i></i></span>
+    </div>
+
+    <div class="line-head" aria-hidden="true">
+      <span class="line-back">‹</span>
+      <span class="line-avatar">{initial}</span>
+      <span class="line-contact" lang="ja">{contact}</span>
+      <span class="line-head-dots">···</span>
+    </div>
+
+    <div class="line-thread">
+      <p class="line-day" aria-hidden="true">今日</p>
+
+      <div class="line-row line-row--in">
+        <span class="line-avatar line-avatar--sm" aria-hidden="true">{initial}</span>
+        <div class="line-msg">
+          <p class="line-bubble line-bubble--in" lang="ja">{ja}</p>
+          <span class="line-stamp" aria-hidden="true">{stamp}</span>
+        </div>
+      </div>
+
+      <div class="line-row line-row--out">
+        <div class="line-msg line-msg--out">
+          <p class="line-bubble line-bubble--out">{zh}</p>
+          <span class="line-stamp" aria-hidden="true">
+            <span class="line-memo">我记的译</span>
+            {replyStamp} <span lang="ja">既読</span>
+          </span>
+        </div>
+        <span class="line-avatar line-avatar--sm line-avatar--me" aria-hidden="true">我</span>
+      </div>
+    </div>
+  </div>
+</figure>

@@ -1,0 +1,100 @@
+---
+/**
+ * 掲示板（5ch 風）の例文カード。帖文＝日文原句、灰色の一行＝中文注釈、
+ * その下に短い反応だけを 2 件置く。捏造した情報は足さない。
+ */
+const { ja, zh, seed = 'word' } = Astro.props;
+
+const REACTIONS = ['それな', 'わかる', 'たしかに', '草'];
+
+function toBase(n, length = 8) {
+  const alphabet = 'ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnopqrstuvwxyz23456789';
+  let value = n >>> 0;
+  let out = '';
+  for (let index = 0; index < length; index += 1) {
+    value = (value * 1664525 + 1013904223) >>> 0;
+    out += alphabet[value % alphabet.length];
+  }
+  return out;
+}
+
+const hash = (() => {
+  let value = 0;
+  for (const char of String(seed)) {
+    value = (value * 31 + (char.codePointAt(0) ?? 0)) >>> 0;
+  }
+  return value;
+})();
+
+const baseMinute = 5 + (hash % 45);
+const baseSecond = (hash >> 5) % 60;
+const baseCenti = (hash >> 9) % 100;
+
+function stamp(offsetMinutes, secondOffset) {
+  const totalMinutes = 21 * 60 + baseMinute + offsetMinutes;
+  const hour = Math.floor(totalMinutes / 60) % 24;
+  const minute = totalMinutes % 60;
+  const second = (baseSecond + secondOffset) % 60;
+  const centi = String((baseCenti + secondOffset * 7) % 100).padStart(2, '0');
+  return `2026/12/11(金) ${String(hour).padStart(2, '0')}:${String(minute).padStart(
+    2,
+    '0'
+  )}:${String(second).padStart(2, '0')}.${centi}`;
+}
+
+const idOne = toBase(hash || 20261211);
+const idTwo = toBase((hash ^ 0x9e3779b9) >>> 0, 8);
+const idThree = toBase((hash + 0x85ebca6b) >>> 0, 8);
+
+const reactionOne = REACTIONS[hash % REACTIONS.length];
+const offset = 1 + ((hash >> 11) % (REACTIONS.length - 1));
+const reactionTwo = REACTIONS[(hash + offset) % REACTIONS.length];
+---
+
+<figure class="example-ui forum-thread">
+  <figcaption class="example-caption">
+    <span class="example-index" aria-hidden="true">02</span>
+    示例对话 · <span lang="ja">掲示板</span>
+    <span class="visually-hidden">（帖文是日文原句，灰色小字是中文注释，下面是两条短回应）</span>
+  </figcaption>
+
+  <div class="forum-window">
+    <div class="forum-titlebar" aria-hidden="true">
+      <span lang="ja">掲示板</span>
+      <span>レス 3</span>
+    </div>
+
+    <ol class="forum-list">
+      <li class="forum-post">
+        <p class="forum-head" aria-hidden="true">
+          <span class="forum-no">1</span>
+          <span class="forum-name" lang="ja">名前：名無しさん＠おーぷり</span>
+          <span class="forum-date" lang="ja">{stamp(0, 0)}</span>
+          <span class="forum-id">ID:{idOne}</span>
+        </p>
+        <p class="forum-body" lang="ja">{ja}</p>
+        <p class="forum-zh">※中文：{zh}</p>
+      </li>
+
+      <li class="forum-post forum-post--reply">
+        <p class="forum-head" aria-hidden="true">
+          <span class="forum-no">2</span>
+          <span class="forum-name" lang="ja">名前：名無しさん＠おーぷり</span>
+          <span class="forum-date" lang="ja">{stamp(1, 17)}</span>
+          <span class="forum-id">ID:{idTwo}</span>
+        </p>
+        <p class="forum-body forum-reaction" lang="ja">{reactionOne}</p>
+      </li>
+
+      <li class="forum-post forum-post--reply">
+        <p class="forum-head" aria-hidden="true">
+          <span class="forum-no">3</span>
+          <span class="forum-name" lang="ja">名前：名無しさん＠おーぷり</span>
+          <span class="forum-date" lang="ja">{stamp(2, 41)}</span>
+          <span class="forum-id">ID:{idThree}</span>
+        </p>
+        <p class="forum-body forum-reaction" lang="ja">{reactionTwo}</p>
+      </li>
+    </ol>
+  </div>
+</figure>
