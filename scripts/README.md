@@ -143,13 +143,15 @@ node scripts/merge.mjs scripts/batches/wave3-zokugo.json scripts/batches/wave3-h
 - `status` ∈ `旬 / 定番 / 死語`
 - `slug` 唯一
 - `kana`（读音）非空
-- `eraConfidence` 若存在，只能是 `exact / inferred`
-- `era` 必须等于 `first_seen` 解析出的主年代；复合值/早于 1980s 需 `era_basis`
+- `eraConfidence` 全库必填：有年份→`exact`，只有「〜年代」/推定→`inferred`
+- `era` 必须等于 `first_seen` 解析出的主年代；`inferred` 允许 ±1 个年代并在 report 列出；复合值/早于 1980s 需 `era_basis`
 - `status`：来源 `buzz` 映射（今バズり中→旬、毎日見る/定番→定番、死語・懐かし→死語、ちょい古→定番+`status_basis`）；`first_seen` 早于 2024 不得标旬，除非 `status_basis`
 - `romaji` 必须等于 kana 生成值；缩写/英文/符号写 `romaji_kind`
 - `pos` 统一为日文词性，禁止「名词/感叹词」等简体混写
 - `examples[].ja` ≤ 30 字，像聊天里会说的话
-- 新词条（有 `eraConfidence`）至少 2 个来源，至少 1 个 `kind: "entry"` 的词条级页面
+- 新词条（有 `added_in`）至少 2 个来源，至少 1 个 `kind: "entry"` 的词条级页面
+- `scope` 只能是 `slang/work/person/net/sns`；`general` 普通词不允许入库
+- `pos` 必须是固定的日文词性枚举（见 `validate.mjs` 的 `ALLOWED_POS`）
 - 原有规则：categories / examples / sources / related / tags / romaji / slug 格式 / related 指向存在 slug / heat.json
 - 历史 670 条单一来源不一次性补齐，`report.mjs` 会输出「历史单一来源」计数
 
@@ -183,6 +185,8 @@ node scripts/report.mjs --baseline /Users/licht/orca/projects/wakamono-corpus/sn
 
 输出：总数、年代分布、status 分布、分类、来源 host、eraConfidence、缺字段、canonical 重复、
 `meaning_zh` 长度 min/median/max；带 `--baseline` 时给出新增数与 exact/inferred 拆分。
+质量段还会输出：单一来源（历史/新规）、新规两条来源、era 矛盾、inferred 年代偏移、
+例句 >30、pos 混用、scope 分布，以及从语料粗估的「可收池」（zokugo 现代 + 原田剩余）。
 
 ## 典型一轮（新增 200 条）
 
