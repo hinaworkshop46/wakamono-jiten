@@ -1,23 +1,1842 @@
 {
-  "generatedAt": "2026-12-11T14:49:28.620Z",
+  "generatedAt": "2026-12-11T14:54:27.605Z",
   "batchFiles": [
-    "scripts/batches/wave10-new.json"
+    "scripts/batches/wave10b-zokugo.json",
+    "scripts/batches/wave10b-hara.json"
   ],
   "counts": {
-    "added": 12,
-    "updated": 0,
-    "skipped": 1,
-    "conflicts": 1
+    "added": 14,
+    "updated": 164,
+    "skipped": 72,
+    "conflicts": 203
   },
   "conflicts": [
     {
       "reason": "word+canonical",
-      "existingSlug": "iketura",
-      "incomingWord": "イケツラ",
+      "existingSlug": "aitaaaitaa",
+      "incomingWord": "あいたあ・あいたー",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "aitaaaitaa"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "aitata",
+      "incomingWord": "アイタタ",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "aitata"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "aka",
+      "incomingWord": "赤",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "aka"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "akazabuton",
+      "incomingWord": "赤座布団",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "akazabuton"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "ajiru",
+      "incomingWord": "アジる",
       "kept": "existing",
       "existingScore": 31,
-      "incomingScore": 27,
-      "mergedSlug": "iketura"
+      "incomingScore": 31,
+      "mergedSlug": "ajiru"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "acchonpurike",
+      "incomingWord": "アッチョンプリケ",
+      "kept": "existing",
+      "existingScore": 31,
+      "incomingScore": 31,
+      "mergedSlug": "acchonpurike"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "ateuma",
+      "incomingWord": "当て馬",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "ateuma"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "ichaicha",
+      "incomingWord": "イチャイチャ",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "ichaicha"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "unagi",
+      "incomingWord": "ウナギ・鰻",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "unagi"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "umisenyamasen",
+      "incomingWord": "海千山千",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "umisenyamasen"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "esukareetaashiki",
+      "incomingWord": "エスカレーター式",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "esukareetaashiki"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "ezuokaku",
+      "incomingWord": "絵図を描く",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "ezuokaku"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "eputei",
+      "incomingWord": "エプ亭",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "eputei"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "ensuto",
+      "incomingWord": "エンスト",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "ensuto"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "entai",
+      "incomingWord": "縁退",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "entai"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "ooton",
+      "incomingWord": "オートン",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "ooton"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "okasaafaa",
+      "incomingWord": "陸サーファー",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "okasaafaa"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "okachin",
+      "incomingWord": "おかちん",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "okachin"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "otanjoubiseki",
+      "incomingWord": "お誕生日席",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "otanjoubiseki"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "otomechikku",
+      "incomingWord": "乙女チック",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "otomechikku"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "odorokimomonokisanshonoki",
+      "incomingWord": "驚き桃の木山椒の木",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "odorokimomonokisanshonoki"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "onyuu",
+      "incomingWord": "おニュー",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "onyuu"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "onetsu",
+      "incomingWord": "お熱",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "onetsu"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "oreimairi",
+      "incomingWord": "お礼参り",
+      "kept": "existing",
+      "existingScore": 31,
+      "incomingScore": 31,
+      "mergedSlug": "oreimairi"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "kaakichi",
+      "incomingWord": "カーキチ",
+      "kept": "existing",
+      "existingScore": 31,
+      "incomingScore": 31,
+      "mergedSlug": "kaakichi"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "gaaruhanto",
+      "incomingWord": "ガールハント",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "gaaruhanto"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "gaitare",
+      "incomingWord": "外タレ",
+      "kept": "existing",
+      "existingScore": 31,
+      "incomingScore": 31,
+      "mergedSlug": "gaitare"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "gata",
+      "incomingWord": "ガタ",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "gata"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "kachikomi",
+      "incomingWord": "カチコミ",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "kachikomi"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "gacchiri",
+      "incomingWord": "ガッチリ",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "gacchiri"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "kabunsuu",
+      "incomingWord": "仮分数",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "kabunsuu"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "gametsui",
+      "incomingWord": "がめつい",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "gametsui"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "kitaroubukuro",
+      "incomingWord": "鬼太郎袋",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "kitaroubukuro"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "kyarason",
+      "incomingWord": "キャラソン",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "kyarason"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "kyoumiminichiyoubi",
+      "incomingWord": "今日耳日曜日",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "kyoumiminichiyoubi"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "ginbura",
+      "incomingWord": "銀ブラ",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "ginbura"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "ginmakunosutaa",
+      "incomingWord": "銀幕のスター",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "ginmakunosutaa"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "ginyuu",
+      "incomingWord": "銀友",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "ginyuu"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "guruupii",
+      "incomingWord": "グルーピー",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "guruupii"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "gurentai",
+      "incomingWord": "愚連隊",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "gurentai"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "gurokkii",
+      "incomingWord": "グロッキー",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "gurokkii"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "gunshikin",
+      "incomingWord": "軍資金",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "gunshikin"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "keioubooi",
+      "incomingWord": "慶応ボーイ",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "keioubooi"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "getsuku",
+      "incomingWord": "月9",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "getsuku"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "ketsumochi",
+      "incomingWord": "ケツ持ち",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "ketsumochi"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "gerupin",
+      "incomingWord": "ゲルピン",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "gerupin"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "gerobukuro",
+      "incomingWord": "ゲロ袋",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "gerobukuro"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "gouhai",
+      "incomingWord": "合ハイ",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "gouhai"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "gooruin",
+      "incomingWord": "ゴールイン",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "gooruin"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "gochi",
+      "incomingWord": "ゴチ",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "gochi"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "gobouashi",
+      "incomingWord": "ごぼう足",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "gobouashi"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "koyankii",
+      "incomingWord": "小ヤンキー",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "koyankii"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "konjouyaki",
+      "incomingWord": "根性焼き",
+      "kept": "existing",
+      "existingScore": 31,
+      "incomingScore": 31,
+      "mergedSlug": "konjouyaki"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "sakasakurage",
+      "incomingWord": "逆さクラゲ",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "sakasakurage"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "sazaesanshoukougun",
+      "incomingWord": "サザエさん症候群",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "sazaesanshoukougun"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "santora",
+      "incomingWord": "サントラ",
+      "kept": "existing",
+      "existingScore": 31,
+      "incomingScore": 31,
+      "mergedSlug": "santora"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "shikuru",
+      "incomingWord": "しくる",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "shikuru"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "shikemoku",
+      "incomingWord": "しけもく",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "shikemoku"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "jigoro",
+      "incomingWord": "ジゴロ",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "jigoro"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "shakainomado",
+      "incomingWord": "社会の窓",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "shakainomado"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "jazuru",
+      "incomingWord": "ジャズる",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "jazuru"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "shabu",
+      "incomingWord": "シャブ",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "shabu"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "shirotaku",
+      "incomingWord": "白タク",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "shirotaku"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "shinbura",
+      "incomingWord": "心ブラ",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "shinbura"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "suke",
+      "incomingWord": "スケ・助",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "suke"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "seikakubusu",
+      "incomingWord": "性格ブス",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "seikakubusu"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "zerohan",
+      "incomingWord": "ゼロハン",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "zerohan"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "zenkyoutousedai",
+      "incomingWord": "全共闘世代",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "zenkyoutousedai"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "sonomonozubari",
+      "incomingWord": "そのものずばり",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "sonomonozubari"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "sori",
+      "incomingWord": "剃り",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "sori"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "daijoubui",
+      "incomingWord": "大丈V",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "daijoubui"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "taiban",
+      "incomingWord": "タイバン・対バン",
+      "kept": "existing",
+      "existingScore": 31,
+      "incomingScore": 31,
+      "mergedSlug": "taiban"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "tachishon",
+      "incomingWord": "立ちション",
+      "kept": "existing",
+      "existingScore": 31,
+      "incomingScore": 31,
+      "mergedSlug": "tachishon"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "tachippa",
+      "incomingWord": "立ちっぱ",
+      "kept": "existing",
+      "existingScore": 31,
+      "incomingScore": 31,
+      "mergedSlug": "tachippa"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "dakkochan",
+      "incomingWord": "ダッコちゃん",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "dakkochan"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "dafuya",
+      "incomingWord": "ダフ屋",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "dafuya"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "tamao",
+      "incomingWord": "玉男",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "tamao"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "tamego",
+      "incomingWord": "タメ語",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "tamego"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "tamekou",
+      "incomingWord": "タメ高・タメ校",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "tamekou"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "tameharu",
+      "incomingWord": "タメ張る",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "tameharu"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "tarekomi",
+      "incomingWord": "タレコミ",
+      "kept": "existing",
+      "existingScore": 31,
+      "incomingScore": 31,
+      "mergedSlug": "tarekomi"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "dantotsu",
+      "incomingWord": "断トツ",
+      "kept": "existing",
+      "existingScore": 31,
+      "incomingScore": 31,
+      "mergedSlug": "dantotsu"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "danpa",
+      "incomingWord": "ダンパ",
+      "kept": "existing",
+      "existingScore": 31,
+      "incomingScore": 31,
+      "mergedSlug": "danpa"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "chiimama",
+      "incomingWord": "チーママ",
+      "kept": "existing",
+      "existingScore": 31,
+      "incomingScore": 31,
+      "mergedSlug": "chiimama"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "chuukin",
+      "incomingWord": "駐禁",
+      "kept": "existing",
+      "existingScore": 31,
+      "incomingScore": 31,
+      "mergedSlug": "chuukin"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "choutokkyuu",
+      "incomingWord": "超特急",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "choutokkyuu"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "teishukanpaku",
+      "incomingWord": "亭主関白",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "teishukanpaku"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "degoichi",
+      "incomingWord": "デゴイチ",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "degoichi"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "dekochari",
+      "incomingWord": "デコチャリ",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "dekochari"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "dema",
+      "incomingWord": "デマ・デマる",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "dema"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "demachi",
+      "incomingWord": "出待ち",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "demachi"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "dokaherudokaheru",
+      "incomingWord": "ドカヘル・どかヘル",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "dokaherudokaheru"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "totokama",
+      "incomingWord": "トトカマ",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "totokama"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "doyagai",
+      "incomingWord": "ドヤ街",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "doyagai"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "tonzura",
+      "incomingWord": "とんずら",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "tonzura"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "donmai",
+      "incomingWord": "ドンマイ",
+      "kept": "existing",
+      "existingScore": 31,
+      "incomingScore": 31,
+      "mergedSlug": "donmai"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "naanaa",
+      "incomingWord": "なあなあ",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "naanaa"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "naisubadi",
+      "incomingWord": "ナイスバディ",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "naisubadi"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "nanpa",
+      "incomingWord": "ナンパ・軟派",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "nanpa"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "nanpaotoko",
+      "incomingWord": "ナンパ男",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "nanpaotoko"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "nanpazoku",
+      "incomingWord": "ナンパ族",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "nanpazoku"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "nanpayarou",
+      "incomingWord": "ナンパ野郎",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "nanpayarou"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "niiru",
+      "incomingWord": "ニール",
+      "kept": "existing",
+      "existingScore": 31,
+      "incomingScore": 31,
+      "mergedSlug": "niiru"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "nigiriya",
+      "incomingWord": "握り屋",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "nigiriya"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "nichannougyou",
+      "incomingWord": "二ちゃん農業",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "nichannougyou"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "nurikabe",
+      "incomingWord": "塗り壁",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "nurikabe"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "neechan",
+      "incomingWord": "姉ちゃん・ネーちゃん",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "neechan"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "neguru",
+      "incomingWord": "ネグる",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "neguru"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "nezumitori",
+      "incomingWord": "ねずみ取り",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "nezumitori"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "nenshou",
+      "incomingWord": "年少",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "nenshou"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "nootarin",
+      "incomingWord": "ノータリン",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "nootarin"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "noorusu",
+      "incomingWord": "ノールス",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "noorusu"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "nogami",
+      "incomingWord": "野上・ノガミ",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "nogami"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "baito",
+      "incomingWord": "バイト",
+      "kept": "existing",
+      "existingScore": 31,
+      "incomingScore": 31,
+      "mergedSlug": "baito"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "hako",
+      "incomingWord": "箱",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "hako"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "batakusai",
+      "incomingWord": "バタ臭い",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "batakusai"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "bakkushan",
+      "incomingWord": "バックシャン",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "bakkushan"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "bappu",
+      "incomingWord": "バップ",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "bappu"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "hanamaru",
+      "incomingWord": "花丸",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "hanamaru"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "babiru",
+      "incomingWord": "バビる",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "babiru"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "hamoru",
+      "incomingWord": "ハモる",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "hamoru"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "barazoku",
+      "incomingWord": "バラ族・薔薇族",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "barazoku"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "baria",
+      "incomingWord": "バリア",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "baria"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "hantozoku",
+      "incomingWord": "ハント族",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "hantozoku"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "piichikupaachiku",
+      "incomingWord": "ピーチクパーチク",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "piichikupaachiku"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "pinkarakirimade",
+      "incomingWord": "ピンからキリまで",
+      "kept": "existing",
+      "existingScore": 31,
+      "incomingScore": 31,
+      "mergedSlug": "pinkarakirimade"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "fukyouwaon",
+      "incomingWord": "不協和音",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "fukyouwaon"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "bukkomi",
+      "incomingWord": "ぶっこみ",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "bukkomi"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "bucchakeru",
+      "incomingWord": "ぶっちゃける",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "bucchakeru"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "furappaa",
+      "incomingWord": "フラッパー",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "furappaa"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "buruukaraa",
+      "incomingWord": "ブルーカラー",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "buruukaraa"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "bureiku",
+      "incomingWord": "ブレイク",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "bureiku"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "heitai",
+      "incomingWord": "兵隊",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "heitai"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "hebimeta",
+      "incomingWord": "ヘビメタ",
+      "kept": "existing",
+      "existingScore": 31,
+      "incomingScore": 31,
+      "mergedSlug": "hebimeta"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "poisuru",
+      "incomingWord": "ポイする",
+      "kept": "existing",
+      "existingScore": 31,
+      "incomingScore": 31,
+      "mergedSlug": "poisuru"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "hoken",
+      "incomingWord": "保険",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "hoken"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "bokoboko",
+      "incomingWord": "ボコボコ",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "bokoboko"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "howaitokaraa",
+      "incomingWord": "ホワイトカラー",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "howaitokaraa"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "ponchuu",
+      "incomingWord": "ポン中",
+      "kept": "existing",
+      "existingScore": 31,
+      "incomingScore": 31,
+      "mergedSlug": "ponchuu"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "honmei",
+      "incomingWord": "本命",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "honmei"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "maguro",
+      "incomingWord": "マグロ",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "maguro"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "mamachari",
+      "incomingWord": "ママチャリ",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "mamachari"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "marumoji",
+      "incomingWord": "丸文字",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "marumoji"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "minikomishi",
+      "incomingWord": "ミニコミ誌",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "minikomishi"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "musai",
+      "incomingWord": "むさい",
+      "kept": "existing",
+      "existingScore": 31,
+      "incomingScore": 31,
+      "mergedSlug": "musai"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "muchimuchipurin",
+      "incomingWord": "ムチムチプリン",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "muchimuchipurin"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "muttsurisukebe",
+      "incomingWord": "むっつりスケベ",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "muttsurisukebe"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "murimuri",
+      "incomingWord": "むりむり",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "murimuri"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "menkurau",
+      "incomingWord": "面食らう",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "menkurau"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "mochi",
+      "incomingWord": "もち",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "mochi"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "moteo",
+      "incomingWord": "モテ男",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "moteo"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "motemote",
+      "incomingWord": "モテモテ",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "motemote"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "motosaya",
+      "incomingWord": "元サヤ・元鞘",
+      "kept": "existing",
+      "existingScore": 31,
+      "incomingScore": 31,
+      "mergedSlug": "motosaya"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "motobura",
+      "incomingWord": "元ブラ",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "motobura"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "yaoi",
+      "incomingWord": "やおい",
+      "kept": "existing",
+      "existingScore": 31,
+      "incomingScore": 31,
+      "mergedSlug": "yaoi"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "yatowaremama",
+      "incomingWord": "雇われママ",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "yatowaremama"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "yuukanmadamu",
+      "incomingWord": "有閑マダム",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "yuukanmadamu"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "yuumeizei",
+      "incomingWord": "有名税",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "yuumeizei"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "yoisho",
+      "incomingWord": "ヨイショ",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "yoisho"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "raripappa",
+      "incomingWord": "ラリパッパ",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "raripappa"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "riichiokakeru",
+      "incomingWord": "リーチをかける",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "riichiokakeru"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "rikanomado",
+      "incomingWord": "理科の窓",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "rikanomado"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "ribaru",
+      "incomingWord": "リバる",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "ribaru"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "ruuso",
+      "incomingWord": "ルーソ",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "ruuso"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "ruutohachi",
+      "incomingWord": "ルートはち・√8",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "ruutohachi"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "runperu",
+      "incomingWord": "ルンペる",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "runperu"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "reikoo",
+      "incomingWord": "れいコー・冷コー",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "reikoo"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "reishoku",
+      "incomingWord": "冷食",
+      "kept": "existing",
+      "existingScore": 31,
+      "incomingScore": 31,
+      "mergedSlug": "reishoku"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "reitoshoo",
+      "incomingWord": "レイトショー",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "reitoshoo"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "regee-2",
+      "incomingWord": "レゲエ",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "regee-2"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "rediisu",
+      "incomingWord": "レディース",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "rediisu"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "repurika",
+      "incomingWord": "レプリカ",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "repurika"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "rooringuzoku",
+      "incomingWord": "ローリング族",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "rooringuzoku"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "rorishota",
+      "incomingWord": "ロリショタ",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "rorishota"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "waiemu",
+      "incomingWord": "YM",
+      "kept": "existing",
+      "existingScore": 31,
+      "incomingScore": 31,
+      "mergedSlug": "waiemu"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "wakame",
+      "incomingWord": "ワカメ",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "wakame"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "wakefu",
+      "incomingWord": "わけフ",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "wakefu"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "kafemeguri",
+      "incomingWord": "カフェ巡り",
+      "kept": "existing",
+      "existingScore": 31,
+      "incomingScore": 31,
+      "mergedSlug": "kafemeguri"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "kyarii",
+      "incomingWord": "キャリー",
+      "kept": "existing",
+      "existingScore": 31,
+      "incomingScore": 31,
+      "mergedSlug": "kyarii"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "kusoeimu",
+      "incomingWord": "クソエイム",
+      "kept": "existing",
+      "existingScore": 31,
+      "incomingScore": 31,
+      "mergedSlug": "kusoeimu"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "kusozako",
+      "incomingWord": "クソザコ",
+      "kept": "existing",
+      "existingScore": 31,
+      "incomingScore": 31,
+      "mergedSlug": "kusozako"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "kusounei",
+      "incomingWord": "クソ運営",
+      "kept": "existing",
+      "existingScore": 31,
+      "incomingScore": 31,
+      "mergedSlug": "kusounei"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "kuribocchi",
+      "incomingWord": "クリぼっち",
+      "kept": "existing",
+      "existingScore": 31,
+      "incomingScore": 31,
+      "mergedSlug": "kuribocchi"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "gerirahaishin",
+      "incomingWord": "ゲリラ配信",
+      "kept": "existing",
+      "existingScore": 31,
+      "incomingScore": 31,
+      "mergedSlug": "gerirahaishin"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "sairentooinori",
+      "incomingWord": "サイレントお祈り",
+      "kept": "existing",
+      "existingScore": 31,
+      "incomingScore": 31,
+      "mergedSlug": "sairentooinori"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "sukusho",
+      "incomingWord": "スクショ",
+      "kept": "existing",
+      "existingScore": 31,
+      "incomingScore": 31,
+      "mergedSlug": "sukusho"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "sutamina",
+      "incomingWord": "スタミナ",
+      "kept": "existing",
+      "existingScore": 31,
+      "incomingScore": 31,
+      "mergedSlug": "sutamina"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "sofure",
+      "incomingWord": "ソフレ",
+      "kept": "existing",
+      "existingScore": 31,
+      "incomingScore": 31,
+      "mergedSlug": "sofure"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "china",
+      "incomingWord": "ちな",
+      "kept": "existing",
+      "existingScore": 31,
+      "incomingScore": 31,
+      "mergedSlug": "china"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "chonmaru",
+      "incomingWord": "チョンマル",
+      "kept": "existing",
+      "existingScore": 31,
+      "incomingScore": 31,
+      "mergedSlug": "chonmaru"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "tenage",
+      "incomingWord": "テンアゲ",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "tenage"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "torendoiri",
+      "incomingWord": "トレンド入り",
+      "kept": "existing",
+      "existingScore": 31,
+      "incomingScore": 31,
+      "mergedSlug": "torendoiri"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "namuja",
+      "incomingWord": "ナムジャ",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "namuja"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "nuna",
+      "incomingWord": "ヌナ",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "nuna"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "netatsui",
+      "incomingWord": "ネタツイ",
+      "kept": "existing",
+      "existingScore": 31,
+      "incomingScore": 31,
+      "mergedSlug": "netatsui"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "haisupe",
+      "incomingWord": "ハイスペ",
+      "kept": "existing",
+      "existingScore": 31,
+      "incomingScore": 31,
+      "mergedSlug": "haisupe"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "pakutsui",
+      "incomingWord": "パクツイ",
+      "kept": "existing",
+      "existingScore": 31,
+      "incomingScore": 31,
+      "mergedSlug": "pakutsui"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "hayo",
+      "incomingWord": "はよ",
+      "kept": "existing",
+      "existingScore": 31,
+      "incomingScore": 31,
+      "mergedSlug": "hayo"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "hyon",
+      "incomingWord": "ヒョン",
+      "kept": "incoming",
+      "existingScore": 30,
+      "incomingScore": 31,
+      "mergedSlug": "hyon"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "faitin",
+      "incomingWord": "ファイティン",
+      "kept": "existing",
+      "existingScore": 31,
+      "incomingScore": 31,
+      "mergedSlug": "faitin"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "furasuta",
+      "incomingWord": "フラスタ",
+      "kept": "existing",
+      "existingScore": 31,
+      "incomingScore": 31,
+      "mergedSlug": "furasuta"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "furupa",
+      "incomingWord": "フルパ",
+      "kept": "existing",
+      "existingScore": 31,
+      "incomingScore": 31,
+      "mergedSlug": "furupa"
+    },
+    {
+      "reason": "word+canonical",
+      "existingSlug": "buroru",
+      "incomingWord": "ブロる",
+      "kept": "existing",
+      "existingScore": 31,
+      "incomingScore": 31,
+      "mergedSlug": "buroru"
     }
   ]
 }
