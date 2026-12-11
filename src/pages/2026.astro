@@ -1,57 +1,20 @@
 ---
-import Breadcrumbs from '../components/Breadcrumbs.astro';
 import BaseLayout from '../layouts/BaseLayout.astro';
-import WordCard from '../components/WordCard.astro';
-import { absoluteUrl, BUILD_DATE, withBase } from '../lib/site.js';
-import { eraPath } from '../lib/eras.js';
-import { wordsByEra } from '../lib/words.js';
-import { PAGE_SIZE } from '../lib/pagination.js';
-
-const newWords = wordsByEra('2026');
-const shownWords = newWords.slice(0, PAGE_SIZE);
-
-const jsonLd = [
-  {
-    '@context': 'https://schema.org',
-    '@type': 'BreadcrumbList',
-    itemListElement: [
-      { '@type': 'ListItem', position: 1, name: '首页', item: absoluteUrl('/') },
-      { '@type': 'ListItem', position: 2, name: '2026年新语・流行语', item: absoluteUrl('/2026/') },
-    ],
-  },
-];
+import { withBase } from '../lib/site.js';
 ---
 
 <BaseLayout
   title="2026年新语・流行语｜若者言葉ミニ辞典"
-  description="2026 年出现的日本新词与流行语，附日文原词、读音、中文意思、中文网络语对照和出处。"
-  canonicalPath="/2026/"
-  current="2026"
-  jsonLd={jsonLd}
+  description="2026 年出现的日本新词与流行语，完整词条列表见 2026 年年代页。"
+  canonicalPath="/era/2026/"
+  robots="noindex, follow"
+  current=""
+  refreshTo="/era/2026/"
 >
-  <Breadcrumbs items={[{ label: '首页', path: '/' }, { label: '2026 新词' }]} />
-
   <header class="page-header">
-    <p class="page-eyebrow">2026 新词</p>
     <h1>2026 年的新词与流行语</h1>
-    <p class="page-count">共 {newWords.length} 个词条</p>
   </header>
-
-  {newWords.length > 0 ? (
-    <>
-      <ul class="word-grid">
-        {shownWords.map((word) => <WordCard word={word} />)}
-      </ul>
-      {newWords.length > shownWords.length && (
-        <p class="source-note">
-          本页只列前 {PAGE_SIZE} 个（共 {newWords.length} 个），完整列表按页浏览：
-          <a href={withBase(eraPath('2026'))}>2026 年词条全表 →</a>
-        </p>
-      )}
-    </>
-  ) : (
-    <p class="muted small">2026 新词正在整理中，稍后补充。</p>
-  )}
-
-  <p class="page-updated">最后更新：{BUILD_DATE}</p>
+  <p>
+    <a class="btn btn-primary" href={withBase('/era/2026/')}>前往 2026 年词条列表 →</a>
+  </p>
 </BaseLayout>

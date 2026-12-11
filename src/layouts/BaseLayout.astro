@@ -13,6 +13,7 @@ const {
   robots = 'index, follow',
   ogType = 'website',
   jsonLd = [],
+  refreshTo = null,
 } = Astro.props;
 
 const canonical = canonicalPath ? absoluteUrl(canonicalPath) : null;
@@ -26,6 +27,7 @@ const canonical = canonicalPath ? absoluteUrl(canonicalPath) : null;
     <title>{title}</title>
     <meta name="description" content={description} />
     <meta name="robots" content={robots} />
+    {refreshTo && <meta http-equiv="refresh" content={`0; url=${withBase(refreshTo)}`} />}
     {canonical && <link rel="canonical" href={canonical} />}
     <link rel="icon" href={withBase('/favicon.svg')} type="image/svg+xml" />
     <meta name="theme-color" content="#FFF9F5" />

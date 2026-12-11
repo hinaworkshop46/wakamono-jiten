@@ -25,12 +25,16 @@ const to = shown.length;
 
 const title = isEmpty
   ? `${era.name}の流行語（収録中）｜若者言葉ミニ辞典`
-  : totalPages > 1
-    ? `${era.name}の流行語（1/${totalPages}ページ）｜若者言葉ミニ辞典`
-    : `${era.name}の流行語｜若者言葉ミニ辞典`;
+  : era.slug === '2026'
+    ? `2026年新语・流行语｜${era.name}の流行語（1/${totalPages}ページ）｜若者言葉ミニ辞典`
+    : totalPages > 1
+      ? `${era.name}の流行語（1/${totalPages}ページ）｜若者言葉ミニ辞典`
+      : `${era.name}の流行語｜若者言葉ミニ辞典`;
 const description = isEmpty
   ? `${era.name}的流行语正在收录中。可以先浏览 2010s 与 2020s 年代页。`
-  : `${era.name}（${era.slug}）的日本流行语词条，共 ${entries.length} 个。第 ${page} 页收录第 1〜${to} 个，附日文原词、读音、中文意思与出处。`;
+  : era.slug === '2026'
+    ? `2026年新语・流行语：2026 年出现的日本新词与流行语，共 ${entries.length} 个。第 ${page} 页收录第 1〜${to} 个，附日文原词、读音、中文意思与出处。`
+    : `${era.name}（${era.slug}）的日本流行语词条，共 ${entries.length} 个。第 ${page} 页收录第 1〜${to} 个，附日文原词、读音、中文意思与出处。`;
 const robots = isEmpty ? 'noindex, follow' : 'index, follow';
 
 const jsonLd = [
