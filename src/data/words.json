@@ -2135,7 +2135,7 @@
       "relation",
       "emotion"
     ],
-    "meaning_zh": "「お嫌い」的缩写。在杰尼斯粉丝圈里，指被自己喜欢的偶像（推し）讨厌的粉丝，而不是「自己看不顺眼的成员」。",
+    "meaning_zh": "「お嫌い」的缩写。在杰尼斯粉丝圈里，指被自己喜欢的偶像（推し）讨厌的粉丝。",
     "meaning_ja": "「お嫌い」の略。主にジャニーズファンが、自分が推している人から嫌われているファン（または嫌われていると感じるファン）を指す。",
     "zh_equivalent": "被推讨厌的粉丝",
     "nuance": "粉丝圈内部黑话，说别人是「オキラ」等于说「你被推讨厌了」，很容易伤人，别当面用。",
@@ -2421,57 +2421,9 @@
     ],
     "related": [
       "kaiwai",
-      "komike",
       "chinsoudan"
     ],
     "sourceUrl": "http://zokugo-dict.com/10ko/kosupure.htm",
-    "eraConfidence": "exact"
-  },
-  {
-    "slug": "komike",
-    "word": "コミケ",
-    "kana": "こみけ",
-    "romaji": "komike",
-    "pos": "名詞",
-    "categories": [
-      "sns"
-    ],
-    "meaning_zh": "「コミックマーケット」的缩写（也叫コミケット），指每年 8 月中和 12 月底在东京国际展示场办两次的大型同人志展售会，分别叫夏コミ、冬コミ。第一届是 1975 年 12 月，现在除了卖同人志还有 cosplay 区。",
-    "meaning_ja": "コミックマーケットの略で、年二回開かれる大規模な同人誌即売会。",
-    "zh_equivalent": "同人展（俗称「C 展」）",
-    "nuance": "宅文化圈的标准叫法，圈外人也基本能懂。近年会场和入场规则变了，但「コミケ」这个名字没变。",
-    "examples": [
-      {
-        "ja": "「今年の冬コミは申し込む？」",
-        "zh": "「今年的冬comi你要报名吗？」"
-      },
-      {
-        "ja": "「夏コミの当落、もう出た？」",
-        "zh": "「夏comi的抽选结果出来了吗？」"
-      }
-    ],
-    "first_seen": "1975年頃",
-    "era": "1980s",
-    "status": "定番",
-    "tags": [
-      "イベント",
-      "略語",
-      "オタク文化",
-      "2000s"
-    ],
-    "sources": [
-      {
-        "title": "日本語俗語辞書",
-        "url": "http://zokugo-dict.com/10ko/komike.htm"
-      }
-    ],
-    "related": [
-      "bazuru",
-      "akeome",
-      "sakuari"
-    ],
-    "sourceUrl": "http://zokugo-dict.com/10ko/komike.htm",
-    "era_basis": "first_seen 1975 年早于本站年代下限，归入最早的 1980s",
     "eraConfidence": "exact"
   },
   {
@@ -3924,7 +3876,6 @@
     ],
     "related": [
       "taipa",
-      "komike",
       "chinsoudan"
     ],
     "sourceUrl": "http://zokugo-dict.com/05o/osietekun.htm",
@@ -7871,8 +7822,7 @@
     ],
     "related": [
       "chappie",
-      "taipa",
-      "komike"
+      "taipa"
     ],
     "sourceUrl": "http://zokugo-dict.com/01a/rt.htm",
     "romaji_kind": "acronym",
@@ -9083,8 +9033,7 @@
     ],
     "related": [
       "chappie",
-      "taipa",
-      "komike"
+      "taipa"
     ],
     "sourceUrl": "http://zokugo-dict.com/19te/ty.htm",
     "romaji_kind": "acronym",
@@ -10752,8 +10701,7 @@
     ],
     "related": [
       "chappie",
-      "taipa",
-      "komike"
+      "taipa"
     ],
     "sourceUrl": "http://zokugo-dict.com/09ke/ks.htm",
     "romaji_kind": "acronym",
@@ -12105,7 +12053,6 @@
     ],
     "related": [
       "nioiwa",
-      "komike",
       "syame"
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%81%86%E3%81%9D%E3%81%93",
@@ -12904,54 +12851,6 @@
     "eraConfidence": "exact"
   },
   {
-    "slug": "nekowokaburu",
-    "word": "猫を被る",
-    "kana": "ねこをかぶる",
-    "romaji": "nekookaburu",
-    "pos": "慣用句",
-    "categories": [
-      "relation",
-      "emotion"
-    ],
-    "meaning_zh": "意思是把本性藏起来装乖：本来脾气强或爱闹的人，在人前故意做得安静文雅。也有「明明知道却装不知道」的用法，名词形是「猫かぶり」。初次见面、喜欢的人面前、亲戚聚会里最常出现。",
-    "meaning_ja": "本性を隠しておとなしくふるまうこと。",
-    "zh_equivalent": "装乖",
-    "nuance": "对谁都能用，打趣「猫被ってる」的说法现在 SNS 上照样常见。这是很早以前就有的老惯用句，属定番。",
-    "examples": [
-      {
-        "ja": "初デートでめっちゃ猫被ってたけど、3回目で素が出た",
-        "zh": "第一次约会我装得可乖了，第三次就原形毕露"
-      },
-      {
-        "ja": "あの子、先生の前だと完全に猫被ってる",
-        "zh": "那孩子在老师面前完全在装乖"
-      }
-    ],
-    "first_seen": "1900年頃",
-    "era": "1980s",
-    "status": "定番",
-    "tags": [
-      "装乖",
-      "惯用句",
-      "人际"
-    ],
-    "sources": [
-      {
-        "title": "原田英語 スラング辞典",
-        "url": "https://www.haradaeigo.com/slang/ja/%E7%8C%AB%E3%82%92%E8%A2%AB%E3%82%8B"
-      }
-    ],
-    "related": [
-      "oyasan-gal",
-      "hanketu",
-      "imadachi"
-    ],
-    "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E7%8C%AB%E3%82%92%E8%A2%AB%E3%82%8B",
-    "era_basis": "first_seen 1900 年顷早于本站年代下限，归入最早的 1980s",
-    "buzz": "定番",
-    "eraConfidence": "exact"
-  },
-  {
     "slug": "gojiraeruniinyo",
     "word": "ゴジラエルニーニョ",
     "kana": "ごじらえるにーにょ",
@@ -13225,7 +13124,6 @@
     ],
     "related": [
       "nioiwa",
-      "komike",
       "syame"
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%82%84%E3%81%8D%E3%81%86",
@@ -13410,7 +13308,6 @@
       }
     ],
     "related": [
-      "komike",
       "syame",
       "ganmise"
     ],
@@ -14669,7 +14566,6 @@
     ],
     "related": [
       "nioiwa",
-      "komike",
       "syame"
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%83%9C%E3%82%A4%E3%83%A1",
@@ -16105,58 +16001,11 @@
       }
     ],
     "related": [
-      "komike",
       "syame",
       "ganmise"
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%EA%89%82%F0%9F%A4%A3%F0%90%A4%94%F0%90%A4%94",
     "buzz": "毎日見る",
-    "eraConfidence": "exact"
-  },
-  {
-    "slug": "kanshasai",
-    "word": "感謝祭",
-    "kana": "かんしゃさい",
-    "romaji": "kanshasai",
-    "pos": "名詞",
-    "categories": [
-      "relation"
-    ],
-    "meaning_zh": "美国和加拿大庆祝丰收的节日，美国是 11 月第四个星期四，加拿大是 10 月第二个星期一，英文 Thanksgiving。家人聚在一起吃烤火鸡、土豆泥和南瓜派，美国第二天就是黑色星期五，大促销从这时开始。和日本 11 月 23 日的「勤労感謝の日」不是同一个节日。",
-    "meaning_ja": "アメリカ・カナダで収穫を祝う祝日。",
-    "zh_equivalent": "感恩节",
-    "nuance": "英语课和海外剧里常见的文化词；年轻人还会另外跟朋友开 Friendsgiving。",
-    "examples": [
-      {
-        "ja": "「感謝祭の連休、アメリカの友達はみんな実家に帰るらしい」",
-        "zh": "「感恩节连休，美国朋友好像都要回老家。」"
-      },
-      {
-        "ja": "「感謝祭のディナー、七面鳥より付け合わせのほうが楽しみ」",
-        "zh": "「感恩节晚餐，我比火鸡更期待配菜。」"
-      }
-    ],
-    "first_seen": "1990年頃",
-    "era": "1990s",
-    "status": "定番",
-    "tags": [
-      "节日",
-      "美国",
-      "文化"
-    ],
-    "sources": [
-      {
-        "title": "原田英語 スラング辞典",
-        "url": "https://www.haradaeigo.com/slang/ja/%E6%84%9F%E8%AC%9D%E7%A5%AD"
-      }
-    ],
-    "related": [
-      "ikemen",
-      "bangal",
-      "ogyaru"
-    ],
-    "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E6%84%9F%E8%AC%9D%E7%A5%AD",
-    "buzz": "定番",
     "eraConfidence": "exact"
   },
   {
@@ -16799,7 +16648,6 @@
       }
     ],
     "related": [
-      "komike",
       "syame",
       "ganmise"
     ],
@@ -16983,7 +16831,6 @@
       }
     ],
     "related": [
-      "komike",
       "syame",
       "ganmise"
     ],
@@ -19912,7 +19759,6 @@
       }
     ],
     "related": [
-      "komike",
       "syame",
       "ganmise"
     ],

@@ -18,6 +18,7 @@ import { canonicalKey } from './normalize.mjs';
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const DATA_PATH = resolve(__dirname, '../src/data/words.json');
 const CORPUS = process.env.WAKAMONO_CORPUS || '/Users/licht/orca/projects/wakamono-corpus';
+const SCOPE_REVIEW_PATH = resolve(__dirname, 'scope-review.json');
 
 function parseArgs(argv) {
   const options = { json: false, baseline: null, data: DATA_PATH };
@@ -197,6 +198,7 @@ function main() {
     }));
   const scopeCounts = countBy(words.filter((word) => word.scope), (word) => word.scope);
   const admission = estimateAdmission(words);
+  const scopeReview = existsSync(SCOPE_REVIEW_PATH) ? readJson(SCOPE_REVIEW_PATH) : null;
   const quality = {
     singleSource: {
       total: singleSource.length,
@@ -217,6 +219,12 @@ function main() {
     inferredShifts,
     scope: Object.fromEntries(sortedCounts(scopeCounts)),
     admission,
+    scopeReview: scopeReview
+      ? {
+          counts: scopeReview.counts,
+          removed: scopeReview.removed?.length ?? 0,
+        }
+      : null,
   };
 
   const missing = new Map();
@@ -329,6 +337,12 @@ function main() {
   }
   if (Object.keys(quality.scope).length > 0) {
     console.log(`  scope: ${Object.entries(quality.scope).map(([key, count]) => `${key}:${count}`).join(', ')}`);
+  }
+  if (quality.scopeReview) {
+    const review = quality.scopeReview;
+    console.log(
+      `  scope-review: slang ${review.counts.slang} / work ${review.counts.work} / person ${review.counts.person} / general ${review.counts.general}（已删 ${review.removed}）`
+    );
   }
   if (admission) {
     console.log(

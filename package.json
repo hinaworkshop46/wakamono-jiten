@@ -13,7 +13,8 @@
     "normalize": "node scripts/normalize.mjs",
     "merge": "node scripts/merge.mjs",
     "qa": "node scripts/qa-check.mjs",
-    "build:wave3": "node scripts/batches/build-wave3.mjs"
+    "build:wave3": "node scripts/batches/build-wave3.mjs",
+    "scope-review": "node scripts/scope-review.mjs"
   },
   "dependencies": {
     "astro": "^5.1.1"
