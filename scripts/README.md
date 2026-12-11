@@ -37,6 +37,8 @@ scripts/
   wave13-sources.json     wave13 补第二来源的 80 条清单
   wave13-report.md        wave13 报告
   wave13b-report.md       wave13b 报告（48 新增 + 52 来源回填 + 池估算核对）
+  wave14-report.md        wave14 dialogue 60 条 + risk + 单一来源回填
+  wave15-report.md        wave15 dialogue 60 条 + 单一来源 100 条
   report.mjs              总数/年代/状态/来源/缺字段/重复统计
   lib/romaji.mjs          かな → ローマ字、slug
   batches/
