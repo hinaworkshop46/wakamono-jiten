@@ -58260,7 +58260,8 @@
       "sns",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "uruuji",
@@ -58314,7 +58315,8 @@
       "sns",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "gyurareru",
@@ -58370,7 +58372,8 @@
       "emotion",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "kuiya",
@@ -58426,7 +58429,8 @@
       "emotion",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "kukkiimeiku",
@@ -58478,7 +58482,8 @@
       "旬",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "kumadamasashikoode",
@@ -58534,7 +58539,8 @@
       "emotion",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "kojeyahhoo",
@@ -58592,7 +58598,8 @@
       "aizuchi",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "shiirukoukan",
@@ -58646,7 +58653,8 @@
       "sns",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "shootosuriipaa",
@@ -58700,7 +58708,8 @@
       "sns",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "supiki",
@@ -58751,7 +58760,8 @@
       "定番",
       "sns"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "sumahonoujou",
@@ -58804,7 +58814,8 @@
       "sns",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "sekubo",
@@ -58858,7 +58869,8 @@
       "sns",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "serokatsu",
@@ -58913,7 +58925,8 @@
       "emotion",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "sooranbushijiyuugata",
@@ -58969,7 +58982,8 @@
       "emotion",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "dodopagaki",
@@ -59022,7 +59036,8 @@
       "sns",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "dopai",
@@ -59076,7 +59091,8 @@
       "sns",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "dobaichokomochi",
@@ -59130,7 +59146,8 @@
       "sns",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "doparu",
@@ -59185,7 +59202,8 @@
       "emotion",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "tomokore",
@@ -59239,7 +59257,8 @@
       "sns",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "nafusabusoku",
@@ -59293,7 +59312,8 @@
       "sns",
       "emotion"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "nyaodane",
@@ -59349,7 +59369,8 @@
       "emotion",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "honmayadenandeyanenshirankedo",
@@ -59405,7 +59426,8 @@
       "aizuchi",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "merojoi",
@@ -59459,7 +59481,8 @@
       "sns",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "rikuryuu",
@@ -59515,7 +59538,8 @@
       "emotion",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "ribuuto",
@@ -59568,7 +59592,8 @@
       "sns",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "rukkizumufuushiga",
@@ -59622,7 +59647,8 @@
       "sns",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "roatorippingu",
@@ -59677,7 +59703,8 @@
       "emotion",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "ronjebiti",
@@ -59731,7 +59758,8 @@
       "sns",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "hanakotoisshonihanawakunsagasou",
@@ -59788,7 +59816,8 @@
       "aizuchi",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "gaarameiku",
@@ -59842,7 +59871,8 @@
       "sns",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "gaikokujinsettou",
@@ -59896,7 +59926,8 @@
       "sns",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "ganbattedoundoun",
@@ -59951,7 +59982,8 @@
       "aizuchi",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "kyuuto",
@@ -60004,7 +60036,8 @@
       "sns",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "naiteruinumiimu",
@@ -60058,7 +60091,8 @@
       "sns",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "kuroukyanserukaiwai",
@@ -60111,7 +60145,8 @@
       "sns",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "genzaikononamaehatsukawareteimasen",
@@ -60165,7 +60200,8 @@
       "sns",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "kokushobi",
@@ -60217,7 +60253,8 @@
       "旬",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "shourinjireeshingu",
@@ -60273,7 +60310,8 @@
       "aizuchi",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "tamagawadekoishitai",
@@ -60327,7 +60365,8 @@
       "sns",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "tennyokaiwai",
@@ -60380,7 +60419,8 @@
       "sns",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "tenjineiru",
@@ -60434,7 +60474,8 @@
       "sns",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "beppangireikyoku",
@@ -60488,7 +60529,8 @@
       "sns",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "houchoukyanserukaiwai",
@@ -60544,7 +60586,8 @@
       "emotion",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "bokuranokachidaomaenomakeda",
@@ -60598,7 +60641,8 @@
       "sns",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "metsupoozu",
@@ -60655,7 +60699,8 @@
       "emotion",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "yorunoodoriko",
@@ -60709,7 +60754,8 @@
       "sns",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "reishoukei",
@@ -60765,7 +60811,8 @@
       "emotion",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "koitoki",
@@ -60819,7 +60866,8 @@
       "sns",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "hakanaionna",
@@ -60877,7 +60925,8 @@
       "aizuchi",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "imakore",
@@ -60931,7 +60980,8 @@
       "sns",
       "emotion"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "hyakkinsaifukaiwai",
@@ -60984,7 +61034,8 @@
       "sns",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "hyakunanajuuhachimanennokabe",
@@ -61036,7 +61087,8 @@
       "旬",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "suriidiiaisu",
@@ -61088,7 +61140,8 @@
       "旬",
       "sns"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "eiru",
@@ -61141,7 +61194,8 @@
       "sns",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "airisuauto",
@@ -61195,7 +61249,8 @@
       "sns",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "umakaku",
@@ -61251,7 +61306,8 @@
       "emotion",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "oiragaikushikaneena-2",
@@ -61309,7 +61365,8 @@
       "aizuchi",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "gyarutogyarunoyuri",
@@ -61363,7 +61420,8 @@
       "sns",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "kori",
@@ -61416,7 +61474,8 @@
       "sns",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "sasukyuu",
@@ -61469,7 +61528,8 @@
       "sns",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "shiiruchou",
@@ -61523,7 +61583,8 @@
       "sns",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "jenerikkumarumaru",
@@ -61577,7 +61638,8 @@
       "sns",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "shirukatsu",
@@ -61631,7 +61693,8 @@
       "sns",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "sutoriiku",
@@ -61685,7 +61748,8 @@
       "sns",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "supikatsu",
@@ -61741,7 +61805,8 @@
       "emotion",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "sumahokaokakushi",
@@ -61795,7 +61860,8 @@
       "sns",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "zonbitabako",
@@ -61849,7 +61915,8 @@
       "sns",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "dopaoji",
@@ -61903,7 +61970,8 @@
       "sns",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "dopajita",
@@ -61956,7 +62024,8 @@
       "sns",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "nisekeisatsusagi",
@@ -62008,7 +62077,8 @@
       "旬",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "nuikatsu",
@@ -62062,7 +62132,8 @@
       "sns",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "bamo",
@@ -62119,7 +62190,8 @@
       "aizuchi",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "banbikoa",
@@ -62173,7 +62245,8 @@
       "sns",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "bijuii",
@@ -62229,7 +62302,8 @@
       "aizuchi",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "bijuiijan",
@@ -62283,7 +62357,8 @@
       "sns",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "bureinrotto",
@@ -62337,7 +62412,8 @@
       "sns",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "furendofureeshon",
@@ -62390,7 +62466,8 @@
       "sns",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "hobi",
@@ -62446,7 +62523,8 @@
       "emotion",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "hobiaka",
@@ -62502,7 +62580,8 @@
       "emotion",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "mejirushiakuse",
@@ -62554,7 +62633,8 @@
       "旬",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "mocchurin",
@@ -62608,7 +62688,8 @@
       "sns",
       "emotion"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "momechin",
@@ -62664,7 +62745,8 @@
       "emotion",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "yaru",
@@ -62717,7 +62799,8 @@
       "sns",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "yoajon",
@@ -62773,7 +62856,8 @@
       "emotion",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "rabutaipushindan",
@@ -62829,7 +62913,8 @@
       "emotion",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "ikuseikyanserukaiwai",
@@ -62883,7 +62968,8 @@
       "sns",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "zangyoukyanserukaiwai",
@@ -62937,7 +63023,8 @@
       "sns",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "jinin",
@@ -62993,7 +63080,8 @@
       "aizuchi",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "shokujikyanserukaiwai",
@@ -63049,7 +63137,8 @@
       "emotion",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "suikoukarakon",
@@ -63103,7 +63192,8 @@
       "sns",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "suiminkyanserukaiwai",
@@ -63159,7 +63249,8 @@
       "emotion",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "tengokukaiwai",
@@ -63214,7 +63305,8 @@
       "emotion",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "heiseiribaibaru",
@@ -63270,7 +63362,8 @@
       "emotion",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "maaraatan",
@@ -63326,7 +63419,8 @@
       "emotion",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "nagoyaraido",
@@ -63380,7 +63474,8 @@
       "sns",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "renaikyanserukaiwai",
@@ -63434,7 +63529,8 @@
       "sns",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "gokigenryoku",
@@ -63489,7 +63585,8 @@
       "emotion",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "sun",
@@ -63544,7 +63641,8 @@
       "emotion",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "taaji",
@@ -63597,7 +63695,8 @@
       "sns",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "tekisutohippu",
@@ -63652,7 +63751,8 @@
       "emotion",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "makishingu",
@@ -63703,7 +63803,8 @@
       "定番",
       "sns"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "miho",
@@ -63757,7 +63858,8 @@
       "sns",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "inoutadatakakaiwai",
@@ -63812,7 +63914,8 @@
       "emotion",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "makehiroin",
@@ -63866,7 +63969,8 @@
       "sns",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "hakakosu",
@@ -63921,7 +64025,8 @@
       "emotion",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "yogowarui",
@@ -63974,7 +64079,8 @@
       "sns",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "marumarudoriru",
@@ -64025,7 +64131,8 @@
       "定番",
       "sns"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "bijihonomi",
@@ -64078,7 +64185,8 @@
       "sns",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "menkea",
@@ -64133,7 +64241,8 @@
       "emotion",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "nanioshitennou",
@@ -64186,7 +64295,8 @@
       "sns",
       "emotion"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "gainennui",
@@ -64242,7 +64352,8 @@
       "emotion",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "beppan",
@@ -64296,7 +64407,8 @@
       "sns",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "ikiru",
@@ -64352,7 +64464,8 @@
       "emotion",
       "aizuchi"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "marumarugacha",
@@ -64405,7 +64518,8 @@
       "sns",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "waitsuukee",
@@ -64458,7 +64572,8 @@
       "sns",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "magunettoneiru",
@@ -64511,7 +64626,8 @@
       "sns",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "maritottsuo",
@@ -64565,7 +64681,8 @@
       "sns",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "yoshinmori",
@@ -64618,7 +64735,8 @@
       "sns",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "riarunitouryuu",
@@ -64670,7 +64788,8 @@
       "定番",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "kankeishaboshuu",
@@ -64724,7 +64843,8 @@
       "sns",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "heiseigyaru",
@@ -64779,7 +64899,8 @@
       "sns",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "heiseiretoro",
@@ -64834,7 +64955,8 @@
       "emotion",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "mokushoku",
@@ -64886,7 +65008,8 @@
       "死語",
       "aizuchi"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "rojounomi",
@@ -64940,7 +65063,8 @@
       "aizuchi",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "shikakatan",
@@ -64994,7 +65118,8 @@
       "sns",
       "emotion"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "shitemorote",
@@ -65049,7 +65174,8 @@
       "aizuchi",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "chirakasu",
@@ -65103,7 +65229,8 @@
       "sns",
       "emotion"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "koubun",
@@ -65160,7 +65287,8 @@
       "aizuchi",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "marumarushindan",
@@ -65216,7 +65344,8 @@
       "emotion",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "sanmitsu",
@@ -65270,7 +65399,8 @@
       "aizuchi",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "azatojoshi",
@@ -65321,7 +65451,8 @@
       "定番",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "atsumori",
@@ -65375,7 +65506,8 @@
       "sns",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "amabie",
@@ -65429,7 +65561,8 @@
       "sns",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "iyaringukaraa",
@@ -65480,7 +65613,8 @@
       "定番",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "essensharuwaakaa",
@@ -65532,7 +65666,8 @@
       "定番",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "ouchikafe",
@@ -65585,7 +65720,8 @@
       "定番",
       "sns"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "ouchijikan",
@@ -65637,7 +65773,8 @@
       "定番",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "oshapiku",
@@ -65692,7 +65829,8 @@
       "sns",
       "emotion"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "oji",
@@ -65747,7 +65885,8 @@
       "aizuchi",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "ondema",
@@ -65800,7 +65939,8 @@
       "sns",
       "emotion"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "kameraofu",
@@ -65852,7 +65992,8 @@
       "旬",
       "sns"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "kyundesu",
@@ -65905,7 +66046,8 @@
       "死語",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "gojiai",
@@ -65956,7 +66098,8 @@
       "定番",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "shoumi",
@@ -66010,7 +66153,8 @@
       "sns",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "shootodouga",
@@ -66064,7 +66208,8 @@
       "sns",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "jobugata",
@@ -66119,7 +66264,8 @@
       "emotion",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "supootsunohi",
@@ -66170,7 +66316,8 @@
       "定番",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "soosharudisutansu",
@@ -66224,7 +66371,8 @@
       "aizuchi",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "sorokyan",
@@ -66277,7 +66425,8 @@
       "sns",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "sorokyanpu",
@@ -66330,7 +66479,8 @@
       "sns",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "churun",
@@ -66383,7 +66533,8 @@
       "sns",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "teetee",
@@ -66437,7 +66588,8 @@
       "sns",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "terewaaku",
@@ -66488,7 +66640,8 @@
       "定番",
       "sns"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "douumusukurooringu",
@@ -66544,7 +66697,8 @@
       "emotion",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "tooyoko",
@@ -66597,7 +66751,8 @@
       "sns",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "tooyokokizzu",
@@ -66650,7 +66805,8 @@
       "sns",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "naigifu",
@@ -66705,7 +66861,8 @@
       "aizuchi",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "nanjii",
@@ -66759,7 +66916,8 @@
       "sns",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "nyuunoomaru",
@@ -66811,7 +66969,8 @@
       "定番",
       "sns"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "nui",
@@ -66865,7 +67024,8 @@
       "sns",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "nuidori",
@@ -66921,7 +67081,8 @@
       "emotion",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "nunkatsu",
@@ -66974,7 +67135,8 @@
       "sns",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "nookoodo",
@@ -67027,7 +67189,8 @@
       "sns",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "paapasu",
@@ -67078,7 +67241,8 @@
       "定番",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "paon",
@@ -67133,7 +67297,8 @@
       "emotion",
       "aizuchi"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "bazukosume",
@@ -67185,7 +67350,8 @@
       "旬",
       "sns"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "hankobunka",
@@ -67238,7 +67404,8 @@
       "sns",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "piengaokadosukoinosuke",
@@ -67292,7 +67459,8 @@
       "emotion",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "pienkoetepaon",
@@ -67344,7 +67512,8 @@
       "死語",
       "emotion"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "burushittojobu",
@@ -67396,7 +67565,8 @@
       "定番",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "fururimooto",
@@ -67450,7 +67620,8 @@
       "sns",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "beranpingu",
@@ -67502,7 +67673,8 @@
       "定番",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "masukukeisatsu",
@@ -67554,7 +67726,8 @@
       "定番",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "masukubijin",
@@ -67606,7 +67779,8 @@
       "定番",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "madamisu",
@@ -67661,7 +67835,8 @@
       "emotion",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "myuuto",
@@ -67715,7 +67890,8 @@
       "sns",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "menzumeiku",
@@ -67768,7 +67944,8 @@
       "sns",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "menbaashippugata",
@@ -67819,7 +67996,8 @@
       "定番",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "yarirafii",
@@ -67871,7 +68049,8 @@
       "死語",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "yuruburakku",
@@ -67926,7 +68105,8 @@
       "emotion",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "yonton",
@@ -67979,7 +68159,8 @@
       "sns",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "riiru",
@@ -68030,7 +68211,8 @@
       "定番",
       "sns"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "ribenjiyofukashi",
@@ -68085,7 +68267,8 @@
       "emotion",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "rimooto",
@@ -68136,7 +68319,8 @@
       "定番",
       "sns"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "rimootonomi",
@@ -68188,7 +68372,8 @@
       "死語",
       "sns"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "rimohara",
@@ -68240,7 +68425,8 @@
       "定番",
       "sns"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "rukkizumu",
@@ -68295,7 +68481,8 @@
       "emotion",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "rookoodo",
@@ -68346,7 +68533,8 @@
       "定番",
       "sns"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "rojihara",
@@ -68399,7 +68587,8 @@
       "emotion",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "waakeeshon",
@@ -68452,7 +68641,8 @@
       "sns",
       "aizuchi"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "wanmairuwea",
@@ -68504,7 +68694,8 @@
       "定番",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "aiomome",
@@ -68557,7 +68748,8 @@
       "sns",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "yaminage",
@@ -68611,7 +68803,8 @@
       "sns",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "ongenokarishimasu",
@@ -68666,7 +68859,8 @@
       "aizuchi",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "gamenkyouyuu",
@@ -68720,7 +68914,8 @@
       "sns",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "kaizoudo",
@@ -68773,7 +68968,8 @@
       "sns",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "kaizoudotakai",
@@ -68825,7 +69021,8 @@
       "旬",
       "sns"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "kimetsu",
@@ -68878,7 +69075,8 @@
       "sns",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "kyuufukin",
@@ -68932,7 +69130,8 @@
       "aizuchi",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "kyorikanbagu",
@@ -68986,7 +69185,8 @@
       "sns",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "zaitakukinmu",
@@ -69038,7 +69238,8 @@
       "旬",
       "sns"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "zaitakuhinan",
@@ -69090,7 +69291,8 @@
       "定番",
       "aizuchi"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "niawasekatto",
@@ -69143,7 +69345,8 @@
       "sns",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "tokiomodosou",
@@ -69199,7 +69402,8 @@
       "aizuchi",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "jishukukeisatsu",
@@ -69253,7 +69457,8 @@
       "sns",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "shafu",
@@ -69310,7 +69515,8 @@
       "aizuchi",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "shussha",
@@ -69361,7 +69567,8 @@
       "定番",
       "sns"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "jodoru",
@@ -69417,7 +69624,8 @@
       "emotion",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "komado",
@@ -69471,7 +69679,8 @@
       "sns",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "shouwaretoro",
@@ -69524,7 +69733,8 @@
       "sns",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "numaonna",
@@ -69575,7 +69785,8 @@
       "定番",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "numaotoko",
@@ -69628,7 +69839,8 @@
       "sns",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "oshishikakatan",
@@ -69681,7 +69893,8 @@
       "sns",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "oshizukare",
@@ -69736,7 +69949,8 @@
       "emotion",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "seigichuudoku",
@@ -69790,7 +70004,8 @@
       "sns",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "kirinuki",
@@ -69845,7 +70060,8 @@
       "emotion",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "kirinukishi",
@@ -69900,7 +70116,8 @@
       "emotion",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "sensaisan",
@@ -69955,7 +70172,8 @@
       "emotion",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "zenshuuchuu",
@@ -70007,7 +70225,8 @@
       "定番",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "takutore",
@@ -70060,7 +70279,8 @@
       "sns",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "tanningacha",
@@ -70112,7 +70332,8 @@
       "JK語",
       "sns"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "tanshokujoshi",
@@ -70165,7 +70386,8 @@
       "sns",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "jiraimeiku",
@@ -70220,7 +70442,8 @@
       "emotion",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "jiraikei",
@@ -70273,7 +70496,8 @@
       "emotion",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "chuukakosume",
@@ -70326,7 +70550,8 @@
       "sns",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "noukousesshokusha",
@@ -70378,7 +70603,8 @@
       "死語",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "mitsudesu",
@@ -70432,7 +70658,8 @@
       "aizuchi",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "meiwakukeiyuuchuubaa",
@@ -70485,7 +70712,8 @@
       "sns",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "reiwagyaru",
@@ -70540,7 +70768,8 @@
       "emotion",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "arufasedai",
@@ -70594,7 +70823,8 @@
       "sns",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "marumarupei",
@@ -70645,7 +70875,8 @@
       "定番",
       "sns"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "suriidiiohirome",
@@ -70698,7 +70929,8 @@
       "sns",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "iebeaki",
@@ -70749,7 +70981,8 @@
       "定番",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "iebeharu",
@@ -70800,7 +71033,8 @@
       "定番",
       "sns"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "innaakaraa",
@@ -70851,7 +71085,8 @@
       "定番",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "epe",
@@ -70905,7 +71140,8 @@
       "sns",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "osusumenoru",
@@ -70958,7 +71194,8 @@
       "sns",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "osusumeran",
@@ -71014,7 +71251,8 @@
       "emotion",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "otakukoubun",
@@ -71069,7 +71307,8 @@
       "aizuchi",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "kasuhara",
@@ -71125,7 +71364,8 @@
       "emotion",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "gachikoikyori",
@@ -71176,7 +71416,8 @@
       "定番",
       "sns"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "gawa",
@@ -71229,7 +71470,8 @@
       "emotion",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "kawaiitasukaru",
@@ -71286,7 +71528,8 @@
       "aizuchi",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "gangimari",
@@ -71339,7 +71582,8 @@
       "sns",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "giguwaaku",
@@ -71392,7 +71636,8 @@
       "sns",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "kusumikaraa",
@@ -71445,7 +71690,8 @@
       "sns",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "kusetsuyo",
@@ -71501,7 +71747,8 @@
       "emotion",
       "aizuchi"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "kodooji",
@@ -71554,7 +71801,8 @@
       "sns",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "saunaa",
@@ -71609,7 +71857,8 @@
       "aizuchi",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   },
   {
     "slug": "sakatsu",
@@ -71664,6 +71913,7 @@
       "emotion",
       "relation"
     ],
-    "added_in": "wave4"
+    "added_in": "wave4",
+    "scope": "slang"
   }
 ]

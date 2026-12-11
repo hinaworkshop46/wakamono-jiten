@@ -18,6 +18,7 @@ scripts/
   qa-check.mjs            结构 QA + 10% 抜き取りレビュー出力
   scope-review.mjs        全库准入判定（slang/work/person/general，basis 引用 kind/era/buzz）
   scope-review.json       准入判定结果（27 条 general 已删除）
+  wave4-report.md         wave4 250 条统计/抽样/可收池报告
   report.mjs              总数/年代/状态/来源/缺字段/重复统计
   lib/romaji.mjs          かな → ローマ字、slug
   batches/
