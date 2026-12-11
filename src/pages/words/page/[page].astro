@@ -35,7 +35,7 @@ const rowInfo = new Map(wordRows.map((group) => [group.row.slug, group]));
 const rangeText = meta.from === meta.to ? `第 ${meta.from}` : `第 ${meta.from}〜${meta.to}`;
 
 const canonicalPath = wordPagePath(page);
-const title = `全部词条 第 ${page} 页（${rangeLabel}）｜日本流行語ミニ辞典`;
+const title = `全部词条 第 ${page} 页（${rangeLabel}）｜若者言葉ミニ辞典`;
 const description = `日本流行语辞典全部 ${meta.total} 个词条的第 ${page}/${wordPageTotal} 页，按五十音行分组。本页收录${rangeLabel}的 ${entries.length} 个词条（全库${rangeText}），附假名、中文对照、年代与语感。`;
 
 const jsonLd = [

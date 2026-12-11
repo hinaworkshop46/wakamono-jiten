@@ -24,7 +24,7 @@ const from = (page - 1) * PAGE_SIZE + 1;
 const to = Math.min(page * PAGE_SIZE, entries.length);
 const canonicalPath = pagerPath(categoryPath(category.slug), page);
 
-const title = `${category.name}の流行語一覧（${page}/${totalPages}ページ）｜日本流行語ミニ辞典`;
+const title = `${category.name}の流行語一覧（${page}/${totalPages}ページ）｜若者言葉ミニ辞典`;
 const description = `${category.nameZh}（${category.name}）分类下的日本流行语词条，共 ${entries.length} 个。第 ${page} 页收录第 ${from}〜${to} 个，附日文原词、假名、罗马字、中文意思与例文。`;
 
 const jsonLd = [

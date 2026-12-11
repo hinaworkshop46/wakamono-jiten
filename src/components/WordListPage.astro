@@ -44,6 +44,8 @@ const {
     <p class="page-count">{countText}</p>
   </header>
 
+  <slot name="before" />
+
   {entries.length > 0 ? (
     <ul class="word-grid">
       {entries.map((word) => <WordCard word={word} />)}

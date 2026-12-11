@@ -27,7 +27,6 @@ export function absoluteUrl(path = '/') {
 /** ビルド日（YYYY-MM-DD）。ページ下部の「最后更新」に使う。 */
 export const BUILD_DATE = new Date().toISOString().slice(0, 10);
 
-export const SITE_NAME = '日本流行語ミニ辞典';
-export const SITE_NAME_ZH = '日本流行语小辞典';
-export const SITE_TAGLINE =
-  '刷日推、追生肉、逛原宿——看到不懂的词，三秒查到意思、用法和出处。';
+export const SITE_NAME = '若者言葉ミニ辞典';
+export const SITE_NAME_ZH = '日本流行语词典';
+export const SITE_TAGLINE = '日本流行语速查';
