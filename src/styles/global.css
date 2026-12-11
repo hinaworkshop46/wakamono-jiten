@@ -2834,6 +2834,10 @@ body {
   margin-bottom: 12px;
 }
 
+.line-row--me {
+  flex-direction: row-reverse;
+}
+
 .line-row:last-child {
   margin-bottom: 0;
 }
@@ -2844,7 +2848,18 @@ body {
   align-items: flex-start;
   gap: 4px;
   min-width: 0;
-  max-width: 82%;
+  max-width: 72%;
+}
+
+.line-msg--me {
+  align-items: flex-end;
+}
+
+.line-sender {
+  margin-bottom: -1px;
+  color: #5f6b61;
+  font-size: 0.68rem;
+  line-height: 1.4;
 }
 
 .line-bubble {
@@ -2861,6 +2876,14 @@ body {
   background: #ffffff;
   border: 1px solid #e0e6e0;
   border-radius: 14px 14px 14px 4px;
+  box-shadow: 0 1px 1px rgba(51, 41, 43, 0.04);
+}
+
+.line-bubble--out {
+  color: #06231a;
+  background: #c6f4d8;
+  border: 1px solid #b4ecca;
+  border-radius: 14px 14px 4px 14px;
   box-shadow: 0 1px 1px rgba(51, 41, 43, 0.04);
 }
 
@@ -2995,7 +3018,7 @@ body {
 
 @media (min-width: 680px) {
   .line-msg {
-    max-width: 74%;
+    max-width: 72%;
   }
 
   .line-bubble {
