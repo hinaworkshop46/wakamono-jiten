@@ -2204,7 +2204,21 @@
     "status": "定番",
     "sourceUrl": "https://lab.weiden-haus.com/column/wakamono-kotoba-2026/",
     "eraConfidence": "inferred",
-    "pos_sub": "略語"
+    "pos_sub": "略語",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "明日の集合、10時で",
+        "zh": "明天集合 10 点。"
+      },
+      {
+        "from": "me",
+        "ja": "り",
+        "zh": "收到。"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友/同辈；对上司别用"
   },
   {
     "slug": "sukipi",
@@ -2244,7 +2258,20 @@
     "status": "旬",
     "sourceUrl": "https://lab.weiden-haus.com/column/wakamono-kotoba-2026/",
     "eraConfidence": "exact",
-    "risk_level": "注意"
+    "risk_level": "注意",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "好きピに会いたい",
+        "zh": "想见喜欢的人。"
+      },
+      {
+        "from": "me",
+        "ja": "会えるといいね",
+        "zh": "希望能见到。"
+      }
+    ],
+    "risk_note": "朋友间；对当事人别用"
   },
   {
     "slug": "jaika",
@@ -2284,7 +2311,20 @@
     "status": "旬",
     "sourceUrl": "https://lab.weiden-haus.com/column/wakamono-kotoba-2026/",
     "eraConfidence": "exact",
-    "risk_level": "注意"
+    "risk_level": "注意",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "完全に蛇化現象起きてる",
+        "zh": "完全「蛇化」了。"
+      },
+      {
+        "from": "me",
+        "ja": "何しても可愛いやつ",
+        "zh": "怎么做都可爱那种。"
+      }
+    ],
+    "risk_note": "自嘲/粉丝；对当事人别用"
   },
   {
     "slug": "ehoeho",
@@ -2324,7 +2364,20 @@
     "status": "旬",
     "sourceUrl": "https://lab.weiden-haus.com/column/wakamono-kotoba-2026/",
     "eraConfidence": "exact",
-    "risk_level": "安全"
+    "risk_level": "安全",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "エッホエッホ、急げ",
+        "zh": "哎哟哎哟，快走。"
+      },
+      {
+        "from": "me",
+        "ja": "小鳥みたい",
+        "zh": "像小鸟。"
+      }
+    ],
+    "risk_note": "朋友/玩梗；正式场合别用"
   },
   {
     "slug": "moreru",
@@ -2363,7 +2416,21 @@
     "era": "2010s",
     "status": "定番",
     "sourceUrl": "https://lab.weiden-haus.com/column/wakamono-kotoba-2026/",
-    "eraConfidence": "inferred"
+    "eraConfidence": "inferred",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "この写真、めっちゃ盛れる",
+        "zh": "这照片超显好看。"
+      },
+      {
+        "from": "me",
+        "ja": "加工も盛れてる",
+        "zh": "修图也加分。"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友；别拿别人照片比"
   },
   {
     "slug": "mekureru",
@@ -7459,6 +7526,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/01a/asudol.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -7502,6 +7574,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/01a/arasaa.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -7542,6 +7619,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/03u/ukemin.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -7579,6 +7661,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/04e/ecolojiji.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -7618,6 +7705,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/04e/ehara.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -7655,6 +7747,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/06ka/gari-macho.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -7742,6 +7839,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/07ki/gal_cir.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -7781,6 +7883,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/07ki/kyunsini.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -7818,6 +7925,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/07ki/kirao.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -7857,6 +7969,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/07ki/kirekaji.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -7896,6 +8013,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/08ku/coo-dere.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -7939,6 +8061,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/08ku/gudaru.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -7978,6 +8105,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/08ku/kuresin.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -8024,6 +8156,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/04e/enjyou.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -8064,6 +8201,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/03u/uratomo.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -8103,6 +8245,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/04e/ac.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -8144,6 +8291,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/04e/aky.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -8185,6 +8337,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/04e/hk.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -8226,6 +8383,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/04e/hm.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -8267,6 +8429,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/01a/ik.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -8308,6 +8475,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/04e/ma.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -8348,6 +8520,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/04e/miw.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -8388,6 +8565,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/04e/mky.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -8429,6 +8611,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/04e/nw.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -8470,6 +8657,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/05o/omg.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -8510,6 +8702,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/01a/rt.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -8551,6 +8748,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/04e/skn.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -8592,6 +8794,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/04e/sky.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -8633,6 +8840,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/02i/ikahodo.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -8672,6 +8884,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/05o/oppapie.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -8709,6 +8926,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/05o/otomen.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -8749,6 +8971,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/05o/oranyan.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -8788,6 +9015,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/06ka/gaoru.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -8827,6 +9059,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/06ka/kamira.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -8866,6 +9103,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/06ka/karaage.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -8910,6 +9152,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/06ka/kasoru.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -8950,6 +9197,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/02i/itasha.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -8989,6 +9241,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/09ke/kky.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -9031,6 +9288,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/01a/age-jyou.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -9071,6 +9333,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/01a/anal.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -9110,6 +9377,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/06ka/kameru.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -9149,6 +9421,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/10ko/koso-ad.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -9188,6 +9465,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/11sa/zabiru.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -9227,6 +9509,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/12si/syami-su.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -9266,6 +9553,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/16ta/tahiru.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -9305,6 +9597,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/16ta/darvish.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -9346,6 +9643,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/17ti/chensou.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -9385,6 +9687,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/17ti/cyokuru.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -9470,6 +9777,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/17ti/chira_ganmi.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -9509,6 +9821,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/19te/deco-ben.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -9548,6 +9865,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/02i/ikesama.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -9587,6 +9909,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/04e/atm.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -9628,6 +9955,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/19te/tkg.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -9669,6 +10001,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/19te/ty.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -9710,6 +10047,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/03u/web-nomikai.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -9749,6 +10091,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/05o/oshantee.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -9788,6 +10135,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/06ka/gachimuchi.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -9827,6 +10179,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/12si/simaler.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -9866,6 +10223,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/09ke/kengaikodoku.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -9905,6 +10267,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/05o/oya_flag.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -9953,7 +10320,21 @@
       "owakon"
     ],
     "sourceUrl": "http://zokugo-dict.com/21na/nau.htm",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "会議中～なう。",
+        "zh": "会议中。"
+      },
+      {
+        "from": "me",
+        "ja": "それ、前に聞いた",
+        "zh": "之前听过。"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "SNS；正式场合别用"
   },
   {
     "slug": "gdgd",
@@ -9993,7 +10374,21 @@
     ],
     "sourceUrl": "http://zokugo-dict.com/08ku/gdgd.htm",
     "romaji_kind": "acronym",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "今日の会議、gdgdだった",
+        "zh": "今天会议松松垮垮。"
+      },
+      {
+        "from": "me",
+        "ja": "gdgdで終わった",
+        "zh": "散漫地结束了。"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "同事吐槽；上司面前别用"
   },
   {
     "slug": "upari",
@@ -10032,7 +10427,21 @@
       "ohaari"
     ],
     "sourceUrl": "http://zokugo-dict.com/03u/upari.htm",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "神動画うぱり",
+        "zh": "神仙视频，上传感谢。"
+      },
+      {
+        "from": "me",
+        "ja": "うぱり、助かる",
+        "zh": "谢上传，帮大忙。"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "网络/同好；正式场合别用"
   },
   {
     "slug": "upotu",
@@ -10071,7 +10480,21 @@
       "encyotu"
     ],
     "sourceUrl": "http://zokugo-dict.com/03u/upotu.htm",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "長時間配信うぽつ",
+        "zh": "长时间直播辛苦了。"
+      },
+      {
+        "from": "me",
+        "ja": "うぽつです",
+        "zh": "辛苦了。"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "直播/同好；正式场合别用"
   },
   {
     "slug": "ohaari",
@@ -10111,7 +10534,21 @@
       "ari-yorino-ari"
     ],
     "sourceUrl": "http://zokugo-dict.com/05o/ohaari.htm",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "おはあり、今日も元気",
+        "zh": "早安谢谢，今天也元气。"
+      },
+      {
+        "from": "me",
+        "ja": "おはあり、行ってきます",
+        "zh": "早安谢谢，出门了。"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "SNS；对上司别用"
   },
   {
     "slug": "oyaari",
@@ -10151,7 +10588,21 @@
       "upari"
     ],
     "sourceUrl": "http://zokugo-dict.com/05o/oyaari.htm",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "おやあり、もう寝る",
+        "zh": "晚安谢谢，睡了。"
+      },
+      {
+        "from": "me",
+        "ja": "おやあり、また明日",
+        "zh": "晚安谢谢，明天见。"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "SNS；对上司别用"
   },
   {
     "slug": "gandash",
@@ -10188,7 +10639,21 @@
       "soragaaru"
     ],
     "sourceUrl": "http://zokugo-dict.com/06ka/gandash.htm",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "ガンダッシュで駅まで",
+        "zh": "猛冲去车站。"
+      },
+      {
+        "from": "me",
+        "ja": "走ったら間に合う",
+        "zh": "跑的话赶得上。"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友；对长辈别用"
   },
   {
     "slug": "kirin",
@@ -10228,7 +10693,21 @@
     ],
     "sourceUrl": "http://zokugo-dict.com/07ki/kirin.htm",
     "eraConfidence": "exact",
-    "pos_sub": "略語"
+    "pos_sub": "略語",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "キリン歴更新中",
+        "zh": "没女友年数持续更新。"
+      },
+      {
+        "from": "me",
+        "ja": "キリン・KIRIN、強そうで弱い",
+        "zh": "麒麟，听着强其实弱。"
+      }
+    ],
+    "risk_level": "失礼",
+    "risk_note": "自嘲可以，对没女友的人说等于嘲笑"
   },
   {
     "slug": "sumaho",
@@ -10259,6 +10738,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/13su/sumaho.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -10309,7 +10793,21 @@
     ],
     "sourceUrl": "http://zokugo-dict.com/18tu/twidol.htm",
     "eraConfidence": "exact",
-    "romaji_kind": "english"
+    "romaji_kind": "english",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "あの人、完全にツイドル",
+        "zh": "那人是纯推特偶像。"
+      },
+      {
+        "from": "me",
+        "ja": "ツイートだけで人気",
+        "zh": "只靠推文就有人气。"
+      }
+    ],
+    "risk_level": "注意",
+    "risk_note": "网络；对本人别用"
   },
   {
     "slug": "burari",
@@ -10349,7 +10847,21 @@
     ],
     "sourceUrl": "http://zokugo-dict.com/28hu/burari.htm",
     "eraConfidence": "exact",
-    "pos_sub": "略語"
+    "pos_sub": "略語",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "ブラリしてたら駅前",
+        "zh": "闲晃到车站前。"
+      },
+      {
+        "from": "me",
+        "ja": "ブラリ、黒名单？",
+        "zh": "ブラリ 是黑名单？"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友；正式场合别用"
   },
   {
     "slug": "agepoyo",
@@ -10392,7 +10904,21 @@
       "katazun"
     ],
     "sourceUrl": "http://zokugo-dict.com/01a/agepoyo.htm",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "今日アゲぽよ",
+        "zh": "今天嗨爆。"
+      },
+      {
+        "from": "me",
+        "ja": "アゲぽよ、語尾が可愛い",
+        "zh": "嗨爆，语尾可爱。"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "辣妹/朋友；正式场合别用"
   },
   {
     "slug": "encyotu",
@@ -10432,7 +10958,21 @@
       "upotu"
     ],
     "sourceUrl": "http://zokugo-dict.com/04e/encyotu.htm",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "配信延長、えんちょつ",
+        "zh": "直播延长，辛苦了。"
+      },
+      {
+        "from": "me",
+        "ja": "えんちょつ、知らなかった",
+        "zh": "「延長乙」第一次听。"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "直播/同好；正式场合别用"
   },
   {
     "slug": "garakee",
@@ -10475,7 +11015,21 @@
       "riakau"
     ],
     "sourceUrl": "http://zokugo-dict.com/06ka/garakee.htm",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "ガラケーまだ持ってる",
+        "zh": "还在用功能机。"
+      },
+      {
+        "from": "me",
+        "ja": "ガラケー、逆に新しい",
+        "zh": "功能机反而新。"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "聊手机；别嘲老人"
   },
   {
     "slug": "twitteru",
@@ -10519,7 +11073,21 @@
       "often"
     ],
     "sourceUrl": "http://zokugo-dict.com/18tu/twitteru.htm",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "ずっとツイってる",
+        "zh": "一直在刷推特。"
+      },
+      {
+        "from": "me",
+        "ja": "それ、ついてるじゃない",
+        "zh": "那不是运气好。"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "SNS；正式场合别用"
   },
   {
     "slug": "mamiru",
@@ -10562,7 +11130,21 @@
       "faboru"
     ],
     "sourceUrl": "http://zokugo-dict.com/31ma/mamiru.htm",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "この展開、マミる",
+        "zh": "这展开要「麻美」了。"
+      },
+      {
+        "from": "me",
+        "ja": "嫌な予感しかしない",
+        "zh": "只有不祥预感。"
+      }
+    ],
+    "risk_level": "注意",
+    "risk_note": "动画/玩梗；对没看的人别剧透"
   },
   {
     "slug": "zannenkei",
@@ -10605,7 +11187,21 @@
       "namidabukuro"
     ],
     "sourceUrl": "http://zokugo-dict.com/11sa/zannenkei.htm",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "残念系イケメン、タイプ",
+        "zh": "残念系帅哥，我的菜。"
+      },
+      {
+        "from": "me",
+        "ja": "顔はいいのに",
+        "zh": "脸明明很好。"
+      }
+    ],
+    "risk_level": "失礼",
+    "risk_note": "当面说别人残念系是贬低，只能自嘲"
   },
   {
     "slug": "osi-men",
@@ -10648,7 +11244,21 @@
       "satoutaiou"
     ],
     "sourceUrl": "http://zokugo-dict.com/05o/osi-men.htm",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "推しメン変えた",
+        "zh": "换推的成员了。"
+      },
+      {
+        "from": "me",
+        "ja": "推しメン、浮気？",
+        "zh": "换推算出轨？"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "粉丝间；别拉踩"
   },
   {
     "slug": "sewaniku",
@@ -10691,7 +11301,21 @@
       "mirushou"
     ],
     "sourceUrl": "http://zokugo-dict.com/14se/sewaniku.htm",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "それは僕の世話肉",
+        "zh": "那是我的照顾肉。"
+      },
+      {
+        "from": "me",
+        "ja": "誰も取らないって",
+        "zh": "没人抢啦。"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "烤肉/朋友；正式场合别用"
   },
   {
     "slug": "totu-machi",
@@ -10726,6 +11350,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/20to/totu_machi.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -10771,6 +11400,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/05o/oko.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -10816,6 +11450,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/06ka/kamacho.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -10857,6 +11496,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/14se/semigeinin.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -10900,6 +11544,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/25no/nokio.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -10944,6 +11593,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/30ho/pocyari-girl.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -10988,6 +11642,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/05o/owakon.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -11031,6 +11690,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/11sa/satorisedai.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -11076,6 +11740,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/26ha/bakatter.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -11120,6 +11789,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/36ya/yaguru.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -11163,6 +11837,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/01a/aiueo.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -11207,6 +11886,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/07ki/kidoku_through.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -11250,6 +11934,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/09ke/ks.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -11295,6 +11984,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/13su/supadali.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -11338,6 +12032,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/30ho/bocchi_kei.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -11382,6 +12081,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/31ma/masyumaro_girl.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -11426,6 +12130,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/40ri/reatotu.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -11469,6 +12178,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/04e/nhk.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -11515,6 +12229,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/05o/often.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -11559,6 +12278,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/12si/sima-pat.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -11604,6 +12328,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/18tu/turatan.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -11648,6 +12377,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/06ka/katazun.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -11691,6 +12425,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/09ke/ksk.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -11736,6 +12475,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/01a/ari_yorino_ari.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -11779,6 +12523,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/07ki/kibitui.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -11822,6 +12571,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/26ha/pacyoru.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -11865,6 +12619,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/14se/sentou_jyoshikai.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -12231,6 +12990,11 @@
       {
         "title": "原田英語 日本語の新語・JK語（索引）",
         "url": "https://www.haradaeigo.com/slang/ja"
+      },
+      {
+        "title": "原田英語（トップ）",
+        "url": "https://www.haradaeigo.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -12278,6 +13042,11 @@
       {
         "title": "原田英語 日本語の新語・JK語（索引）",
         "url": "https://www.haradaeigo.com/slang/ja"
+      },
+      {
+        "title": "原田英語（トップ）",
+        "url": "https://www.haradaeigo.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -12322,6 +13091,11 @@
       {
         "title": "原田英語 スラング辞典",
         "url": "https://www.haradaeigo.com/slang/ja/%E3%83%AC%E3%82%AA%E3%83%91"
+      },
+      {
+        "title": "原田英語（トップ）",
+        "url": "https://www.haradaeigo.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -12367,6 +13141,11 @@
       {
         "title": "原田英語 スラング辞典",
         "url": "https://www.haradaeigo.com/slang/ja/%E7%BE%A8%E3%81%BE"
+      },
+      {
+        "title": "原田英語（トップ）",
+        "url": "https://www.haradaeigo.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -12411,6 +13190,11 @@
       {
         "title": "原田英語 スラング辞典",
         "url": "https://www.haradaeigo.com/slang/ja/%E3%82%A4%E3%83%AB%E3%83%9F"
+      },
+      {
+        "title": "原田英語（トップ）",
+        "url": "https://www.haradaeigo.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -12457,6 +13241,11 @@
       {
         "title": "原田英語 スラング辞典",
         "url": "https://www.haradaeigo.com/slang/ja/%E3%81%93%E3%81%9F%E3%81%A4%E3%82%80%E3%82%8A"
+      },
+      {
+        "title": "原田英語（トップ）",
+        "url": "https://www.haradaeigo.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -12501,6 +13290,11 @@
       {
         "title": "原田英語 スラング辞典",
         "url": "https://www.haradaeigo.com/slang/ja/%E6%81%90%E3%83%AD%E3%82%B7%E3%82%A2"
+      },
+      {
+        "title": "原田英語（トップ）",
+        "url": "https://www.haradaeigo.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -12545,6 +13339,11 @@
       {
         "title": "原田英語 スラング辞典",
         "url": "https://www.haradaeigo.com/slang/ja/%E3%82%AB%E3%82%A6%E3%82%B3%E3%83%B3"
+      },
+      {
+        "title": "原田英語（トップ）",
+        "url": "https://www.haradaeigo.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -12590,6 +13389,11 @@
       {
         "title": "原田英語 スラング辞典",
         "url": "https://www.haradaeigo.com/slang/ja/%E3%83%9C%E3%82%AB%E3%83%AD%E5%B9%B4%E9%BD%A2"
+      },
+      {
+        "title": "原田英語（トップ）",
+        "url": "https://www.haradaeigo.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -12649,6 +13453,11 @@
       {
         "title": "原田英語 スラング辞典",
         "url": "https://www.haradaeigo.com/slang/ja/%E3%81%86%E3%81%9D%E3%81%93"
+      },
+      {
+        "title": "原田英語（トップ）",
+        "url": "https://www.haradaeigo.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -12694,6 +13503,11 @@
       {
         "title": "原田英語 スラング辞典",
         "url": "https://www.haradaeigo.com/slang/ja/%E6%8E%A8%E3%81%97%E7%B4%8D%E3%82%81"
+      },
+      {
+        "title": "原田英語（トップ）",
+        "url": "https://www.haradaeigo.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -12740,6 +13554,11 @@
       {
         "title": "原田英語 スラング辞典",
         "url": "https://www.haradaeigo.com/slang/ja/%E3%83%81%E3%82%A7%E3%82%B1"
+      },
+      {
+        "title": "原田英語（トップ）",
+        "url": "https://www.haradaeigo.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -14443,7 +15262,20 @@
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E8%83%8C%E5%BE%B3%E3%82%B0%E3%83%AB%E3%83%A1",
     "buzz": "今バズり中",
     "eraConfidence": "exact",
-    "risk_level": "安全"
+    "risk_level": "安全",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "背徳グルメ食べたい",
+        "zh": "想吃背德美食。"
+      },
+      {
+        "from": "me",
+        "ja": "明日の健康は明日の自分が何とかする",
+        "zh": "明天的健康交给明天的自己。"
+      }
+    ],
+    "risk_note": "朋友间；别给病人推荐"
   },
   {
     "slug": "chowayo",
@@ -16575,7 +17407,20 @@
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E8%B6%85%E3%81%8B%E3%81%90%E3%82%84%E5%A7%AB",
     "eraConfidence": "exact",
     "scope": "work",
-    "risk_level": "安全"
+    "risk_level": "安全",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "超かぐや姫、もう観た？",
+        "zh": "《超辉夜姬》看了吗？"
+      },
+      {
+        "from": "me",
+        "ja": "観た。竹取物語なのにSDGs",
+        "zh": "看了。明明是竹取物语却讲可持续发展。"
+      }
+    ],
+    "risk_note": "聊电影可以；别剧透结局"
   },
   {
     "slug": "dopaoba",
@@ -17438,7 +18283,20 @@
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E6%82%AA%E5%BD%B9%E4%BC%9A%E8%AD%B0%E5%AE%A4",
     "buzz": "今バズり中",
     "eraConfidence": "exact",
-    "risk_level": "安全"
+    "risk_level": "安全",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "悪役会議室、今週も濃かった",
+        "zh": "《反派会议室》这周也很浓。"
+      },
+      {
+        "from": "me",
+        "ja": "悪役だけに、笑い方が悪い",
+        "zh": "不愧是反派，笑法都坏。"
+      }
+    ],
+    "risk_note": "聊节目可以；对没看的人别硬推"
   },
   {
     "slug": "suikansukuiizu",
@@ -17483,7 +18341,20 @@
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E6%B0%B4%E6%84%9F%E3%82%B9%E3%82%AF%E3%82%A4%E3%83%BC%E3%82%BA",
     "buzz": "今バズり中",
     "eraConfidence": "exact",
-    "risk_level": "安全"
+    "risk_level": "安全",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "水感スクイーズ、気持ちいい",
+        "zh": "水感捏捏好舒服。"
+      },
+      {
+        "from": "me",
+        "ja": "触りすぎてベタベタ",
+        "zh": "摸太多黏了。"
+      }
+    ],
+    "risk_note": "朋友/玩具；正式场合别用"
   },
   {
     "slug": "kubishita-kaiwai",
@@ -17694,7 +18565,20 @@
     "buzz": "今バズり中",
     "eraConfidence": "exact",
     "pos_sub": "決まり文句",
-    "risk_level": "注意"
+    "risk_level": "注意",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "気軽にジョジョって呼んでくれ",
+        "zh": "来个 JoJo 式自我介绍。"
+      },
+      {
+        "from": "me",
+        "ja": "ジョルノ・ジョバァーナでいい？",
+        "zh": "叫乔鲁诺·乔巴纳行吗？"
+      }
+    ],
+    "risk_note": "玩梗；对不熟的人别硬来"
   },
   {
     "slug": "yamanotesen-isshuu-wookingu",
@@ -17920,7 +18804,20 @@
     "buzz": "今バズり中",
     "eraConfidence": "exact",
     "scope": "work",
-    "risk_level": "安全"
+    "risk_level": "安全",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "エアロピクルス、頭から離れない",
+        "zh": "《有氧泡菜》旋律甩不掉。"
+      },
+      {
+        "from": "me",
+        "ja": "野菜なのに運動させるな",
+        "zh": "蔬菜别让人做运动。"
+      }
+    ],
+    "risk_note": "玩梗；正式场合别用"
   },
   {
     "slug": "orunyoja-meiku",
@@ -19562,7 +20459,21 @@
     "buzz": "今バズり中",
     "status_basis": "来源バズ度=今バズり中（2026 回热，非首次流行）",
     "eraConfidence": "exact",
-    "scope": "work"
+    "scope": "work",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "ちいかわ見て泣いた",
+        "zh": "看《吉伊卡哇》哭了。"
+      },
+      {
+        "from": "me",
+        "ja": "可愛いのに容赦ない",
+        "zh": "可爱却毫不留情。"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "聊作品；别剧透"
   },
   {
     "slug": "uha-w",
@@ -19743,7 +20654,21 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja",
     "eraConfidence": "exact",
-    "pos_sub": "決まり文句"
+    "pos_sub": "決まり文句",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "あかり信じてるからな、で作った",
+        "zh": "抱着「相信あかり」做了。"
+      },
+      {
+        "from": "me",
+        "ja": "豆腐を炊飯器に入れるな",
+        "zh": "别把豆腐放电饭锅。"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "做饭玩梗；别当真教程"
   },
   {
     "slug": "koe-no-kenri",
@@ -20061,7 +20986,20 @@
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%81%B0%E3%82%8A%E6%B0%97%E3%81%BE%E3%81%9A%E3%81%84",
     "buzz": "今バズり中",
     "eraConfidence": "exact",
-    "risk_level": "安全"
+    "risk_level": "安全",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "さっきの沈黙、ばり気まずい",
+        "zh": "刚才的沉默超级尴尬。"
+      },
+      {
+        "from": "me",
+        "ja": "ばり気まずい、逃げたい",
+        "zh": "超级尴尬，想逃。"
+      }
+    ],
+    "risk_note": "朋友间；正式场合别用"
   },
   {
     "slug": "oi-nige",
@@ -20243,7 +21181,20 @@
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E4%B8%8A%E7%AD%89%E7%95%8C%E9%9A%88",
     "buzz": "今バズり中",
     "eraConfidence": "exact",
-    "risk_level": "安全"
+    "risk_level": "安全",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "上等界隈の服、似合いすぎ",
+        "zh": "上等圈的衣服太适合你。"
+      },
+      {
+        "from": "me",
+        "ja": "上等界隈、ちょっと怖い",
+        "zh": "上等圈有点吓人。"
+      }
+    ],
+    "risk_note": "夸穿搭；对不熟的人别贴标签"
   },
   {
     "slug": "yoko-baunsu",
@@ -20288,7 +21239,20 @@
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E6%A8%AA%E3%83%90%E3%82%A6%E3%83%B3%E3%82%B9",
     "buzz": "今バズり中",
     "eraConfidence": "exact",
-    "risk_level": "安全"
+    "risk_level": "安全",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "横バウンス、全然できない",
+        "zh": "横弹跳完全不会。"
+      },
+      {
+        "from": "me",
+        "ja": "左右だけならできる",
+        "zh": "只会左右。"
+      }
+    ],
+    "risk_note": "跳舞/朋友；正式场合别用"
   },
   {
     "slug": "nakenakute-shinu",
@@ -20381,7 +21345,20 @@
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E5%91%BD%E3%81%AE%E7%A0%82%E6%99%82%E8%A8%88",
     "buzz": "今バズり中",
     "eraConfidence": "exact",
-    "risk_level": "安全"
+    "risk_level": "安全",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "命の砂時計、無駄にしたくない",
+        "zh": "不想浪费生命沙漏。"
+      },
+      {
+        "from": "me",
+        "ja": "まずスマホ見るのやめよう",
+        "zh": "先别刷手机。"
+      }
+    ],
+    "risk_note": "自省；对别人说教别用"
   },
   {
     "slug": "rifando-houshiki",
@@ -20932,7 +21909,20 @@
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/mosi-mosi",
     "eraConfidence": "exact",
     "scope": "work",
-    "risk_level": "安全"
+    "risk_level": "安全",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "mosi mosi? の踊り、覚えた",
+        "zh": "学会《mosi mosi?》的舞了。"
+      },
+      {
+        "from": "me",
+        "ja": "電話の手、逆だけど",
+        "zh": "电话手势反了。"
+      }
+    ],
+    "risk_note": "跳舞/朋友；正式场合别用"
   },
   {
     "slug": "anone-unun-sorede-unun",
@@ -20979,7 +21969,20 @@
     "sourceUrl": "https://www.haradaeigo.com/slang/ja",
     "eraConfidence": "exact",
     "pos_sub": "決まり文句",
-    "risk_level": "安全"
+    "risk_level": "安全",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "あのね うんうん それでね うんうん",
+        "zh": "那个呢，嗯嗯，然后呢，嗯嗯。"
+      },
+      {
+        "from": "me",
+        "ja": "それ、会話してる？",
+        "zh": "那算聊天吗？"
+      }
+    ],
+    "risk_note": "玩梗；正式对话别用"
   },
   {
     "slug": "aikora",
@@ -45287,7 +46290,21 @@
       "人間関係"
     ],
     "buzz": "今バズり中",
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "AIエージェントに仕事任せたい",
+        "zh": "想把工作交给 AI 代理。"
+      },
+      {
+        "from": "me",
+        "ja": "丸投げは怒られる",
+        "zh": "全甩锅会被骂。"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "职场；对客户别吹"
   },
   {
     "slug": "eeekkusu",
@@ -50493,7 +51510,21 @@
     ],
     "buzz": "今バズり中",
     "status_basis": "来源バズ度=今バズり中（2026 回热，非首次流行）",
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "プロンプト考えすぎて疲れた",
+        "zh": "想提示词想到累。"
+      },
+      {
+        "from": "me",
+        "ja": "AIに聞けば？",
+        "zh": "问 AI 啊？"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "工作/朋友；正式场合别用"
   },
   {
     "slug": "mainahokenshou",
@@ -52590,7 +53621,21 @@
     "tags": [],
     "buzz": "今バズり中",
     "status_basis": "来源バズ度=今バズり中（2026 回热，非首次流行）",
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "物価高で野菜高い",
+        "zh": "物价高，蔬菜贵。"
+      },
+      {
+        "from": "me",
+        "ja": "もやしで生きる",
+        "zh": "靠豆芽活。"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "日常；正式场合别抱怨"
   },
   {
     "slug": "bukkadakataisaku",
@@ -53060,7 +54105,21 @@
     ],
     "buzz": "今バズり中",
     "status_basis": "来源バズ度=今バズり中（2026 回热，非首次流行）",
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "推し活で今月金欠",
+        "zh": "推活这个月没钱。"
+      },
+      {
+        "from": "me",
+        "ja": "推しが悪いんじゃない、私が悪い",
+        "zh": "不是推不好，是我不好。"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "粉丝间；对不熟的人别安利"
   },
   {
     "slug": "obasankoubun",
@@ -58317,7 +59376,20 @@
     ],
     "added_in": "wave4",
     "scope": "slang",
-    "risk_level": "安全"
+    "risk_level": "安全",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "うるう時、なんだかロマンある",
+        "zh": "闰时莫名浪漫。"
+      },
+      {
+        "from": "me",
+        "ja": "地球の自転に謝れ",
+        "zh": "跟地球自转道歉。"
+      }
+    ],
+    "risk_note": "聊知识；别装专家"
   },
   {
     "slug": "gyurareru",
@@ -58373,7 +59445,20 @@
     ],
     "added_in": "wave4",
     "scope": "slang",
-    "risk_level": "注意"
+    "risk_level": "注意",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "その仕事、AIにギュられるかも",
+        "zh": "那工作可能被 AI 取代。"
+      },
+      {
+        "from": "me",
+        "ja": "ギュられる前に逃げる",
+        "zh": "被取代前先跑。"
+      }
+    ],
+    "risk_note": "自嘲/职场；对上司别用"
   },
   {
     "slug": "kuiya",
@@ -58428,7 +59513,20 @@
     ],
     "added_in": "wave4",
     "scope": "slang",
-    "risk_level": "安全"
+    "risk_level": "安全",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "千葉にクイヤいるらしい",
+        "zh": "听说千叶有「クイヤ」。"
+      },
+      {
+        "from": "me",
+        "ja": "会挖洞の害獣だっけ",
+        "zh": "会打洞的害兽？"
+      }
+    ],
+    "risk_note": "玩梗；别当真科普"
   },
   {
     "slug": "kukkiimeiku",
@@ -58478,7 +59576,20 @@
     "tags": [],
     "added_in": "wave4",
     "scope": "slang",
-    "risk_level": "安全"
+    "risk_level": "安全",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "今日クッキーメイクにした",
+        "zh": "今天画了饼干妆。"
+      },
+      {
+        "from": "me",
+        "ja": "美味しそうで食べたくなる",
+        "zh": "看着好吃想咬。"
+      }
+    ],
+    "risk_note": "美妆/朋友；正式场合别用"
   },
   {
     "slug": "kumadamasashikoode",
@@ -58533,7 +59644,20 @@
     ],
     "added_in": "wave4",
     "scope": "slang",
-    "risk_level": "安全"
+    "risk_level": "安全",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "くまだまさしコーデ、暑くない？",
+        "zh": "熊田雅志穿搭不热吗？"
+      },
+      {
+        "from": "me",
+        "ja": "重ね着が正義",
+        "zh": "叠穿即正义。"
+      }
+    ],
+    "risk_note": "聊穿搭；对不熟的人别点评"
   },
   {
     "slug": "kojeyahhoo",
@@ -58589,7 +59713,20 @@
     ],
     "added_in": "wave4",
     "scope": "slang",
-    "risk_level": "安全"
+    "risk_level": "安全",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "コジェヤッホー、叫びたい",
+        "zh": "想喊「巨济呀吼」。"
+      },
+      {
+        "from": "me",
+        "ja": "旅行行った気になる",
+        "zh": "感觉像去旅行了。"
+      }
+    ],
+    "risk_note": "玩梗；正式场合别用"
   },
   {
     "slug": "shiirukoukan",
@@ -58643,7 +59780,20 @@
     ],
     "added_in": "wave4",
     "scope": "slang",
-    "risk_level": "注意"
+    "risk_level": "注意",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "シール交換しよう",
+        "zh": "交换贴纸吧。"
+      },
+      {
+        "from": "me",
+        "ja": "レアだけは出さない",
+        "zh": "稀有款不换。"
+      }
+    ],
+    "risk_note": "朋友间；别硬换别人的稀有"
   },
   {
     "slug": "shootosuriipaa",
@@ -58696,7 +59846,20 @@
     ],
     "added_in": "wave4",
     "scope": "slang",
-    "risk_level": "安全"
+    "risk_level": "安全",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "ショートスリーパーに憧れる",
+        "zh": "羡慕短睡眠者。"
+      },
+      {
+        "from": "me",
+        "ja": "無理に真似すると倒れる",
+        "zh": "硬学会倒下。"
+      }
+    ],
+    "risk_note": "聊睡眠；别给医嘱"
   },
   {
     "slug": "supiki",
@@ -58856,7 +60019,20 @@
     ],
     "added_in": "wave4",
     "scope": "slang",
-    "risk_level": "注意"
+    "risk_level": "注意",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "セクボのMV、永遠に見れる",
+        "zh": "《SEXY BOY》MV 能看一辈子。"
+      },
+      {
+        "from": "me",
+        "ja": "探すの上手すぎ",
+        "zh": "太会找镜头了。"
+      }
+    ],
+    "risk_note": "粉丝间；对不熟的人别刷屏"
   },
   {
     "slug": "serokatsu",
@@ -58968,7 +60144,20 @@
     ],
     "added_in": "wave4",
     "scope": "slang",
-    "risk_level": "注意"
+    "risk_level": "注意",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "ソーラン節自由形、自由すぎ",
+        "zh": "索兰节自由形太自由了。"
+      },
+      {
+        "from": "me",
+        "ja": "定番が崩れてる",
+        "zh": "定番都崩了。"
+      }
+    ],
+    "risk_note": "运动会/朋友；正式场合别乱跳"
   },
   {
     "slug": "dodopagaki",
@@ -59075,7 +60264,20 @@
     ],
     "added_in": "wave4",
     "scope": "slang",
-    "risk_level": "安全"
+    "risk_level": "安全",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "この逆転、ドパい",
+        "zh": "这逆转太「多巴胺」了。"
+      },
+      {
+        "from": "me",
+        "ja": "脳汁出た",
+        "zh": "脑汁出来了。"
+      }
+    ],
+    "risk_note": "游戏/朋友；正式场合别用"
   },
   {
     "slug": "dobaichokomochi",
@@ -60923,7 +62125,21 @@
       "感情"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "残業で今これ",
+        "zh": "加班到现在这样。"
+      },
+      {
+        "from": "me",
+        "ja": "目が死んでる",
+        "zh": "眼神死了。"
+      }
+    ],
+    "risk_level": "注意",
+    "risk_note": "自嘲；对上司别用"
   },
   {
     "slug": "hyakkinsaifukaiwai",
@@ -61025,7 +62241,21 @@
     ],
     "tags": [],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "178万円の壁、超えそう",
+        "zh": "快超过 178 万日元线了。"
+      },
+      {
+        "from": "me",
+        "ja": "扶养内で抑える？",
+        "zh": "压在扶养内？"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "聊政策；别当税务建议"
   },
   {
     "slug": "suriidiiaisu",
@@ -61076,7 +62306,21 @@
       "SNS"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "3Dアイス、本物そっくり",
+        "zh": "3D 冰淇淋像真的。"
+      },
+      {
+        "from": "me",
+        "ja": "食べたら普通にアイス",
+        "zh": "吃下去就是普通冰淇淋。"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "美食/拍照；别浪费"
   },
   {
     "slug": "eiru",
@@ -61181,7 +62425,21 @@
       "SNS"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "アイリスアウトで終わろう",
+        "zh": "用虹膜关闭收尾吧。"
+      },
+      {
+        "from": "me",
+        "ja": "古いアニメみたい",
+        "zh": "像老动画。"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "影像/玩梗；正式场合别用"
   },
   {
     "slug": "umakaku",
@@ -61235,7 +62493,21 @@
       "感情"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "この唐揚げ、うま確",
+        "zh": "这炸鸡一看就好吃。"
+      },
+      {
+        "from": "me",
+        "ja": "油の量で確信した",
+        "zh": "看油量就确信。"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "美食；别对减肥的人说"
   },
   {
     "slug": "oiragaikushikaneena-2",
@@ -61344,7 +62616,21 @@
       "人間関係"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "ギャルとギャルの百合、最高",
+        "zh": "《辣妹与辣妹的百合》最棒。"
+      },
+      {
+        "from": "me",
+        "ja": "百合なのにギャル",
+        "zh": "百合却是辣妹。"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "聊作品；别剧透"
   },
   {
     "slug": "kori",
@@ -61503,7 +62789,21 @@
       "人間関係"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "シール帳また集めてる",
+        "zh": "又开始收集贴纸本了。"
+      },
+      {
+        "from": "me",
+        "ja": "大人になって再燃",
+        "zh": "长大又上头。"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友/同好；正式场合别用"
   },
   {
     "slug": "jenerikkumarumaru",
@@ -61555,7 +62855,21 @@
       "SNS"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "ジェネリック無印、便利",
+        "zh": "平替无印，方便。"
+      },
+      {
+        "from": "me",
+        "ja": "名前が雑",
+        "zh": "名字太随便。"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "购物/朋友；别侵权"
   },
   {
     "slug": "shirukatsu",
