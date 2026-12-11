@@ -1,5 +1,6 @@
 ---
 import WordListPage from '../../../../components/WordListPage.astro';
+import EraTimeline from '../../../../components/EraTimeline.astro';
 import { absoluteUrl, BUILD_DATE, withBase } from '../../../../lib/site.js';
 import { ERAS, eraPath } from '../../../../lib/eras.js';
 import { PAGE_SIZE, pagerPath, paginate } from '../../../../lib/pagination.js';
@@ -24,7 +25,7 @@ const from = (page - 1) * PAGE_SIZE + 1;
 const to = Math.min(page * PAGE_SIZE, entries.length);
 const canonicalPath = pagerPath(eraPath(era.slug), page);
 
-const title = `${era.name}の流行語（${page}/${totalPages}ページ）｜日本流行語ミニ辞典`;
+const title = `${era.name}の流行語（${page}/${totalPages}ページ）｜若者言葉ミニ辞典`;
 const description = `${era.name}（${era.slug}）的日本流行语词条，共 ${entries.length} 个。第 ${page} 页收录第 ${from}〜${to} 个，附日文原词、读音、中文意思与出处。`;
 
 const jsonLd = [
@@ -62,20 +63,12 @@ const pager = {
   eyebrow={`${era.label} · 年代`}
   heading={`${era.name}的流行语`}
   headingSub={`${page} / ${totalPages} 页`}
-  lead={`${era.feature} 本页是该年代的第 ${from}〜${to} 个词条。`}
+  lead={era.feature}
   countText={`共 ${entries.length} 个词条 · 第 ${page}/${totalPages} 页`}
   entries={shown}
   pager={pager}
 >
-  <nav class="era-nav" aria-label="年代">
-    {ERAS.map((item) => (
-      <a
-        class:list={['era-nav-link', { current: item.slug === era.slug }]}
-        href={withBase(eraPath(item.slug))}
-        aria-current={item.slug === era.slug ? 'page' : undefined}
-      >{item.label}</a>
-    ))}
-  </nav>
+  <EraTimeline slot="before" variant="compact" current={era.slug} />
 
   {era.slug === '2026' && (
     <p class="source-note">

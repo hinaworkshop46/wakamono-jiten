@@ -1,5 +1,6 @@
 ---
 import WordListPage from '../../components/WordListPage.astro';
+import EraTimeline from '../../components/EraTimeline.astro';
 import { absoluteUrl, BUILD_DATE, withBase } from '../../lib/site.js';
 import { ERAS, eraPath } from '../../lib/eras.js';
 import { PAGE_SIZE, pagerPath, paginate } from '../../lib/pagination.js';
@@ -22,10 +23,10 @@ const isEmpty = entries.length === 0;
 const to = shown.length;
 
 const title = isEmpty
-  ? `${era.name}の流行語（収録中）｜日本流行語ミニ辞典`
+  ? `${era.name}の流行語（収録中）｜若者言葉ミニ辞典`
   : totalPages > 1
-    ? `${era.name}の流行語（1/${totalPages}ページ）｜日本流行語ミニ辞典`
-    : `${era.name}の流行語｜日本流行語ミニ辞典`;
+    ? `${era.name}の流行語（1/${totalPages}ページ）｜若者言葉ミニ辞典`
+    : `${era.name}の流行語｜若者言葉ミニ辞典`;
 const description = isEmpty
   ? `${era.name}的流行语正在收录中。可以先浏览 2010s 与 2020s 年代页。`
   : `${era.name}（${era.slug}）的日本流行语词条，共 ${entries.length} 个。第 ${page} 页收录第 1〜${to} 个，附日文原词、读音、中文意思与出处。`;
@@ -70,26 +71,13 @@ const pager =
   entries={shown}
   pager={pager}
 >
+  <EraTimeline slot="before" variant="compact" current={era.slug} />
+
   <Fragment slot="empty">
     <div class="empty-state">
       <p>{era.name}的流行语正在收录中。</p>
-      <p class="small muted">可以先看看这两个年代：</p>
-      <nav class="era-nav" aria-label="推荐年代">
-        <a class="era-nav-link" href={withBase(eraPath('2010s'))}>2010s · 2010 年代</a>
-        <a class="era-nav-link" href={withBase(eraPath('2020s'))}>2020s · 2020 年代</a>
-      </nav>
     </div>
   </Fragment>
-
-  <nav class="era-nav" aria-label="年代">
-    {ERAS.map((item) => (
-      <a
-        class:list={['era-nav-link', { current: item.slug === era.slug }]}
-        href={withBase(eraPath(item.slug))}
-        aria-current={item.slug === era.slug ? 'page' : undefined}
-      >{item.label}</a>
-    ))}
-  </nav>
 
   {era.slug === '2026' && (
     <p class="source-note">

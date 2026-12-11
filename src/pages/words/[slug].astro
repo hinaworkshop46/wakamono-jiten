@@ -36,7 +36,7 @@ const status = primaryStatus(word);
 const related = relatedWords(word);
 const neighbors = wordNeighbors(word);
 const canonicalPath = wordPath(word.slug);
-const title = `「${word.word}」の意味は？中文意思・用法・例文 | 流行語ミニ辞典`;
+const title = `「${word.word}」の意味は？中文意思・用法・例文 | 若者言葉ミニ辞典`;
 
 const examples = Array.isArray(word.examples) ? word.examples : [];
 // LINE は最大 2 件をそのまま会話に、掲示板は第 1 件を帖文に使う（文は足さない）。
@@ -82,7 +82,7 @@ const jsonLd = [
     description: word.meaning_zh,
     inDefinedTermSet: {
       '@type': 'DefinedTermSet',
-      name: '日本流行語ミニ辞典',
+      name: '若者言葉ミニ辞典',
       url: absoluteUrl('/'),
     },
     url: absoluteUrl(canonicalPath),
@@ -246,9 +246,6 @@ const jsonLd = [
 
     <section class="word-section" aria-labelledby="neighbors-title">
       <h2 id="neighbors-title">顺藤摸瓜</h2>
-      <p class="section-note">
-        下面按固定规则选邻词：同类别、同年代各 3 条，五十音前后各 1 条，方便一路翻下去。
-      </p>
 
       {neighbors.category.length > 0 && (
         <div class="neighbor-group">

@@ -1,11 +1,9 @@
 ---
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import { ERAS, eraPath } from '../../lib/eras.js';
+import EraTimeline from '../../components/EraTimeline.astro';
 import { absoluteUrl, withBase } from '../../lib/site.js';
-import { eraCounts, words } from '../../lib/words.js';
-
-const eras = eraCounts();
+import { words } from '../../lib/words.js';
 
 const jsonLd = [
   {
@@ -20,8 +18,8 @@ const jsonLd = [
 ---
 
 <BaseLayout
-  title="按年代浏览｜日本流行語ミニ辞典"
-  description={`日本流行语按初出年代浏览，从 1990 年代到 2026 年，共 ${words.length} 个词条。`}
+  title="按年代浏览｜若者言葉ミニ辞典"
+  description={`日本流行语按初出年代浏览，从 1980 年代到 2026 年，共 ${words.length} 个词条。`}
   canonicalPath="/era/"
   current="words"
   jsonLd={jsonLd}
@@ -31,24 +29,11 @@ const jsonLd = [
   <header class="page-header">
     <p class="page-eyebrow">年代入口</p>
     <h1>按年代浏览</h1>
-    <p class="page-lead">
-      按词条的初出年代分组，从 1990 年代到 2026 年。每个年代页列出该年代的词条，并标注现在的使用状态。
-    </p>
+    <p class="page-lead">从 1980 年代到 2026 年，按初出年代排列。</p>
     <p class="page-count">共 {words.length} 个词条</p>
   </header>
 
-  <ul class="era-grid">
-    {ERAS.map((era) => (
-      <li>
-        <a class="era-card" href={withBase(eraPath(era.slug))}>
-          <span class="era-label">{era.label}</span>
-          <span class="era-name">{era.name}</span>
-          <span class="era-count">{eras[era.slug]} 个词条</span>
-          <span class="era-feature">{era.feature}</span>
-        </a>
-      </li>
-    ))}
-  </ul>
+  <EraTimeline />
 
   <p class="source-note">
     也可以从<a href={withBase('/hot/')}>热度榜</a>或<a href={withBase('/words/')}>全部词条</a>进入。

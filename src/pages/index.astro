@@ -2,8 +2,8 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import SearchBox from '../components/SearchBox.astro';
 import HotRanking from '../components/HotRanking.astro';
+import EraTimeline from '../components/EraTimeline.astro';
 import { CATEGORIES } from '../lib/categories.js';
-import { ERAS, eraPath } from '../lib/eras.js';
 import { HEAT_PATH, heat } from '../lib/heat.js';
 import {
   absoluteUrl,
@@ -15,7 +15,6 @@ import {
 import {
   categoryCounts,
   categoryPath,
-  eraCounts,
   primaryCategory,
   primaryStatus,
   shortDefinition,
@@ -24,7 +23,6 @@ import {
 } from '../lib/words.js';
 
 const counts = categoryCounts();
-const eras = eraCounts();
 const today = heat.latest[0] ?? null;
 const todayStatus = today ? primaryStatus(today) : null;
 const todayCategory = today ? primaryCategory(today) : null;
@@ -55,7 +53,6 @@ const jsonLd = [
       <span class="hero-title-line">看不懂的日本流行语，</span>
       <span class="hero-title-accent">这里都有</span>
     </h1>
-    <p class="tagline">{SITE_TAGLINE}</p>
     <SearchBox />
   </section>
 
@@ -139,27 +136,13 @@ const jsonLd = [
       <h2 id="eras-title">按年代</h2>
       <a class="section-link" href={withBase('/era/')}>全部年代 →</a>
     </div>
-    <ul class="era-grid">
-      {ERAS.map((era) => (
-        <li>
-          <a class="era-card" href={withBase(eraPath(era.slug))}>
-            <span class="era-label">{era.label}</span>
-            <span class="era-name">{era.name}</span>
-            <span class="era-count">{eras[era.slug]} 个词条</span>
-            <span class="era-feature">{era.feature}</span>
-          </a>
-        </li>
-      ))}
-    </ul>
+    <EraTimeline variant="compact" />
   </section>
 
   <section class="cta-band" aria-labelledby="all-words-title">
     <div>
       <p class="cta-kicker">收录中</p>
       <h2 id="all-words-title">全部 {words.length} 个词条，慢慢逛</h2>
-      <p class="cta-copy">
-        {CATEGORIES.length} 个分类 · {ERAS.length} 个年代 · 按五十音顺整理，查到一个就能顺手截图存下来。
-      </p>
     </div>
     <div class="cta-actions">
       <a class="btn btn-primary" href={withBase('/words/')}>全部词条 →</a>
