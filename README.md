@@ -2,7 +2,7 @@
 
 为中文读者编写的日本流行语辞典。每个词都有日文原词、读音、中文意思、中文网络语对照、真实语感和出处。
 
-当前词库 **1,224 条**（1980s 143 / 1990s 275 / 2000s 264 / 2010s 167 / 2020s 310 / 2026 65）。
+当前词库 **1,211 条**（1980s 133 / 1990s 272 / 2000s 264 / 2010s 167 / 2020s 310 / 2026 65）。
 
 Astro 5 静态站，无 React/Vue/Svelte 集成，无 CSS 框架，零外部请求。
 
@@ -150,6 +150,7 @@ node scripts/validate.mjs && node scripts/report.mjs
    - `buzz` / `status_basis`（可选）：原田英语 `バズ度` 与人工复核依据
    - `added_in`（可选）：`wave3` 等批次标记，用于区分新规与历史来源要求
    - `scope`（可选）：`work` / `person` / `slang` / `net` / `sns`；作品/人物必须标，`general` 普通词不入库
+   - `pos`：12 个基础词性（名詞/動詞/形容詞/形容動詞/副詞/感動詞/接尾辞/慣用句/フレーズ/擬音語/方言/顔文字）；细分写 `pos_sub`
    - `romaji_kind`（可选）：`acronym` / `english` / `symbol` / `legacy`，用于缩写等不按 kana 生成的形式
    - `status`：`旬` / `定番` / `死語` 之一，显示在词条页与卡片徽标上
    - `examples`：1–2 组，`ja` / `zh` 不能为空；`ja` ≤ 30 字，口语化（会被渲染成聊天界面）
@@ -177,12 +178,13 @@ scripts/merge.mjs            批次合并 + 冲突记录
 scripts/report.mjs           词库统计
 scripts/qa-check.mjs         结构 QA + 10% 抽样
 scripts/scope-review.mjs     全库准入筛查（slang/work/person/general）
+scripts/scope-review.json    准入判定结果（17 条 general 已删除）
 scripts/select-candidates.mjs 从语料挑未收录候选
 scripts/batches/             第三波 selection / overrides / 生成的 batch
 src/data/words.json          词条数据（唯一数据源）
 src/lib/site.js              SITE_URL / BASE_PATH / 链接与 canonical 助手
 src/lib/categories.js        固定 4 分类定义与颜色
-src/lib/eras.js              年代定义（1990s–2026）、排序与路径
+src/lib/eras.js              年代定义（1980s–2026）、排序与路径
 src/lib/status.js            旬 / 定番 / 死語 定义与颜色
 src/lib/kana.js              五十音行映射、假名归一与路径
 src/lib/words.js             数据读取、年代/status/行推导、排序与相关词计算

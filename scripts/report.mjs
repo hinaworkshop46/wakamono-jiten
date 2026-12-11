@@ -164,6 +164,8 @@ function main() {
 
   const eraCounts = countBy(words, (word) => word.era);
   const statusCounts = countBy(words, (word) => word.status);
+  const posCounts = countBy(words, (word) => word.pos);
+  const posSubCounts = countBy(words.filter((word) => word.pos_sub), (word) => word.pos_sub);
   const categoryCounts = countBy(words.flatMap((word) => word.categories ?? []), (slug) => slug);
   const sourceCounts = countBy(words, (word) => hostOf(word.sourceUrl));
   const confidenceCounts = countBy(words, (word) => word.eraConfidence ?? '(未設定)');
@@ -223,6 +225,7 @@ function main() {
       ? {
           counts: scopeReview.counts,
           removed: scopeReview.removed?.length ?? 0,
+          filteredAfterScope: admission ? admission.filteredTotal - (scopeReview.removed?.length ?? 0) : null,
         }
       : null,
   };
@@ -274,6 +277,8 @@ function main() {
     total: words.length,
     era: Object.fromEntries(sortedCounts(eraCounts, eraOrder)),
     status: Object.fromEntries(sortedCounts(statusCounts, statusOrder)),
+    pos: Object.fromEntries(sortedCounts(posCounts)),
+    posSub: Object.fromEntries(sortedCounts(posSubCounts)),
     categories: Object.fromEntries(sortedCounts(categoryCounts, categoryOrder)),
     sources: Object.fromEntries(sortedCounts(sourceCounts)),
     eraConfidence: Object.fromEntries(sortedCounts(confidenceCounts)),
@@ -308,6 +313,10 @@ function main() {
   for (const [status, count] of sortedCounts(statusCounts, statusOrder)) {
     console.log(`  ${status.padEnd(6)} ${String(count).padStart(4)}  ${percent(count)}`);
   }
+  console.log('词性:');
+  for (const [pos, count] of sortedCounts(posCounts)) {
+    console.log(`  ${pos.padEnd(8)} ${String(count).padStart(4)}`);
+  }
   console.log('分類:');
   for (const [category, count] of sortedCounts(categoryCounts, categoryOrder)) {
     console.log(`  ${category.padEnd(10)} ${String(count).padStart(4)}`);
@@ -341,13 +350,16 @@ function main() {
   if (quality.scopeReview) {
     const review = quality.scopeReview;
     console.log(
-      `  scope-review: slang ${review.counts.slang} / work ${review.counts.work} / person ${review.counts.person} / general ${review.counts.general}（已删 ${review.removed}）`
+      `  scope-review: slang ${review.counts.slang} / work ${review.counts.work} / person ${review.counts.person} / general ${review.counts.general}（removed ${review.removed}）`
     );
   }
   if (admission) {
     console.log(
       `  可收池粗估: zokugo 现代 ${admission.zokugoModern} + 原田剩余 ${admission.haraRemaining} = ${admission.filteredTotal}（需按准入规则再过滤）`
     );
+    if (quality.scopeReview) {
+      console.log(`  减去已删 general: ${quality.scopeReview.filteredAfterScope}（粗估）`);
+    }
   }
   if (duplicates.length > 0) {
     console.log(`canonical key 重複: ${duplicates.length} 組`);
