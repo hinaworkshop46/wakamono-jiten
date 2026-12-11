@@ -144,7 +144,14 @@ node scripts/merge.mjs scripts/batches/wave3-zokugo.json scripts/batches/wave3-h
 - `slug` 唯一
 - `kana`（读音）非空
 - `eraConfidence` 若存在，只能是 `exact / inferred`
+- `era` 必须等于 `first_seen` 解析出的主年代；复合值/早于 1980s 需 `era_basis`
+- `status`：来源 `buzz` 映射（今バズり中→旬、毎日見る/定番→定番、死語・懐かし→死語、ちょい古→定番+`status_basis`）；`first_seen` 早于 2024 不得标旬，除非 `status_basis`
+- `romaji` 必须等于 kana 生成值；缩写/英文/符号写 `romaji_kind`
+- `pos` 统一为日文词性，禁止「名词/感叹词」等简体混写
+- `examples[].ja` ≤ 30 字，像聊天里会说的话
+- 新词条（有 `eraConfidence`）至少 2 个来源，至少 1 个 `kind: "entry"` 的词条级页面
 - 原有规则：categories / examples / sources / related / tags / romaji / slug 格式 / related 指向存在 slug / heat.json
+- 历史 670 条单一来源不一次性补齐，`report.mjs` 会输出「历史单一来源」计数
 
 canonical key 重复只警告，不挡构建（手编辑漏网时可见）。
 

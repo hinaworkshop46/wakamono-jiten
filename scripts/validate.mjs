@@ -11,6 +11,15 @@
  *  - slug が一意
  *  - kana（読み）が非空
  *  - eraConfidence を書く場合は exact / inferred のいずれか
+ *
+ * 2026-12 审计追加:
+ *  - era 与 first_seen 主年代一致（复合值/1980s 前需 era_basis）
+ *  - status 与来源 buzz 映射一致；first_seen 早于 2024 不标旬（除非 status_basis）
+ *  - romaji 由 kana 生成；缩写/英文/符号写 romaji_kind
+ *  - pos 统一为日文词性
+ *  - examples.ja ≤ 30 字、日语占比正常
+ *  - 新规词条至少 2 个来源、至少 1 个词条级页面
+ *  - 历史单一来源只计数，不一次性失败
  */
 import { existsSync, readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
@@ -18,6 +27,7 @@ import { dirname, resolve } from 'node:path';
 import { ERAS } from '../src/lib/eras.js';
 import { STATUSES } from '../src/lib/status.js';
 import { canonicalKey } from './normalize.mjs';
+import { kanaToRomaji } from './lib/romaji.mjs';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const DATA_PATH = resolve(__dirname, '../src/data/words.json');
@@ -40,6 +50,14 @@ const REQUIRED_STRING_FIELDS = [
 ];
 const OPTIONAL_STRING_FIELDS = ['eraConfidence'];
 const ERA_CONFIDENCE = new Set(['exact', 'inferred']);
+const ROMAJI_KINDS = new Set(['acronym', 'english', 'symbol', 'legacy']);
+const BUZZ_STATUS = {
+  '今バズり中': '旬',
+  '毎日見る': '定番',
+  '定番': '定番',
+  '死語・懐かし': '死語',
+  'ちょい古': '定番',
+};
 
 // slug → 中文表記。データ側は slug / 表示名のどちらでも受け付ける。
 const CATEGORY_NAMES = {
@@ -58,6 +76,7 @@ const ALLOWED_STATUSES = new Set(STATUSES.map((status) => status.slug));
 
 const errors = [];
 const warnings = [];
+const historicalSingleSource = [];
 const fail = (msg) => errors.push(msg);
 const warn = (msg) => warnings.push(msg);
 
@@ -76,6 +95,43 @@ function readData() {
     console.error('× src/data/words.json が JSON として不正です');
     console.error(`  ${err.message}`);
     process.exit(1);
+  }
+}
+
+
+/**
+ * first_seen から最初の年代を取る。複合値（括弧・複数年代）は compound=true。
+ * 1980 年より前は本站の年代下限 1980s に寄せる（era_basis 必須）。
+ * 解析できない値（「20世紀」等）は null。
+ */
+function parseFirstSeenEra(text) {
+  const value = String(text ?? '');
+  const years = [...value.matchAll(/((?:19|20)\d{2})/g)].map((match) => Number(match[1]));
+  const decades = [...value.matchAll(/((?:19|20)\d0)年代/g)].map((match) => Number(match[1]));
+  const all = [...new Set([...years, ...decades])];
+  if (all.length === 0) return null;
+  const year = all[0];
+  const era = year >= 2026 ? '2026' : year < 1980 ? '1980s' : `${Math.floor(year / 10) * 10}s`;
+  return { year, era, compound: all.length > 1 || /[（(]/.test(value) };
+}
+
+function japaneseRatio(value) {
+  const chars = Array.from(String(value ?? ''));
+  if (chars.length === 0) return 0;
+  const japanese = chars.filter((char) => /[\u3041-\u3096\u30a1-\u30f6\u4e00-\u9fff]/u.test(char)).length;
+  return japanese / chars.length;
+}
+
+function sourceIsEntryUrl(url) {
+  try {
+    const parsed = new URL(url);
+    const host = parsed.host.replace(/^www\./, '');
+    const path = parsed.pathname;
+    if (host === 'zokugo-dict.com') return path.split('/').filter(Boolean).length >= 2;
+    if (host === 'haradaeigo.com') return path.startsWith('/slang/ja/') && decodeURIComponent(path).length > '/slang/ja/'.length + 1;
+    return true;
+  } catch {
+    return false;
   }
 }
 
@@ -153,6 +209,57 @@ data.forEach((entry, index) => {
     }
   }
 
+  if (entry.romaji_kind !== undefined && !ROMAJI_KINDS.has(entry.romaji_kind)) {
+    fail(`${at}: romaji_kind は acronym / english / symbol / legacy のいずれか（実際: "${entry.romaji_kind}"）`);
+  }
+
+  // 年代一致性: era = first_seen の主年代。複合値は era_basis で明示する。
+  const firstSeenEra = parseFirstSeenEra(entry.first_seen);
+  if (firstSeenEra) {
+    if (entry.era !== firstSeenEra.era) {
+      const allowed = Boolean(entry.era_basis) && (firstSeenEra.compound || firstSeenEra.year < 1980);
+      if (!allowed) {
+        fail(
+          `${at}: era "${entry.era}" 与 first_seen "${entry.first_seen}" 的主年代 "${firstSeenEra.era}" 不一致；` +
+            '复数值请写 era_basis 说明'
+        );
+      }
+    }
+    if (firstSeenEra.compound && !entry.era_basis) {
+      fail(`${at}: first_seen 是复合值，需要 era_basis 说明取哪个年代`);
+    }
+  } else if (!entry.era_basis) {
+    warn(`${at}: first_seen "${entry.first_seen}" 无法解析年代，且没有 era_basis`);
+  }
+
+  // 状态一致性: 来源バズ度优先；first_seen 早于 2024 不得标「旬」。
+  if (entry.buzz !== undefined && entry.buzz !== '') {
+    const expected = BUZZ_STATUS[entry.buzz];
+    if (expected && entry.status !== expected) {
+      if (entry.status_basis) warn(`${at}: buzz "${entry.buzz}" 与 status "${entry.status}" 不同（status_basis 已说明）`);
+      else fail(`${at}: buzz "${entry.buzz}" 应对应 status "${expected}"（実際: "${entry.status}"）`);
+    }
+    if (entry.buzz === 'ちょい古' && !entry.status_basis) {
+      fail(`${at}: buzz 为ちょい古时必须写 status_basis（人工复核）`);
+    }
+  }
+  if (firstSeenEra && firstSeenEra.year < 2024 && entry.status === '旬' && !entry.status_basis) {
+    fail(`${at}: first_seen 早于 2024 不得标「旬」，除非 status_basis 说明回热`);
+  }
+
+  // 罗马字回推: kana → romaji。缩写/英文/符号走白名单。
+  if (!entry.romaji_kind && typeof entry.kana === 'string') {
+    const expectedRomaji = kanaToRomaji(entry.kana);
+    if (entry.romaji !== expectedRomaji) {
+      fail(`${at}: romaji "${entry.romaji}" 与 kana 生成值 "${expectedRomaji}" 不一致（缩写请写 romaji_kind）`);
+    }
+  }
+
+  // pos 统一为日文词性，禁止简体中文混写。
+  if (typeof entry.pos === 'string' && /[词叹动惯缀语专]/u.test(entry.pos)) {
+    fail(`${at}: pos 混用了简体中文「${entry.pos}」，请统一为日文词性`);
+  }
+
   // canonical key の重複は警告（merge が防ぐが、手編集の取りこぼしを可視化）
   const key = canonicalKey(entry.word);
   if (key) {
@@ -191,6 +298,18 @@ data.forEach((entry, index) => {
           fail(`${at}: examples[${i}].${key} が空です`);
         }
       }
+      if (typeof example.ja === 'string') {
+        const length = Array.from(example.ja).length;
+        if (length > 30) {
+          fail(`${at}: examples[${i}].ja は 30 文字以内（実際: ${length} 文字）`);
+        }
+        if (japaneseRatio(example.ja) < 0.35) {
+          fail(`${at}: examples[${i}].ja が日本語として不自然（英字/記号が多すぎる）`);
+        }
+        if (/^(私は|僕は|あなたは)/u.test(example.ja)) {
+          warn(`${at}: examples[${i}].ja が教科書的（「私は…」）です`);
+        }
+      }
     });
   }
 
@@ -210,6 +329,21 @@ data.forEach((entry, index) => {
         fail(`${at}: sources[${i}].url は http(s) URL である必要があります（実際: "${source.url}"）`);
       }
     });
+  }
+
+  // 来源冗余: 新規（eraConfidence あり）は 2 条以上、うち 1 条は詞条级。
+  // 歴史 671 条の単一来源はここでは失敗にせず、最後に件数だけ報告する。
+  if (entry.eraConfidence) {
+    if (!Array.isArray(entry.sources) || entry.sources.length < 2) {
+      fail(`${at}: 新規词条至少需要 2 个来源（実際: ${entry.sources?.length ?? 0}）`);
+    } else if (!entry.sources.some((source) => source.kind === 'entry' || sourceIsEntryUrl(source.url))) {
+      fail(`${at}: 新規词条至少需要 1 个词条级页面来源（不是榜单/列表页）`);
+    }
+    if (Array.isArray(entry.sources) && entry.sources[0]?.url !== entry.sourceUrl) {
+      warn(`${at}: sources[0].url 与 sourceUrl 不一致`);
+    }
+  } else if (Array.isArray(entry.sources) && entry.sources.length < 2) {
+    historicalSingleSource.push(entry.slug);
   }
 
   // related: 配列（空でも可）。実在 slug を後段で照合。
@@ -298,6 +432,13 @@ if (existsSync(HEAT_PATH)) {
       }
     }
   }
+}
+
+if (historicalSingleSource.length > 0) {
+  console.warn(
+    `! 历史单一来源: ${historicalSingleSource.length} 条（新规已要求 2 条；存量不一次性补齐）`
+  );
+  console.warn(`  例: ${historicalSingleSource.slice(0, 10).join(', ')}${historicalSingleSource.length > 10 ? ' …' : ''}`);
 }
 
 if (warnings.length > 0) {

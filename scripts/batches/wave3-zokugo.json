@@ -30,7 +30,13 @@
     "sources": [
       {
         "title": "俗語辞典「ゾク・族」",
-        "url": "http://zokugo-dict.com/15so/zoku.htm"
+        "url": "http://zokugo-dict.com/15so/zoku.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -76,7 +82,13 @@
     "sources": [
       {
         "title": "俗語辞典「竹の子族」",
-        "url": "http://zokugo-dict.com/16ta/takenokozoku.htm"
+        "url": "http://zokugo-dict.com/16ta/takenokozoku.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -120,7 +132,13 @@
     "sources": [
       {
         "title": "俗語辞典「団塊の世代」",
-        "url": "http://zokugo-dict.com/16ta/dankainosedai.htm"
+        "url": "http://zokugo-dict.com/16ta/dankainosedai.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -164,7 +182,13 @@
     "sources": [
       {
         "title": "俗語辞典「中坊・厨房」",
-        "url": "http://zokugo-dict.com/17ti/chubou.htm"
+        "url": "http://zokugo-dict.com/17ti/chubou.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -208,7 +232,13 @@
     "sources": [
       {
         "title": "俗語辞典「バックレる」",
-        "url": "http://zokugo-dict.com/26ha/bakureru.htm"
+        "url": "http://zokugo-dict.com/26ha/bakureru.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -253,7 +283,13 @@
     "sources": [
       {
         "title": "俗語辞典「フィーバーする」",
-        "url": "http://zokugo-dict.com/28hu/fever_suru.htm"
+        "url": "http://zokugo-dict.com/28hu/fever_suru.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -298,7 +334,13 @@
     "sources": [
       {
         "title": "俗語辞典「フケる」",
-        "url": "http://zokugo-dict.com/28hu/hukeru.htm"
+        "url": "http://zokugo-dict.com/28hu/hukeru.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -344,7 +386,13 @@
     "sources": [
       {
         "title": "俗語辞典「ブタる・豚る」",
-        "url": "http://zokugo-dict.com/28hu/butaru.htm"
+        "url": "http://zokugo-dict.com/28hu/butaru.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -377,8 +425,8 @@
         "zh": "“ブリッコ・ぶりっ子”现在还有人用吗？"
       },
       {
-        "ja": "彼のこと「ブリッコ・ぶりっ子」って呼ぶの、ちょっと抵抗あるな。",
-        "zh": "叫他“ブリッコ・ぶりっ子”，有点别扭。"
+        "ja": "「ブリッコ」って呼ぶの、ちょっと抵抗あるな",
+        "zh": "叫「ブリッコ」，有点别扭。"
       }
     ],
     "first_seen": "1980年頃",
@@ -389,7 +437,13 @@
     "sources": [
       {
         "title": "俗語辞典「ブリッコ・ぶりっ子」",
-        "url": "http://zokugo-dict.com/28hu/buriko.htm"
+        "url": "http://zokugo-dict.com/28hu/buriko.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -434,7 +488,13 @@
     "sources": [
       {
         "title": "俗語辞典「マジ」",
-        "url": "http://zokugo-dict.com/31ma/maji.htm"
+        "url": "http://zokugo-dict.com/31ma/maji.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -479,7 +539,13 @@
     "sources": [
       {
         "title": "俗語辞典「マッチョ」",
-        "url": "http://zokugo-dict.com/31ma/macho.htm"
+        "url": "http://zokugo-dict.com/31ma/macho.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -524,7 +590,13 @@
     "sources": [
       {
         "title": "俗語辞典「めんご」",
-        "url": "http://zokugo-dict.com/34me/mengo.htm"
+        "url": "http://zokugo-dict.com/34me/mengo.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -568,7 +640,13 @@
     "sources": [
       {
         "title": "俗語辞典「ワザトラマン」",
-        "url": "http://zokugo-dict.com/44wa/wazatoraman.htm"
+        "url": "http://zokugo-dict.com/44wa/wazatoraman.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -613,7 +691,13 @@
     "sources": [
       {
         "title": "俗語辞典「青テープ」",
-        "url": "http://zokugo-dict.com/01a/akatape.htm"
+        "url": "http://zokugo-dict.com/01a/akatape.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -658,7 +742,13 @@
     "sources": [
       {
         "title": "俗語辞典「今い」",
-        "url": "http://zokugo-dict.com/02i/imai.htm"
+        "url": "http://zokugo-dict.com/02i/imai.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -703,7 +793,13 @@
     "sources": [
       {
         "title": "俗語辞典「粗大ゴミ」",
-        "url": "http://zokugo-dict.com/15so/sodaigomi.htm"
+        "url": "http://zokugo-dict.com/15so/sodaigomi.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -747,7 +843,13 @@
     "sources": [
       {
         "title": "俗語辞典「タイマン・対まん」",
-        "url": "http://zokugo-dict.com/16ta/taiman.htm"
+        "url": "http://zokugo-dict.com/16ta/taiman.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -793,7 +895,13 @@
     "sources": [
       {
         "title": "俗語辞典「ダチ・ダチ公」",
-        "url": "http://zokugo-dict.com/16ta/dachi.htm"
+        "url": "http://zokugo-dict.com/16ta/dachi.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -838,7 +946,13 @@
     "sources": [
       {
         "title": "俗語辞典「んちゃ」",
-        "url": "http://zokugo-dict.com/46n/ncha.htm"
+        "url": "http://zokugo-dict.com/46n/ncha.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -882,7 +996,13 @@
     "sources": [
       {
         "title": "俗語辞典「いいとも」",
-        "url": "http://zokugo-dict.com/02i/iitomo.htm"
+        "url": "http://zokugo-dict.com/02i/iitomo.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -926,7 +1046,13 @@
     "sources": [
       {
         "title": "俗語辞典「ええかっこしい」",
-        "url": "http://zokugo-dict.com/04e/eekakkosii.htm"
+        "url": "http://zokugo-dict.com/04e/eekakkosii.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -970,7 +1096,13 @@
     "sources": [
       {
         "title": "俗語辞典「追っかけ」",
-        "url": "http://zokugo-dict.com/05o/okkake.htm"
+        "url": "http://zokugo-dict.com/05o/okkake.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -1014,7 +1146,13 @@
     "sources": [
       {
         "title": "俗語辞典「ノンケ」",
-        "url": "http://zokugo-dict.com/25no/nonke.htm"
+        "url": "http://zokugo-dict.com/25no/nonke.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -1058,7 +1196,13 @@
     "sources": [
       {
         "title": "俗語辞典「パシリ」",
-        "url": "http://zokugo-dict.com/26ha/pasiri.htm"
+        "url": "http://zokugo-dict.com/26ha/pasiri.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -1104,7 +1248,13 @@
     "sources": [
       {
         "title": "俗語辞典「パッパラパー」",
-        "url": "http://zokugo-dict.com/26ha/papparapa.htm"
+        "url": "http://zokugo-dict.com/26ha/papparapa.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -1148,7 +1298,13 @@
     "sources": [
       {
         "title": "俗語辞典「はまちっ子」",
-        "url": "http://zokugo-dict.com/26ha/hamachikko.htm"
+        "url": "http://zokugo-dict.com/26ha/hamachikko.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -1193,7 +1349,13 @@
     "sources": [
       {
         "title": "俗語辞典「まいっちんぐ」",
-        "url": "http://zokugo-dict.com/31ma/maicchingu.htm"
+        "url": "http://zokugo-dict.com/31ma/maicchingu.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -1237,7 +1399,13 @@
     "sources": [
       {
         "title": "俗語辞典「むかつく」",
-        "url": "http://zokugo-dict.com/33mu/mukatuku.htm"
+        "url": "http://zokugo-dict.com/33mu/mukatuku.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -1281,7 +1449,13 @@
     "sources": [
       {
         "title": "俗語辞典「うんこ座り」",
-        "url": "http://zokugo-dict.com/03u/unkosuwari.htm"
+        "url": "http://zokugo-dict.com/03u/unkosuwari.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -1326,7 +1500,13 @@
     "sources": [
       {
         "title": "俗語辞典「おしん」",
-        "url": "http://zokugo-dict.com/05o/osin.htm"
+        "url": "http://zokugo-dict.com/05o/osin.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -1370,7 +1550,13 @@
     "sources": [
       {
         "title": "俗語辞典「お茶する」",
-        "url": "http://zokugo-dict.com/05o/ocyasuru.htm"
+        "url": "http://zokugo-dict.com/05o/ocyasuru.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -1414,7 +1600,13 @@
     "sources": [
       {
         "title": "俗語辞典「ケバイ・ケバい」",
-        "url": "http://zokugo-dict.com/09ke/kebai.htm"
+        "url": "http://zokugo-dict.com/09ke/kebai.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -1460,7 +1652,13 @@
     "sources": [
       {
         "title": "俗語辞典「熟女」",
-        "url": "http://zokugo-dict.com/12si/jyukujyo.htm"
+        "url": "http://zokugo-dict.com/12si/jyukujyo.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -1504,7 +1702,13 @@
     "sources": [
       {
         "title": "俗語辞典「ダサさ」",
-        "url": "http://zokugo-dict.com/16ta/dasasa.htm"
+        "url": "http://zokugo-dict.com/16ta/dasasa.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -1548,7 +1752,13 @@
     "sources": [
       {
         "title": "俗語辞典「ネアカ・根明」",
-        "url": "http://zokugo-dict.com/24ne/neaka.htm"
+        "url": "http://zokugo-dict.com/24ne/neaka.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -1592,7 +1802,13 @@
     "sources": [
       {
         "title": "俗語辞典「ネクラ・根暗」",
-        "url": "http://zokugo-dict.com/24ne/nekura.htm"
+        "url": "http://zokugo-dict.com/24ne/nekura.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -1636,7 +1852,13 @@
     "sources": [
       {
         "title": "俗語辞典「ホコ天」",
-        "url": "http://zokugo-dict.com/30ho/hokoten.htm"
+        "url": "http://zokugo-dict.com/30ho/hokoten.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -1681,7 +1903,13 @@
     "sources": [
       {
         "title": "俗語辞典「胸キュン」",
-        "url": "http://zokugo-dict.com/33mu/munekyun.htm"
+        "url": "http://zokugo-dict.com/33mu/munekyun.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -1725,7 +1953,13 @@
     "sources": [
       {
         "title": "俗語辞典「メルヘンチック」",
-        "url": "http://zokugo-dict.com/34me/meruhentic.htm"
+        "url": "http://zokugo-dict.com/34me/meruhentic.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -1770,7 +2004,13 @@
     "sources": [
       {
         "title": "俗語辞典「めんたん切る」",
-        "url": "http://zokugo-dict.com/34me/mentankiru.htm"
+        "url": "http://zokugo-dict.com/34me/mentankiru.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -1816,7 +2056,13 @@
     "sources": [
       {
         "title": "俗語辞典「めんどい」",
-        "url": "http://zokugo-dict.com/34me/mendoi.htm"
+        "url": "http://zokugo-dict.com/34me/mendoi.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -1860,7 +2106,13 @@
     "sources": [
       {
         "title": "俗語辞典「ヤンキー」",
-        "url": "http://zokugo-dict.com/36ya/yankii.htm"
+        "url": "http://zokugo-dict.com/36ya/yankii.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -1906,7 +2158,13 @@
     "sources": [
       {
         "title": "俗語辞典「可取り専攻」",
-        "url": "http://zokugo-dict.com/06ka/katorisenkou.htm"
+        "url": "http://zokugo-dict.com/06ka/katorisenkou.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -1951,7 +2209,13 @@
     "sources": [
       {
         "title": "俗語辞典「くれない族」",
-        "url": "http://zokugo-dict.com/08ku/kurenaizoku.htm"
+        "url": "http://zokugo-dict.com/08ku/kurenaizoku.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -1995,7 +2259,13 @@
     "sources": [
       {
         "title": "俗語辞典「TDK」",
-        "url": "http://zokugo-dict.com/19te/tdk.htm"
+        "url": "http://zokugo-dict.com/19te/tdk.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -2039,7 +2309,13 @@
     "sources": [
       {
         "title": "俗語辞典「ナンパーマン」",
-        "url": "http://zokugo-dict.com/21na/nanpa-man.htm"
+        "url": "http://zokugo-dict.com/21na/nanpa-man.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -2084,7 +2360,13 @@
     "sources": [
       {
         "title": "俗語辞典「顰蹙」",
-        "url": "http://zokugo-dict.com/27hi/hinsyuku.htm"
+        "url": "http://zokugo-dict.com/27hi/hinsyuku.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -2129,7 +2411,13 @@
     "sources": [
       {
         "title": "俗語辞典「ヤッピー」",
-        "url": "http://zokugo-dict.com/36ya/yappie.htm"
+        "url": "http://zokugo-dict.com/36ya/yappie.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -2174,7 +2462,13 @@
     "sources": [
       {
         "title": "俗語辞典「百合族」",
-        "url": "http://zokugo-dict.com/37yu/yuri.htm"
+        "url": "http://zokugo-dict.com/37yu/yuri.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -2218,7 +2512,13 @@
     "sources": [
       {
         "title": "俗語辞典「ロンタイ」",
-        "url": "http://zokugo-dict.com/43ro/rontai.htm"
+        "url": "http://zokugo-dict.com/43ro/rontai.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -2265,7 +2565,13 @@
     "sources": [
       {
         "title": "俗語辞典「ガン見」",
-        "url": "http://zokugo-dict.com/06ka/ganmi.htm"
+        "url": "http://zokugo-dict.com/06ka/ganmi.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -2312,7 +2618,13 @@
     "sources": [
       {
         "title": "俗語辞典「バラドル」",
-        "url": "http://zokugo-dict.com/26ha/baradoru.htm"
+        "url": "http://zokugo-dict.com/26ha/baradoru.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -2357,7 +2669,13 @@
     "sources": [
       {
         "title": "俗語辞典「ビンバー・ビンベスト」",
-        "url": "http://zokugo-dict.com/27hi/binber.htm"
+        "url": "http://zokugo-dict.com/27hi/binber.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -2402,7 +2720,13 @@
     "sources": [
       {
         "title": "俗語辞典「ファジー」",
-        "url": "http://zokugo-dict.com/28hu/fuzzy.htm"
+        "url": "http://zokugo-dict.com/28hu/fuzzy.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -2447,7 +2771,13 @@
     "sources": [
       {
         "title": "俗語辞典「別腹」",
-        "url": "http://zokugo-dict.com/29he/betubara.htm"
+        "url": "http://zokugo-dict.com/29he/betubara.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -2491,7 +2821,13 @@
     "sources": [
       {
         "title": "俗語辞典「マクド」",
-        "url": "http://zokugo-dict.com/31ma/mcdonald.htm"
+        "url": "http://zokugo-dict.com/31ma/mcdonald.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -2536,7 +2872,13 @@
     "sources": [
       {
         "title": "俗語辞典「貢ぐ君」",
-        "url": "http://zokugo-dict.com/32mi/mitugukun.htm"
+        "url": "http://zokugo-dict.com/32mi/mitugukun.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -2581,7 +2923,13 @@
     "sources": [
       {
         "title": "俗語辞典「メダカ馬鹿」",
-        "url": "http://zokugo-dict.com/34me/medaka-baka.htm"
+        "url": "http://zokugo-dict.com/34me/medaka-baka.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -2626,7 +2974,13 @@
     "sources": [
       {
         "title": "俗語辞典「ヤンエグ」",
-        "url": "http://zokugo-dict.com/36ya/youegu.htm"
+        "url": "http://zokugo-dict.com/36ya/youegu.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -2671,7 +3025,13 @@
     "sources": [
       {
         "title": "俗語辞典「ランチ難民」",
-        "url": "http://zokugo-dict.com/39ra/lunch-nanmin.htm"
+        "url": "http://zokugo-dict.com/39ra/lunch-nanmin.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -2715,7 +3075,13 @@
     "sources": [
       {
         "title": "俗語辞典「マザコン」",
-        "url": "http://zokugo-dict.com/31ma/mazakon.htm"
+        "url": "http://zokugo-dict.com/31ma/mazakon.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -2760,7 +3126,13 @@
     "sources": [
       {
         "title": "俗語辞典「ワクドキ」",
-        "url": "http://zokugo-dict.com/44wa/wakudoki.htm"
+        "url": "http://zokugo-dict.com/44wa/wakudoki.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -2805,7 +3177,13 @@
     "sources": [
       {
         "title": "俗語辞典「鬼電」",
-        "url": "http://zokugo-dict.com/05o/oniden.htm"
+        "url": "http://zokugo-dict.com/05o/oniden.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -2851,7 +3229,13 @@
     "sources": [
       {
         "title": "俗語辞典「三種の神器」",
-        "url": "http://zokugo-dict.com/11sa/3syunojingi.htm"
+        "url": "http://zokugo-dict.com/11sa/3syunojingi.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -2895,7 +3279,13 @@
     "sources": [
       {
         "title": "俗語辞典「イケてる」",
-        "url": "http://zokugo-dict.com/02i/iketeru.htm"
+        "url": "http://zokugo-dict.com/02i/iketeru.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -2940,7 +3330,13 @@
     "sources": [
       {
         "title": "俗語辞典「震災離婚」",
-        "url": "http://zokugo-dict.com/12si/sinsairikon.htm"
+        "url": "http://zokugo-dict.com/12si/sinsairikon.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -2984,7 +3380,13 @@
     "sources": [
       {
         "title": "俗語辞典「チン妻」",
-        "url": "http://zokugo-dict.com/17ti/chinsai.htm"
+        "url": "http://zokugo-dict.com/17ti/chinsai.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -3028,7 +3430,13 @@
     "sources": [
       {
         "title": "俗語辞典「中抜け」",
-        "url": "http://zokugo-dict.com/21na/nakanuke.htm"
+        "url": "http://zokugo-dict.com/21na/nakanuke.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -3073,7 +3481,13 @@
     "sources": [
       {
         "title": "俗語辞典「ノーブラ」",
-        "url": "http://zokugo-dict.com/25no/nobura.htm"
+        "url": "http://zokugo-dict.com/25no/nobura.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -3117,7 +3531,13 @@
     "sources": [
       {
         "title": "俗語辞典「ハデ婚・派手婚」",
-        "url": "http://zokugo-dict.com/26ha/hadekon.htm"
+        "url": "http://zokugo-dict.com/26ha/hadekon.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -3161,7 +3581,13 @@
     "sources": [
       {
         "title": "俗語辞典「はぶる」",
-        "url": "http://zokugo-dict.com/26ha/haburu.htm"
+        "url": "http://zokugo-dict.com/26ha/haburu.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -3206,7 +3632,13 @@
     "sources": [
       {
         "title": "俗語辞典「ピッチ」",
-        "url": "http://zokugo-dict.com/27hi/phs.htm"
+        "url": "http://zokugo-dict.com/27hi/phs.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -3238,8 +3670,8 @@
         "zh": "“マゴギャル・孫ギャル”现在还有人用吗？"
       },
       {
-        "ja": "彼のこと「マゴギャル・孫ギャル」って呼ぶの、ちょっと抵抗あるな。",
-        "zh": "叫他“マゴギャル・孫ギャル”，有点别扭。"
+        "ja": "「マゴギャル」って呼ぶの、ちょっと抵抗あるな",
+        "zh": "叫「マゴギャル」，有点别扭。"
       }
     ],
     "first_seen": "1996年頃",
@@ -3250,7 +3682,13 @@
     "sources": [
       {
         "title": "俗語辞典「マゴギャル・孫ギャル」",
-        "url": "http://zokugo-dict.com/31ma/mago_gal.htm"
+        "url": "http://zokugo-dict.com/31ma/mago_gal.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -3296,7 +3734,13 @@
     "sources": [
       {
         "title": "俗語辞典「リスハラ」",
-        "url": "http://zokugo-dict.com/40ri/risuhara.htm"
+        "url": "http://zokugo-dict.com/40ri/risuhara.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -3341,7 +3785,13 @@
     "sources": [
       {
         "title": "俗語辞典「ルートさん・√3」",
-        "url": "http://zokugo-dict.com/41ru/ruto3.htm"
+        "url": "http://zokugo-dict.com/41ru/ruto3.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -3386,7 +3836,13 @@
     "sources": [
       {
         "title": "俗語辞典「ロンゲる」",
-        "url": "http://zokugo-dict.com/43ro/longeru.htm"
+        "url": "http://zokugo-dict.com/43ro/longeru.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -3432,7 +3888,13 @@
     "sources": [
       {
         "title": "俗語辞典「D専」",
-        "url": "http://zokugo-dict.com/19te/debusen.htm"
+        "url": "http://zokugo-dict.com/19te/debusen.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -3476,7 +3938,13 @@
     "sources": [
       {
         "title": "俗語辞典「ボキャ貧」",
-        "url": "http://zokugo-dict.com/30ho/bokyahin.htm"
+        "url": "http://zokugo-dict.com/30ho/bokyahin.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -3520,7 +3988,13 @@
     "sources": [
       {
         "title": "俗語辞典「マヨラー」",
-        "url": "http://zokugo-dict.com/31ma/mayora.htm"
+        "url": "http://zokugo-dict.com/31ma/mayora.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -3565,7 +4039,13 @@
     "sources": [
       {
         "title": "俗語辞典「麻呂・麿」",
-        "url": "http://zokugo-dict.com/31ma/maro.htm"
+        "url": "http://zokugo-dict.com/31ma/maro.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -3609,7 +4089,13 @@
     "sources": [
       {
         "title": "俗語辞典「メル友」",
-        "url": "http://zokugo-dict.com/34me/meltomo.htm"
+        "url": "http://zokugo-dict.com/34me/meltomo.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -3656,7 +4142,13 @@
     "sources": [
       {
         "title": "俗語辞典「もさい」",
-        "url": "http://zokugo-dict.com/35mo/mosai.htm"
+        "url": "http://zokugo-dict.com/35mo/mosai.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -3700,7 +4192,13 @@
     "sources": [
       {
         "title": "俗語辞典「モバリーマン」",
-        "url": "http://zokugo-dict.com/35mo/mobariiman.htm"
+        "url": "http://zokugo-dict.com/35mo/mobariiman.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -3745,7 +4243,13 @@
     "sources": [
       {
         "title": "俗語辞典「弥生顔」",
-        "url": "http://zokugo-dict.com/36ya/yayoigao.htm"
+        "url": "http://zokugo-dict.com/36ya/yayoigao.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -3790,7 +4294,13 @@
     "sources": [
       {
         "title": "俗語辞典「ランコン」",
-        "url": "http://zokugo-dict.com/39ra/runkon.htm"
+        "url": "http://zokugo-dict.com/39ra/runkon.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -3835,7 +4345,13 @@
     "sources": [
       {
         "title": "俗語辞典「割り込み婚」",
-        "url": "http://zokugo-dict.com/44wa/warikomikon.htm"
+        "url": "http://zokugo-dict.com/44wa/warikomikon.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -3879,7 +4395,13 @@
     "sources": [
       {
         "title": "俗語辞典「プチ家出」",
-        "url": "http://zokugo-dict.com/28hu/petit-iede.htm"
+        "url": "http://zokugo-dict.com/28hu/petit-iede.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -3923,7 +4445,13 @@
     "sources": [
       {
         "title": "俗語辞典「別居婚」",
-        "url": "http://zokugo-dict.com/29he/bekyokon.htm"
+        "url": "http://zokugo-dict.com/29he/bekyokon.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -3967,7 +4495,13 @@
     "sources": [
       {
         "title": "俗語辞典「ベランダー」",
-        "url": "http://zokugo-dict.com/29he/berander.htm"
+        "url": "http://zokugo-dict.com/29he/berander.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -4011,7 +4545,13 @@
     "sources": [
       {
         "title": "俗語辞典「メガコン」",
-        "url": "http://zokugo-dict.com/34me/megakon.htm"
+        "url": "http://zokugo-dict.com/34me/megakon.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -4058,7 +4598,13 @@
     "sources": [
       {
         "title": "俗語辞典「ヤリコン」",
-        "url": "http://zokugo-dict.com/36ya/yarikon.htm"
+        "url": "http://zokugo-dict.com/36ya/yarikon.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -4103,7 +4649,13 @@
     "sources": [
       {
         "title": "俗語辞典「ワン切り」",
-        "url": "http://zokugo-dict.com/44wa/wangiri.htm"
+        "url": "http://zokugo-dict.com/44wa/wangiri.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -4147,7 +4699,13 @@
     "sources": [
       {
         "title": "俗語辞典「朝スポ」",
-        "url": "http://zokugo-dict.com/01a/asa-spo.htm"
+        "url": "http://zokugo-dict.com/01a/asa-spo.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -4191,7 +4749,13 @@
     "sources": [
       {
         "title": "俗語辞典「駅ナカ」",
-        "url": "http://zokugo-dict.com/04e/ekinaka.htm"
+        "url": "http://zokugo-dict.com/04e/ekinaka.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -4235,7 +4799,13 @@
     "sources": [
       {
         "title": "俗語辞典「オヤジ狩り」",
-        "url": "http://zokugo-dict.com/05o/oyajigari.htm"
+        "url": "http://zokugo-dict.com/05o/oyajigari.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -4279,7 +4849,13 @@
     "sources": [
       {
         "title": "俗語辞典「がっつり」",
-        "url": "http://zokugo-dict.com/06ka/gatturi.htm"
+        "url": "http://zokugo-dict.com/06ka/gatturi.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -4323,7 +4899,13 @@
     "sources": [
       {
         "title": "俗語辞典「カラーギャング」",
-        "url": "http://zokugo-dict.com/06ka/color_gang.htm"
+        "url": "http://zokugo-dict.com/06ka/color_gang.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -4368,7 +4950,13 @@
     "sources": [
       {
         "title": "俗語辞典「圏外」",
-        "url": "http://zokugo-dict.com/09ke/kengai.htm"
+        "url": "http://zokugo-dict.com/09ke/kengai.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -4412,7 +5000,13 @@
     "sources": [
       {
         "title": "俗語辞典「シロガネーゼ」",
-        "url": "http://zokugo-dict.com/12si/siroganeze.htm"
+        "url": "http://zokugo-dict.com/12si/siroganeze.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -4456,7 +5050,13 @@
     "sources": [
       {
         "title": "俗語辞典「ソクバッキー」",
-        "url": "http://zokugo-dict.com/15so/sokubakki.htm"
+        "url": "http://zokugo-dict.com/15so/sokubakki.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -4501,7 +5101,13 @@
     "sources": [
       {
         "title": "俗語辞典「つーか・つうか」",
-        "url": "http://zokugo-dict.com/18tu/tu-ka.htm"
+        "url": "http://zokugo-dict.com/18tu/tu-ka.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -4545,7 +5151,13 @@
     "sources": [
       {
         "title": "俗語辞典「デパ地下」",
-        "url": "http://zokugo-dict.com/19te/depachika.htm"
+        "url": "http://zokugo-dict.com/19te/depachika.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -4589,7 +5201,13 @@
     "sources": [
       {
         "title": "俗語辞典「デリバる」",
-        "url": "http://zokugo-dict.com/19te/delival.htm"
+        "url": "http://zokugo-dict.com/19te/delival.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -4633,7 +5251,13 @@
     "sources": [
       {
         "title": "俗語辞典「2ちゃん」",
-        "url": "http://zokugo-dict.com/22ni/2channel.htm"
+        "url": "http://zokugo-dict.com/22ni/2channel.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -4679,7 +5303,13 @@
     "sources": [
       {
         "title": "俗語辞典「ネット番長」",
-        "url": "http://zokugo-dict.com/24ne/net-bancho.htm"
+        "url": "http://zokugo-dict.com/24ne/net-bancho.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -4724,7 +5354,13 @@
     "sources": [
       {
         "title": "俗語辞典「パラサイト」",
-        "url": "http://zokugo-dict.com/26ha/parasite.htm"
+        "url": "http://zokugo-dict.com/26ha/parasite.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -4769,7 +5405,13 @@
     "sources": [
       {
         "title": "俗語辞典「ヒッキー」",
-        "url": "http://zokugo-dict.com/27hi/hikki.htm"
+        "url": "http://zokugo-dict.com/27hi/hikki.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -4815,7 +5457,13 @@
     "sources": [
       {
         "title": "俗語辞典「ボラバイト」",
-        "url": "http://zokugo-dict.com/30ho/volubeit.htm"
+        "url": "http://zokugo-dict.com/30ho/volubeit.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -4859,7 +5507,13 @@
     "sources": [
       {
         "title": "俗語辞典「ママギャル」",
-        "url": "http://zokugo-dict.com/31ma/mama_gal.htm"
+        "url": "http://zokugo-dict.com/31ma/mama_gal.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -4905,7 +5559,13 @@
     "sources": [
       {
         "title": "俗語辞典「メッセ」",
-        "url": "http://zokugo-dict.com/34me/mese.htm"
+        "url": "http://zokugo-dict.com/34me/mese.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -4950,7 +5610,13 @@
     "sources": [
       {
         "title": "俗語辞典「ヤマンバ」",
-        "url": "http://zokugo-dict.com/36ya/yamanba.htm"
+        "url": "http://zokugo-dict.com/36ya/yamanba.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -4996,7 +5662,13 @@
     "sources": [
       {
         "title": "俗語辞典「ヤン車」",
-        "url": "http://zokugo-dict.com/36ya/yansya.htm"
+        "url": "http://zokugo-dict.com/36ya/yansya.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -5041,7 +5713,13 @@
     "sources": [
       {
         "title": "俗語辞典「夜スポ」",
-        "url": "http://zokugo-dict.com/38yo/yoru-spo.htm"
+        "url": "http://zokugo-dict.com/38yo/yoru-spo.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -5085,7 +5763,13 @@
     "sources": [
       {
         "title": "俗語辞典「アシヤレーヌ」",
-        "url": "http://zokugo-dict.com/01a/asiyarene.htm"
+        "url": "http://zokugo-dict.com/01a/asiyarene.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -5129,7 +5813,13 @@
     "sources": [
       {
         "title": "俗語辞典「安全牌」",
-        "url": "http://zokugo-dict.com/01a/anzenpai.htm"
+        "url": "http://zokugo-dict.com/01a/anzenpai.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -5174,7 +5864,13 @@
     "sources": [
       {
         "title": "俗語辞典「イエデン・家電」",
-        "url": "http://zokugo-dict.com/02i/ieden.htm"
+        "url": "http://zokugo-dict.com/02i/ieden.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -5218,7 +5914,13 @@
     "sources": [
       {
         "title": "俗語辞典「ガチンコ」",
-        "url": "http://zokugo-dict.com/06ka/gachinko.htm"
+        "url": "http://zokugo-dict.com/06ka/gachinko.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -5263,7 +5965,13 @@
     "sources": [
       {
         "title": "俗語辞典「ちょボラ」",
-        "url": "http://zokugo-dict.com/17ti/cyobora.htm"
+        "url": "http://zokugo-dict.com/17ti/cyobora.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -5307,7 +6015,13 @@
     "sources": [
       {
         "title": "俗語辞典「ツナガール」",
-        "url": "http://zokugo-dict.com/18tu/tuna-girl.htm"
+        "url": "http://zokugo-dict.com/18tu/tuna-girl.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -5351,7 +6065,13 @@
     "sources": [
       {
         "title": "俗語辞典「ノンパラ」",
-        "url": "http://zokugo-dict.com/25no/non-para.htm"
+        "url": "http://zokugo-dict.com/25no/non-para.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -5395,7 +6115,13 @@
     "sources": [
       {
         "title": "俗語辞典「はっちゃける・はっちゃけ」",
-        "url": "http://zokugo-dict.com/26ha/hacyakeru.htm"
+        "url": "http://zokugo-dict.com/26ha/hacyakeru.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -5440,7 +6166,13 @@
     "sources": [
       {
         "title": "俗語辞典「埴輪スタイル」",
-        "url": "http://zokugo-dict.com/26ha/haniwa-look.htm"
+        "url": "http://zokugo-dict.com/26ha/haniwa-look.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -5474,8 +6206,8 @@
         "zh": "“バンギャ・バンギャル”现在还有人用吗？"
       },
       {
-        "ja": "彼のこと「バンギャ・バンギャル」って呼ぶの、ちょっと抵抗あるな。",
-        "zh": "叫他“バンギャ・バンギャル”，有点别扭。"
+        "ja": "「バンギャ」って呼ぶの、ちょっと抵抗あるな",
+        "zh": "叫「バンギャ」，有点别扭。"
       }
     ],
     "first_seen": "2001年頃",
@@ -5486,7 +6218,13 @@
     "sources": [
       {
         "title": "俗語辞典「バンギャ・バンギャル」",
-        "url": "http://zokugo-dict.com/26ha/bangal.htm"
+        "url": "http://zokugo-dict.com/26ha/bangal.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -5532,7 +6270,13 @@
     "sources": [
       {
         "title": "俗語辞典「ブタ箱・豚箱」",
-        "url": "http://zokugo-dict.com/28hu/butabako.htm"
+        "url": "http://zokugo-dict.com/28hu/butabako.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -5577,7 +6321,13 @@
     "sources": [
       {
         "title": "俗語辞典「プリ帳」",
-        "url": "http://zokugo-dict.com/28hu/puricyo.htm"
+        "url": "http://zokugo-dict.com/28hu/puricyo.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -5623,7 +6373,13 @@
     "sources": [
       {
         "title": "俗語辞典「ペコキュー」",
-        "url": "http://zokugo-dict.com/29he/pekokyu.htm"
+        "url": "http://zokugo-dict.com/29he/pekokyu.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -5668,7 +6424,13 @@
     "sources": [
       {
         "title": "俗語辞典「ヘタレ・屁垂れ」",
-        "url": "http://zokugo-dict.com/29he/hetare.htm"
+        "url": "http://zokugo-dict.com/29he/hetare.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -5713,7 +6475,13 @@
     "sources": [
       {
         "title": "俗語辞典「まいうー」",
-        "url": "http://zokugo-dict.com/31ma/maiu.htm"
+        "url": "http://zokugo-dict.com/31ma/maiu.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -5758,7 +6526,13 @@
     "sources": [
       {
         "title": "俗語辞典「メリクリ」",
-        "url": "http://zokugo-dict.com/34me/merikuri.htm"
+        "url": "http://zokugo-dict.com/34me/merikuri.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -5803,7 +6577,13 @@
     "sources": [
       {
         "title": "俗語辞典「ユニクラー」",
-        "url": "http://zokugo-dict.com/37yu/yunikura.htm"
+        "url": "http://zokugo-dict.com/37yu/yunikura.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -5849,7 +6629,13 @@
     "sources": [
       {
         "title": "俗語辞典「ラブアド」",
-        "url": "http://zokugo-dict.com/39ra/love-ad.htm"
+        "url": "http://zokugo-dict.com/39ra/love-ad.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -5894,7 +6680,13 @@
     "sources": [
       {
         "title": "俗語辞典「オレオレトーク」",
-        "url": "http://zokugo-dict.com/05o/oreore-talk.htm"
+        "url": "http://zokugo-dict.com/05o/oreore-talk.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -5938,7 +6730,13 @@
     "sources": [
       {
         "title": "俗語辞典「過去問」",
-        "url": "http://zokugo-dict.com/06ka/kakomon.htm"
+        "url": "http://zokugo-dict.com/06ka/kakomon.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -5982,7 +6780,13 @@
     "sources": [
       {
         "title": "俗語辞典「天然・天然ボケ」",
-        "url": "http://zokugo-dict.com/19te/tennen.htm"
+        "url": "http://zokugo-dict.com/19te/tennen.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -6027,7 +6831,13 @@
     "sources": [
       {
         "title": "俗語辞典「ドクハラ」",
-        "url": "http://zokugo-dict.com/20to/dokuhara.htm"
+        "url": "http://zokugo-dict.com/20to/dokuhara.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -6072,7 +6882,13 @@
     "sources": [
       {
         "title": "俗語辞典「トリビア」",
-        "url": "http://zokugo-dict.com/20to/trivia.htm"
+        "url": "http://zokugo-dict.com/20to/trivia.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -6117,7 +6933,13 @@
     "sources": [
       {
         "title": "俗語辞典「パワハラ」",
-        "url": "http://zokugo-dict.com/26ha/power-hara.htm"
+        "url": "http://zokugo-dict.com/26ha/power-hara.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -6162,7 +6984,13 @@
     "sources": [
       {
         "title": "俗語辞典「フィニる」",
-        "url": "http://zokugo-dict.com/28hu/finiru.htm"
+        "url": "http://zokugo-dict.com/28hu/finiru.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -6207,7 +7035,13 @@
     "sources": [
       {
         "title": "俗語辞典「不思議ちゃん」",
-        "url": "http://zokugo-dict.com/28hu/husigi-chan.htm"
+        "url": "http://zokugo-dict.com/28hu/husigi-chan.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -6251,7 +7085,13 @@
     "sources": [
       {
         "title": "俗語辞典「ブチる」",
-        "url": "http://zokugo-dict.com/28hu/buchiru.htm"
+        "url": "http://zokugo-dict.com/28hu/buchiru.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -6296,7 +7136,13 @@
     "sources": [
       {
         "title": "俗語辞典「ポイ捨て」",
-        "url": "http://zokugo-dict.com/30ho/poisute.htm"
+        "url": "http://zokugo-dict.com/30ho/poisute.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -6341,7 +7187,13 @@
     "sources": [
       {
         "title": "俗語辞典「レイヤー」",
-        "url": "http://zokugo-dict.com/42re/layer.htm"
+        "url": "http://zokugo-dict.com/42re/layer.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -6387,7 +7239,13 @@
     "sources": [
       {
         "title": "俗語辞典「ギザ十」",
-        "url": "http://zokugo-dict.com/07ki/gizajyu.htm"
+        "url": "http://zokugo-dict.com/07ki/gizajyu.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -6431,7 +7289,13 @@
     "sources": [
       {
         "title": "俗語辞典「正直ベース」",
-        "url": "http://zokugo-dict.com/12si/syoujiki-base.htm"
+        "url": "http://zokugo-dict.com/12si/syoujiki-base.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -6475,7 +7339,13 @@
     "sources": [
       {
         "title": "俗語辞典「着うた」",
-        "url": "http://zokugo-dict.com/17ti/cyakuuta.htm"
+        "url": "http://zokugo-dict.com/17ti/cyakuuta.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -6519,7 +7389,13 @@
     "sources": [
       {
         "title": "俗語辞典「ホテイチ」",
-        "url": "http://zokugo-dict.com/30ho/hoteichi.htm"
+        "url": "http://zokugo-dict.com/30ho/hoteichi.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -6563,7 +7439,13 @@
     "sources": [
       {
         "title": "俗語辞典「アキバ系」",
-        "url": "http://zokugo-dict.com/01a/akiba-kei.htm"
+        "url": "http://zokugo-dict.com/01a/akiba-kei.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -6607,7 +7489,13 @@
     "sources": [
       {
         "title": "俗語辞典「韓流」",
-        "url": "http://zokugo-dict.com/06ka/kanryu.htm"
+        "url": "http://zokugo-dict.com/06ka/kanryu.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -6651,7 +7539,13 @@
     "sources": [
       {
         "title": "俗語辞典「三低」",
-        "url": "http://zokugo-dict.com/11sa/santei.htm"
+        "url": "http://zokugo-dict.com/11sa/santei.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -6695,7 +7589,13 @@
     "sources": [
       {
         "title": "俗語辞典「スラダン世代」",
-        "url": "http://zokugo-dict.com/13su/suradan-sedai.htm"
+        "url": "http://zokugo-dict.com/13su/suradan-sedai.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -6739,7 +7639,13 @@
     "sources": [
       {
         "title": "俗語辞典「セカチュー」",
-        "url": "http://zokugo-dict.com/14se/sekacyu.htm"
+        "url": "http://zokugo-dict.com/14se/sekacyu.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -6784,7 +7690,13 @@
     "sources": [
       {
         "title": "俗語辞典「チキる」",
-        "url": "http://zokugo-dict.com/17ti/chikiru.htm"
+        "url": "http://zokugo-dict.com/17ti/chikiru.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -6829,7 +7741,13 @@
     "sources": [
       {
         "title": "俗語辞典「チャッキョ・着拒」",
-        "url": "http://zokugo-dict.com/17ti/cyakkyo.htm"
+        "url": "http://zokugo-dict.com/17ti/cyakkyo.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -6873,7 +7791,13 @@
     "sources": [
       {
         "title": "俗語辞典「デコ電」",
-        "url": "http://zokugo-dict.com/19te/dekoden.htm"
+        "url": "http://zokugo-dict.com/19te/dekoden.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -6919,7 +7843,13 @@
     "sources": [
       {
         "title": "俗語辞典「デコる」",
-        "url": "http://zokugo-dict.com/19te/dekoru.htm"
+        "url": "http://zokugo-dict.com/19te/dekoru.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -6964,7 +7894,13 @@
     "sources": [
       {
         "title": "俗語辞典「ニート・NEET」",
-        "url": "http://zokugo-dict.com/22ni/neet.htm"
+        "url": "http://zokugo-dict.com/22ni/neet.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -7009,7 +7945,13 @@
     "sources": [
       {
         "title": "俗語辞典「パケ死」",
-        "url": "http://zokugo-dict.com/26ha/pakesi.htm"
+        "url": "http://zokugo-dict.com/26ha/pakesi.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -7053,7 +7995,13 @@
     "sources": [
       {
         "title": "俗語辞典「ひじきまつげ」",
-        "url": "http://zokugo-dict.com/27hi/hijikimatuge.htm"
+        "url": "http://zokugo-dict.com/27hi/hijikimatuge.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -7097,7 +8045,13 @@
     "sources": [
       {
         "title": "俗語辞典「振り込め詐欺」",
-        "url": "http://zokugo-dict.com/28hu/hurikome-sagi.htm"
+        "url": "http://zokugo-dict.com/28hu/hurikome-sagi.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -7141,7 +8095,13 @@
     "sources": [
       {
         "title": "俗語辞典「プリマジ」",
-        "url": "http://zokugo-dict.com/28hu/purimaji.htm"
+        "url": "http://zokugo-dict.com/28hu/purimaji.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -7170,12 +8130,12 @@
     "nuance": "中性网络词。",
     "examples": [
       {
-        "ja": "SNSで「ブログ・Blog ブログる」って見かけたけど、何のこと？",
-        "zh": "在 SNS 上看到“ブログ・Blog ブログる”，那是什么？"
+        "ja": "SNSで「ブログる」って見かけたけど、何のこと？",
+        "zh": "在 SNS 看到「ブログる」，那是什么？"
       },
       {
-        "ja": "「ブログ・Blog ブログる」、最近タイムラインでよく流れてくる。",
-        "zh": "最近时间线上常刷到“ブログ・Blog ブログる”。"
+        "ja": "「ブログる」、最近タイムラインでよく流れてくる",
+        "zh": "最近时间线上常刷到「ブログる」。"
       }
     ],
     "first_seen": "2004年頃",
@@ -7186,7 +8146,13 @@
     "sources": [
       {
         "title": "俗語辞典「ブログ・Blog ブログる」",
-        "url": "http://zokugo-dict.com/28hu/blog.htm"
+        "url": "http://zokugo-dict.com/28hu/blog.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -7232,7 +8198,13 @@
     "sources": [
       {
         "title": "俗語辞典「負け犬」",
-        "url": "http://zokugo-dict.com/31ma/makeinu.htm"
+        "url": "http://zokugo-dict.com/31ma/makeinu.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -7276,7 +8248,13 @@
     "sources": [
       {
         "title": "俗語辞典「ロコドル」",
-        "url": "http://zokugo-dict.com/43ro/rocodol.htm"
+        "url": "http://zokugo-dict.com/43ro/rocodol.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -7320,7 +8298,13 @@
     "sources": [
       {
         "title": "俗語辞典「イケダン」",
-        "url": "http://zokugo-dict.com/02i/ikedan.htm"
+        "url": "http://zokugo-dict.com/02i/ikedan.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -7364,7 +8348,13 @@
     "sources": [
       {
         "title": "俗語辞典「痛絵馬」",
-        "url": "http://zokugo-dict.com/02i/itaema.htm"
+        "url": "http://zokugo-dict.com/02i/itaema.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -7408,7 +8398,13 @@
     "sources": [
       {
         "title": "俗語辞典「終活」",
-        "url": "http://zokugo-dict.com/12si/syuukatu.htm"
+        "url": "http://zokugo-dict.com/12si/syuukatu.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -7452,7 +8448,13 @@
     "sources": [
       {
         "title": "俗語辞典「女子会」",
-        "url": "http://zokugo-dict.com/12si/jyosikai.htm"
+        "url": "http://zokugo-dict.com/12si/jyosikai.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -7496,7 +8498,13 @@
     "sources": [
       {
         "title": "俗語辞典「ダメダン」",
-        "url": "http://zokugo-dict.com/16ta/damedan.htm"
+        "url": "http://zokugo-dict.com/16ta/damedan.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -7540,7 +8548,13 @@
     "sources": [
       {
         "title": "俗語辞典「軟式企業」",
-        "url": "http://zokugo-dict.com/21na/nansiki_kigyou.htm"
+        "url": "http://zokugo-dict.com/21na/nansiki_kigyou.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -7584,7 +8598,13 @@
     "sources": [
       {
         "title": "俗語辞典「ふぁぼる」",
-        "url": "http://zokugo-dict.com/28hu/favoru.htm"
+        "url": "http://zokugo-dict.com/28hu/favoru.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -7629,7 +8649,13 @@
     "sources": [
       {
         "title": "俗語辞典「ママ鉄」",
-        "url": "http://zokugo-dict.com/31ma/mamatetu.htm"
+        "url": "http://zokugo-dict.com/31ma/mamatetu.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -7673,7 +8699,13 @@
     "sources": [
       {
         "title": "俗語辞典「山ガール」",
-        "url": "http://zokugo-dict.com/36ya/yama-girl.htm"
+        "url": "http://zokugo-dict.com/36ya/yama-girl.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -7717,7 +8749,13 @@
     "sources": [
       {
         "title": "俗語辞典「アフター4」",
-        "url": "http://zokugo-dict.com/01a/after4.htm"
+        "url": "http://zokugo-dict.com/01a/after4.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -7761,7 +8799,13 @@
     "sources": [
       {
         "title": "俗語辞典「セレブニート」",
-        "url": "http://zokugo-dict.com/14se/celeb-neet.htm"
+        "url": "http://zokugo-dict.com/14se/celeb-neet.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -7807,7 +8851,13 @@
     "sources": [
       {
         "title": "俗語辞典「モノノフ」",
-        "url": "http://zokugo-dict.com/35mo/mononohu.htm"
+        "url": "http://zokugo-dict.com/35mo/mononohu.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -7851,7 +8901,13 @@
     "sources": [
       {
         "title": "俗語辞典「コミュ障」",
-        "url": "http://zokugo-dict.com/10ko/commu-shou.htm"
+        "url": "http://zokugo-dict.com/10ko/commu-shou.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -7895,7 +8951,13 @@
     "sources": [
       {
         "title": "俗語辞典「ステマ」",
-        "url": "http://zokugo-dict.com/13su/sutema.htm"
+        "url": "http://zokugo-dict.com/13su/sutema.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -7939,7 +9001,13 @@
     "sources": [
       {
         "title": "俗語辞典「ソー活」",
-        "url": "http://zokugo-dict.com/15so/soukatu.htm"
+        "url": "http://zokugo-dict.com/15so/soukatu.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -7983,7 +9051,13 @@
     "sources": [
       {
         "title": "俗語辞典「宙ガール」",
-        "url": "http://zokugo-dict.com/15so/sora_girl.htm"
+        "url": "http://zokugo-dict.com/15so/sora_girl.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -8027,7 +9101,13 @@
     "sources": [
       {
         "title": "俗語辞典「ナシ婚」",
-        "url": "http://zokugo-dict.com/21na/nasikon.htm"
+        "url": "http://zokugo-dict.com/21na/nasikon.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -8071,7 +9151,13 @@
     "sources": [
       {
         "title": "俗語辞典「ナマポ」",
-        "url": "http://zokugo-dict.com/21na/namapo.htm"
+        "url": "http://zokugo-dict.com/21na/namapo.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -8115,7 +9201,13 @@
     "sources": [
       {
         "title": "俗語辞典「妊活」",
-        "url": "http://zokugo-dict.com/22ni/ninkatu.htm"
+        "url": "http://zokugo-dict.com/22ni/ninkatu.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -8159,7 +9251,13 @@
     "sources": [
       {
         "title": "俗語辞典「ワンカラ」",
-        "url": "http://zokugo-dict.com/44wa/one-kara.htm"
+        "url": "http://zokugo-dict.com/44wa/one-kara.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -8204,7 +9302,13 @@
     "sources": [
       {
         "title": "俗語辞典「アベノミクス」",
-        "url": "http://zokugo-dict.com/01a/abenomics.htm"
+        "url": "http://zokugo-dict.com/01a/abenomics.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -8249,7 +9353,13 @@
     "sources": [
       {
         "title": "俗語辞典「イケボ」",
-        "url": "http://zokugo-dict.com/02i/ikebo.htm"
+        "url": "http://zokugo-dict.com/02i/ikebo.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -8281,8 +9391,8 @@
         "zh": "“SNEP・スネップ”现在还有人用吗？"
       },
       {
-        "ja": "彼のこと「SNEP・スネップ」って呼ぶの、ちょっと抵抗あるな。",
-        "zh": "叫他“SNEP・スネップ”，有点别扭。"
+        "ja": "「SNEP」って呼ぶの、ちょっと抵抗あるな",
+        "zh": "叫「SNEP」，有点别扭。"
       }
     ],
     "first_seen": "2013年頃",
@@ -8293,7 +9403,13 @@
     "sources": [
       {
         "title": "俗語辞典「SNEP・スネップ」",
-        "url": "http://zokugo-dict.com/13su/snep.htm"
+        "url": "http://zokugo-dict.com/13su/snep.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -8337,7 +9453,13 @@
     "sources": [
       {
         "title": "俗語辞典「未恋女子」",
-        "url": "http://zokugo-dict.com/32mi/mirenjyosi.htm"
+        "url": "http://zokugo-dict.com/32mi/mirenjyosi.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -8381,7 +9503,13 @@
     "sources": [
       {
         "title": "俗語辞典「家事ハラ」",
-        "url": "http://zokugo-dict.com/06ka/kajihara.htm"
+        "url": "http://zokugo-dict.com/06ka/kajihara.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -8425,7 +9553,13 @@
     "sources": [
       {
         "title": "俗語辞典「壁ドン」",
-        "url": "http://zokugo-dict.com/06ka/kabedon.htm"
+        "url": "http://zokugo-dict.com/06ka/kabedon.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -8469,7 +9603,13 @@
     "sources": [
       {
         "title": "俗語辞典「草不可避」",
-        "url": "http://zokugo-dict.com/08ku/kusahukahi.htm"
+        "url": "http://zokugo-dict.com/08ku/kusahukahi.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -8513,7 +9653,13 @@
     "sources": [
       {
         "title": "俗語辞典「ソイフレ」",
-        "url": "http://zokugo-dict.com/15so/soi_friend.htm"
+        "url": "http://zokugo-dict.com/15so/soi_friend.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -8557,7 +9703,13 @@
     "sources": [
       {
         "title": "俗語辞典「プチプラ」",
-        "url": "http://zokugo-dict.com/28hu/peti-pr.htm"
+        "url": "http://zokugo-dict.com/28hu/peti-pr.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -8601,7 +9753,13 @@
     "sources": [
       {
         "title": "俗語辞典「マタハラ」",
-        "url": "http://zokugo-dict.com/31ma/matahara.htm"
+        "url": "http://zokugo-dict.com/31ma/matahara.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -8645,7 +9803,13 @@
     "sources": [
       {
         "title": "俗語辞典「メカラブ族」",
-        "url": "http://zokugo-dict.com/34me/meca_love.htm"
+        "url": "http://zokugo-dict.com/34me/meca_love.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -8689,7 +9853,13 @@
     "sources": [
       {
         "title": "俗語辞典「馬女」",
-        "url": "http://zokugo-dict.com/03u/uma_jyo.htm"
+        "url": "http://zokugo-dict.com/03u/uma_jyo.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -8733,7 +9903,13 @@
     "sources": [
       {
         "title": "俗語辞典「下流老人」",
-        "url": "http://zokugo-dict.com/06ka/karyuuroujin.htm"
+        "url": "http://zokugo-dict.com/06ka/karyuuroujin.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -8777,7 +9953,13 @@
     "sources": [
       {
         "title": "俗語辞典「上級国民」",
-        "url": "http://zokugo-dict.com/12si/jyoukyu_kokumin.htm"
+        "url": "http://zokugo-dict.com/12si/jyoukyu_kokumin.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -8821,7 +10003,13 @@
     "sources": [
       {
         "title": "俗語辞典「セルフィー」",
-        "url": "http://zokugo-dict.com/14se/selfy.htm"
+        "url": "http://zokugo-dict.com/14se/selfy.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -8865,7 +10053,13 @@
     "sources": [
       {
         "title": "俗語辞典「卒婚」",
-        "url": "http://zokugo-dict.com/15so/sotukon.htm"
+        "url": "http://zokugo-dict.com/15so/sotukon.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -8909,7 +10103,13 @@
     "sources": [
       {
         "title": "俗語辞典「ちょい飲み」",
-        "url": "http://zokugo-dict.com/17ti/cyoi_nomi.htm"
+        "url": "http://zokugo-dict.com/17ti/cyoi_nomi.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -8953,7 +10153,13 @@
     "sources": [
       {
         "title": "俗語辞典「刀剣女子」",
-        "url": "http://zokugo-dict.com/20to/touken_girl.htm"
+        "url": "http://zokugo-dict.com/20to/touken_girl.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -8997,7 +10203,13 @@
     "sources": [
       {
         "title": "俗語辞典「爆買い」",
-        "url": "http://zokugo-dict.com/26ha/baku_kai.htm"
+        "url": "http://zokugo-dict.com/26ha/baku_kai.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -9041,7 +10253,13 @@
     "sources": [
       {
         "title": "俗語辞典「プ女子」",
-        "url": "http://zokugo-dict.com/28hu/pu_jyosi.htm"
+        "url": "http://zokugo-dict.com/28hu/pu_jyosi.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -9085,7 +10303,13 @@
     "sources": [
       {
         "title": "俗語辞典「プロ彼女」",
-        "url": "http://zokugo-dict.com/28hu/pro_girlfriend.htm"
+        "url": "http://zokugo-dict.com/28hu/pro_girlfriend.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -9129,7 +10353,13 @@
     "sources": [
       {
         "title": "俗語辞典「ゆう活」",
-        "url": "http://zokugo-dict.com/37yu/yuukatu.htm"
+        "url": "http://zokugo-dict.com/37yu/yuukatu.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -9173,7 +10403,13 @@
     "sources": [
       {
         "title": "俗語辞典「アモーレ」",
-        "url": "http://zokugo-dict.com/01a/amore.htm"
+        "url": "http://zokugo-dict.com/01a/amore.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -9217,7 +10453,13 @@
     "sources": [
       {
         "title": "俗語辞典「オルチャンメイク」",
-        "url": "http://zokugo-dict.com/05o/oruchan_meiku.htm"
+        "url": "http://zokugo-dict.com/05o/oruchan_meiku.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -9261,7 +10503,13 @@
     "sources": [
       {
         "title": "俗語辞典「多刀流」",
-        "url": "http://zokugo-dict.com/16ta/tatouryuu.htm"
+        "url": "http://zokugo-dict.com/16ta/tatouryuu.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -9281,7 +10529,8 @@
     "romaji": "niki",
     "pos": "名詞",
     "categories": [
-      "relation"
+      "relation",
+      "sns"
     ],
     "meaning_zh": "「アニキ」的缩写，2010 年代开始在网络上使用。多接在人名、特征后，如「～ニキ」，表示亲昵或调侃的「大哥」。",
     "meaning_ja": "「ニキ」はアニキの略を指す俗語。",
@@ -9305,7 +10554,13 @@
     "sources": [
       {
         "title": "俗語辞典「ニキ」",
-        "url": "http://zokugo-dict.com/22ni/niki.htm"
+        "url": "http://zokugo-dict.com/22ni/niki.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -9315,7 +10570,9 @@
     "tags": [
       "2010s",
       "定番",
-      "relation"
+      "relation",
+      "2020s",
+      "sns"
     ]
   },
   {
@@ -9349,7 +10606,13 @@
     "sources": [
       {
         "title": "俗語辞典「ヌーハラ」",
-        "url": "http://zokugo-dict.com/23nu/nuuhara.htm"
+        "url": "http://zokugo-dict.com/23nu/nuuhara.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -9393,7 +10656,13 @@
     "sources": [
       {
         "title": "俗語辞典「ネコノミクス」",
-        "url": "http://zokugo-dict.com/24ne/nekonomics.htm"
+        "url": "http://zokugo-dict.com/24ne/nekonomics.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -9437,7 +10706,13 @@
     "sources": [
       {
         "title": "俗語辞典「飯テロ」",
-        "url": "http://zokugo-dict.com/34me/mesitero.htm"
+        "url": "http://zokugo-dict.com/34me/mesitero.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -9481,7 +10756,13 @@
     "sources": [
       {
         "title": "俗語辞典「観る将」",
-        "url": "http://zokugo-dict.com/32mi/mirushou.htm"
+        "url": "http://zokugo-dict.com/32mi/mirushou.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -9525,7 +10806,13 @@
     "sources": [
       {
         "title": "俗語辞典「アー写」",
-        "url": "http://zokugo-dict.com/01a/aasha.htm"
+        "url": "http://zokugo-dict.com/01a/aasha.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -9570,7 +10857,13 @@
     "sources": [
       {
         "title": "俗語辞典「相方」",
-        "url": "http://zokugo-dict.com/01a/aikata.htm"
+        "url": "http://zokugo-dict.com/01a/aikata.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -9614,7 +10907,13 @@
     "sources": [
       {
         "title": "俗語辞典「赤点」",
-        "url": "http://zokugo-dict.com/01a/akaten.htm"
+        "url": "http://zokugo-dict.com/01a/akaten.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -9658,7 +10957,13 @@
     "sources": [
       {
         "title": "俗語辞典「アコギ」",
-        "url": "http://zokugo-dict.com/01a/acogi.htm"
+        "url": "http://zokugo-dict.com/01a/acogi.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -9703,7 +11008,13 @@
     "sources": [
       {
         "title": "俗語辞典「アジト」",
-        "url": "http://zokugo-dict.com/01a/agito.htm"
+        "url": "http://zokugo-dict.com/01a/agito.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -9748,7 +11059,13 @@
     "sources": [
       {
         "title": "俗語辞典「アニソン」",
-        "url": "http://zokugo-dict.com/01a/anison.htm"
+        "url": "http://zokugo-dict.com/01a/anison.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -9792,7 +11109,13 @@
     "sources": [
       {
         "title": "俗語辞典「アホ毛」",
-        "url": "http://zokugo-dict.com/01a/ahoge.htm"
+        "url": "http://zokugo-dict.com/01a/ahoge.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -9837,7 +11160,13 @@
     "sources": [
       {
         "title": "俗語辞典「イカす」",
-        "url": "http://zokugo-dict.com/02i/ikasu.htm"
+        "url": "http://zokugo-dict.com/02i/ikasu.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -9882,7 +11211,13 @@
     "sources": [
       {
         "title": "俗語辞典「一発屋」",
-        "url": "http://zokugo-dict.com/02i/ippatuya.htm"
+        "url": "http://zokugo-dict.com/02i/ippatuya.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -9926,7 +11261,13 @@
     "sources": [
       {
         "title": "俗語辞典「一般ピープル」",
-        "url": "http://zokugo-dict.com/02i/ippan_people.htm"
+        "url": "http://zokugo-dict.com/02i/ippan_people.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -9971,7 +11312,13 @@
     "sources": [
       {
         "title": "俗語辞典「今彼」",
-        "url": "http://zokugo-dict.com/02i/imakare.htm"
+        "url": "http://zokugo-dict.com/02i/imakare.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -10016,7 +11363,13 @@
     "sources": [
       {
         "title": "俗語辞典「インカレ」",
-        "url": "http://zokugo-dict.com/02i/incolle.htm"
+        "url": "http://zokugo-dict.com/02i/incolle.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -10061,7 +11414,13 @@
     "sources": [
       {
         "title": "俗語辞典「うぐいす嬢」",
-        "url": "http://zokugo-dict.com/03u/uguisu_jyou.htm"
+        "url": "http://zokugo-dict.com/03u/uguisu_jyou.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -10106,7 +11465,13 @@
     "sources": [
       {
         "title": "俗語辞典「うける」",
-        "url": "http://zokugo-dict.com/03u/ukeru.htm"
+        "url": "http://zokugo-dict.com/03u/ukeru.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -10150,7 +11515,13 @@
     "sources": [
       {
         "title": "俗語辞典「裏番長」",
-        "url": "http://zokugo-dict.com/03u/ura-bancyou.htm"
+        "url": "http://zokugo-dict.com/03u/ura-bancyou.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -10194,7 +11565,13 @@
     "sources": [
       {
         "title": "俗語辞典「運ちゃん」",
-        "url": "http://zokugo-dict.com/03u/unchan.htm"
+        "url": "http://zokugo-dict.com/03u/unchan.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -10238,7 +11615,13 @@
     "sources": [
       {
         "title": "俗語辞典「永久就職」",
-        "url": "http://zokugo-dict.com/04e/eikyu-syusyoku.htm"
+        "url": "http://zokugo-dict.com/04e/eikyu-syusyoku.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -10283,7 +11666,13 @@
     "sources": [
       {
         "title": "俗語辞典「エンタメ」",
-        "url": "http://zokugo-dict.com/04e/entame.htm"
+        "url": "http://zokugo-dict.com/04e/entame.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -10329,7 +11718,13 @@
     "sources": [
       {
         "title": "俗語辞典「遠恋」",
-        "url": "http://zokugo-dict.com/04e/enren.htm"
+        "url": "http://zokugo-dict.com/04e/enren.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -10374,7 +11769,13 @@
     "sources": [
       {
         "title": "俗語辞典「オーラ」",
-        "url": "http://zokugo-dict.com/05o/aura.htm"
+        "url": "http://zokugo-dict.com/05o/aura.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -10419,7 +11820,13 @@
     "sources": [
       {
         "title": "俗語辞典「置き勉」",
-        "url": "http://zokugo-dict.com/05o/okiben.htm"
+        "url": "http://zokugo-dict.com/05o/okiben.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -10464,7 +11871,13 @@
     "sources": [
       {
         "title": "俗語辞典「お邪魔虫」",
-        "url": "http://zokugo-dict.com/05o/ojyamamusi.htm"
+        "url": "http://zokugo-dict.com/05o/ojyamamusi.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -10508,7 +11921,13 @@
     "sources": [
       {
         "title": "俗語辞典「おセンチ」",
-        "url": "http://zokugo-dict.com/05o/osenchi.htm"
+        "url": "http://zokugo-dict.com/05o/osenchi.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -10552,7 +11971,13 @@
     "sources": [
       {
         "title": "俗語辞典「おそよう」",
-        "url": "http://zokugo-dict.com/05o/osoyou.htm"
+        "url": "http://zokugo-dict.com/05o/osoyou.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -10597,7 +12022,13 @@
     "sources": [
       {
         "title": "俗語辞典「乙」",
-        "url": "http://zokugo-dict.com/05o/otu.htm"
+        "url": "http://zokugo-dict.com/05o/otu.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -10641,7 +12072,13 @@
     "sources": [
       {
         "title": "俗語辞典「オフ会」",
-        "url": "http://zokugo-dict.com/05o/off-kai.htm"
+        "url": "http://zokugo-dict.com/05o/off-kai.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -10686,7 +12123,13 @@
     "sources": [
       {
         "title": "俗語辞典「カキコ」",
-        "url": "http://zokugo-dict.com/06ka/kakiko.htm"
+        "url": "http://zokugo-dict.com/06ka/kakiko.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -10732,7 +12175,13 @@
     "sources": [
       {
         "title": "俗語辞典「学祭」",
-        "url": "http://zokugo-dict.com/06ka/gakusai.htm"
+        "url": "http://zokugo-dict.com/06ka/gakusai.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -10777,7 +12226,13 @@
     "sources": [
       {
         "title": "俗語辞典「家庭内別居」",
-        "url": "http://zokugo-dict.com/06ka/kateinaibekkyo.htm"
+        "url": "http://zokugo-dict.com/06ka/kateinaibekkyo.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -10821,7 +12276,13 @@
     "sources": [
       {
         "title": "俗語辞典「ガテン系」",
-        "url": "http://zokugo-dict.com/06ka/gatenkei.htm"
+        "url": "http://zokugo-dict.com/06ka/gatenkei.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -10865,7 +12326,13 @@
     "sources": [
       {
         "title": "俗語辞典「カニ族」",
-        "url": "http://zokugo-dict.com/06ka/kanizoku.htm"
+        "url": "http://zokugo-dict.com/06ka/kanizoku.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -10909,7 +12376,13 @@
     "sources": [
       {
         "title": "俗語辞典「カポー」",
-        "url": "http://zokugo-dict.com/06ka/capoo.htm"
+        "url": "http://zokugo-dict.com/06ka/capoo.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -10954,7 +12427,13 @@
     "sources": [
       {
         "title": "俗語辞典「カモる・鴨る」",
-        "url": "http://zokugo-dict.com/06ka/kamoru.htm"
+        "url": "http://zokugo-dict.com/06ka/kamoru.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -10998,7 +12477,13 @@
     "sources": [
       {
         "title": "俗語辞典「カラコン」",
-        "url": "http://zokugo-dict.com/06ka/color-kon.htm"
+        "url": "http://zokugo-dict.com/06ka/color-kon.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -11043,7 +12528,13 @@
     "sources": [
       {
         "title": "俗語辞典「空メール」",
-        "url": "http://zokugo-dict.com/06ka/kara-mail.htm"
+        "url": "http://zokugo-dict.com/06ka/kara-mail.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -11088,7 +12579,13 @@
     "sources": [
       {
         "title": "俗語辞典「ガリ勉」",
-        "url": "http://zokugo-dict.com/06ka/gariben.htm"
+        "url": "http://zokugo-dict.com/06ka/gariben.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -11132,7 +12629,13 @@
     "sources": [
       {
         "title": "俗語辞典「完徹」",
-        "url": "http://zokugo-dict.com/06ka/kantetu.htm"
+        "url": "http://zokugo-dict.com/06ka/kantetu.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -11176,7 +12679,13 @@
     "sources": [
       {
         "title": "俗語辞典「カンペ」",
-        "url": "http://zokugo-dict.com/06ka/kanpe.htm"
+        "url": "http://zokugo-dict.com/06ka/kanpe.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -11221,7 +12730,13 @@
     "sources": [
       {
         "title": "俗語辞典「帰宅部」",
-        "url": "http://zokugo-dict.com/07ki/kitakubu.htm"
+        "url": "http://zokugo-dict.com/07ki/kitakubu.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -11266,7 +12781,13 @@
     "sources": [
       {
         "title": "俗語辞典「アーパー」",
-        "url": "http://zokugo-dict.com/01a/aapaa.htm"
+        "url": "http://zokugo-dict.com/01a/aapaa.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -11310,7 +12831,13 @@
     "sources": [
       {
         "title": "俗語辞典「赤チン」",
-        "url": "http://zokugo-dict.com/01a/akachin.htm"
+        "url": "http://zokugo-dict.com/01a/akachin.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -11355,7 +12882,13 @@
     "sources": [
       {
         "title": "俗語辞典「赤電車」",
-        "url": "http://zokugo-dict.com/01a/akadensya.htm"
+        "url": "http://zokugo-dict.com/01a/akadensya.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -11399,7 +12932,13 @@
     "sources": [
       {
         "title": "俗語辞典「揚げもの」",
-        "url": "http://zokugo-dict.com/01a/agemono.htm"
+        "url": "http://zokugo-dict.com/01a/agemono.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -11444,7 +12983,13 @@
     "sources": [
       {
         "title": "俗語辞典「アホスト」",
-        "url": "http://zokugo-dict.com/01a/ahost.htm"
+        "url": "http://zokugo-dict.com/01a/ahost.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -11489,7 +13034,13 @@
     "sources": [
       {
         "title": "俗語辞典「アメ横」",
-        "url": "http://zokugo-dict.com/01a/ameyoko.htm"
+        "url": "http://zokugo-dict.com/01a/ameyoko.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -11535,7 +13086,13 @@
     "sources": [
       {
         "title": "俗語辞典「あんちょこ」",
-        "url": "http://zokugo-dict.com/01a/ancyoko.htm"
+        "url": "http://zokugo-dict.com/01a/ancyoko.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -11579,7 +13136,13 @@
     "sources": [
       {
         "title": "俗語辞典「イカ東」",
-        "url": "http://zokugo-dict.com/02i/ikatou.htm"
+        "url": "http://zokugo-dict.com/02i/ikatou.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -11624,7 +13187,13 @@
     "sources": [
       {
         "title": "俗語辞典「いそ弁」",
-        "url": "http://zokugo-dict.com/02i/isoben.htm"
+        "url": "http://zokugo-dict.com/02i/isoben.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -11669,7 +13238,13 @@
     "sources": [
       {
         "title": "俗語辞典「犬食い」",
-        "url": "http://zokugo-dict.com/02i/inugui.htm"
+        "url": "http://zokugo-dict.com/02i/inugui.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -11713,7 +13288,13 @@
     "sources": [
       {
         "title": "俗語辞典「おたんこなす」",
-        "url": "http://zokugo-dict.com/05o/otankonasu.htm"
+        "url": "http://zokugo-dict.com/05o/otankonasu.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [

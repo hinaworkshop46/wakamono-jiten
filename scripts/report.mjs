@@ -93,6 +93,17 @@ const FIELD_CHECKS = [
   'status',
 ];
 
+function parseFirstSeenEra(text) {
+  const value = String(text ?? '');
+  const years = [...value.matchAll(/((?:19|20)\d{2})/g)].map((match) => Number(match[1]));
+  const decades = [...value.matchAll(/((?:19|20)\d0)年代/g)].map((match) => Number(match[1]));
+  const all = [...new Set([...years, ...decades])];
+  if (all.length === 0) return null;
+  const year = all[0];
+  const era = year >= 2026 ? '2026' : year < 1980 ? '1980s' : `${Math.floor(year / 10) * 10}s`;
+  return { year, era, compound: all.length > 1 || /[（(]/.test(value) };
+}
+
 function main() {
   let options;
   try {
@@ -118,6 +129,41 @@ function main() {
   const categoryCounts = countBy(words.flatMap((word) => word.categories ?? []), (slug) => slug);
   const sourceCounts = countBy(words, (word) => hostOf(word.sourceUrl));
   const confidenceCounts = countBy(words, (word) => word.eraConfidence ?? '(未設定)');
+
+  const singleSource = words.filter((word) => (word.sources ?? []).length < 2);
+  const singleSourceNew = singleSource.filter((word) => word.eraConfidence);
+  const singleSourceOld = singleSource.filter((word) => !word.eraConfidence);
+  const longExamples = words.flatMap((word) =>
+    (word.examples ?? []).filter((example) => Array.from(String(example.ja ?? '')).length > 30)
+  );
+  const mixedPos = words.filter((word) => /[词叹动惯缀语专]/u.test(String(word.pos ?? '')));
+  const eraMismatch = words.filter((word) => {
+    const parsed = parseFirstSeenEra(word.first_seen);
+    if (!parsed) return false;
+    if (word.era === parsed.era) return false;
+    return !(word.era_basis && (parsed.compound || parsed.year < 1980));
+  });
+  const pre2024Hot = words.filter((word) => {
+    const parsed = parseFirstSeenEra(word.first_seen);
+    return parsed && parsed.year < 2024 && word.status === '旬' && !word.status_basis;
+  });
+  const quality = {
+    singleSource: {
+      total: singleSource.length,
+      new: singleSourceNew.length,
+      historical: singleSourceOld.length,
+    },
+    newWithTwoSources: words.filter((word) => word.eraConfidence && (word.sources ?? []).length >= 2).length,
+    newWithEntryLevelSource: words.filter(
+      (word) =>
+        word.eraConfidence &&
+        (word.sources ?? []).some((source) => source.kind === 'entry' || /zokugo-dict\.com\/.+\/|haradaeigo\.com\/.+\/slang\/ja\/.+/.test(source.url ?? ''))
+    ).length,
+    longExamples: longExamples.length,
+    mixedPos: mixedPos.length,
+    eraMismatch: eraMismatch.length,
+    pre2024Hot: pre2024Hot.length,
+  };
 
   const missing = new Map();
   for (const field of FIELD_CHECKS) {
@@ -171,6 +217,7 @@ function main() {
     eraConfidence: Object.fromEntries(sortedCounts(confidenceCounts)),
     missing: Object.fromEntries(missing),
     duplicateCanonicalKeys: duplicates,
+    quality,
     meaningZhLength: {
       min: meaningLengths[0] ?? 0,
       median,
@@ -215,6 +262,11 @@ function main() {
   if (missing.size === 0) console.log('  （なし）');
   else for (const [field, count] of sortedCounts(missing)) console.log(`  ${field}: ${count}`);
   console.log(`meaning_zh 长度: min ${report.meaningZhLength.min} / median ${median} / max ${report.meaningZhLength.max}`);
+  console.log('质量检查:');
+  console.log(`  单一来源: ${quality.singleSource.total}（历史 ${quality.singleSource.historical} / 新规 ${quality.singleSource.new}）`);
+  console.log(`  新规两条来源: ${quality.newWithTwoSources} / 新规词条级来源: ${quality.newWithEntryLevelSource}`);
+  console.log(`  例句 >30 字: ${quality.longExamples} / pos 混用简体: ${quality.mixedPos}`);
+  console.log(`  era 矛盾: ${quality.eraMismatch} / first_seen 早于 2024 却标旬: ${quality.pre2024Hot}`);
   if (duplicates.length > 0) {
     console.log(`canonical key 重複: ${duplicates.length} 組`);
     for (const [a, b, key] of duplicates.slice(0, 10)) console.log(`  ${a} <-> ${b} (${key})`);

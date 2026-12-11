@@ -53,6 +53,8 @@ node scripts/select-candidates.mjs --source hara --limit 250 --out /tmp/cand-har
    - `昭和時代` / `平成時代` → 推定到 `1980s` / `2000s`，`eraConfidence: "inferred"`
    - `江户/明治/大正/－/不明` → 不收（除非你能证明它在 1980s 以后仍作为流行语使用，并在
      overrides 的 nuance 里写清楚）
+   - **`era` 只写首次流行年代**；后来回热写 `nuance`/`tags`，不要改 `era`。`first_seen` 是
+     复合值（如「1980年代頃（1990年代半ばに普及）」）时，加 `era_basis` 说明取哪个年代。
 5. **语感可写**：带歧视、性、暴力、政治敏感的条目可以收，但 `nuance` 必须写清风险；
    拿不准就跳过。站点宁可少一条，不要多一条错一条。
 
@@ -108,14 +110,24 @@ word<TAB>meaning_zh<TAB>zh_equivalent<TAB>status<TAB>categories<TAB>nuance<TAB>e
 - 不认识的词、释义看不懂的词：**跳过**，不要按汉字/词形猜。
 - `zh_equivalent` 给一个短中文对应（4–10 字），没有就写 `—`。
 - `status` 可留空：builder 会按 `exact 年 / バズ度 / 是否写死语` 推断；明显不合适的再手填。
+  来源有 `バズ度` 时优先映射：`今バズり中→旬`、`毎日見る/定番→定番`、`死語・懐かし→死語`、
+  `ちょい古→定番 + status_basis`。`first_seen` 早于 2024 的词不要标「旬」，除非
+  `status_basis` 写明「2026 回热」。
 - `categories` 可留空：builder 按关键词推断。要指定就写 `emotion`、`aizuchi`、`sns`、`relation`，
   多个用逗号。
 - `nuance` 可留空：builder 会按 kind / `使っていい相手` 生成风险提示；涉及歧视、性、暴力、
   政治、外貌评价的，**必须手写**，写清「对谁不能说」。
 - `example1_zh` / `example2_zh`：原田英语有日文例句，直接翻译这两句；zokugo 没有例句时留空，
   builder 会用分类模板生成。例句要和词义一致，不要写与释义无关的句子。
+- **例句要像聊天**：`ja` ≤ 30 字，带口语省略/语气词（`マジ`、`みんな`、`〜じゃん`），
+  不要教科书日语（「私は寿司を食べます」）；中文译文也要口语化（「笑死」「好家伙」），
+  不要编具体人名/新闻/品牌。字段仍是 `{ja, zh}`，不要加 scene/speaker。
 - 同一 `word` 在 TSV 里只能出现一次。带 `・` 的变体（`ブタる・豚る`）写短形式即可，
   builder 会按变体匹配。
+- **来源**：新词条至少 2 个来源，其中至少 1 个是词条级页面（不是榜单/列表页）。builder 会给
+  `sources[].kind` 标 `entry` / `index`，不要把榜单页当唯一来源。
+- **罗马字**：默认由 kana 生成；纯缩写/英文/符号才写 `romaji_kind`，不要手填英文名
+  （`darvish` 应为 `darubisshu`，`twidol` 应为 `tsuidoru`）。
 
 写完先自己扫一遍：**随机抽 10 条，把 `meaning_zh` 和 `def` 并排读**，问自己
 「如果我只看到日文释义，会不会写出同样的中文？」不会就改。
@@ -251,6 +263,12 @@ PR 描述至少写：
 - [ ] 每条都有 `sourceUrl`、`kana`、`romaji`、`pos`、`meaning_zh`、`meaning_ja`、`nuance`、`era`、`status`
 - [ ] `meaning_zh` 全部来自日文释义改写，没有看词形猜
 - [ ] `eraConfidence`：精确年 = exact，昭和/平成推定 = inferred
+- [ ] `era` 等于 `first_seen` 主年代；复合值有 `era_basis`；回热没有改 era
+- [ ] `status` 与来源 `buzz` 一致；2024 前不标旬，回热有 `status_basis`
+- [ ] 新词条 ≥2 来源，其中 ≥1 个 `kind: "entry"` 词条级页面
+- [ ] 罗马字由 kana 生成；缩写/英文有 `romaji_kind`
+- [ ] 例句 ≤30 字、口语化，中文译文也口语化
+- [ ] `pos` 全部为日文词性，没有「名词/感叹词」混写
 - [ ] 1980s / 1990s/ 页面有内容
 - [ ] `npm run validate` 0 错误
 - [ ] `node scripts/qa-check.mjs ...` 不備 0
@@ -269,6 +287,11 @@ PR 描述至少写：
 | merge `+N` 比预期少 | 与已有词 canonical 重复 | 看 `merge-conflicts.json`，确认是不是同词异写 |
 | `slug` 重复 | 两个词读音相同 | 在 selection 里改 slug，merge 也会自动加 `-2` |
 | `meaning_ja が短すぎる` | zokugo 的 def 只有一两个词 | builder 会自动补「…を指す俗語。」；仍不够就手写日文释义 |
+| `era` 与 first_seen 不一致 | 把回热/现在还在用当成首次流行 | 改回 first_seen 主年代；回热写 nuance/tags，复合值加 `era_basis` |
+| `romaji` 校验失败 | 手填了英文名/缩写 | 用 kana 生成；纯缩写/英文写 `romaji_kind` |
+| `status` 与 buzz 不一致 | 凭印象标旬/定番/死语 | 按 buzz 映射；ちょい古/回热写 `status_basis` |
+| 新词条来源不足 2 条 | 只放了词条页 | 再加 1 条索引/佐证，`kind` 标 `entry` / `index` |
+| `examples.ja` >30 字 | 写了完整书面句 | 改成一条 LINE 能放下、带口语的说法 |
 | 1980s 页面空 | `eras.js` 没有 1980s 或没有词 | 已加 `1980s`；确认本轮有 `era: "1980s"` 的词 |
 | Astro 构建报 `EPERM ~/Library/Preferences/astro` | telemetry 写用户目录 | `ASTRO_TELEMETRY_DISABLED=1 npm run build` |
 | 中文解释被 QA 判「日文混入」 | 整段照抄日文释义 | 改写成中文，只保留必要的日语词 |

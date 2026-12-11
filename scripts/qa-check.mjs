@@ -127,7 +127,19 @@ function main() {
     }
     if (kanaRatio(entry.meaning_zh) > 0.55) reasons.push('meaning_zh の半分以上がかな（日本語混入）');
     if (!Array.isArray(entry.examples) || entry.examples.length === 0) reasons.push('examples 空');
+    if (Array.isArray(entry.examples)) {
+      for (const [index, example] of entry.examples.entries()) {
+        const ja = String(example?.ja ?? '');
+        const length = Array.from(ja).length;
+        if (length > 30) reasons.push(`examples[${index}].ja > 30 字`);
+        const chars = Array.from(ja);
+        const jp = chars.filter((char) => /[\u3041-\u3096\u30a1-\u30f6\u4e00-\u9fff]/u.test(char)).length;
+        if (chars.length === 0 || jp / chars.length < 0.35) reasons.push(`examples[${index}].ja 日本語率が低い`);
+      }
+    }
     if (!entry.sourceUrl || !/^https?:\/\//.test(entry.sourceUrl)) reasons.push('sourceUrl 不正');
+    if (entry.eraConfidence && (entry.sources?.length ?? 0) < 2) reasons.push('新規词条来源不足 2 条');
+    if (/[词叹动惯缀语专]/u.test(String(entry.pos ?? ''))) reasons.push('pos 混用简体');
 
     const signal = supportSignal(entry.meaning_ja, entry.meaning_zh);
     if (signal) signals.push({ slug: entry.slug, ...signal });

@@ -31,7 +31,13 @@
     "sources": [
       {
         "title": "原田英語「アドガキ」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E3%82%A2%E3%83%89%E3%82%AC%E3%82%AD"
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%82%A2%E3%83%89%E3%82%AC%E3%82%AD",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -43,7 +49,8 @@
       "定番",
       "sns",
       "relation"
-    ]
+    ],
+    "buzz": "定番"
   },
   {
     "slug": "itarianbureinrotto",
@@ -77,7 +84,13 @@
     "sources": [
       {
         "title": "原田英語「イタリアンブレインロット」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E3%82%A4%E3%82%BF%E3%83%AA%E3%82%A2%E3%83%B3%E3%83%96%E3%83%AC%E3%82%A4%E3%83%B3%E3%83%AD%E3%83%83%E3%83%88"
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%82%A4%E3%82%BF%E3%83%AA%E3%82%A2%E3%83%B3%E3%83%96%E3%83%AC%E3%82%A4%E3%83%B3%E3%83%AD%E3%83%83%E3%83%88",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -89,7 +102,8 @@
       "定番",
       "sns",
       "relation"
-    ]
+    ],
+    "buzz": "定番"
   },
   {
     "slug": "irechigaigujjobu",
@@ -123,7 +137,13 @@
     "sources": [
       {
         "title": "原田英語「入れ違いグッジョブ」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E5%85%A5%E3%82%8C%E9%81%95%E3%81%84%E3%82%B0%E3%83%83%E3%82%B8%E3%83%A7%E3%83%96"
+        "url": "https://www.haradaeigo.com/slang/ja/%E5%85%A5%E3%82%8C%E9%81%95%E3%81%84%E3%82%B0%E3%83%83%E3%82%B8%E3%83%A7%E3%83%96",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -136,7 +156,8 @@
       "JK語",
       "sns",
       "relation"
-    ]
+    ],
+    "buzz": "定番"
   },
   {
     "slug": "egushugi",
@@ -169,7 +190,13 @@
     "sources": [
       {
         "title": "原田英語「えぐしゅぎ」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E3%81%88%E3%81%90%E3%81%97%E3%82%85%E3%81%8E"
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%81%88%E3%81%90%E3%81%97%E3%82%85%E3%81%8E",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -181,7 +208,8 @@
       "定番",
       "JK語",
       "emotion"
-    ]
+    ],
+    "buzz": "定番"
   },
   {
     "slug": "oiragaikushikaneena",
@@ -217,7 +245,13 @@
     "sources": [
       {
         "title": "原田英語「オイラが行くしかねぇな」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E3%82%AA%E3%82%A4%E3%83%A9%E3%81%8C%E8%A1%8C%E3%81%8F%E3%81%97%E3%81%8B%E3%81%AD%E3%81%87%E3%81%AA"
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%82%AA%E3%82%A4%E3%83%A9%E3%81%8C%E8%A1%8C%E3%81%8F%E3%81%97%E3%81%8B%E3%81%AD%E3%81%87%E3%81%AA",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -232,7 +266,9 @@
       "emotion",
       "aizuchi",
       "relation"
-    ]
+    ],
+    "buzz": "ちょい古",
+    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）"
   },
   {
     "slug": "oorudomedia",
@@ -265,7 +301,13 @@
     "sources": [
       {
         "title": "原田英語「オールドメディア」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E3%82%AA%E3%83%BC%E3%83%AB%E3%83%89%E3%83%A1%E3%83%87%E3%82%A3%E3%82%A2"
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%82%AA%E3%83%BC%E3%83%AB%E3%83%89%E3%83%A1%E3%83%87%E3%82%A3%E3%82%A2",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -276,7 +318,8 @@
       "2020s",
       "定番",
       "sns"
-    ]
+    ],
+    "buzz": "定番"
   },
   {
     "slug": "okomeken",
@@ -309,7 +352,13 @@
     "sources": [
       {
         "title": "原田英語「おこめ券」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E3%81%8A%E3%81%93%E3%82%81%E5%88%B8"
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%81%8A%E3%81%93%E3%82%81%E5%88%B8",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -320,7 +369,8 @@
       "2020s",
       "定番",
       "relation"
-    ]
+    ],
+    "buzz": "定番"
   },
   {
     "slug": "otokokeshi",
@@ -354,7 +404,13 @@
     "sources": [
       {
         "title": "原田英語「男消し」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E7%94%B7%E6%B6%88%E3%81%97"
+        "url": "https://www.haradaeigo.com/slang/ja/%E7%94%B7%E6%B6%88%E3%81%97",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -367,7 +423,9 @@
       "定番",
       "aizuchi",
       "relation"
-    ]
+    ],
+    "buzz": "ちょい古",
+    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）"
   },
   {
     "slug": "onkaji",
@@ -401,7 +459,13 @@
     "sources": [
       {
         "title": "原田英語「オンカジ」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E3%82%AA%E3%83%B3%E3%82%AB%E3%82%B8"
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%82%AA%E3%83%B3%E3%82%AB%E3%82%B8",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -413,7 +477,8 @@
       "定番",
       "sns",
       "relation"
-    ]
+    ],
+    "buzz": "定番"
   },
   {
     "slug": "kaijidana",
@@ -449,7 +514,13 @@
     "sources": [
       {
         "title": "原田英語「開示だな」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E9%96%8B%E7%A4%BA%E3%81%A0%E3%81%AA"
+        "url": "https://www.haradaeigo.com/slang/ja/%E9%96%8B%E7%A4%BA%E3%81%A0%E3%81%AA",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -463,7 +534,8 @@
       "emotion",
       "aizuchi",
       "relation"
-    ]
+    ],
+    "buzz": "定番"
   },
   {
     "slug": "kinkyuujuuryou",
@@ -497,7 +569,13 @@
     "sources": [
       {
         "title": "原田英語「緊急銃猟」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E7%B7%8A%E6%80%A5%E9%8A%83%E7%8C%9F"
+        "url": "https://www.haradaeigo.com/slang/ja/%E7%B7%8A%E6%80%A5%E9%8A%83%E7%8C%9F",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -509,7 +587,8 @@
       "定番",
       "sns",
       "relation"
-    ]
+    ],
+    "buzz": "定番"
   },
   {
     "slug": "kenryokukoubai",
@@ -542,7 +621,13 @@
     "sources": [
       {
         "title": "原田英語「権力勾配」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E6%A8%A9%E5%8A%9B%E5%8B%BE%E9%85%8D"
+        "url": "https://www.haradaeigo.com/slang/ja/%E6%A8%A9%E5%8A%9B%E5%8B%BE%E9%85%8D",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -553,7 +638,8 @@
       "2020s",
       "定番",
       "relation"
-    ]
+    ],
+    "buzz": "定番"
   },
   {
     "slug": "kouhatsujishinchuuijouhou",
@@ -586,7 +672,13 @@
     "sources": [
       {
         "title": "原田英語「後発地震注意情報」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E5%BE%8C%E7%99%BA%E5%9C%B0%E9%9C%87%E6%B3%A8%E6%84%8F%E6%83%85%E5%A0%B1"
+        "url": "https://www.haradaeigo.com/slang/ja/%E5%BE%8C%E7%99%BA%E5%9C%B0%E9%9C%87%E6%B3%A8%E6%84%8F%E6%83%85%E5%A0%B1",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -597,7 +689,8 @@
       "2020s",
       "定番",
       "aizuchi"
-    ]
+    ],
+    "buzz": "定番"
   },
   {
     "slug": "kokokomai",
@@ -618,8 +711,8 @@
         "zh": "听到两年陈米有点不安，但煮了完全能吃。"
       },
       {
-        "ja": "&#39;Two-year-old rice&#39; sounds sketchy, but it tastes fine once it&#39;s cooked.",
-        "zh": "“两年陈米”听着不靠谱，煮好其实挺好吃。"
+        "ja": "古古米だけど、炊き方次第で普通にうまいよ",
+        "zh": "两年陈米，煮法对了照样好吃。"
       }
     ],
     "first_seen": "2025年頃",
@@ -630,7 +723,13 @@
     "sources": [
       {
         "title": "原田英語「古古米」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E5%8F%A4%E5%8F%A4%E7%B1%B3"
+        "url": "https://www.haradaeigo.com/slang/ja/%E5%8F%A4%E5%8F%A4%E7%B1%B3",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -641,7 +740,8 @@
       "2020s",
       "定番",
       "relation"
-    ]
+    ],
+    "buzz": "定番"
   },
   {
     "slug": "shiguma",
@@ -676,7 +776,13 @@
     "sources": [
       {
         "title": "原田英語「シグマ」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E3%82%B7%E3%82%B0%E3%83%9E"
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%82%B7%E3%82%B0%E3%83%9E",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -689,7 +795,8 @@
       "sns",
       "emotion",
       "relation"
-    ]
+    ],
+    "buzz": "定番"
   },
   {
     "slug": "jitsuryokunobouryoku",
@@ -724,7 +831,13 @@
     "sources": [
       {
         "title": "原田英語「実力の暴力」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E5%AE%9F%E5%8A%9B%E3%81%AE%E6%9A%B4%E5%8A%9B"
+        "url": "https://www.haradaeigo.com/slang/ja/%E5%AE%9F%E5%8A%9B%E3%81%AE%E6%9A%B4%E5%8A%9B",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -737,7 +850,8 @@
       "sns",
       "emotion",
       "relation"
-    ]
+    ],
+    "buzz": "定番"
   },
   {
     "slug": "jiburifuu",
@@ -771,7 +885,13 @@
     "sources": [
       {
         "title": "原田英語「ジブリ風」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E3%82%B8%E3%83%96%E3%83%AA%E9%A2%A8"
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%82%B8%E3%83%96%E3%83%AA%E9%A2%A8",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -783,7 +903,8 @@
       "定番",
       "sns",
       "relation"
-    ]
+    ],
+    "buzz": "定番"
   },
   {
     "slug": "shouwahyakunen",
@@ -816,7 +937,13 @@
     "sources": [
       {
         "title": "原田英語「昭和100年」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E6%98%AD%E5%92%8C100%E5%B9%B4"
+        "url": "https://www.haradaeigo.com/slang/ja/%E6%98%AD%E5%92%8C100%E5%B9%B4",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -828,7 +955,9 @@
       "ちょい古",
       "定番",
       "relation"
-    ]
+    ],
+    "buzz": "ちょい古",
+    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）"
   },
   {
     "slug": "zuiikeiyaku",
@@ -861,7 +990,13 @@
     "sources": [
       {
         "title": "原田英語「随意契約」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E9%9A%8F%E6%84%8F%E5%A5%91%E7%B4%84"
+        "url": "https://www.haradaeigo.com/slang/ja/%E9%9A%8F%E6%84%8F%E5%A5%91%E7%B4%84",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -873,7 +1008,9 @@
       "ちょい古",
       "定番",
       "relation"
-    ]
+    ],
+    "buzz": "ちょい古",
+    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）"
   },
   {
     "slug": "taikenkakusa",
@@ -907,7 +1044,13 @@
     "sources": [
       {
         "title": "原田英語「体験格差」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E4%BD%93%E9%A8%93%E6%A0%BC%E5%B7%AE"
+        "url": "https://www.haradaeigo.com/slang/ja/%E4%BD%93%E9%A8%93%E6%A0%BC%E5%B7%AE",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -919,7 +1062,8 @@
       "定番",
       "sns",
       "relation"
-    ]
+    ],
+    "buzz": "定番"
   },
   {
     "slug": "deshinuu",
@@ -955,7 +1099,13 @@
     "sources": [
       {
         "title": "原田英語「〇〇でしぬう」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E3%80%87%E3%80%87%E3%81%A7%E3%81%97%E3%81%AC%E3%81%86"
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%80%87%E3%80%87%E3%81%A7%E3%81%97%E3%81%AC%E3%81%86",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -970,7 +1120,8 @@
       "emotion",
       "aizuchi",
       "relation"
-    ]
+    ],
+    "buzz": "定番"
   },
   {
     "slug": "tountountounsafuuru",
@@ -1004,7 +1155,13 @@
     "sources": [
       {
         "title": "原田英語「トゥントゥントゥンサフール」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E3%83%88%E3%82%A5%E3%83%B3%E3%83%88%E3%82%A5%E3%83%B3%E3%83%88%E3%82%A5%E3%83%B3%E3%82%B5%E3%83%95%E3%83%BC%E3%83%AB"
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%83%88%E3%82%A5%E3%83%B3%E3%83%88%E3%82%A5%E3%83%B3%E3%83%88%E3%82%A5%E3%83%B3%E3%82%B5%E3%83%95%E3%83%BC%E3%83%AB",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -1016,7 +1173,8 @@
       "定番",
       "sns",
       "relation"
-    ]
+    ],
+    "buzz": "定番"
   },
   {
     "slug": "dokautsu",
@@ -1049,7 +1207,13 @@
     "sources": [
       {
         "title": "原田英語「ドカ鬱」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E3%83%89%E3%82%AB%E9%AC%B1"
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%83%89%E3%82%AB%E9%AC%B1",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -1060,7 +1224,8 @@
       "2020s",
       "定番",
       "sns"
-    ]
+    ],
+    "buzz": "定番"
   },
   {
     "slug": "tomozure",
@@ -1094,7 +1259,13 @@
     "sources": [
       {
         "title": "原田英語「共連れ」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E5%85%B1%E9%80%A3%E3%82%8C"
+        "url": "https://www.haradaeigo.com/slang/ja/%E5%85%B1%E9%80%A3%E3%82%8C",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -1107,7 +1278,9 @@
       "定番",
       "sns",
       "relation"
-    ]
+    ],
+    "buzz": "ちょい古",
+    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）"
   },
   {
     "slug": "nagasodeokudasai",
@@ -1140,7 +1313,13 @@
     "sources": [
       {
         "title": "原田英語「長袖をください」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E9%95%B7%E8%A2%96%E3%82%92%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84"
+        "url": "https://www.haradaeigo.com/slang/ja/%E9%95%B7%E8%A2%96%E3%82%92%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -1152,7 +1331,9 @@
       "ちょい古",
       "定番",
       "relation"
-    ]
+    ],
+    "buzz": "ちょい古",
+    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）"
   },
   {
     "slug": "natsumoude",
@@ -1186,7 +1367,13 @@
     "sources": [
       {
         "title": "原田英語「夏詣」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E5%A4%8F%E8%A9%A3"
+        "url": "https://www.haradaeigo.com/slang/ja/%E5%A4%8F%E8%A9%A3",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -1199,7 +1386,9 @@
       "定番",
       "aizuchi",
       "relation"
-    ]
+    ],
+    "buzz": "ちょい古",
+    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）"
   },
   {
     "slug": "narutodansu",
@@ -1234,7 +1423,13 @@
     "sources": [
       {
         "title": "原田英語「ナルトダンス」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E3%83%8A%E3%83%AB%E3%83%88%E3%83%80%E3%83%B3%E3%82%B9"
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%83%8A%E3%83%AB%E3%83%88%E3%83%80%E3%83%B3%E3%82%B9",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -1247,7 +1442,8 @@
       "sns",
       "emotion",
       "relation"
-    ]
+    ],
+    "buzz": "定番"
   },
   {
     "slug": "niki-2",
@@ -1280,7 +1476,13 @@
     "sources": [
       {
         "title": "原田英語「二季」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E4%BA%8C%E5%AD%A3"
+        "url": "https://www.haradaeigo.com/slang/ja/%E4%BA%8C%E5%AD%A3",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -1291,7 +1493,8 @@
       "2020s",
       "定番",
       "sns"
-    ]
+    ],
+    "buzz": "定番"
   },
   {
     "slug": "hataraitehataraitehataraitehataraitehataraitemairimasu",
@@ -1309,8 +1512,8 @@
     "nuance": "谁都能用，语感轻松。",
     "examples": [
       {
-        "ja": "テスト前だし、働いて働いて働いて働いて働いてまいります（勉強を）",
-        "zh": "考试前，我要工作工作工作（其实是学习）。"
+        "ja": "テスト前、働いて×5で勉強してます",
+        "zh": "考试前，工作×5 地学习。"
       },
       {
         "ja": "バイトのシフト入れすぎて、リアルに働いて×5状態",
@@ -1325,7 +1528,13 @@
     "sources": [
       {
         "title": "原田英語「働いて働いて働いて働いて働いてまいります」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E5%83%8D%E3%81%84%E3%81%A6%E5%83%8D%E3%81%84%E3%81%A6%E5%83%8D%E3%81%84%E3%81%A6%E5%83%8D%E3%81%84%E3%81%A6%E5%83%8D%E3%81%84%E3%81%A6%E3%81%BE%E3%81%84%E3%82%8A%E3%81%BE%E3%81%99"
+        "url": "https://www.haradaeigo.com/slang/ja/%E5%83%8D%E3%81%84%E3%81%A6%E5%83%8D%E3%81%84%E3%81%A6%E5%83%8D%E3%81%84%E3%81%A6%E5%83%8D%E3%81%84%E3%81%A6%E5%83%8D%E3%81%84%E3%81%A6%E3%81%BE%E3%81%84%E3%82%8A%E3%81%BE%E3%81%99",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -1337,7 +1546,8 @@
       "定番",
       "sns",
       "relation"
-    ]
+    ],
+    "buzz": "定番"
   },
   {
     "slug": "bichikumai",
@@ -1370,7 +1580,13 @@
     "sources": [
       {
         "title": "原田英語「備蓄米」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E5%82%99%E8%93%84%E7%B1%B3"
+        "url": "https://www.haradaeigo.com/slang/ja/%E5%82%99%E8%93%84%E7%B1%B3",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -1381,7 +1597,8 @@
       "2020s",
       "定番",
       "relation"
-    ]
+    ],
+    "buzz": "定番"
   },
   {
     "slug": "figyuaka",
@@ -1414,7 +1631,13 @@
     "sources": [
       {
         "title": "原田英語「フィギュア化」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E3%83%95%E3%82%A3%E3%82%AE%E3%83%A5%E3%82%A2%E5%8C%96"
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%83%95%E3%82%A3%E3%82%AE%E3%83%A5%E3%82%A2%E5%8C%96",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -1425,7 +1648,8 @@
       "2020s",
       "定番",
       "sns"
-    ]
+    ],
+    "buzz": "定番"
   },
   {
     "slug": "hoitarane",
@@ -1458,7 +1682,13 @@
     "sources": [
       {
         "title": "原田英語「ほいたらね」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E3%81%BB%E3%81%84%E3%81%9F%E3%82%89%E3%81%AD"
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%81%BB%E3%81%84%E3%81%9F%E3%82%89%E3%81%AD",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -1470,7 +1700,9 @@
       "ちょい古",
       "定番",
       "relation"
-    ]
+    ],
+    "buzz": "ちょい古",
+    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）"
   },
   {
     "slug": "maitaipu",
@@ -1505,7 +1737,13 @@
     "sources": [
       {
         "title": "原田英語「mytype」",
-        "url": "https://www.haradaeigo.com/slang/ja/mytype"
+        "url": "https://www.haradaeigo.com/slang/ja/mytype",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -1518,7 +1756,8 @@
       "sns",
       "emotion",
       "relation"
-    ]
+    ],
+    "buzz": "定番"
   },
   {
     "slug": "myakumyaku",
@@ -1553,7 +1792,13 @@
     "sources": [
       {
         "title": "原田英語「ミャクミャク」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E3%83%9F%E3%83%A3%E3%82%AF%E3%83%9F%E3%83%A3%E3%82%AF"
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%83%9F%E3%83%A3%E3%82%AF%E3%83%9F%E3%83%A3%E3%82%AF",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -1566,7 +1811,8 @@
       "sns",
       "emotion",
       "relation"
-    ]
+    ],
+    "buzz": "定番"
   },
   {
     "slug": "rabubu",
@@ -1601,7 +1847,13 @@
     "sources": [
       {
         "title": "原田英語「ラブブ」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E3%83%A9%E3%83%96%E3%83%96"
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%83%A9%E3%83%96%E3%83%96",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -1614,7 +1866,8 @@
       "sns",
       "emotion",
       "relation"
-    ]
+    ],
+    "buzz": "定番"
   },
   {
     "slug": "rikabariiuea",
@@ -1648,7 +1901,13 @@
     "sources": [
       {
         "title": "原田英語「リカバリーウエア」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E3%83%AA%E3%82%AB%E3%83%90%E3%83%AA%E3%83%BC%E3%82%A6%E3%82%A8%E3%82%A2"
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%83%AA%E3%82%AB%E3%83%90%E3%83%AA%E3%83%BC%E3%82%A6%E3%82%A8%E3%82%A2",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -1660,7 +1919,8 @@
       "定番",
       "sns",
       "relation"
-    ]
+    ],
+    "buzz": "定番"
   },
   {
     "slug": "ryouteniotokodeesu",
@@ -1695,7 +1955,13 @@
     "sources": [
       {
         "title": "原田英語「両手に男でーす」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E4%B8%A1%E6%89%8B%E3%81%AB%E7%94%B7%E3%81%A7%E3%83%BC%E3%81%99"
+        "url": "https://www.haradaeigo.com/slang/ja/%E4%B8%A1%E6%89%8B%E3%81%AB%E7%94%B7%E3%81%A7%E3%83%BC%E3%81%99",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -1709,7 +1975,9 @@
       "sns",
       "emotion",
       "relation"
-    ]
+    ],
+    "buzz": "ちょい古",
+    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）"
   },
   {
     "slug": "atarimaekaiwai",
@@ -1744,7 +2012,13 @@
     "sources": [
       {
         "title": "原田英語「当たり前界隈」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E5%BD%93%E3%81%9F%E3%82%8A%E5%89%8D%E7%95%8C%E9%9A%88"
+        "url": "https://www.haradaeigo.com/slang/ja/%E5%BD%93%E3%81%9F%E3%82%8A%E5%89%8D%E7%95%8C%E9%9A%88",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -1757,7 +2031,8 @@
       "sns",
       "emotion",
       "relation"
-    ]
+    ],
+    "buzz": "定番"
   },
   {
     "slug": "inbaundon",
@@ -1778,8 +2053,8 @@
         "zh": "丰洲海鲜丼 8000 日元，太游客价了。"
       },
       {
-        "ja": "8,000 yen for a seafood bowl in Toyosu? That&#39;s tourist pricing.",
-        "zh": "丰洲 8000 日元的海鲜丼？那是游客价。"
+        "ja": "観光地価格でびっくりした",
+        "zh": "旅游区价格，吓一跳。"
       }
     ],
     "first_seen": "2024年頃",
@@ -1790,7 +2065,13 @@
     "sources": [
       {
         "title": "原田英語「インバウン丼」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E3%82%A4%E3%83%B3%E3%83%90%E3%82%A6%E3%83%B3%E4%B8%BC"
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%82%A4%E3%83%B3%E3%83%90%E3%82%A6%E3%83%B3%E4%B8%BC",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -1802,7 +2083,9 @@
       "ちょい古",
       "定番",
       "relation"
-    ]
+    ],
+    "buzz": "ちょい古",
+    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）"
   },
   {
     "slug": "inpure",
@@ -1831,12 +2114,18 @@
     "first_seen": "2024年頃",
     "era": "2020s",
     "eraConfidence": "exact",
-    "status": "旬",
+    "status": "定番",
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%82%A4%E3%83%B3%E3%83%97%E3%83%AC",
     "sources": [
       {
         "title": "原田英語「インプレ」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E3%82%A4%E3%83%B3%E3%83%97%E3%83%AC"
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%82%A4%E3%83%B3%E3%83%97%E3%83%AC",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -1849,7 +2138,8 @@
       "旬",
       "sns",
       "relation"
-    ]
+    ],
+    "buzz": "毎日見る"
   },
   {
     "slug": "uragane",
@@ -1882,7 +2172,13 @@
     "sources": [
       {
         "title": "原田英語「裏金」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E8%A3%8F%E9%87%91"
+        "url": "https://www.haradaeigo.com/slang/ja/%E8%A3%8F%E9%87%91",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -1893,7 +2189,8 @@
       "2020s",
       "定番",
       "sns"
-    ]
+    ],
+    "buzz": "定番"
   },
   {
     "slug": "eeaieejento",
@@ -1927,7 +2224,13 @@
     "sources": [
       {
         "title": "原田英語「AIエージェント」",
-        "url": "https://www.haradaeigo.com/slang/ja/AI%E3%82%A8%E3%83%BC%E3%82%B8%E3%82%A7%E3%83%B3%E3%83%88"
+        "url": "https://www.haradaeigo.com/slang/ja/AI%E3%82%A8%E3%83%BC%E3%82%B8%E3%82%A7%E3%83%B3%E3%83%88",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -1940,7 +2243,8 @@
       "旬",
       "sns",
       "relation"
-    ]
+    ],
+    "buzz": "今バズり中"
   },
   {
     "slug": "eeekkusu",
@@ -1973,7 +2277,13 @@
     "sources": [
       {
         "title": "原田英語「AX」",
-        "url": "https://www.haradaeigo.com/slang/ja/AX"
+        "url": "https://www.haradaeigo.com/slang/ja/AX",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -1984,7 +2294,8 @@
       "2020s",
       "定番",
       "sns"
-    ]
+    ],
+    "buzz": "定番"
   },
   {
     "slug": "ottamagettodaun",
@@ -2018,7 +2329,13 @@
     "sources": [
       {
         "title": "原田英語「おったまgetdown」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E3%81%8A%E3%81%A3%E3%81%9F%E3%81%BEgetdown"
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%81%8A%E3%81%A3%E3%81%9F%E3%81%BEgetdown",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -2032,7 +2349,9 @@
       "定番",
       "sns",
       "relation"
-    ]
+    ],
+    "buzz": "ちょい古",
+    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）"
   },
   {
     "slug": "kaitenkaiwai",
@@ -2066,7 +2385,13 @@
     "sources": [
       {
         "title": "原田英語「回転界隈」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E5%9B%9E%E8%BB%A2%E7%95%8C%E9%9A%88"
+        "url": "https://www.haradaeigo.com/slang/ja/%E5%9B%9E%E8%BB%A2%E7%95%8C%E9%9A%88",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -2079,7 +2404,9 @@
       "定番",
       "sns",
       "relation"
-    ]
+    ],
+    "buzz": "ちょい古",
+    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）"
   },
   {
     "slug": "kaonai",
@@ -2113,7 +2440,13 @@
     "sources": [
       {
         "title": "原田英語「顔ない」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E9%A1%94%E3%81%AA%E3%81%84"
+        "url": "https://www.haradaeigo.com/slang/ja/%E9%A1%94%E3%81%AA%E3%81%84",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -2125,7 +2458,8 @@
       "定番",
       "emotion",
       "relation"
-    ]
+    ],
+    "buzz": "定番"
   },
   {
     "slug": "kikikanmottahougaii",
@@ -2159,7 +2493,13 @@
     "sources": [
       {
         "title": "原田英語「危機感持った方がいい」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E5%8D%B1%E6%A9%9F%E6%84%9F%E6%8C%81%E3%81%A3%E3%81%9F%E6%96%B9%E3%81%8C%E3%81%84%E3%81%84"
+        "url": "https://www.haradaeigo.com/slang/ja/%E5%8D%B1%E6%A9%9F%E6%84%9F%E6%8C%81%E3%81%A3%E3%81%9F%E6%96%B9%E3%81%8C%E3%81%84%E3%81%84",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -2171,7 +2511,8 @@
       "定番",
       "sns",
       "relation"
-    ]
+    ],
+    "buzz": "定番"
   },
   {
     "slug": "kikuchifuumakoubun",
@@ -2206,7 +2547,13 @@
     "sources": [
       {
         "title": "原田英語「菊池風磨構文」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E8%8F%8A%E6%B1%A0%E9%A2%A8%E7%A3%A8%E6%A7%8B%E6%96%87"
+        "url": "https://www.haradaeigo.com/slang/ja/%E8%8F%8A%E6%B1%A0%E9%A2%A8%E7%A3%A8%E6%A7%8B%E6%96%87",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -2220,7 +2567,9 @@
       "sns",
       "aizuchi",
       "relation"
-    ]
+    ],
+    "buzz": "ちょい古",
+    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）"
   },
   {
     "slug": "kibishiitte",
@@ -2254,7 +2603,13 @@
     "sources": [
       {
         "title": "原田英語「厳しいって」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E5%8E%B3%E3%81%97%E3%81%84%E3%81%A3%E3%81%A6"
+        "url": "https://www.haradaeigo.com/slang/ja/%E5%8E%B3%E3%81%97%E3%81%84%E3%81%A3%E3%81%A6",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -2266,7 +2621,8 @@
       "定番",
       "sns",
       "aizuchi"
-    ]
+    ],
+    "buzz": "定番"
   },
   {
     "slug": "kyodaijishinchuui",
@@ -2299,7 +2655,13 @@
     "sources": [
       {
         "title": "原田英語「巨大地震注意」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E5%B7%A8%E5%A4%A7%E5%9C%B0%E9%9C%87%E6%B3%A8%E6%84%8F"
+        "url": "https://www.haradaeigo.com/slang/ja/%E5%B7%A8%E5%A4%A7%E5%9C%B0%E9%9C%87%E6%B3%A8%E6%84%8F",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -2310,7 +2672,8 @@
       "2020s",
       "定番",
       "aizuchi"
-    ]
+    ],
+    "buzz": "定番"
   },
   {
     "slug": "girihappii",
@@ -2345,7 +2708,13 @@
     "sources": [
       {
         "title": "原田英語「ギリハッピー」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E3%82%AE%E3%83%AA%E3%83%8F%E3%83%83%E3%83%94%E3%83%BC"
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%82%AE%E3%83%AA%E3%83%8F%E3%83%83%E3%83%94%E3%83%BC",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -2358,7 +2727,8 @@
       "sns",
       "emotion",
       "relation"
-    ]
+    ],
+    "buzz": "定番"
   },
   {
     "slug": "kuuringusherutaa",
@@ -2391,7 +2761,13 @@
     "sources": [
       {
         "title": "原田英語「クーリングシェルター」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E3%82%AF%E3%83%BC%E3%83%AA%E3%83%B3%E3%82%B0%E3%82%B7%E3%82%A7%E3%83%AB%E3%82%BF%E3%83%BC"
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%82%AF%E3%83%BC%E3%83%AA%E3%83%B3%E3%82%B0%E3%82%B7%E3%82%A7%E3%83%AB%E3%82%BF%E3%83%BC",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -2402,7 +2778,8 @@
       "2020s",
       "定番",
       "relation"
-    ]
+    ],
+    "buzz": "定番"
   },
   {
     "slug": "komochisama",
@@ -2435,7 +2812,13 @@
     "sources": [
       {
         "title": "原田英語「子持ち様」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E5%AD%90%E6%8C%81%E3%81%A1%E6%A7%98"
+        "url": "https://www.haradaeigo.com/slang/ja/%E5%AD%90%E6%8C%81%E3%81%A1%E6%A7%98",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -2446,7 +2829,8 @@
       "2020s",
       "定番",
       "relation"
-    ]
+    ],
+    "buzz": "定番"
   },
   {
     "slug": "shizenkaiwai",
@@ -2481,7 +2865,13 @@
     "sources": [
       {
         "title": "原田英語「自然界隈」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E8%87%AA%E7%84%B6%E7%95%8C%E9%9A%88"
+        "url": "https://www.haradaeigo.com/slang/ja/%E8%87%AA%E7%84%B6%E7%95%8C%E9%9A%88",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -2494,7 +2884,8 @@
       "sns",
       "emotion",
       "relation"
-    ]
+    ],
+    "buzz": "定番"
   },
   {
     "slug": "jiburikaiwai",
@@ -2528,7 +2919,13 @@
     "sources": [
       {
         "title": "原田英語「ジブリ界隈」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E3%82%B8%E3%83%96%E3%83%AA%E7%95%8C%E9%9A%88"
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%82%B8%E3%83%96%E3%83%AA%E7%95%8C%E9%9A%88",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -2541,7 +2938,9 @@
       "定番",
       "sns",
       "emotion"
-    ]
+    ],
+    "buzz": "ちょい古",
+    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）"
   },
   {
     "slug": "jarazuke",
@@ -2570,12 +2969,18 @@
     "first_seen": "2024年頃",
     "era": "2020s",
     "eraConfidence": "exact",
-    "status": "旬",
+    "status": "定番",
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%82%B8%E3%83%A3%E3%83%A9%E4%BB%98%E3%81%91",
     "sources": [
       {
         "title": "原田英語「ジャラ付け」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E3%82%B8%E3%83%A3%E3%83%A9%E4%BB%98%E3%81%91"
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%82%B8%E3%83%A3%E3%83%A9%E4%BB%98%E3%81%91",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -2588,7 +2993,8 @@
       "旬",
       "sns",
       "relation"
-    ]
+    ],
+    "buzz": "毎日見る"
   },
   {
     "slug": "shoroujapan",
@@ -2621,7 +3027,13 @@
     "sources": [
       {
         "title": "原田英語「初老ジャパン」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E5%88%9D%E8%80%81%E3%82%B8%E3%83%A3%E3%83%91%E3%83%B3"
+        "url": "https://www.haradaeigo.com/slang/ja/%E5%88%9D%E8%80%81%E3%82%B8%E3%83%A3%E3%83%91%E3%83%B3",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -2633,7 +3045,8 @@
       "死語・懐かし",
       "死語",
       "relation"
-    ]
+    ],
+    "buzz": "死語・懐かし"
   },
   {
     "slug": "shinshihei",
@@ -2666,7 +3079,13 @@
     "sources": [
       {
         "title": "原田英語「新紙幣」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E6%96%B0%E7%B4%99%E5%B9%A3"
+        "url": "https://www.haradaeigo.com/slang/ja/%E6%96%B0%E7%B4%99%E5%B9%A3",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -2678,7 +3097,9 @@
       "ちょい古",
       "定番",
       "relation"
-    ]
+    ],
+    "buzz": "ちょい古",
+    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）"
   },
   {
     "slug": "shinniisa",
@@ -2708,12 +3129,18 @@
     "first_seen": "2024年頃",
     "era": "2020s",
     "eraConfidence": "exact",
-    "status": "旬",
+    "status": "定番",
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E6%96%B0NISA",
     "sources": [
       {
         "title": "原田英語「新NISA」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E6%96%B0NISA"
+        "url": "https://www.haradaeigo.com/slang/ja/%E6%96%B0NISA",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -2727,7 +3154,8 @@
       "sns",
       "emotion",
       "relation"
-    ]
+    ],
+    "buzz": "毎日見る"
   },
   {
     "slug": "suimakurippu",
@@ -2760,7 +3188,13 @@
     "sources": [
       {
         "title": "原田英語「水膜リップ」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E6%B0%B4%E8%86%9C%E3%83%AA%E3%83%83%E3%83%97"
+        "url": "https://www.haradaeigo.com/slang/ja/%E6%B0%B4%E8%86%9C%E3%83%AA%E3%83%83%E3%83%97",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -2771,7 +3205,8 @@
       "2020s",
       "定番",
       "relation"
-    ]
+    ],
+    "buzz": "定番"
   },
   {
     "slug": "sentakugeemu",
@@ -2805,7 +3240,13 @@
     "sources": [
       {
         "title": "原田英語「選択ゲーム」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E9%81%B8%E6%8A%9E%E3%82%B2%E3%83%BC%E3%83%A0"
+        "url": "https://www.haradaeigo.com/slang/ja/%E9%81%B8%E6%8A%9E%E3%82%B2%E3%83%BC%E3%83%A0",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -2818,7 +3259,9 @@
       "定番",
       "sns",
       "relation"
-    ]
+    ],
+    "buzz": "ちょい古",
+    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）"
   },
   {
     "slug": "sofutorougai",
@@ -2852,7 +3295,13 @@
     "sources": [
       {
         "title": "原田英語「ソフト老害」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E3%82%BD%E3%83%95%E3%83%88%E8%80%81%E5%AE%B3"
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%82%BD%E3%83%95%E3%83%88%E8%80%81%E5%AE%B3",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -2864,7 +3313,8 @@
       "定番",
       "sns",
       "relation"
-    ]
+    ],
+    "buzz": "定番"
   },
   {
     "slug": "chiimutomodachi",
@@ -2898,7 +3348,13 @@
     "sources": [
       {
         "title": "原田英語「チーム友達」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E3%83%81%E3%83%BC%E3%83%A0%E5%8F%8B%E9%81%94"
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%83%81%E3%83%BC%E3%83%A0%E5%8F%8B%E9%81%94",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -2911,7 +3367,8 @@
       "死語",
       "sns",
       "relation"
-    ]
+    ],
+    "buzz": "死語・懐かし"
   },
   {
     "slug": "chipichapa",
@@ -2945,7 +3402,13 @@
     "sources": [
       {
         "title": "原田英語「チピチャパ」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E3%83%81%E3%83%94%E3%83%81%E3%83%A3%E3%83%91"
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%83%81%E3%83%94%E3%83%81%E3%83%A3%E3%83%91",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -2958,7 +3421,9 @@
       "定番",
       "sns",
       "relation"
-    ]
+    ],
+    "buzz": "ちょい古",
+    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）"
   },
   {
     "slug": "chaan",
@@ -2993,7 +3458,13 @@
     "sources": [
       {
         "title": "原田英語「ちゃーん」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E3%81%A1%E3%82%83%E3%83%BC%E3%82%93"
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%81%A1%E3%82%83%E3%83%BC%E3%82%93",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -3007,7 +3478,9 @@
       "sns",
       "emotion",
       "aizuchi"
-    ]
+    ],
+    "buzz": "ちょい古",
+    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）"
   },
   {
     "slug": "teiidooorora",
@@ -3024,12 +3497,12 @@
     "nuance": "谁都能用，语感轻松。",
     "examples": [
       {
-        "ja": "北海道で低緯度オーロラ見えたらしい！日本で見られるとか信じられん。",
-        "zh": "听说北海道能看到低纬度极光！日本也能看到真不敢信。"
+        "ja": "北海道で低緯度オーロラ！日本で見られるとは",
+        "zh": "北海道看到低纬度极光！日本也能看到。"
       },
       {
-        "ja": "低緯度オーロラ、肉眼だとわかりにくいけどスマホだと赤く写るんだって。",
-        "zh": "低纬度极光肉眼不明显，但手机能拍出红色。"
+        "ja": "低緯度オーロラ、肉眼よりスマホで赤く写るらしい",
+        "zh": "低纬度极光，手机比肉眼更容易拍出红色。"
       }
     ],
     "first_seen": "2024年頃",
@@ -3040,7 +3513,13 @@
     "sources": [
       {
         "title": "原田英語「低緯度オーロラ」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E4%BD%8E%E7%B7%AF%E5%BA%A6%E3%82%AA%E3%83%BC%E3%83%AD%E3%83%A9"
+        "url": "https://www.haradaeigo.com/slang/ja/%E4%BD%8E%E7%B7%AF%E5%BA%A6%E3%82%AA%E3%83%BC%E3%83%AD%E3%83%A9",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -3051,7 +3530,8 @@
       "2020s",
       "定番",
       "sns"
-    ]
+    ],
+    "buzz": "定番"
   },
   {
     "slug": "teigakugenzei",
@@ -3084,7 +3564,13 @@
     "sources": [
       {
         "title": "原田英語「定額減税」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E5%AE%9A%E9%A1%8D%E6%B8%9B%E7%A8%8E"
+        "url": "https://www.haradaeigo.com/slang/ja/%E5%AE%9A%E9%A1%8D%E6%B8%9B%E7%A8%8E",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -3096,7 +3582,9 @@
       "ちょい古",
       "定番",
       "relation"
-    ]
+    ],
+    "buzz": "ちょい古",
+    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）"
   },
   {
     "slug": "dokaguikizetsubu",
@@ -3130,7 +3618,13 @@
     "sources": [
       {
         "title": "原田英語「ドカ食い気絶部」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E3%83%89%E3%82%AB%E9%A3%9F%E3%81%84%E6%B0%97%E7%B5%B6%E9%83%A8"
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%83%89%E3%82%AB%E9%A3%9F%E3%81%84%E6%B0%97%E7%B5%B6%E9%83%A8",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -3142,7 +3636,8 @@
       "定番",
       "sns",
       "relation"
-    ]
+    ],
+    "buzz": "定番"
   },
   {
     "slug": "dokushinzei",
@@ -3171,12 +3666,18 @@
     "first_seen": "2024年頃",
     "era": "2020s",
     "eraConfidence": "exact",
-    "status": "旬",
+    "status": "定番",
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E7%8B%AC%E8%BA%AB%E7%A8%8E",
     "sources": [
       {
         "title": "原田英語「独身税」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E7%8B%AC%E8%BA%AB%E7%A8%8E"
+        "url": "https://www.haradaeigo.com/slang/ja/%E7%8B%AC%E8%BA%AB%E7%A8%8E",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -3189,7 +3690,8 @@
       "旬",
       "sns",
       "relation"
-    ]
+    ],
+    "buzz": "毎日見る"
   },
   {
     "slug": "tokuryuu",
@@ -3222,7 +3724,13 @@
     "sources": [
       {
         "title": "原田英語「トクリュウ」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E3%83%88%E3%82%AF%E3%83%AA%E3%83%A5%E3%82%A6"
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%83%88%E3%82%AF%E3%83%AA%E3%83%A5%E3%82%A6",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -3234,7 +3742,9 @@
       "ちょい古",
       "定番",
       "sns"
-    ]
+    ],
+    "buzz": "ちょい古",
+    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）"
   },
   {
     "slug": "dobaichoko",
@@ -3262,12 +3772,18 @@
     "first_seen": "2024年頃",
     "era": "2020s",
     "eraConfidence": "exact",
-    "status": "旬",
+    "status": "定番",
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%83%89%E3%83%90%E3%82%A4%E3%83%81%E3%83%A7%E3%82%B3",
     "sources": [
       {
         "title": "原田英語「ドバイチョコ」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E3%83%89%E3%83%90%E3%82%A4%E3%83%81%E3%83%A7%E3%82%B3"
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%83%89%E3%83%90%E3%82%A4%E3%83%81%E3%83%A7%E3%82%B3",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -3279,7 +3795,8 @@
       "毎日見る",
       "旬",
       "sns"
-    ]
+    ],
+    "buzz": "毎日見る"
   },
   {
     "slug": "nankaitorafujishinrinjijouhou",
@@ -3307,12 +3824,18 @@
     "first_seen": "2024年頃",
     "era": "2020s",
     "eraConfidence": "exact",
-    "status": "旬",
+    "status": "定番",
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E5%8D%97%E6%B5%B7%E3%83%88%E3%83%A9%E3%83%95%E5%9C%B0%E9%9C%87%E8%87%A8%E6%99%82%E6%83%85%E5%A0%B1",
     "sources": [
       {
         "title": "原田英語「南海トラフ地震臨時情報」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E5%8D%97%E6%B5%B7%E3%83%88%E3%83%A9%E3%83%95%E5%9C%B0%E9%9C%87%E8%87%A8%E6%99%82%E6%83%85%E5%A0%B1"
+        "url": "https://www.haradaeigo.com/slang/ja/%E5%8D%97%E6%B5%B7%E3%83%88%E3%83%A9%E3%83%95%E5%9C%B0%E9%9C%87%E8%87%A8%E6%99%82%E6%83%85%E5%A0%B1",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -3324,7 +3847,8 @@
       "毎日見る",
       "旬",
       "relation"
-    ]
+    ],
+    "buzz": "毎日見る"
   },
   {
     "slug": "nijuukakaku",
@@ -3357,7 +3881,13 @@
     "sources": [
       {
         "title": "原田英語「二重価格」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E4%BA%8C%E9%87%8D%E4%BE%A1%E6%A0%BC"
+        "url": "https://www.haradaeigo.com/slang/ja/%E4%BA%8C%E9%87%8D%E4%BE%A1%E6%A0%BC",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -3368,7 +3898,8 @@
       "2020s",
       "定番",
       "relation"
-    ]
+    ],
+    "buzz": "定番"
   },
   {
     "slug": "nekomiimu",
@@ -3402,7 +3933,13 @@
     "sources": [
       {
         "title": "原田英語「猫ミーム」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E7%8C%AB%E3%83%9F%E3%83%BC%E3%83%A0"
+        "url": "https://www.haradaeigo.com/slang/ja/%E7%8C%AB%E3%83%9F%E3%83%BC%E3%83%A0",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -3415,7 +3952,9 @@
       "定番",
       "sns",
       "relation"
-    ]
+    ],
+    "buzz": "ちょい古",
+    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）"
   },
   {
     "slug": "necchuushoutokubetsukeikaiaraato",
@@ -3448,7 +3987,13 @@
     "sources": [
       {
         "title": "原田英語「熱中症特別警戒アラート」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E7%86%B1%E4%B8%AD%E7%97%87%E7%89%B9%E5%88%A5%E8%AD%A6%E6%88%92%E3%82%A2%E3%83%A9%E3%83%BC%E3%83%88"
+        "url": "https://www.haradaeigo.com/slang/ja/%E7%86%B1%E4%B8%AD%E7%97%87%E7%89%B9%E5%88%A5%E8%AD%A6%E6%88%92%E3%82%A2%E3%83%A9%E3%83%BC%E3%83%88",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -3459,7 +4004,8 @@
       "2020s",
       "定番",
       "relation"
-    ]
+    ],
+    "buzz": "定番"
   },
   {
     "slug": "bakugaibuirogu",
@@ -3493,7 +4039,13 @@
     "sources": [
       {
         "title": "原田英語「爆買いVlog」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E7%88%86%E8%B2%B7%E3%81%84Vlog"
+        "url": "https://www.haradaeigo.com/slang/ja/%E7%88%86%E8%B2%B7%E3%81%84Vlog",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -3505,7 +4057,8 @@
       "定番",
       "sns",
       "relation"
-    ]
+    ],
+    "buzz": "定番"
   },
   {
     "slug": "hachibandeguchi",
@@ -3540,7 +4093,13 @@
     "sources": [
       {
         "title": "原田英語「8番出口」",
-        "url": "https://www.haradaeigo.com/slang/ja/8%E7%95%AA%E5%87%BA%E5%8F%A3"
+        "url": "https://www.haradaeigo.com/slang/ja/8%E7%95%AA%E5%87%BA%E5%8F%A3",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -3553,7 +4112,8 @@
       "sns",
       "aizuchi",
       "relation"
-    ]
+    ],
+    "buzz": "定番"
   },
   {
     "slug": "biyonsekaramamoru",
@@ -3587,7 +4147,13 @@
     "sources": [
       {
         "title": "原田英語「ビヨンセから守る」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E3%83%93%E3%83%A8%E3%83%B3%E3%82%BB%E3%81%8B%E3%82%89%E5%AE%88%E3%82%8B"
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%83%93%E3%83%A8%E3%83%B3%E3%82%BB%E3%81%8B%E3%82%89%E5%AE%88%E3%82%8B",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -3600,7 +4166,8 @@
       "死語",
       "sns",
       "relation"
-    ]
+    ],
+    "buzz": "死語・懐かし"
   },
   {
     "slug": "fifutiififutii",
@@ -3633,7 +4200,13 @@
     "sources": [
       {
         "title": "原田英語「50-50」",
-        "url": "https://www.haradaeigo.com/slang/ja/50-50"
+        "url": "https://www.haradaeigo.com/slang/ja/50-50",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -3645,7 +4218,9 @@
       "ちょい古",
       "定番",
       "relation"
-    ]
+    ],
+    "buzz": "ちょい古",
+    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）"
   },
   {
     "slug": "pukupukukaiwai",
@@ -3680,7 +4255,13 @@
     "sources": [
       {
         "title": "原田英語「ぷくぷく界隈」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E3%81%B7%E3%81%8F%E3%81%B7%E3%81%8F%E7%95%8C%E9%9A%88"
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%81%B7%E3%81%8F%E3%81%B7%E3%81%8F%E7%95%8C%E9%9A%88",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -3693,7 +4274,8 @@
       "sns",
       "emotion",
       "relation"
-    ]
+    ],
+    "buzz": "定番"
   },
   {
     "slug": "futehodo",
@@ -3726,7 +4308,13 @@
     "sources": [
       {
         "title": "原田英語「ふてほど」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E3%81%B5%E3%81%A6%E3%81%BB%E3%81%A9"
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%81%B5%E3%81%A6%E3%81%BB%E3%81%A9",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -3738,7 +4326,9 @@
       "ちょい古",
       "定番",
       "emotion"
-    ]
+    ],
+    "buzz": "ちょい古",
+    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）"
   },
   {
     "slug": "burinbanbanbon",
@@ -3755,12 +4345,12 @@
     "nuance": "谁都能用，语感轻松。",
     "examples": [
       {
-        "ja": "「Bling-Bang-Bang-Born」を英語で言うと",
-        "zh": "“Bling-Bang-Bang-Born”用英语怎么说？"
+        "ja": "BBBダンス、脳内で流れ続けてる",
+        "zh": "BBB 舞在脑子里循环。"
       },
       {
-        "ja": "🏆BUZZWORD 20262026年の流行語をまとめて見る原田英語の「流行語2026」で、新語・流行語大賞2026のノミネート30語や、日本と海外の流行語ランキングを紹介しています→",
-        "zh": "看 2026 流行语合集。"
+        "ja": "BBBBダンス、ちょっと踊ってみた",
+        "zh": "试跳了一下 BBBB 舞。"
       }
     ],
     "first_seen": "2024年頃",
@@ -3771,7 +4361,13 @@
     "sources": [
       {
         "title": "原田英語「Bling-Bang-Bang-Born」",
-        "url": "https://www.haradaeigo.com/slang/ja/Bling-Bang-Bang-Born"
+        "url": "https://www.haradaeigo.com/slang/ja/Bling-Bang-Bang-Born",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -3783,7 +4379,9 @@
       "ちょい古",
       "定番",
       "sns"
-    ]
+    ],
+    "buzz": "ちょい古",
+    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）"
   },
   {
     "slug": "furokyan",
@@ -3811,12 +4409,18 @@
     "first_seen": "2024年頃",
     "era": "2020s",
     "eraConfidence": "exact",
-    "status": "旬",
+    "status": "定番",
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E9%A2%A8%E5%91%82%E3%82%AD%E3%83%A3%E3%83%B3",
     "sources": [
       {
         "title": "原田英語「風呂キャン」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E9%A2%A8%E5%91%82%E3%82%AD%E3%83%A3%E3%83%B3"
+        "url": "https://www.haradaeigo.com/slang/ja/%E9%A2%A8%E5%91%82%E3%82%AD%E3%83%A3%E3%83%B3",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -3828,7 +4432,8 @@
       "毎日見る",
       "旬",
       "sns"
-    ]
+    ],
+    "buzz": "毎日見る"
   },
   {
     "slug": "furokyanserukaiwai",
@@ -3863,7 +4468,13 @@
     "sources": [
       {
         "title": "原田英語「風呂キャンセル界隈」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E9%A2%A8%E5%91%82%E3%82%AD%E3%83%A3%E3%83%B3%E3%82%BB%E3%83%AB%E7%95%8C%E9%9A%88"
+        "url": "https://www.haradaeigo.com/slang/ja/%E9%A2%A8%E5%91%82%E3%82%AD%E3%83%A3%E3%83%B3%E3%82%BB%E3%83%AB%E7%95%8C%E9%9A%88",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -3876,7 +4487,8 @@
       "sns",
       "emotion",
       "relation"
-    ]
+    ],
+    "buzz": "定番"
   },
   {
     "slug": "heiseijoji",
@@ -3911,7 +4523,13 @@
     "sources": [
       {
         "title": "原田英語「平成女児」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E5%B9%B3%E6%88%90%E5%A5%B3%E5%85%90"
+        "url": "https://www.haradaeigo.com/slang/ja/%E5%B9%B3%E6%88%90%E5%A5%B3%E5%85%90",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -3925,7 +4543,8 @@
       "sns",
       "emotion",
       "relation"
-    ]
+    ],
+    "buzz": "定番"
   },
   {
     "slug": "howaitoanken",
@@ -3959,7 +4578,13 @@
     "sources": [
       {
         "title": "原田英語「ホワイト案件」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E3%83%9B%E3%83%AF%E3%82%A4%E3%83%88%E6%A1%88%E4%BB%B6"
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%83%9B%E3%83%AF%E3%82%A4%E3%83%88%E6%A1%88%E4%BB%B6",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -3971,7 +4596,8 @@
       "定番",
       "sns",
       "aizuchi"
-    ]
+    ],
+    "buzz": "定番"
   },
   {
     "slug": "honmanii",
@@ -4005,7 +4631,13 @@
     "sources": [
       {
         "title": "原田英語「ほんmoney」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E3%81%BB%E3%82%93money"
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%81%BB%E3%82%93money",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -4018,7 +4650,8 @@
       "JK語",
       "emotion",
       "relation"
-    ]
+    ],
+    "buzz": "定番"
   },
   {
     "slug": "majimajimajingaa",
@@ -4040,8 +4673,8 @@
         "zh": "「明天远足取消」「真的假的？」「真的真的」。"
       },
       {
-        "ja": "\"Heard tomorrow&#39;s field trip is canceled.\" \"For real for real?\" \"For real.\"",
-        "zh": "“明天远足取消。”“真的假的？”“真的。”"
+        "ja": "まじまじまじんがー？まじまじ",
+        "zh": "真的假的？真的真的。"
       }
     ],
     "first_seen": "2024年頃",
@@ -4052,7 +4685,13 @@
     "sources": [
       {
         "title": "原田英語「まじまじまじんがー」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E3%81%BE%E3%81%98%E3%81%BE%E3%81%98%E3%81%BE%E3%81%98%E3%82%93%E3%81%8C%E3%83%BC"
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%81%BE%E3%81%98%E3%81%BE%E3%81%98%E3%81%BE%E3%81%98%E3%82%93%E3%81%8C%E3%83%BC",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -4066,7 +4705,9 @@
       "定番",
       "aizuchi",
       "relation"
-    ]
+    ],
+    "buzz": "ちょい古",
+    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）"
   },
   {
     "slug": "mamakaiwai",
@@ -4084,8 +4725,8 @@
     "nuance": "谁都能用，语感轻松。",
     "examples": [
       {
-        "ja": "ママ界隈の動画見て、自分も『ママー！アイス買ってー！』って叫んでたの思い出した",
-        "zh": "看喊妈妈界的视频，想起自己也喊过「妈妈！买冰淇淋！」。"
+        "ja": "ママ界隈見て、自分も「ママー！」って叫んでた",
+        "zh": "看喊妈妈界，想起自己也喊过「妈妈！」。"
       },
       {
         "ja": "ママ界隈のハイラックス、声が完全に人間",
@@ -4100,7 +4741,13 @@
     "sources": [
       {
         "title": "原田英語「ママ界隈」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E3%83%9E%E3%83%9E%E7%95%8C%E9%9A%88"
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%83%9E%E3%83%9E%E7%95%8C%E9%9A%88",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -4113,7 +4760,9 @@
       "定番",
       "sns",
       "relation"
-    ]
+    ],
+    "buzz": "ちょい古",
+    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）"
   },
   {
     "slug": "maruhara",
@@ -4143,12 +4792,18 @@
     "first_seen": "2024年頃",
     "era": "2020s",
     "eraConfidence": "exact",
-    "status": "旬",
+    "status": "定番",
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%83%9E%E3%83%AB%E3%83%8F%E3%83%A9",
     "sources": [
       {
         "title": "原田英語「マルハラ」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E3%83%9E%E3%83%AB%E3%83%8F%E3%83%A9"
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%83%9E%E3%83%AB%E3%83%8F%E3%83%A9",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -4162,7 +4817,8 @@
       "sns",
       "emotion",
       "relation"
-    ]
+    ],
+    "buzz": "毎日見る"
   },
   {
     "slug": "marumarukyanserukaiwai",
@@ -4192,12 +4848,18 @@
     "first_seen": "2024年頃",
     "era": "2020s",
     "eraConfidence": "exact",
-    "status": "旬",
+    "status": "定番",
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%80%87%E3%80%87%E3%82%AD%E3%83%A3%E3%83%B3%E3%82%BB%E3%83%AB%E7%95%8C%E9%9A%88",
     "sources": [
       {
         "title": "原田英語「〇〇キャンセル界隈」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E3%80%87%E3%80%87%E3%82%AD%E3%83%A3%E3%83%B3%E3%82%BB%E3%83%AB%E7%95%8C%E9%9A%88"
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%80%87%E3%80%87%E3%82%AD%E3%83%A3%E3%83%B3%E3%82%BB%E3%83%AB%E7%95%8C%E9%9A%88",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -4211,7 +4873,8 @@
       "sns",
       "emotion",
       "relation"
-    ]
+    ],
+    "buzz": "毎日見る"
   },
   {
     "slug": "meigenganokosenakatta",
@@ -4244,7 +4907,13 @@
     "sources": [
       {
         "title": "原田英語「名言が残せなかった」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E5%90%8D%E8%A8%80%E3%81%8C%E6%AE%8B%E3%81%9B%E3%81%AA%E3%81%8B%E3%81%A3%E3%81%9F"
+        "url": "https://www.haradaeigo.com/slang/ja/%E5%90%8D%E8%A8%80%E3%81%8C%E6%AE%8B%E3%81%9B%E3%81%AA%E3%81%8B%E3%81%A3%E3%81%9F",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -4256,7 +4925,8 @@
       "死語・懐かし",
       "死語",
       "emotion"
-    ]
+    ],
+    "buzz": "死語・懐かし"
   },
   {
     "slug": "moueedeshou",
@@ -4289,7 +4959,13 @@
     "sources": [
       {
         "title": "原田英語「もうええでしょう」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E3%82%82%E3%81%86%E3%81%88%E3%81%88%E3%81%A7%E3%81%97%E3%82%87%E3%81%86"
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%82%82%E3%81%86%E3%81%88%E3%81%88%E3%81%A7%E3%81%97%E3%82%87%E3%81%86",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -4301,7 +4977,9 @@
       "ちょい古",
       "定番",
       "relation"
-    ]
+    ],
+    "buzz": "ちょい古",
+    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）"
   },
   {
     "slug": "riage",
@@ -4334,7 +5012,13 @@
     "sources": [
       {
         "title": "原田英語「利上げ」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E5%88%A9%E4%B8%8A%E3%81%92"
+        "url": "https://www.haradaeigo.com/slang/ja/%E5%88%A9%E4%B8%8A%E3%81%92",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -4345,7 +5029,8 @@
       "2020s",
       "定番",
       "relation"
-    ]
+    ],
+    "buzz": "定番"
   },
   {
     "slug": "reiwanokomesoudou",
@@ -4378,7 +5063,13 @@
     "sources": [
       {
         "title": "原田英語「令和の米騒動」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E4%BB%A4%E5%92%8C%E3%81%AE%E7%B1%B3%E9%A8%92%E5%8B%95"
+        "url": "https://www.haradaeigo.com/slang/ja/%E4%BB%A4%E5%92%8C%E3%81%AE%E7%B1%B3%E9%A8%92%E5%8B%95",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -4390,7 +5081,9 @@
       "ちょい古",
       "定番",
       "relation"
-    ]
+    ],
+    "buzz": "ちょい古",
+    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）"
   },
   {
     "slug": "wakanno",
@@ -4413,8 +5106,8 @@
         "zh": "「太不想去打工了」「懂懂懂，我也不行」。"
       },
       {
-        "ja": "\"I really don&#39;t wanna go to work.\" \"Same, I literally can&#39;t either.\"",
-        "zh": "“我真不想去上班。”“懂，我也完全不行。”"
+        "ja": "その気持ち、わかんの",
+        "zh": "那心情，太懂了。"
       }
     ],
     "first_seen": "2024年頃",
@@ -4425,7 +5118,13 @@
     "sources": [
       {
         "title": "原田英語「わかんの」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E3%82%8F%E3%81%8B%E3%82%93%E3%81%AE"
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%82%8F%E3%81%8B%E3%82%93%E3%81%AE",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -4439,7 +5138,8 @@
       "sns",
       "aizuchi",
       "relation"
-    ]
+    ],
+    "buzz": "定番"
   },
   {
     "slug": "aabanbea",
@@ -4473,7 +5173,13 @@
     "sources": [
       {
         "title": "原田英語「アーバンベア」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E3%82%A2%E3%83%BC%E3%83%90%E3%83%B3%E3%83%99%E3%82%A2"
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%82%A2%E3%83%BC%E3%83%90%E3%83%B3%E3%83%99%E3%82%A2",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -4485,7 +5191,8 @@
       "定番",
       "sns",
       "relation"
-    ]
+    ],
+    "buzz": "定番"
   },
   {
     "slug": "akogarerunooyamemashou",
@@ -4502,7 +5209,7 @@
     "nuance": "谁都能用，语感轻松。",
     "examples": [
       {
-        "ja": "強豪校との試合前、キャプテンが「憧れるのをやめましょう」って言った",
+        "ja": "強豪校の試合前、キャプテンが「憧れるのをやめましょう」",
         "zh": "对强校比赛前，队长说「别再憧憬了」。"
       },
       {
@@ -4518,7 +5225,13 @@
     "sources": [
       {
         "title": "原田英語「憧れるのをやめましょう」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E6%86%A7%E3%82%8C%E3%82%8B%E3%81%AE%E3%82%92%E3%82%84%E3%82%81%E3%81%BE%E3%81%97%E3%82%87%E3%81%86"
+        "url": "https://www.haradaeigo.com/slang/ja/%E6%86%A7%E3%82%8C%E3%82%8B%E3%81%AE%E3%82%92%E3%82%84%E3%82%81%E3%81%BE%E3%81%97%E3%82%87%E3%81%86",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -4530,7 +5243,9 @@
       "ちょい古",
       "定番",
       "emotion"
-    ]
+    ],
+    "buzz": "ちょい古",
+    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）"
   },
   {
     "slug": "atarashiisenzen",
@@ -4564,7 +5279,13 @@
     "sources": [
       {
         "title": "原田英語「新しい戦前」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E6%96%B0%E3%81%97%E3%81%84%E6%88%A6%E5%89%8D"
+        "url": "https://www.haradaeigo.com/slang/ja/%E6%96%B0%E3%81%97%E3%81%84%E6%88%A6%E5%89%8D",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -4577,7 +5298,8 @@
       "死語",
       "emotion",
       "relation"
-    ]
+    ],
+    "buzz": "死語・懐かし"
   },
   {
     "slug": "itadakijoshi",
@@ -4611,7 +5333,13 @@
     "sources": [
       {
         "title": "原田英語「頂き女子」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E9%A0%82%E3%81%8D%E5%A5%B3%E5%AD%90"
+        "url": "https://www.haradaeigo.com/slang/ja/%E9%A0%82%E3%81%8D%E5%A5%B3%E5%AD%90",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -4624,7 +5352,9 @@
       "定番",
       "emotion",
       "relation"
-    ]
+    ],
+    "buzz": "ちょい古",
+    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）"
   },
   {
     "slug": "inpukasegi",
@@ -4652,12 +5382,18 @@
     "first_seen": "2023年頃",
     "era": "2020s",
     "eraConfidence": "exact",
-    "status": "旬",
+    "status": "定番",
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%82%A4%E3%83%B3%E3%83%97%E7%A8%BC%E3%81%8E",
     "sources": [
       {
         "title": "原田英語「インプ稼ぎ」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E3%82%A4%E3%83%B3%E3%83%97%E7%A8%BC%E3%81%8E"
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%82%A4%E3%83%B3%E3%83%97%E7%A8%BC%E3%81%8E",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -4669,7 +5405,8 @@
       "毎日見る",
       "旬",
       "sns"
-    ]
+    ],
+    "buzz": "毎日見る"
   },
   {
     "slug": "inpurezonbi",
@@ -4697,12 +5434,18 @@
     "first_seen": "2023年頃",
     "era": "2020s",
     "eraConfidence": "exact",
-    "status": "旬",
+    "status": "定番",
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%82%A4%E3%83%B3%E3%83%97%E3%83%AC%E3%82%BE%E3%83%B3%E3%83%93",
     "sources": [
       {
         "title": "原田英語「インプレゾンビ」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E3%82%A4%E3%83%B3%E3%83%97%E3%83%AC%E3%82%BE%E3%83%B3%E3%83%93"
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%82%A4%E3%83%B3%E3%83%97%E3%83%AC%E3%82%BE%E3%83%B3%E3%83%93",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -4714,7 +5457,8 @@
       "毎日見る",
       "旬",
       "sns"
-    ]
+    ],
+    "buzz": "毎日見る"
   },
   {
     "slug": "inboisu",
@@ -4747,7 +5491,13 @@
     "sources": [
       {
         "title": "原田英語「インボイス」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E3%82%A4%E3%83%B3%E3%83%9C%E3%82%A4%E3%82%B9"
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%82%A4%E3%83%B3%E3%83%9C%E3%82%A4%E3%82%B9",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -4758,7 +5508,8 @@
       "2020s",
       "定番",
       "relation"
-    ]
+    ],
+    "buzz": "定番"
   },
   {
     "slug": "uchukushii",
@@ -4791,7 +5542,13 @@
     "sources": [
       {
         "title": "原田英語「うちゅくしい」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E3%81%86%E3%81%A1%E3%82%85%E3%81%8F%E3%81%97%E3%81%84"
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%81%86%E3%81%A1%E3%82%85%E3%81%8F%E3%81%97%E3%81%84",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -4804,7 +5561,8 @@
       "JK語",
       "死語",
       "relation"
-    ]
+    ],
+    "buzz": "死語・懐かし"
   },
   {
     "slug": "urikake",
@@ -4838,7 +5596,13 @@
     "sources": [
       {
         "title": "原田英語「売掛」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E5%A3%B2%E6%8E%9B"
+        "url": "https://www.haradaeigo.com/slang/ja/%E5%A3%B2%E6%8E%9B",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -4850,7 +5614,8 @@
       "定番",
       "sns",
       "relation"
-    ]
+    ],
+    "buzz": "定番"
   },
   {
     "slug": "eeaikakou",
@@ -4878,12 +5643,18 @@
     "first_seen": "2023年頃",
     "era": "2020s",
     "eraConfidence": "exact",
-    "status": "旬",
+    "status": "定番",
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/AI%E5%8A%A0%E5%B7%A5",
     "sources": [
       {
         "title": "原田英語「AI加工」",
-        "url": "https://www.haradaeigo.com/slang/ja/AI%E5%8A%A0%E5%B7%A5"
+        "url": "https://www.haradaeigo.com/slang/ja/AI%E5%8A%A0%E5%B7%A5",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -4895,7 +5666,8 @@
       "毎日見る",
       "旬",
       "sns"
-    ]
+    ],
+    "buzz": "毎日見る"
   },
   {
     "slug": "esuenuesugatatoushisagi",
@@ -4929,7 +5701,13 @@
     "sources": [
       {
         "title": "原田英語「SNS型投資詐欺」",
-        "url": "https://www.haradaeigo.com/slang/ja/SNS%E5%9E%8B%E6%8A%95%E8%B3%87%E8%A9%90%E6%AC%BA"
+        "url": "https://www.haradaeigo.com/slang/ja/SNS%E5%9E%8B%E6%8A%95%E8%B3%87%E8%A9%90%E6%AC%BA",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -4941,7 +5719,8 @@
       "定番",
       "sns",
       "relation"
-    ]
+    ],
+    "buzz": "定番"
   },
   {
     "slug": "outen",
@@ -4976,7 +5755,13 @@
     "sources": [
       {
         "title": "原田英語「横転」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E6%A8%AA%E8%BB%A2"
+        "url": "https://www.haradaeigo.com/slang/ja/%E6%A8%AA%E8%BB%A2",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -4989,7 +5774,8 @@
       "sns",
       "emotion",
       "relation"
-    ]
+    ],
+    "buzz": "定番"
   },
   {
     "slug": "oorudokondeji",
@@ -5019,12 +5805,18 @@
     "first_seen": "2023年頃",
     "era": "2020s",
     "eraConfidence": "exact",
-    "status": "旬",
+    "status": "定番",
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%82%AA%E3%83%BC%E3%83%AB%E3%83%89%E3%82%B3%E3%83%B3%E3%83%87%E3%82%B8",
     "sources": [
       {
         "title": "原田英語「オールドコンデジ」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E3%82%AA%E3%83%BC%E3%83%AB%E3%83%89%E3%82%B3%E3%83%B3%E3%83%87%E3%82%B8"
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%82%AA%E3%83%BC%E3%83%AB%E3%83%89%E3%82%B3%E3%83%B3%E3%83%87%E3%82%B8",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -5038,7 +5830,8 @@
       "sns",
       "emotion",
       "relation"
-    ]
+    ],
+    "buzz": "毎日見る"
   },
   {
     "slug": "kaeruka-2",
@@ -5073,7 +5866,13 @@
     "sources": [
       {
         "title": "原田英語「蛙化」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E8%9B%99%E5%8C%96"
+        "url": "https://www.haradaeigo.com/slang/ja/%E8%9B%99%E5%8C%96",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -5086,7 +5885,8 @@
       "sns",
       "emotion",
       "relation"
-    ]
+    ],
+    "buzz": "定番"
   },
   {
     "slug": "kawaikutegomen",
@@ -5109,8 +5909,8 @@
         "zh": "「今天状态真好」「可爱到抱歉」。"
       },
       {
-        "ja": "&#39;You look so good today.&#39; &#39;Sorry for being this cute.&#39;",
-        "zh": "“你今天真好看。”“可爱到抱歉。”"
+        "ja": "かわいくてごめん、今日の俺",
+        "zh": "可爱到抱歉，今天的我。"
       }
     ],
     "first_seen": "2023年頃",
@@ -5121,7 +5921,13 @@
     "sources": [
       {
         "title": "原田英語「かわいくてごめん」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E3%81%8B%E3%82%8F%E3%81%84%E3%81%8F%E3%81%A6%E3%81%94%E3%82%81%E3%82%93"
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%81%8B%E3%82%8F%E3%81%84%E3%81%8F%E3%81%A6%E3%81%94%E3%82%81%E3%82%93",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -5134,7 +5940,8 @@
       "sns",
       "emotion",
       "aizuchi"
-    ]
+    ],
+    "buzz": "定番"
   },
   {
     "slug": "kyuushokumushouka",
@@ -5167,7 +5974,13 @@
     "sources": [
       {
         "title": "原田英語「給食無償化」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E7%B5%A6%E9%A3%9F%E7%84%A1%E5%84%9F%E5%8C%96"
+        "url": "https://www.haradaeigo.com/slang/ja/%E7%B5%A6%E9%A3%9F%E7%84%A1%E5%84%9F%E5%8C%96",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -5178,7 +5991,8 @@
       "2020s",
       "定番",
       "relation"
-    ]
+    ],
+    "buzz": "定番"
   },
   {
     "slug": "kubifuridansu",
@@ -5212,7 +6026,13 @@
     "sources": [
       {
         "title": "原田英語「首振りダンス」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E9%A6%96%E6%8C%AF%E3%82%8A%E3%83%80%E3%83%B3%E3%82%B9"
+        "url": "https://www.haradaeigo.com/slang/ja/%E9%A6%96%E6%8C%AF%E3%82%8A%E3%83%80%E3%83%B3%E3%82%B9",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -5225,7 +6045,8 @@
       "死語",
       "sns",
       "relation"
-    ]
+    ],
+    "buzz": "死語・懐かし"
   },
   {
     "slug": "gengoka",
@@ -5260,7 +6081,13 @@
     "sources": [
       {
         "title": "原田英語「言語化」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E8%A8%80%E8%AA%9E%E5%8C%96"
+        "url": "https://www.haradaeigo.com/slang/ja/%E8%A8%80%E8%AA%9E%E5%8C%96",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -5273,7 +6100,8 @@
       "sns",
       "emotion",
       "relation"
-    ]
+    ],
+    "buzz": "定番"
   },
   {
     "slug": "kokusaidenwasagi",
@@ -5308,7 +6136,13 @@
     "sources": [
       {
         "title": "原田英語「国際電話詐欺」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E5%9B%BD%E9%9A%9B%E9%9B%BB%E8%A9%B1%E8%A9%90%E6%AC%BA"
+        "url": "https://www.haradaeigo.com/slang/ja/%E5%9B%BD%E9%9A%9B%E9%9B%BB%E8%A9%B1%E8%A9%90%E6%AC%BA",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -5321,7 +6155,8 @@
       "emotion",
       "aizuchi",
       "relation"
-    ]
+    ],
+    "buzz": "定番"
   },
   {
     "slug": "komyuno",
@@ -5350,12 +6185,18 @@
     "first_seen": "2023年頃",
     "era": "2020s",
     "eraConfidence": "exact",
-    "status": "旬",
+    "status": "定番",
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%82%B3%E3%83%9F%E3%83%A5%E3%83%8E",
     "sources": [
       {
         "title": "原田英語「コミュノ」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E3%82%B3%E3%83%9F%E3%83%A5%E3%83%8E"
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%82%B3%E3%83%9F%E3%83%A5%E3%83%8E",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -5368,7 +6209,8 @@
       "旬",
       "sns",
       "relation"
-    ]
+    ],
+    "buzz": "毎日見る"
   },
   {
     "slug": "gorui",
@@ -5401,7 +6243,13 @@
     "sources": [
       {
         "title": "原田英語「5類」",
-        "url": "https://www.haradaeigo.com/slang/ja/5%E9%A1%9E"
+        "url": "https://www.haradaeigo.com/slang/ja/5%E9%A1%9E",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -5413,7 +6261,8 @@
       "死語・懐かし",
       "死語",
       "relation"
-    ]
+    ],
+    "buzz": "死語・懐かし"
   },
   {
     "slug": "shigodeki",
@@ -5447,7 +6296,13 @@
     "sources": [
       {
         "title": "原田英語「しごでき」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E3%81%97%E3%81%94%E3%81%A7%E3%81%8D"
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%81%97%E3%81%94%E3%81%A7%E3%81%8D",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -5459,7 +6314,8 @@
       "定番",
       "sns",
       "relation"
-    ]
+    ],
+    "buzz": "定番"
   },
   {
     "slug": "shijintaihokei",
@@ -5493,7 +6349,13 @@
     "sources": [
       {
         "title": "原田英語「私人逮捕系」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E7%A7%81%E4%BA%BA%E9%80%AE%E6%8D%95%E7%B3%BB"
+        "url": "https://www.haradaeigo.com/slang/ja/%E7%A7%81%E4%BA%BA%E9%80%AE%E6%8D%95%E7%B3%BB",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -5506,7 +6368,9 @@
       "定番",
       "sns",
       "relation"
-    ]
+    ],
+    "buzz": "ちょい古",
+    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）"
   },
   {
     "slug": "shizukanataishoku",
@@ -5535,12 +6399,18 @@
     "first_seen": "2023年頃",
     "era": "2020s",
     "eraConfidence": "exact",
-    "status": "旬",
+    "status": "定番",
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E9%9D%99%E3%81%8B%E3%81%AA%E9%80%80%E8%81%B7",
     "sources": [
       {
         "title": "原田英語「静かな退職」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E9%9D%99%E3%81%8B%E3%81%AA%E9%80%80%E8%81%B7"
+        "url": "https://www.haradaeigo.com/slang/ja/%E9%9D%99%E3%81%8B%E3%81%AA%E9%80%80%E8%81%B7",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -5553,7 +6423,8 @@
       "旬",
       "sns",
       "relation"
-    ]
+    ],
+    "buzz": "毎日見る"
   },
   {
     "slug": "sushitero",
@@ -5587,7 +6458,13 @@
     "sources": [
       {
         "title": "原田英語「寿司テロ」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E5%AF%BF%E5%8F%B8%E3%83%86%E3%83%AD"
+        "url": "https://www.haradaeigo.com/slang/ja/%E5%AF%BF%E5%8F%B8%E3%83%86%E3%83%AD",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -5600,7 +6477,9 @@
       "定番",
       "sns",
       "relation"
-    ]
+    ],
+    "buzz": "ちょい古",
+    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）"
   },
   {
     "slug": "sutogura",
@@ -5629,12 +6508,18 @@
     "first_seen": "2023年頃",
     "era": "2020s",
     "eraConfidence": "exact",
-    "status": "旬",
+    "status": "定番",
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%82%B9%E3%83%88%E3%82%B0%E3%83%A9",
     "sources": [
       {
         "title": "原田英語「ストグラ」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E3%82%B9%E3%83%88%E3%82%B0%E3%83%A9"
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%82%B9%E3%83%88%E3%82%B0%E3%83%A9",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -5647,7 +6532,8 @@
       "旬",
       "sns",
       "relation"
-    ]
+    ],
+    "buzz": "毎日見る"
   },
   {
     "slug": "sutoriitosunappu",
@@ -5681,7 +6567,13 @@
     "sources": [
       {
         "title": "原田英語「ストリートスナップ」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E3%82%B9%E3%83%88%E3%83%AA%E3%83%BC%E3%83%88%E3%82%B9%E3%83%8A%E3%83%83%E3%83%97"
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%82%B9%E3%83%88%E3%83%AA%E3%83%BC%E3%83%88%E3%82%B9%E3%83%8A%E3%83%83%E3%83%97",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -5693,7 +6585,8 @@
       "定番",
       "sns",
       "relation"
-    ]
+    ],
+    "buzz": "定番"
   },
   {
     "slug": "supepa",
@@ -5726,7 +6619,13 @@
     "sources": [
       {
         "title": "原田英語「スペパ」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E3%82%B9%E3%83%9A%E3%83%91"
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%82%B9%E3%83%9A%E3%83%91",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -5737,7 +6636,8 @@
       "2020s",
       "定番",
       "relation"
-    ]
+    ],
+    "buzz": "定番"
   },
   {
     "slug": "surikkubakku",
@@ -5770,7 +6670,13 @@
     "sources": [
       {
         "title": "原田英語「スリックバック」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E3%82%B9%E3%83%AA%E3%83%83%E3%82%AF%E3%83%90%E3%83%83%E3%82%AF"
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%82%B9%E3%83%AA%E3%83%83%E3%82%AF%E3%83%90%E3%83%83%E3%82%AF",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -5782,7 +6688,9 @@
       "ちょい古",
       "定番",
       "sns"
-    ]
+    ],
+    "buzz": "ちょい古",
+    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）"
   },
   {
     "slug": "seiseieeai",
@@ -5810,12 +6718,18 @@
     "first_seen": "2023年頃",
     "era": "2020s",
     "eraConfidence": "exact",
-    "status": "旬",
+    "status": "定番",
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E7%94%9F%E6%88%90AI",
     "sources": [
       {
         "title": "原田英語「生成AI」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E7%94%9F%E6%88%90AI"
+        "url": "https://www.haradaeigo.com/slang/ja/%E7%94%9F%E6%88%90AI",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -5827,7 +6741,8 @@
       "毎日見る",
       "旬",
       "sns"
-    ]
+    ],
+    "buzz": "毎日見る"
   },
   {
     "slug": "chikyuufuttouka",
@@ -5848,8 +6763,8 @@
         "zh": "九月还 35 度，地球沸腾太可怕了。"
       },
       {
-        "ja": "95 degrees in September? Global boiling is real.",
-        "zh": "九月 95 华氏度？地球沸腾是真的。"
+        "ja": "地球沸騰化、もう笑えない",
+        "zh": "地球沸腾，已经笑不出来了。"
       }
     ],
     "first_seen": "2023年頃",
@@ -5860,7 +6775,13 @@
     "sources": [
       {
         "title": "原田英語「地球沸騰化」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E5%9C%B0%E7%90%83%E6%B2%B8%E9%A8%B0%E5%8C%96"
+        "url": "https://www.haradaeigo.com/slang/ja/%E5%9C%B0%E7%90%83%E6%B2%B8%E9%A8%B0%E5%8C%96",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -5872,7 +6793,9 @@
       "ちょい古",
       "定番",
       "relation"
-    ]
+    ],
+    "buzz": "ちょい古",
+    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）"
   },
   {
     "slug": "chattojiipiitii",
@@ -5902,12 +6825,18 @@
     "first_seen": "2023年頃",
     "era": "2020s",
     "eraConfidence": "exact",
-    "status": "旬",
+    "status": "定番",
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/ChatGPT",
     "sources": [
       {
         "title": "原田英語「ChatGPT」",
-        "url": "https://www.haradaeigo.com/slang/ja/ChatGPT"
+        "url": "https://www.haradaeigo.com/slang/ja/ChatGPT",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -5921,7 +6850,8 @@
       "sns",
       "aizuchi",
       "relation"
-    ]
+    ],
+    "buzz": "毎日見る"
   },
   {
     "slug": "douinmeiku",
@@ -5955,7 +6885,13 @@
     "sources": [
       {
         "title": "原田英語「ドウインメイク」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E3%83%89%E3%82%A6%E3%82%A4%E3%83%B3%E3%83%A1%E3%82%A4%E3%82%AF"
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%83%89%E3%82%A6%E3%82%A4%E3%83%B3%E3%83%A1%E3%82%A4%E3%82%AF",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -5967,7 +6903,8 @@
       "定番",
       "sns",
       "relation"
-    ]
+    ],
+    "buzz": "定番"
   },
   {
     "slug": "naazenaaze",
@@ -6002,7 +6939,13 @@
     "sources": [
       {
         "title": "原田英語「なぁぜなぁぜ」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E3%81%AA%E3%81%81%E3%81%9C%E3%81%AA%E3%81%81%E3%81%9C"
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%81%AA%E3%81%81%E3%81%9C%E3%81%AA%E3%81%81%E3%81%9C",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -6016,7 +6959,8 @@
       "sns",
       "emotion",
       "aizuchi"
-    ]
+    ],
+    "buzz": "死語・懐かし"
   },
   {
     "slug": "nisennijuuyonenmondai",
@@ -6049,7 +6993,13 @@
     "sources": [
       {
         "title": "原田英語「2024年問題」",
-        "url": "https://www.haradaeigo.com/slang/ja/2024%E5%B9%B4%E5%95%8F%E9%A1%8C"
+        "url": "https://www.haradaeigo.com/slang/ja/2024%E5%B9%B4%E5%95%8F%E9%A1%8C",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -6060,7 +7010,8 @@
       "2020s",
       "定番",
       "relation"
-    ]
+    ],
+    "buzz": "定番"
   },
   {
     "slug": "neochimochimochi",
@@ -6094,7 +7045,13 @@
     "sources": [
       {
         "title": "原田英語「寝落ちもちもち」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E5%AF%9D%E8%90%BD%E3%81%A1%E3%82%82%E3%81%A1%E3%82%82%E3%81%A1"
+        "url": "https://www.haradaeigo.com/slang/ja/%E5%AF%9D%E8%90%BD%E3%81%A1%E3%82%82%E3%81%A1%E3%82%82%E3%81%A1",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -6106,7 +7063,8 @@
       "定番",
       "sns",
       "relation"
-    ]
+    ],
+    "buzz": "定番"
   },
   {
     "slug": "nenshuunokabe",
@@ -6134,12 +7092,18 @@
     "first_seen": "2023年頃",
     "era": "2020s",
     "eraConfidence": "exact",
-    "status": "旬",
+    "status": "定番",
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E5%B9%B4%E5%8F%8E%E3%81%AE%E5%A3%81",
     "sources": [
       {
         "title": "原田英語「年収の壁」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E5%B9%B4%E5%8F%8E%E3%81%AE%E5%A3%81"
+        "url": "https://www.haradaeigo.com/slang/ja/%E5%B9%B4%E5%8F%8E%E3%81%AE%E5%A3%81",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -6151,7 +7115,8 @@
       "毎日見る",
       "旬",
       "relation"
-    ]
+    ],
+    "buzz": "毎日見る"
   },
   {
     "slug": "nonderi",
@@ -6181,12 +7146,18 @@
     "first_seen": "2023年頃",
     "era": "2020s",
     "eraConfidence": "exact",
-    "status": "旬",
+    "status": "定番",
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%83%8E%E3%83%B3%E3%83%87%E3%83%AA",
     "sources": [
       {
         "title": "原田英語「ノンデリ」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E3%83%8E%E3%83%B3%E3%83%87%E3%83%AA"
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%83%8E%E3%83%B3%E3%83%87%E3%83%AA",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -6200,7 +7171,8 @@
       "sns",
       "emotion",
       "relation"
-    ]
+    ],
+    "buzz": "毎日見る"
   },
   {
     "slug": "harushineeshon",
@@ -6233,7 +7205,13 @@
     "sources": [
       {
         "title": "原田英語「ハルシネーション」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E3%83%8F%E3%83%AB%E3%82%B7%E3%83%8D%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3"
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%83%8F%E3%83%AB%E3%82%B7%E3%83%8D%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -6244,7 +7222,8 @@
       "2020s",
       "定番",
       "sns"
-    ]
+    ],
+    "buzz": "定番"
   },
   {
     "slug": "bareekoa",
@@ -6277,7 +7256,13 @@
     "sources": [
       {
         "title": "原田英語「バレエコア」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E3%83%90%E3%83%AC%E3%82%A8%E3%82%B3%E3%82%A2"
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%83%90%E3%83%AC%E3%82%A8%E3%82%B3%E3%82%A2",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -6289,7 +7274,9 @@
       "ちょい古",
       "定番",
       "relation"
-    ]
+    ],
+    "buzz": "ちょい古",
+    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）"
   },
   {
     "slug": "hikinikudesu",
@@ -6323,7 +7310,13 @@
     "sources": [
       {
         "title": "原田英語「ひき肉です」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E3%81%B2%E3%81%8D%E8%82%89%E3%81%A7%E3%81%99"
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%81%B2%E3%81%8D%E8%82%89%E3%81%A7%E3%81%99",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -6336,7 +7329,8 @@
       "死語",
       "sns",
       "aizuchi"
-    ]
+    ],
+    "buzz": "死語・懐かし"
   },
   {
     "slug": "hisukoubun",
@@ -6356,12 +7350,12 @@
     "nuance": "朋友之间可用，对上级或正式场合避免。",
     "examples": [
       {
-        "ja": "「ちょっと味薄いかも」「じゃあもう一生作らないね」ってヒス構文やめて",
-        "zh": "「味道有点淡」「那我以后一辈子不做饭了」——别用抓狂句式。"
+        "ja": "「味薄い」「じゃあもう作らない」—ヒス構文やめて",
+        "zh": "「有点淡」「那以后不做了」——别用抓狂句式。"
       },
       {
-        "ja": "\"It&#39;s a little bland.\" \"Fine, I&#39;ll never cook again.\" Stop with the dramatic guilt-trip!",
-        "zh": "“有点淡。”“好，我以后再也不做饭了。”别用抓狂句式！"
+        "ja": "「ちょっと味薄い」「じゃあもう一生作らない」はヒス構文",
+        "zh": "「有点淡」「那我以后一辈子不做」就是抓狂句式。"
       }
     ],
     "first_seen": "2023年頃",
@@ -6372,7 +7366,13 @@
     "sources": [
       {
         "title": "原田英語「ヒス構文」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E3%83%92%E3%82%B9%E6%A7%8B%E6%96%87"
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%83%92%E3%82%B9%E6%A7%8B%E6%96%87",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -6387,7 +7387,9 @@
       "emotion",
       "aizuchi",
       "relation"
-    ]
+    ],
+    "buzz": "ちょい古",
+    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）"
   },
   {
     "slug": "fukihara",
@@ -6421,7 +7423,13 @@
     "sources": [
       {
         "title": "原田英語「フキハラ」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E3%83%95%E3%82%AD%E3%83%8F%E3%83%A9"
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%83%95%E3%82%AD%E3%83%8F%E3%83%A9",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -6433,7 +7441,8 @@
       "定番",
       "sns",
       "emotion"
-    ]
+    ],
+    "buzz": "定番"
   },
   {
     "slug": "purui",
@@ -6467,7 +7476,13 @@
     "sources": [
       {
         "title": "原田英語「プルい」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E3%83%97%E3%83%AB%E3%81%84"
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%83%97%E3%83%AB%E3%81%84",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -6479,7 +7494,8 @@
       "定番",
       "sns",
       "relation"
-    ]
+    ],
+    "buzz": "定番"
   },
   {
     "slug": "puronputo",
@@ -6513,7 +7529,13 @@
     "sources": [
       {
         "title": "原田英語「プロンプト」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E3%83%97%E3%83%AD%E3%83%B3%E3%83%97%E3%83%88"
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%83%97%E3%83%AD%E3%83%B3%E3%83%97%E3%83%88",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -6526,7 +7548,9 @@
       "旬",
       "sns",
       "relation"
-    ]
+    ],
+    "buzz": "今バズり中",
+    "status_basis": "来源バズ度=今バズり中（2026 回热，非首次流行）"
   },
   {
     "slug": "mainahokenshou",
@@ -6547,19 +7571,25 @@
         "zh": "在医院读不出个人编号保险证，急死了。"
       },
       {
-        "ja": "マイナ保険証まだ登録してないけど、資格確認書で大丈夫なんだっけ？",
-        "zh": "还没登记个人编号保险证，用资格确认书行吗？"
+        "ja": "マイナ保険証まだだけど、資格確認書で大丈夫？",
+        "zh": "还没办个人编号保险证，资格确认书行吗？"
       }
     ],
     "first_seen": "2023年頃",
     "era": "2020s",
     "eraConfidence": "exact",
-    "status": "旬",
+    "status": "定番",
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%83%9E%E3%82%A4%E3%83%8A%E4%BF%9D%E9%99%BA%E8%A8%BC",
     "sources": [
       {
         "title": "原田英語「マイナ保険証」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E3%83%9E%E3%82%A4%E3%83%8A%E4%BF%9D%E9%99%BA%E8%A8%BC"
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%83%9E%E3%82%A4%E3%83%8A%E4%BF%9D%E9%99%BA%E8%A8%BC",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -6571,7 +7601,8 @@
       "毎日見る",
       "旬",
       "relation"
-    ]
+    ],
+    "buzz": "毎日見る"
   },
   {
     "slug": "miimu",
@@ -6601,12 +7632,18 @@
     "first_seen": "2023年頃",
     "era": "2020s",
     "eraConfidence": "exact",
-    "status": "旬",
+    "status": "定番",
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%83%9F%E3%83%BC%E3%83%A0",
     "sources": [
       {
         "title": "原田英語「ミーム」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E3%83%9F%E3%83%BC%E3%83%A0"
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%83%9F%E3%83%BC%E3%83%A0",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -6620,7 +7657,8 @@
       "sns",
       "aizuchi",
       "relation"
-    ]
+    ],
+    "buzz": "毎日見る"
   },
   {
     "slug": "yakuzen",
@@ -6654,7 +7692,13 @@
     "sources": [
       {
         "title": "原田英語「薬膳」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E8%96%AC%E8%86%B3"
+        "url": "https://www.haradaeigo.com/slang/ja/%E8%96%AC%E8%86%B3",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -6666,7 +7710,8 @@
       "定番",
       "sns",
       "relation"
-    ]
+    ],
+    "buzz": "定番"
   },
   {
     "slug": "yonenburi",
@@ -6699,7 +7744,13 @@
     "sources": [
       {
         "title": "原田英語「4年ぶり」",
-        "url": "https://www.haradaeigo.com/slang/ja/4%E5%B9%B4%E3%81%B6%E3%82%8A"
+        "url": "https://www.haradaeigo.com/slang/ja/4%E5%B9%B4%E3%81%B6%E3%82%8A",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -6711,7 +7762,8 @@
       "死語・懐かし",
       "死語",
       "relation"
-    ]
+    ],
+    "buzz": "死語・懐かし"
   },
   {
     "slug": "riposuto",
@@ -6745,7 +7797,13 @@
     "sources": [
       {
         "title": "原田英語「リポスト」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E3%83%AA%E3%83%9D%E3%82%B9%E3%83%88"
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%83%AA%E3%83%9D%E3%82%B9%E3%83%88",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -6757,7 +7815,8 @@
       "定番",
       "sns",
       "relation"
-    ]
+    ],
+    "buzz": "定番"
   },
   {
     "slug": "wassaa",
@@ -6787,12 +7846,18 @@
     "first_seen": "2023年頃",
     "era": "2020s",
     "eraConfidence": "exact",
-    "status": "旬",
+    "status": "定番",
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%82%8F%E3%81%A3%E3%81%95%E3%83%BC",
     "sources": [
       {
         "title": "原田英語「わっさー」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E3%82%8F%E3%81%A3%E3%81%95%E3%83%BC"
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%82%8F%E3%81%A3%E3%81%95%E3%83%BC",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -6806,7 +7871,8 @@
       "sns",
       "aizuchi",
       "relation"
-    ]
+    ],
+    "buzz": "毎日見る"
   },
   {
     "slug": "wanhonneiru",
@@ -6840,7 +7906,13 @@
     "sources": [
       {
         "title": "原田英語「ワンホンネイル」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E3%83%AF%E3%83%B3%E3%83%9B%E3%83%B3%E3%83%8D%E3%82%A4%E3%83%AB"
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%83%AF%E3%83%B3%E3%83%9B%E3%83%B3%E3%83%8D%E3%82%A4%E3%83%AB",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -6852,7 +7924,8 @@
       "定番",
       "sns",
       "relation"
-    ]
+    ],
+    "buzz": "定番"
   },
   {
     "slug": "ichiihakomeran",
@@ -6886,7 +7959,13 @@
     "sources": [
       {
         "title": "原田英語「1位はコメ欄」",
-        "url": "https://www.haradaeigo.com/slang/ja/1%E4%BD%8D%E3%81%AF%E3%82%B3%E3%83%A1%E6%AC%84"
+        "url": "https://www.haradaeigo.com/slang/ja/1%E4%BD%8D%E3%81%AF%E3%82%B3%E3%83%A1%E6%AC%84",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -6898,7 +7977,8 @@
       "定番",
       "sns",
       "emotion"
-    ]
+    ],
+    "buzz": "定番"
   },
   {
     "slug": "eeaieshi",
@@ -6927,12 +8007,18 @@
     "first_seen": "2022年頃",
     "era": "2020s",
     "eraConfidence": "exact",
-    "status": "旬",
+    "status": "定番",
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/AI%E7%B5%B5%E5%B8%AB",
     "sources": [
       {
         "title": "原田英語「AI絵師」",
-        "url": "https://www.haradaeigo.com/slang/ja/AI%E7%B5%B5%E5%B8%AB"
+        "url": "https://www.haradaeigo.com/slang/ja/AI%E7%B5%B5%E5%B8%AB",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -6945,7 +8031,8 @@
       "旬",
       "sns",
       "relation"
-    ]
+    ],
+    "buzz": "毎日見る"
   },
   {
     "slug": "emubiitiiai",
@@ -6975,12 +8062,18 @@
     "first_seen": "2022年頃",
     "era": "2020s",
     "eraConfidence": "exact",
-    "status": "旬",
+    "status": "定番",
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/MBTI",
     "sources": [
       {
         "title": "原田英語「MBTI」",
-        "url": "https://www.haradaeigo.com/slang/ja/MBTI"
+        "url": "https://www.haradaeigo.com/slang/ja/MBTI",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -6994,7 +8087,8 @@
       "sns",
       "emotion",
       "relation"
-    ]
+    ],
+    "buzz": "毎日見る"
   },
   {
     "slug": "kaiwaikyoku",
@@ -7023,12 +8117,18 @@
     "first_seen": "2022年頃",
     "era": "2020s",
     "eraConfidence": "exact",
-    "status": "旬",
+    "status": "定番",
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E7%95%8C%E9%9A%88%E6%9B%B2",
     "sources": [
       {
         "title": "原田英語「界隈曲」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E7%95%8C%E9%9A%88%E6%9B%B2"
+        "url": "https://www.haradaeigo.com/slang/ja/%E7%95%8C%E9%9A%88%E6%9B%B2",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -7041,7 +8141,8 @@
       "旬",
       "sns",
       "relation"
-    ]
+    ],
+    "buzz": "毎日見る"
   },
   {
     "slug": "kaopantsu",
@@ -7075,7 +8176,13 @@
     "sources": [
       {
         "title": "原田英語「顔パンツ」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E9%A1%94%E3%83%91%E3%83%B3%E3%83%84"
+        "url": "https://www.haradaeigo.com/slang/ja/%E9%A1%94%E3%83%91%E3%83%B3%E3%83%84",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -7088,7 +8195,8 @@
       "死語",
       "emotion",
       "relation"
-    ]
+    ],
+    "buzz": "死語・懐かし"
   },
   {
     "slug": "gasorinhojokin",
@@ -7121,7 +8229,13 @@
     "sources": [
       {
         "title": "原田英語「ガソリン補助金」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E3%82%AC%E3%82%BD%E3%83%AA%E3%83%B3%E8%A3%9C%E5%8A%A9%E9%87%91"
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%82%AC%E3%82%BD%E3%83%AA%E3%83%B3%E8%A3%9C%E5%8A%A9%E9%87%91",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -7132,7 +8246,8 @@
       "2020s",
       "定番",
       "relation"
-    ]
+    ],
+    "buzz": "定番"
   },
   {
     "slug": "kataomoihaato",
@@ -7167,7 +8282,13 @@
     "sources": [
       {
         "title": "原田英語「片思いハート」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E7%89%87%E6%80%9D%E3%81%84%E3%83%8F%E3%83%BC%E3%83%88"
+        "url": "https://www.haradaeigo.com/slang/ja/%E7%89%87%E6%80%9D%E3%81%84%E3%83%8F%E3%83%BC%E3%83%88",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -7181,7 +8302,9 @@
       "sns",
       "emotion",
       "relation"
-    ]
+    ],
+    "buzz": "ちょい古",
+    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）"
   },
   {
     "slug": "kawachii-2",
@@ -7214,7 +8337,13 @@
     "sources": [
       {
         "title": "原田英語「かわちい」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E3%81%8B%E3%82%8F%E3%81%A1%E3%81%84"
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%81%8B%E3%82%8F%E3%81%A1%E3%81%84",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -7226,7 +8355,8 @@
       "定番",
       "JK語",
       "emotion"
-    ]
+    ],
+    "buzz": "定番"
   },
   {
     "slug": "kankokupuri",
@@ -7255,12 +8385,18 @@
     "first_seen": "2022年頃",
     "era": "2020s",
     "eraConfidence": "exact",
-    "status": "旬",
+    "status": "定番",
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E9%9F%93%E5%9B%BD%E3%83%97%E3%83%AA",
     "sources": [
       {
         "title": "原田英語「韓国プリ」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E9%9F%93%E5%9B%BD%E3%83%97%E3%83%AA"
+        "url": "https://www.haradaeigo.com/slang/ja/%E9%9F%93%E5%9B%BD%E3%83%97%E3%83%AA",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -7273,7 +8409,8 @@
       "旬",
       "sns",
       "relation"
-    ]
+    ],
+    "buzz": "毎日見る"
   },
   {
     "slug": "kitsunedansu",
@@ -7307,7 +8444,13 @@
     "sources": [
       {
         "title": "原田英語「きつねダンス」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E3%81%8D%E3%81%A4%E3%81%AD%E3%83%80%E3%83%B3%E3%82%B9"
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%81%8D%E3%81%A4%E3%81%AD%E3%83%80%E3%83%B3%E3%82%B9",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -7320,7 +8463,8 @@
       "死語",
       "sns",
       "relation"
-    ]
+    ],
+    "buzz": "死語・懐かし"
   },
   {
     "slug": "kyapai",
@@ -7337,12 +8481,12 @@
     "nuance": "谁都能用，语感轻松。",
     "examples": [
       {
-        "ja": "動画は YouTube・TikTok・X の公式埋め込みです。▶を押すと読み込みます。削除された動画は表示されなくなります。",
-        "zh": "这周发表加打工，已经到极限了。"
+        "ja": "今週は予定詰めすぎてキャパい",
+        "zh": "这周安排太满，装不下了。"
       },
       {
-        "ja": "キャパいの使い方・例文",
-        "zh": "推し的新情报太多，容量装不下了。"
+        "ja": "推しの供給多すぎてキャパい",
+        "zh": "推的供给太多，容量爆了。"
       }
     ],
     "first_seen": "2022年頃",
@@ -7353,7 +8497,13 @@
     "sources": [
       {
         "title": "原田英語「キャパい」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E3%82%AD%E3%83%A3%E3%83%91%E3%81%84"
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%82%AD%E3%83%A3%E3%83%91%E3%81%84",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -7364,7 +8514,8 @@
       "2020s",
       "定番",
       "emotion"
-    ]
+    ],
+    "buzz": "定番"
   },
   {
     "slug": "gyarupiisu",
@@ -7398,7 +8549,13 @@
     "sources": [
       {
         "title": "原田英語「ギャルピース」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E3%82%AE%E3%83%A3%E3%83%AB%E3%83%94%E3%83%BC%E3%82%B9"
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%82%AE%E3%83%A3%E3%83%AB%E3%83%94%E3%83%BC%E3%82%B9",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -7410,7 +8567,8 @@
       "定番",
       "sns",
       "aizuchi"
-    ]
+    ],
+    "buzz": "定番"
   },
   {
     "slug": "jiiekkusu",
@@ -7444,7 +8602,13 @@
     "sources": [
       {
         "title": "原田英語「GX」",
-        "url": "https://www.haradaeigo.com/slang/ja/GX"
+        "url": "https://www.haradaeigo.com/slang/ja/GX",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -7456,7 +8620,8 @@
       "定番",
       "sns",
       "relation"
-    ]
+    ],
+    "buzz": "定番"
   },
   {
     "slug": "shurinkufureeshon",
@@ -7489,7 +8654,13 @@
     "sources": [
       {
         "title": "原田英語「シュリンクフレーション」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E3%82%B7%E3%83%A5%E3%83%AA%E3%83%B3%E3%82%AF%E3%83%95%E3%83%AC%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3"
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%82%B7%E3%83%A5%E3%83%AA%E3%83%B3%E3%82%AF%E3%83%95%E3%83%AC%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -7501,7 +8672,9 @@
       "ちょい古",
       "定番",
       "relation"
-    ]
+    ],
+    "buzz": "ちょい古",
+    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）"
   },
   {
     "slug": "junyokumeiku",
@@ -7535,7 +8708,13 @@
     "sources": [
       {
         "title": "原田英語「純欲メイク」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E7%B4%94%E6%AC%B2%E3%83%A1%E3%82%A4%E3%82%AF"
+        "url": "https://www.haradaeigo.com/slang/ja/%E7%B4%94%E6%AC%B2%E3%83%A1%E3%82%A4%E3%82%AF",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -7548,7 +8727,9 @@
       "定番",
       "sns",
       "relation"
-    ]
+    ],
+    "buzz": "ちょい古",
+    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）"
   },
   {
     "slug": "sukimabaito",
@@ -7577,12 +8758,18 @@
     "first_seen": "2022年頃",
     "era": "2020s",
     "eraConfidence": "exact",
-    "status": "旬",
+    "status": "定番",
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%82%B9%E3%82%AD%E3%83%9E%E3%83%90%E3%82%A4%E3%83%88",
     "sources": [
       {
         "title": "原田英語「スキマバイト」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E3%82%B9%E3%82%AD%E3%83%9E%E3%83%90%E3%82%A4%E3%83%88"
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%82%B9%E3%82%AD%E3%83%9E%E3%83%90%E3%82%A4%E3%83%88",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -7595,7 +8782,8 @@
       "旬",
       "sns",
       "relation"
-    ]
+    ],
+    "buzz": "毎日見る"
   },
   {
     "slug": "sutosaba",
@@ -7624,12 +8812,18 @@
     "first_seen": "2022年頃",
     "era": "2020s",
     "eraConfidence": "exact",
-    "status": "旬",
+    "status": "定番",
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%82%B9%E3%83%88%E9%AF%96",
     "sources": [
       {
         "title": "原田英語「スト鯖」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E3%82%B9%E3%83%88%E9%AF%96"
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%82%B9%E3%83%88%E9%AF%96",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -7642,7 +8836,8 @@
       "旬",
       "sns",
       "relation"
-    ]
+    ],
+    "buzz": "毎日見る"
   },
   {
     "slug": "sumahoshorudaa",
@@ -7676,7 +8871,13 @@
     "sources": [
       {
         "title": "原田英語「スマホショルダー」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E3%82%B9%E3%83%9E%E3%83%9B%E3%82%B7%E3%83%A7%E3%83%AB%E3%83%80%E3%83%BC"
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%82%B9%E3%83%9E%E3%83%9B%E3%82%B7%E3%83%A7%E3%83%AB%E3%83%80%E3%83%BC",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -7688,7 +8889,8 @@
       "定番",
       "sns",
       "relation"
-    ]
+    ],
+    "buzz": "定番"
   },
   {
     "slug": "chuki",
@@ -7723,7 +8925,13 @@
     "sources": [
       {
         "title": "原田英語「ちゅき」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E3%81%A1%E3%82%85%E3%81%8D"
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%81%A1%E3%82%85%E3%81%8D",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -7738,7 +8946,9 @@
       "sns",
       "emotion",
       "relation"
-    ]
+    ],
+    "buzz": "ちょい古",
+    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）"
   },
   {
     "slug": "chounettaiya",
@@ -7771,7 +8981,13 @@
     "sources": [
       {
         "title": "原田英語「超熱帯夜」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E8%B6%85%E7%86%B1%E5%B8%AF%E5%A4%9C"
+        "url": "https://www.haradaeigo.com/slang/ja/%E8%B6%85%E7%86%B1%E5%B8%AF%E5%A4%9C",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -7782,7 +8998,8 @@
       "2020s",
       "定番",
       "sns"
-    ]
+    ],
+    "buzz": "定番"
   },
   {
     "slug": "temaedori",
@@ -7815,7 +9032,13 @@
     "sources": [
       {
         "title": "原田英語「てまえどり」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E3%81%A6%E3%81%BE%E3%81%88%E3%81%A9%E3%82%8A"
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%81%A6%E3%81%BE%E3%81%88%E3%81%A9%E3%82%8A",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -7827,7 +9050,9 @@
       "ちょい古",
       "定番",
       "aizuchi"
-    ]
+    ],
+    "buzz": "ちょい古",
+    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）"
   },
   {
     "slug": "tenshikaiwai",
@@ -7862,7 +9087,13 @@
     "sources": [
       {
         "title": "原田英語「天使界隈」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E5%A4%A9%E4%BD%BF%E7%95%8C%E9%9A%88"
+        "url": "https://www.haradaeigo.com/slang/ja/%E5%A4%A9%E4%BD%BF%E7%95%8C%E9%9A%88",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -7875,7 +9106,8 @@
       "sns",
       "emotion",
       "relation"
-    ]
+    ],
+    "buzz": "定番"
   },
   {
     "slug": "denshichoubohozonhou",
@@ -7909,7 +9141,13 @@
     "sources": [
       {
         "title": "原田英語「電子帳簿保存法」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E9%9B%BB%E5%AD%90%E5%B8%B3%E7%B0%BF%E4%BF%9D%E5%AD%98%E6%B3%95"
+        "url": "https://www.haradaeigo.com/slang/ja/%E9%9B%BB%E5%AD%90%E5%B8%B3%E7%B0%BF%E4%BF%9D%E5%AD%98%E6%B3%95",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -7922,7 +9160,9 @@
       "定番",
       "sns",
       "relation"
-    ]
+    ],
+    "buzz": "ちょい古",
+    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）"
   },
   {
     "slug": "tokkyuujubutsu",
@@ -7956,7 +9196,13 @@
     "sources": [
       {
         "title": "原田英語「特級呪物」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E7%89%B9%E7%B4%9A%E5%91%AA%E7%89%A9"
+        "url": "https://www.haradaeigo.com/slang/ja/%E7%89%B9%E7%B4%9A%E5%91%AA%E7%89%A9",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -7968,7 +9214,8 @@
       "定番",
       "sns",
       "emotion"
-    ]
+    ],
+    "buzz": "定番"
   },
   {
     "slug": "naunau",
@@ -7998,7 +9245,13 @@
     "sources": [
       {
         "title": "原田英語「NauNau」",
-        "url": "https://www.haradaeigo.com/slang/ja/NauNau"
+        "url": "https://www.haradaeigo.com/slang/ja/NauNau",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -8010,7 +9263,9 @@
       "定番",
       "sns",
       "relation"
-    ]
+    ],
+    "buzz": "定番",
+    "romaji_kind": "acronym"
   },
   {
     "slug": "neagerasshu",
@@ -8038,12 +9293,18 @@
     "first_seen": "2022年頃",
     "era": "2020s",
     "eraConfidence": "exact",
-    "status": "旬",
+    "status": "定番",
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E5%80%A4%E4%B8%8A%E3%81%92%E3%83%A9%E3%83%83%E3%82%B7%E3%83%A5",
     "sources": [
       {
         "title": "原田英語「値上げラッシュ」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E5%80%A4%E4%B8%8A%E3%81%92%E3%83%A9%E3%83%83%E3%82%B7%E3%83%A5"
+        "url": "https://www.haradaeigo.com/slang/ja/%E5%80%A4%E4%B8%8A%E3%81%92%E3%83%A9%E3%83%83%E3%82%B7%E3%83%A5",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -8055,7 +9316,8 @@
       "毎日見る",
       "旬",
       "relation"
-    ]
+    ],
+    "buzz": "毎日見る"
   },
   {
     "slug": "nendokakou",
@@ -8090,7 +9352,13 @@
     "sources": [
       {
         "title": "原田英語「粘土加工」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E7%B2%98%E5%9C%9F%E5%8A%A0%E5%B7%A5"
+        "url": "https://www.haradaeigo.com/slang/ja/%E7%B2%98%E5%9C%9F%E5%8A%A0%E5%B7%A5",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -8104,7 +9372,8 @@
       "sns",
       "emotion",
       "relation"
-    ]
+    ],
+    "buzz": "死語・懐かし"
   },
   {
     "slug": "bakurokei",
@@ -8138,7 +9407,13 @@
     "sources": [
       {
         "title": "原田英語「暴露系」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E6%9A%B4%E9%9C%B2%E7%B3%BB"
+        "url": "https://www.haradaeigo.com/slang/ja/%E6%9A%B4%E9%9C%B2%E7%B3%BB",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -8150,7 +9425,8 @@
       "定番",
       "sns",
       "relation"
-    ]
+    ],
+    "buzz": "定番"
   },
   {
     "slug": "hadakanri",
@@ -8178,12 +9454,18 @@
     "first_seen": "2022年頃",
     "era": "2020s",
     "eraConfidence": "exact",
-    "status": "旬",
+    "status": "定番",
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E8%82%8C%E7%AE%A1%E7%90%86",
     "sources": [
       {
         "title": "原田英語「肌管理」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E8%82%8C%E7%AE%A1%E7%90%86"
+        "url": "https://www.haradaeigo.com/slang/ja/%E8%82%8C%E7%AE%A1%E7%90%86",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -8195,7 +9477,8 @@
       "毎日見る",
       "旬",
       "sns"
-    ]
+    ],
+    "buzz": "毎日見る"
   },
   {
     "slug": "hatachinotsudoi",
@@ -8228,7 +9511,13 @@
     "sources": [
       {
         "title": "原田英語「二十歳の集い」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E4%BA%8C%E5%8D%81%E6%AD%B3%E3%81%AE%E9%9B%86%E3%81%84"
+        "url": "https://www.haradaeigo.com/slang/ja/%E4%BA%8C%E5%8D%81%E6%AD%B3%E3%81%AE%E9%9B%86%E3%81%84",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -8239,7 +9528,8 @@
       "2020s",
       "定番",
       "relation"
-    ]
+    ],
+    "buzz": "定番"
   },
   {
     "slug": "hannoushuu",
@@ -8274,7 +9564,13 @@
     "sources": [
       {
         "title": "原田英語「反応集」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E5%8F%8D%E5%BF%9C%E9%9B%86"
+        "url": "https://www.haradaeigo.com/slang/ja/%E5%8F%8D%E5%BF%9C%E9%9B%86",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -8287,7 +9583,8 @@
       "sns",
       "emotion",
       "relation"
-    ]
+    ],
+    "buzz": "定番"
   },
   {
     "slug": "biiriaru",
@@ -8321,7 +9618,13 @@
     "sources": [
       {
         "title": "原田英語「BeReal」",
-        "url": "https://www.haradaeigo.com/slang/ja/BeReal"
+        "url": "https://www.haradaeigo.com/slang/ja/BeReal",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -8333,7 +9636,8 @@
       "定番",
       "sns",
       "relation"
-    ]
+    ],
+    "buzz": "定番"
   },
   {
     "slug": "bukkadaka",
@@ -8366,7 +9670,13 @@
     "sources": [
       {
         "title": "原田英語「物価高」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E7%89%A9%E4%BE%A1%E9%AB%98"
+        "url": "https://www.haradaeigo.com/slang/ja/%E7%89%A9%E4%BE%A1%E9%AB%98",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -8378,7 +9688,9 @@
       "今バズり中",
       "旬",
       "relation"
-    ]
+    ],
+    "buzz": "今バズり中",
+    "status_basis": "来源バズ度=今バズり中（2026 回热，非首次流行）"
   },
   {
     "slug": "bukkadakataisaku",
@@ -8406,12 +9718,18 @@
     "first_seen": "2022年頃",
     "era": "2020s",
     "eraConfidence": "exact",
-    "status": "旬",
+    "status": "定番",
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E7%89%A9%E4%BE%A1%E9%AB%98%E5%AF%BE%E7%AD%96",
     "sources": [
       {
         "title": "原田英語「物価高対策」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E7%89%A9%E4%BE%A1%E9%AB%98%E5%AF%BE%E7%AD%96"
+        "url": "https://www.haradaeigo.com/slang/ja/%E7%89%A9%E4%BE%A1%E9%AB%98%E5%AF%BE%E7%AD%96",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -8423,7 +9741,8 @@
       "毎日見る",
       "旬",
       "sns"
-    ]
+    ],
+    "buzz": "毎日見る"
   },
   {
     "slug": "murakamisama",
@@ -8456,7 +9775,13 @@
     "sources": [
       {
         "title": "原田英語「村神様」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E6%9D%91%E7%A5%9E%E6%A7%98"
+        "url": "https://www.haradaeigo.com/slang/ja/%E6%9D%91%E7%A5%9E%E6%A7%98",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -8468,7 +9793,8 @@
       "死語・懐かし",
       "死語",
       "relation"
-    ]
+    ],
+    "buzz": "死語・懐かし"
   },
   {
     "slug": "risukiringu",
@@ -8497,12 +9823,18 @@
     "first_seen": "2022年頃",
     "era": "2020s",
     "eraConfidence": "exact",
-    "status": "旬",
+    "status": "定番",
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%83%AA%E3%82%B9%E3%82%AD%E3%83%AA%E3%83%B3%E3%82%B0",
     "sources": [
       {
         "title": "原田英語「リスキリング」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E3%83%AA%E3%82%B9%E3%82%AD%E3%83%AA%E3%83%B3%E3%82%B0"
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%83%AA%E3%82%B9%E3%82%AD%E3%83%AA%E3%83%B3%E3%82%B0",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -8515,7 +9847,8 @@
       "旬",
       "sns",
       "relation"
-    ]
+    ],
+    "buzz": "毎日見る"
   },
   {
     "slug": "waruienyasu",
@@ -8548,7 +9881,13 @@
     "sources": [
       {
         "title": "原田英語「悪い円安」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E6%82%AA%E3%81%84%E5%86%86%E5%AE%89"
+        "url": "https://www.haradaeigo.com/slang/ja/%E6%82%AA%E3%81%84%E5%86%86%E5%AE%89",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -8560,7 +9899,9 @@
       "ちょい古",
       "定番",
       "relation"
-    ]
+    ],
+    "buzz": "ちょい古",
+    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）"
   },
   {
     "slug": "asease",
@@ -8593,7 +9934,13 @@
     "sources": [
       {
         "title": "原田英語「アセアセ」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E3%82%A2%E3%82%BB%E3%82%A2%E3%82%BB"
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%82%A2%E3%82%BB%E3%82%A2%E3%82%BB",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -8606,7 +9953,9 @@
       "JK語",
       "定番",
       "relation"
-    ]
+    ],
+    "buzz": "ちょい古",
+    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）"
   },
   {
     "slug": "werubiiingu",
@@ -8636,12 +9985,18 @@
     "first_seen": "2021年頃",
     "era": "2020s",
     "eraConfidence": "exact",
-    "status": "旬",
+    "status": "定番",
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%82%A6%E3%82%A7%E3%83%AB%E3%83%93%E3%83%BC%E3%82%A4%E3%83%B3%E3%82%B0",
     "sources": [
       {
         "title": "原田英語「ウェルビーイング」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E3%82%A6%E3%82%A7%E3%83%AB%E3%83%93%E3%83%BC%E3%82%A4%E3%83%B3%E3%82%B0"
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%82%A6%E3%82%A7%E3%83%AB%E3%83%93%E3%83%BC%E3%82%A4%E3%83%B3%E3%82%B0",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -8655,7 +10010,8 @@
       "sns",
       "emotion",
       "relation"
-    ]
+    ],
+    "buzz": "毎日見る"
   },
   {
     "slug": "usseewa",
@@ -8688,7 +10044,13 @@
     "sources": [
       {
         "title": "原田英語「うっせぇわ」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E3%81%86%E3%81%A3%E3%81%9B%E3%81%87%E3%82%8F"
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%81%86%E3%81%A3%E3%81%9B%E3%81%87%E3%82%8F",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -8700,7 +10062,9 @@
       "ちょい古",
       "定番",
       "relation"
-    ]
+    ],
+    "buzz": "ちょい古",
+    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）"
   },
   {
     "slug": "urufukatto",
@@ -8734,7 +10098,13 @@
     "sources": [
       {
         "title": "原田英語「ウルフカット」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E3%82%A6%E3%83%AB%E3%83%95%E3%82%AB%E3%83%83%E3%83%88"
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%82%A6%E3%83%AB%E3%83%95%E3%82%AB%E3%83%83%E3%83%88",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -8746,7 +10116,8 @@
       "定番",
       "sns",
       "relation"
-    ]
+    ],
+    "buzz": "定番"
   },
   {
     "slug": "oshikatsu",
@@ -8780,7 +10151,13 @@
     "sources": [
       {
         "title": "原田英語「推し活」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E6%8E%A8%E3%81%97%E6%B4%BB"
+        "url": "https://www.haradaeigo.com/slang/ja/%E6%8E%A8%E3%81%97%E6%B4%BB",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -8793,7 +10170,9 @@
       "旬",
       "sns",
       "relation"
-    ]
+    ],
+    "buzz": "今バズり中",
+    "status_basis": "来源バズ度=今バズり中（2026 回热，非首次流行）"
   },
   {
     "slug": "obasankoubun",
@@ -8828,7 +10207,13 @@
     "sources": [
       {
         "title": "原田英語「おばさん構文」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E3%81%8A%E3%81%B0%E3%81%95%E3%82%93%E6%A7%8B%E6%96%87"
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%81%8A%E3%81%B0%E3%81%95%E3%82%93%E6%A7%8B%E6%96%87",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -8841,7 +10226,8 @@
       "sns",
       "aizuchi",
       "relation"
-    ]
+    ],
+    "buzz": "定番"
   },
   {
     "slug": "oyagacha",
@@ -8875,7 +10261,13 @@
     "sources": [
       {
         "title": "原田英語「親ガチャ」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E8%A6%AA%E3%82%AC%E3%83%81%E3%83%A3"
+        "url": "https://www.haradaeigo.com/slang/ja/%E8%A6%AA%E3%82%AC%E3%83%81%E3%83%A3",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -8887,7 +10279,8 @@
       "定番",
       "sns",
       "relation"
-    ]
+    ],
+    "buzz": "定番"
   },
   {
     "slug": "ongenka",
@@ -8920,7 +10313,13 @@
     "sources": [
       {
         "title": "原田英語「音源化」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E9%9F%B3%E6%BA%90%E5%8C%96"
+        "url": "https://www.haradaeigo.com/slang/ja/%E9%9F%B3%E6%BA%90%E5%8C%96",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -8931,7 +10330,8 @@
       "2020s",
       "定番",
       "sns"
-    ]
+    ],
+    "buzz": "定番"
   },
   {
     "slug": "kikikuru",
@@ -8964,7 +10364,13 @@
     "sources": [
       {
         "title": "原田英語「キキクル」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E3%82%AD%E3%82%AD%E3%82%AF%E3%83%AB"
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%82%AD%E3%82%AD%E3%82%AF%E3%83%AB",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -8975,7 +10381,8 @@
       "2020s",
       "定番",
       "sns"
-    ]
+    ],
+    "buzz": "定番"
   },
   {
     "slug": "kimazu",
@@ -9008,7 +10415,13 @@
     "sources": [
       {
         "title": "原田英語「きまず」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E3%81%8D%E3%81%BE%E3%81%9A"
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%81%8D%E3%81%BE%E3%81%9A",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -9020,7 +10433,8 @@
       "定番",
       "JK語",
       "emotion"
-    ]
+    ],
+    "buzz": "定番"
   },
   {
     "slug": "kimazetto",
@@ -9053,7 +10467,13 @@
     "sources": [
       {
         "title": "原田英語「きまZ」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E3%81%8D%E3%81%BEZ"
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%81%8D%E3%81%BEZ",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -9066,7 +10486,8 @@
       "JK語",
       "死語",
       "sns"
-    ]
+    ],
+    "buzz": "死語・懐かし"
   },
   {
     "slug": "gyarumaindo",
@@ -9096,12 +10517,18 @@
     "first_seen": "2021年頃",
     "era": "2020s",
     "eraConfidence": "exact",
-    "status": "旬",
+    "status": "定番",
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%82%AE%E3%83%A3%E3%83%AB%E3%83%9E%E3%82%A4%E3%83%B3%E3%83%89",
     "sources": [
       {
         "title": "原田英語「ギャルマインド」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E3%82%AE%E3%83%A3%E3%83%AB%E3%83%9E%E3%82%A4%E3%83%B3%E3%83%89"
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%82%AE%E3%83%A3%E3%83%AB%E3%83%9E%E3%82%A4%E3%83%B3%E3%83%89",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -9115,7 +10542,8 @@
       "sns",
       "emotion",
       "relation"
-    ]
+    ],
+    "buzz": "毎日見る"
   },
   {
     "slug": "kyoutsuutesuto",
@@ -9143,12 +10571,18 @@
     "first_seen": "2021年頃",
     "era": "2020s",
     "eraConfidence": "exact",
-    "status": "旬",
+    "status": "定番",
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E5%85%B1%E9%80%9A%E3%83%86%E3%82%B9%E3%83%88",
     "sources": [
       {
         "title": "原田英語「共通テスト」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E5%85%B1%E9%80%9A%E3%83%86%E3%82%B9%E3%83%88"
+        "url": "https://www.haradaeigo.com/slang/ja/%E5%85%B1%E9%80%9A%E3%83%86%E3%82%B9%E3%83%88",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -9160,7 +10594,8 @@
       "毎日見る",
       "旬",
       "sns"
-    ]
+    ],
+    "buzz": "毎日見る"
   },
   {
     "slug": "kyoute",
@@ -9188,12 +10623,18 @@
     "first_seen": "2021年頃",
     "era": "2020s",
     "eraConfidence": "exact",
-    "status": "旬",
+    "status": "定番",
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E5%85%B1%E3%83%86",
     "sources": [
       {
         "title": "原田英語「共テ」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E5%85%B1%E3%83%86"
+        "url": "https://www.haradaeigo.com/slang/ja/%E5%85%B1%E3%83%86",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -9205,7 +10646,8 @@
       "毎日見る",
       "旬",
       "relation"
-    ]
+    ],
+    "buzz": "毎日見る"
   },
   {
     "slug": "kinkyuuanzenkakuho",
@@ -9238,7 +10680,13 @@
     "sources": [
       {
         "title": "原田英語「緊急安全確保」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E7%B7%8A%E6%80%A5%E5%AE%89%E5%85%A8%E7%A2%BA%E4%BF%9D"
+        "url": "https://www.haradaeigo.com/slang/ja/%E7%B7%8A%E6%80%A5%E5%AE%89%E5%85%A8%E7%A2%BA%E4%BF%9D",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -9250,7 +10698,9 @@
       "ちょい古",
       "定番",
       "relation"
-    ]
+    ],
+    "buzz": "ちょい古",
+    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）"
   },
   {
     "slug": "kunigacha",
@@ -9284,7 +10734,13 @@
     "sources": [
       {
         "title": "原田英語「国ガチャ」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E5%9B%BD%E3%82%AC%E3%83%81%E3%83%A3"
+        "url": "https://www.haradaeigo.com/slang/ja/%E5%9B%BD%E3%82%AC%E3%83%81%E3%83%A3",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -9296,7 +10752,8 @@
       "定番",
       "sns",
       "relation"
-    ]
+    ],
+    "buzz": "定番"
   },
   {
     "slug": "kubirehea",
@@ -9329,7 +10786,13 @@
     "sources": [
       {
         "title": "原田英語「くびれヘア」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E3%81%8F%E3%81%B3%E3%82%8C%E3%83%98%E3%82%A2"
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%81%8F%E3%81%B3%E3%82%8C%E3%83%98%E3%82%A2",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -9340,7 +10803,8 @@
       "2020s",
       "定番",
       "relation"
-    ]
+    ],
+    "buzz": "定番"
   },
   {
     "slug": "gurishita",
@@ -9374,7 +10838,13 @@
     "sources": [
       {
         "title": "原田英語「グリ下」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E3%82%B0%E3%83%AA%E4%B8%8B"
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%82%B0%E3%83%AA%E4%B8%8B",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -9386,7 +10856,8 @@
       "定番",
       "sns",
       "relation"
-    ]
+    ],
+    "buzz": "定番"
   },
   {
     "slug": "kuroffuru",
@@ -9419,7 +10890,13 @@
     "sources": [
       {
         "title": "原田英語「クロッフル」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E3%82%AF%E3%83%AD%E3%83%83%E3%83%95%E3%83%AB"
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%82%AF%E3%83%AD%E3%83%83%E3%83%95%E3%83%AB",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -9431,7 +10908,9 @@
       "ちょい古",
       "定番",
       "relation"
-    ]
+    ],
+    "buzz": "ちょい古",
+    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）"
   },
   {
     "slug": "koureishatouhinan",
@@ -9464,7 +10943,13 @@
     "sources": [
       {
         "title": "原田英語「高齢者等避難」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E9%AB%98%E9%BD%A2%E8%80%85%E7%AD%89%E9%81%BF%E9%9B%A3"
+        "url": "https://www.haradaeigo.com/slang/ja/%E9%AB%98%E9%BD%A2%E8%80%85%E7%AD%89%E9%81%BF%E9%9B%A3",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -9476,7 +10961,9 @@
       "ちょい古",
       "定番",
       "relation"
-    ]
+    ],
+    "buzz": "ちょい古",
+    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）"
   },
   {
     "slug": "kogacha",
@@ -9511,7 +10998,13 @@
     "sources": [
       {
         "title": "原田英語「子ガチャ」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E5%AD%90%E3%82%AC%E3%83%81%E3%83%A3"
+        "url": "https://www.haradaeigo.com/slang/ja/%E5%AD%90%E3%82%AC%E3%83%81%E3%83%A3",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -9525,7 +11018,9 @@
       "sns",
       "aizuchi",
       "relation"
-    ]
+    ],
+    "buzz": "ちょい古",
+    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）"
   },
   {
     "slug": "gonzeme",
@@ -9558,7 +11053,13 @@
     "sources": [
       {
         "title": "原田英語「ゴン攻め」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E3%82%B4%E3%83%B3%E6%94%BB%E3%82%81"
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%82%B4%E3%83%B3%E6%94%BB%E3%82%81",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -9570,7 +11071,9 @@
       "ちょい古",
       "定番",
       "relation"
-    ]
+    ],
+    "buzz": "ちょい古",
+    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）"
   },
   {
     "slug": "jeepiishiizetto",
@@ -9587,12 +11090,12 @@
     "nuance": "谁都能用，语感轻松。",
     "examples": [
       {
-        "ja": "「JPCZ」を英語で言うと",
-        "zh": "新闻里说的 JPCZ 是什么？"
+        "ja": "JPCZのせいで、北陸また大雪らしい",
+        "zh": "因为 JPCZ，北陆又大雪。"
       },
       {
-        "ja": "ニュースに出る英語なら、原田英語の「時事英語ナビ」へ。英字ニュースの見出しに出た時事英語を、意味・例文・音声つきで毎朝更新しています。",
-        "zh": "JPCZ 又来了，北陆大雪。"
+        "ja": "JPCZって聞いても、いまいちピンとこない",
+        "zh": "听到 JPCZ 还是不太懂。"
       }
     ],
     "first_seen": "2021年頃",
@@ -9603,7 +11106,13 @@
     "sources": [
       {
         "title": "原田英語「JPCZ」",
-        "url": "https://www.haradaeigo.com/slang/ja/JPCZ"
+        "url": "https://www.haradaeigo.com/slang/ja/JPCZ",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -9614,7 +11123,8 @@
       "2020s",
       "定番",
       "relation"
-    ]
+    ],
+    "buzz": "定番"
   },
   {
     "slug": "joushigacha",
@@ -9647,7 +11157,13 @@
     "sources": [
       {
         "title": "原田英語「上司ガチャ」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E4%B8%8A%E5%8F%B8%E3%82%AC%E3%83%81%E3%83%A3"
+        "url": "https://www.haradaeigo.com/slang/ja/%E4%B8%8A%E5%8F%B8%E3%82%AC%E3%83%81%E3%83%A3",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -9658,7 +11174,8 @@
       "2020s",
       "定番",
       "relation"
-    ]
+    ],
+    "buzz": "定番"
   },
   {
     "slug": "shootaimu",
@@ -9691,7 +11208,13 @@
     "sources": [
       {
         "title": "原田英語「ショータイム」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E3%82%B7%E3%83%A7%E3%83%BC%E3%82%BF%E3%82%A4%E3%83%A0"
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%82%B7%E3%83%A7%E3%83%BC%E3%82%BF%E3%82%A4%E3%83%A0",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -9703,7 +11226,9 @@
       "ちょい古",
       "定番",
       "relation"
-    ]
+    ],
+    "buzz": "ちょい古",
+    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）"
   },
   {
     "slug": "shooto",
@@ -9732,12 +11257,18 @@
     "first_seen": "2021年頃",
     "era": "2020s",
     "eraConfidence": "exact",
-    "status": "旬",
+    "status": "定番",
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%82%B7%E3%83%A7%E3%83%BC%E3%83%88",
     "sources": [
       {
         "title": "原田英語「ショート」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E3%82%B7%E3%83%A7%E3%83%BC%E3%83%88"
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%82%B7%E3%83%A7%E3%83%BC%E3%83%88",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -9750,7 +11281,8 @@
       "旬",
       "sns",
       "relation"
-    ]
+    ],
+    "buzz": "毎日見る"
   },
   {
     "slug": "jinryuu",
@@ -9784,7 +11316,13 @@
     "sources": [
       {
         "title": "原田英語「人流」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E4%BA%BA%E6%B5%81"
+        "url": "https://www.haradaeigo.com/slang/ja/%E4%BA%BA%E6%B5%81",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -9797,7 +11335,8 @@
       "死語",
       "aizuchi",
       "relation"
-    ]
+    ],
+    "buzz": "死語・懐かし"
   },
   {
     "slug": "serufushashinkan",
@@ -9819,8 +11358,8 @@
         "zh": "生日和朋友去自助照相馆拍了。"
       },
       {
-        "ja": "セルフ写真館って、カメラマンいないからふざけたポーズ撮り放題。",
-        "zh": "自助照相馆没摄影师，可以随便拍搞怪 pose。"
+        "ja": "セルフ写真館、カメラマンいないからポーズ撮り放題",
+        "zh": "自助照相馆没摄影师，pose 随便拍。"
       }
     ],
     "first_seen": "2021年頃",
@@ -9831,7 +11370,13 @@
     "sources": [
       {
         "title": "原田英語「セルフ写真館」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E3%82%BB%E3%83%AB%E3%83%95%E5%86%99%E7%9C%9F%E9%A4%A8"
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%82%BB%E3%83%AB%E3%83%95%E5%86%99%E7%9C%9F%E9%A4%A8",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -9843,7 +11388,8 @@
       "定番",
       "sns",
       "relation"
-    ]
+    ],
+    "buzz": "定番"
   },
   {
     "slug": "sobaakyuriasu",
@@ -9860,8 +11406,8 @@
     "nuance": "谁都能用，语感轻松。",
     "examples": [
       {
-        "ja": "飲めないわけじゃないけど、ソバーキュリアス的に今は飲んでない。",
-        "zh": "不是不能喝，只是现在按清醒好奇的方式不喝。"
+        "ja": "飲めないわけじゃないけど、今はソバーキュリアス",
+        "zh": "不是不能喝，只是现在清醒好奇。"
       },
       {
         "ja": "ソバーキュリアスって言うと、なんかおしゃれに聞こえる。",
@@ -9876,7 +11422,13 @@
     "sources": [
       {
         "title": "原田英語「ソバーキュリアス」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E3%82%BD%E3%83%90%E3%83%BC%E3%82%AD%E3%83%A5%E3%83%AA%E3%82%A2%E3%82%B9"
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%82%BD%E3%83%90%E3%83%BC%E3%82%AD%E3%83%A5%E3%83%AA%E3%82%A2%E3%82%B9",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -9888,7 +11440,9 @@
       "ちょい古",
       "定番",
       "relation"
-    ]
+    ],
+    "buzz": "ちょい古",
+    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）"
   },
   {
     "slug": "soretteanatanokansoudesuyone",
@@ -9922,7 +11476,13 @@
     "sources": [
       {
         "title": "原田英語「それってあなたの感想ですよね」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E3%81%9D%E3%82%8C%E3%81%A3%E3%81%A6%E3%81%82%E3%81%AA%E3%81%9F%E3%81%AE%E6%84%9F%E6%83%B3%E3%81%A7%E3%81%99%E3%82%88%E3%81%AD"
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%81%9D%E3%82%8C%E3%81%A3%E3%81%A6%E3%81%82%E3%81%AA%E3%81%9F%E3%81%AE%E6%84%9F%E6%83%B3%E3%81%A7%E3%81%99%E3%82%88%E3%81%AD",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -9934,7 +11494,8 @@
       "定番",
       "sns",
       "relation"
-    ]
+    ],
+    "buzz": "定番"
   },
   {
     "slug": "tasekishikou",
@@ -9963,12 +11524,18 @@
     "first_seen": "2021年頃",
     "era": "2020s",
     "eraConfidence": "exact",
-    "status": "旬",
+    "status": "定番",
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E4%BB%96%E8%B2%AC%E6%80%9D%E8%80%83",
     "sources": [
       {
         "title": "原田英語「他責思考」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E4%BB%96%E8%B2%AC%E6%80%9D%E8%80%83"
+        "url": "https://www.haradaeigo.com/slang/ja/%E4%BB%96%E8%B2%AC%E6%80%9D%E8%80%83",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -9981,7 +11548,8 @@
       "旬",
       "sns",
       "relation"
-    ]
+    ],
+    "buzz": "毎日見る"
   },
   {
     "slug": "chiikawakoubun",
@@ -10016,7 +11584,13 @@
     "sources": [
       {
         "title": "原田英語「ちいかわ構文」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E3%81%A1%E3%81%84%E3%81%8B%E3%82%8F%E6%A7%8B%E6%96%87"
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%81%A1%E3%81%84%E3%81%8B%E3%82%8F%E6%A7%8B%E6%96%87",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -10029,7 +11603,8 @@
       "sns",
       "emotion",
       "aizuchi"
-    ]
+    ],
+    "buzz": "定番"
   },
   {
     "slug": "chuugokumeiku",
@@ -10063,7 +11638,13 @@
     "sources": [
       {
         "title": "原田英語「中国メイク」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E4%B8%AD%E5%9B%BD%E3%83%A1%E3%82%A4%E3%82%AF"
+        "url": "https://www.haradaeigo.com/slang/ja/%E4%B8%AD%E5%9B%BD%E3%83%A1%E3%82%A4%E3%82%AF",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -10075,7 +11656,8 @@
       "定番",
       "sns",
       "relation"
-    ]
+    ],
+    "buzz": "定番"
   },
   {
     "slug": "tokangokko",
@@ -10108,7 +11690,13 @@
     "sources": [
       {
         "title": "原田英語「渡韓ごっこ」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E6%B8%A1%E9%9F%93%E3%81%94%E3%81%A3%E3%81%93"
+        "url": "https://www.haradaeigo.com/slang/ja/%E6%B8%A1%E9%9F%93%E3%81%94%E3%81%A3%E3%81%93",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -10121,7 +11709,8 @@
       "JK語",
       "死語",
       "relation"
-    ]
+    ],
+    "buzz": "死語・懐かし"
   },
   {
     "slug": "totonou",
@@ -10151,12 +11740,18 @@
     "first_seen": "2021年頃",
     "era": "2020s",
     "eraConfidence": "exact",
-    "status": "旬",
+    "status": "定番",
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%81%A8%E3%81%A8%E3%81%AE%E3%81%86",
     "sources": [
       {
         "title": "原田英語「ととのう」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E3%81%A8%E3%81%A8%E3%81%AE%E3%81%86"
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%81%A8%E3%81%A8%E3%81%AE%E3%81%86",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -10170,7 +11765,8 @@
       "sns",
       "emotion",
       "aizuchi"
-    ]
+    ],
+    "buzz": "毎日見る"
   },
   {
     "slug": "donyoko",
@@ -10204,7 +11800,13 @@
     "sources": [
       {
         "title": "原田英語「ドン横」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E3%83%89%E3%83%B3%E6%A8%AA"
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%83%89%E3%83%B3%E6%A8%AA",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -10217,7 +11819,9 @@
       "定番",
       "sns",
       "relation"
-    ]
+    ],
+    "buzz": "ちょい古",
+    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）"
   },
   {
     "slug": "neoshouwa",
@@ -10251,7 +11855,13 @@
     "sources": [
       {
         "title": "原田英語「ネオ昭和」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E3%83%8D%E3%82%AA%E6%98%AD%E5%92%8C"
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%83%8D%E3%82%AA%E6%98%AD%E5%92%8C",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -10263,7 +11873,8 @@
       "定番",
       "sns",
       "relation"
-    ]
+    ],
+    "buzz": "定番"
   },
   {
     "slug": "necchuushoukeikaiaraato",
@@ -10291,12 +11902,18 @@
     "first_seen": "2021年頃",
     "era": "2020s",
     "eraConfidence": "exact",
-    "status": "旬",
+    "status": "定番",
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E7%86%B1%E4%B8%AD%E7%97%87%E8%AD%A6%E6%88%92%E3%82%A2%E3%83%A9%E3%83%BC%E3%83%88",
     "sources": [
       {
         "title": "原田英語「熱中症警戒アラート」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E7%86%B1%E4%B8%AD%E7%97%87%E8%AD%A6%E6%88%92%E3%82%A2%E3%83%A9%E3%83%BC%E3%83%88"
+        "url": "https://www.haradaeigo.com/slang/ja/%E7%86%B1%E4%B8%AD%E7%97%87%E8%AD%A6%E6%88%92%E3%82%A2%E3%83%A9%E3%83%BC%E3%83%88",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -10308,7 +11925,8 @@
       "毎日見る",
       "旬",
       "aizuchi"
-    ]
+    ],
+    "buzz": "毎日見る"
   },
   {
     "slug": "haizokugacha",
@@ -10342,7 +11960,13 @@
     "sources": [
       {
         "title": "原田英語「配属ガチャ」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E9%85%8D%E5%B1%9E%E3%82%AC%E3%83%81%E3%83%A3"
+        "url": "https://www.haradaeigo.com/slang/ja/%E9%85%8D%E5%B1%9E%E3%82%AC%E3%83%81%E3%83%A3",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -10354,7 +11978,8 @@
       "定番",
       "sns",
       "relation"
-    ]
+    ],
+    "buzz": "定番"
   },
   {
     "slug": "baisokushichou",
@@ -10388,7 +12013,13 @@
     "sources": [
       {
         "title": "原田英語「倍速視聴」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E5%80%8D%E9%80%9F%E8%A6%96%E8%81%B4"
+        "url": "https://www.haradaeigo.com/slang/ja/%E5%80%8D%E9%80%9F%E8%A6%96%E8%81%B4",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -10400,7 +12031,8 @@
       "定番",
       "sns",
       "relation"
-    ]
+    ],
+    "buzz": "定番"
   },
   {
     "slug": "haiburiddokinmu",
@@ -10428,12 +12060,18 @@
     "first_seen": "2021年頃",
     "era": "2020s",
     "eraConfidence": "exact",
-    "status": "旬",
+    "status": "定番",
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%83%8F%E3%82%A4%E3%83%96%E3%83%AA%E3%83%83%E3%83%89%E5%8B%A4%E5%8B%99",
     "sources": [
       {
         "title": "原田英語「ハイブリッド勤務」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E3%83%8F%E3%82%A4%E3%83%96%E3%83%AA%E3%83%83%E3%83%89%E5%8B%A4%E5%8B%99"
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%83%8F%E3%82%A4%E3%83%96%E3%83%AA%E3%83%83%E3%83%89%E5%8B%A4%E5%8B%99",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -10445,7 +12083,8 @@
       "毎日見る",
       "旬",
       "relation"
-    ]
+    ],
+    "buzz": "毎日見る"
   },
   {
     "slug": "bachiboko",
@@ -10480,7 +12119,13 @@
     "sources": [
       {
         "title": "原田英語「バチボコ」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E3%83%90%E3%83%81%E3%83%9C%E3%82%B3"
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%83%90%E3%83%81%E3%83%9C%E3%82%B3",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -10493,7 +12138,8 @@
       "sns",
       "emotion",
       "relation"
-    ]
+    ],
+    "buzz": "定番"
   },
   {
     "slug": "hikamani",
@@ -10527,7 +12173,13 @@
     "sources": [
       {
         "title": "原田英語「ヒカマニ」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E3%83%92%E3%82%AB%E3%83%9E%E3%83%8B"
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%83%92%E3%82%AB%E3%83%9E%E3%83%8B",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -10539,7 +12191,8 @@
       "定番",
       "sns",
       "relation"
-    ]
+    ],
+    "buzz": "定番"
   },
   {
     "slug": "bijubakuhatsu",
@@ -10573,7 +12226,13 @@
     "sources": [
       {
         "title": "原田英語「ビジュ爆発」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E3%83%93%E3%82%B8%E3%83%A5%E7%88%86%E7%99%BA"
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%83%93%E3%82%B8%E3%83%A5%E7%88%86%E7%99%BA",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -10585,7 +12244,8 @@
       "定番",
       "sns",
       "relation"
-    ]
+    ],
+    "buzz": "定番"
   },
   {
     "slug": "hinanshiji",
@@ -10618,7 +12278,13 @@
     "sources": [
       {
         "title": "原田英語「避難指示」",
-        "url": "https://www.haradaeigo.com/slang/ja/%E9%81%BF%E9%9B%A3%E6%8C%87%E7%A4%BA"
+        "url": "https://www.haradaeigo.com/slang/ja/%E9%81%BF%E9%9B%A3%E6%8C%87%E7%A4%BA",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
       }
     ],
     "related": [
@@ -10629,6 +12295,7 @@
       "2020s",
       "定番",
       "relation"
-    ]
+    ],
+    "buzz": "定番"
   }
 ]
