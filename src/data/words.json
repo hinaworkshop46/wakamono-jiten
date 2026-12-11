@@ -10888,5 +10888,234 @@
       "hanketu",
       "tamuru"
     ]
+  },
+  {
+    "slug": "bakuretsu",
+    "word": "ば・く・れ・つ♡",
+    "kana": "ばくれつ",
+    "romaji": "bakuretsu",
+    "pos": "フレーズ（歌詞）",
+    "categories": [
+      "emotion"
+    ],
+    "meaning_zh": "M!LK 歌曲「爆裂愛してる」里的「ば・く・れ・つ♡」，配合同款奇怪舞步在 TikTok 爆火；后来变成模板，任何四个字的词都能套进去。",
+    "meaning_ja": "M!LK「爆裂愛してる」の歌詞の一節。TikTokでバズり、4文字の言葉を当てはめる応用が広がった。",
+    "zh_equivalent": "「四字咒语♡」模板",
+    "nuance": "粉丝圈和 TikTok 用；不懂歌的人会觉得莫名其妙。2026 年上半期流行語大賞入选。",
+    "examples": [
+      {
+        "ja": "う・ま・す・ぎ♡",
+        "zh": "太——好——吃——了♡"
+      }
+    ],
+    "first_seen": "2026年",
+    "sources": [
+      {
+        "title": "モデルプレス流行語大賞2026上半期（全20語）",
+        "url": "https://mdpr.jp/news/detail/4784512"
+      }
+    ],
+    "related": [
+      "metsu",
+      "gyun",
+      "soui"
+    ],
+    "tags": [
+      "2026",
+      "TikTok",
+      "歌詞"
+    ],
+    "era": "2026",
+    "status": "旬"
+  },
+  {
+    "slug": "bikkurishita",
+    "word": "びっくりした、〇〇かと思った",
+    "kana": "びっくりした、かとおもった",
+    "romaji": "bikkurishita",
+    "pos": "決まり文句",
+    "categories": [
+      "aizuchi"
+    ],
+    "meaning_zh": "「吓我一跳，还以为是〇〇呢」——配一张奇怪的图，把图里真实的东西说成另一样东西，属于大喜利式梗；梗点在「明明就是那个东西」的反差。",
+    "meaning_ja": "画像と合わせて「びっくりした、〇〇かと思った」と添える大喜利系の言い回し。",
+    "zh_equivalent": "「吓死，还以为是〇〇」",
+    "nuance": "必须配图才成立；对不刷 SNS 的人说会冷场。",
+    "examples": [
+      {
+        "ja": "びっくりした、半分のレモンかと思った",
+        "zh": "吓我一跳，还以为是半个柠檬呢"
+      }
+    ],
+    "first_seen": "2026年",
+    "sources": [
+      {
+        "title": "モデルプレス流行語大賞2026上半期（全20語）",
+        "url": "https://mdpr.jp/news/detail/4784512"
+      }
+    ],
+    "related": [
+      "nantokanare",
+      "kigakikunenee"
+    ],
+    "tags": [
+      "2026",
+      "SNS",
+      "大喜利"
+    ],
+    "era": "2026",
+    "status": "旬"
+  },
+  {
+    "slug": "bondoro",
+    "word": "ボンドロ",
+    "kana": "ぼんどろ",
+    "romaji": "bondoro",
+    "pos": "名詞（略語）",
+    "categories": [
+      "sns"
+    ],
+    "meaning_zh": "「ボンボンドロップシール」（立体水滴贴纸）的缩写。2026 上半年贴纸账、交换贴纸的热潮把它推成抢手货，Loft 一度全线停售。",
+    "meaning_ja": "立体的でぷっくりした「ボンボンドロップシール」の略称。",
+    "zh_equivalent": "立体水滴贴纸",
+    "nuance": "文具、贴纸圈的说法；它是流行物品名，不是语言梗，注意别和「ドロップ」混。",
+    "examples": [
+      {
+        "ja": "ボンドロ、どこ行っても売り切れ。",
+        "zh": "水滴贴纸，去哪都卖光了。"
+      }
+    ],
+    "first_seen": "2026年",
+    "sources": [
+      {
+        "title": "モデルプレス流行語大賞2026上半期（全20語）",
+        "url": "https://mdpr.jp/news/detail/4784512"
+      }
+    ],
+    "related": [
+      "chappie",
+      "bazuru"
+    ],
+    "tags": [
+      "2026",
+      "物品",
+      "略語"
+    ],
+    "era": "2026",
+    "status": "旬"
+  },
+  {
+    "slug": "tagosaku",
+    "word": "タゴサク構文",
+    "kana": "たごさくこうぶん",
+    "romaji": "tagosakukoubun",
+    "pos": "名詞",
+    "categories": [
+      "sns"
+    ],
+    "meaning_zh": "来自电影「爆弾」里角色铃木タゴサク的说话方式：「～は〇〇します。～だからです。」——看似条理清晰、其实荒唐的句式，2026 年 Netflix 上线后在 X 变成梗。",
+    "meaning_ja": "「～は〇〇します。～だからです」という、理路整然とした威圧感のある言い回し。",
+    "zh_equivalent": "「我之所以〇〇，是因为〇〇」式一本正经胡说",
+    "nuance": "用来一本正经地解释荒唐事；正式场合用会被当成阴阳怪气。",
+    "examples": [
+      {
+        "ja": "私は今日休みます。眠いからです。",
+        "zh": "我今天要休息。因为我困了。"
+      }
+    ],
+    "first_seen": "2026年",
+    "sources": [
+      {
+        "title": "モデルプレス流行語大賞2026上半期（全20語）",
+        "url": "https://mdpr.jp/news/detail/4784512"
+      }
+    ],
+    "related": [
+      "reishou",
+      "nantokanare"
+    ],
+    "tags": [
+      "2026",
+      "X",
+      "構文"
+    ],
+    "era": "2026",
+    "status": "旬"
+  },
+  {
+    "slug": "watashii",
+    "word": "私！？♡",
+    "kana": "わたし",
+    "romaji": "watashii",
+    "pos": "フレーズ",
+    "categories": [
+      "aizuchi"
+    ],
+    "meaning_zh": "≠ME 樱井桃的台词，用于「意外被点名或被夸」时配图自嘲式装可爱，意思是「诶，我！？♡」。",
+    "meaning_ja": "≠ME・櫻井もものセンター曲のセリフ。想定外の状況で驚いたときや自惚れをコミカルに表す。",
+    "zh_equivalent": "「诶，我！？♡」",
+    "nuance": "卖萌用；对上司或用在工作场合会显得不正经。",
+    "examples": [
+      {
+        "ja": "「それ、あなたがやったの？」→「私！？♡」",
+        "zh": "「那是你做的？」→「诶，我！？♡」"
+      }
+    ],
+    "first_seen": "2026年",
+    "sources": [
+      {
+        "title": "モデルプレス流行語大賞2026上半期（全20語）",
+        "url": "https://mdpr.jp/news/detail/4784512"
+      }
+    ],
+    "related": [
+      "soui",
+      "kamigatou"
+    ],
+    "tags": [
+      "2026",
+      "推し活",
+      "フレーズ"
+    ],
+    "era": "2026",
+    "status": "旬"
+  },
+  {
+    "slug": "aau",
+    "word": "ｱｰｳ",
+    "kana": "あーう",
+    "romaji": "aau",
+    "pos": "フレーズ",
+    "categories": [
+      "sns"
+    ],
+    "meaning_zh": "＝LOVE 佐佐木舞香在麦当劳广告里的一句台词。因为表情和颜值冲击力太强变成梗，发麦当劳照片时配「ｱｰｳ」成了固定玩法。",
+    "meaning_ja": "＝LOVE・佐々木舞香が出演したマクドナルドCMのフレーズ。ミーム化して投稿に添えられた。",
+    "zh_equivalent": "「啊——呜」（麦当劳梗）",
+    "nuance": "纯广告梗；不关注偶像的人看不懂，不用在正式场合。",
+    "examples": [
+      {
+        "ja": "（マクドナルドの写真に）ｱｰｳ",
+        "zh": "（配麦当劳照片）啊——呜"
+      }
+    ],
+    "first_seen": "2026年",
+    "sources": [
+      {
+        "title": "モデルプレス流行語大賞2026上半期（全20語）",
+        "url": "https://mdpr.jp/news/detail/4784512"
+      }
+    ],
+    "related": [
+      "soui",
+      "watashii"
+    ],
+    "tags": [
+      "2026",
+      "CM",
+      "ミーム"
+    ],
+    "era": "2026",
+    "status": "旬"
   }
 ]

@@ -3,7 +3,7 @@
  * src/data/words.json のスキーマ検証。
  * 失敗したら非ゼロで終了し、ビルドを止める。
  */
-import { readFileSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { dirname, resolve } from 'node:path';
 import { ERAS } from '../src/lib/eras.js';
@@ -11,6 +11,7 @@ import { STATUSES } from '../src/lib/status.js';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const DATA_PATH = resolve(__dirname, '../src/data/words.json');
+const HEAT_PATH = resolve(__dirname, '../src/data/heat.json');
 
 const SLUG_RE = /^[a-z0-9-]+$/;
 const REQUIRED_STRING_FIELDS = [
@@ -216,8 +217,59 @@ data.forEach((entry, index) => {
   }
 });
 
+// heat.json: 存在する場合のみ検証する（無ければ heat.js が fallback でビルド）。
+if (existsSync(HEAT_PATH)) {
+  let heat;
+  try {
+    heat = JSON.parse(readFileSync(HEAT_PATH, 'utf8'));
+  } catch (err) {
+    fail(`heat.json が JSON として不正です: ${err.message}`);
+  }
+
+  if (heat !== undefined) {
+    if (heat === null || typeof heat !== 'object' || Array.isArray(heat)) {
+      fail('heat.json のルートはオブジェクトである必要があります');
+    } else {
+      if (typeof heat.updated !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(heat.updated)) {
+        console.warn('! heat.json の "updated" が YYYY-MM-DD 形式ではありません。');
+      }
+      if (typeof heat.method !== 'string' || heat.method.trim() === '') {
+        console.warn('! heat.json の "method" が空です。');
+      }
+
+      for (const key of ['latest', 'popular']) {
+        const list = heat[key];
+        if (!Array.isArray(list)) {
+          fail(`heat.json の "${key}" は配列である必要があります`);
+          continue;
+        }
+        if (list.length === 0) {
+          console.warn(`! heat.json の "${key}" が空です。fallback でビルドします。`);
+        }
+        const seen = new Set();
+        list.forEach((slug, index) => {
+          const at = `heat.json ${key}[${index}]`;
+          if (typeof slug !== 'string' || !SLUG_RE.test(slug)) {
+            fail(`${at}: slug は [a-z0-9-] のみ使用できます（実際: "${slug}"）`);
+            return;
+          }
+          if (!slugs.has(slug)) {
+            fail(`${at}: "${slug}" は words.json に存在しない slug です`);
+            return;
+          }
+          if (seen.has(slug)) {
+            fail(`${at}: slug "${slug}" が "${key}" 内で重複しています`);
+            return;
+          }
+          seen.add(slug);
+        });
+      }
+    }
+  }
+}
+
 if (errors.length > 0) {
-  console.error(`× words.json の検証に失敗しました（${errors.length} 件）`);
+  console.error(`× データの検証に失敗しました（${errors.length} 件）`);
   for (const error of errors) console.error(`  - ${error}`);
   process.exit(1);
 }
@@ -253,4 +305,16 @@ if (strictEra && strictStatus) {
   );
 } else {
   console.log('  （旧 schema のため era/status は暫定値でビルド）');
+}
+
+if (existsSync(HEAT_PATH)) {
+  try {
+    const heat = JSON.parse(readFileSync(HEAT_PATH, 'utf8'));
+    const count = (list) => (Array.isArray(list) ? list.length : 0);
+    console.log(
+      `✓ heat.json OK: latest ${count(heat.latest)} / popular ${count(heat.popular)}`
+    );
+  } catch {
+    // JSON エラーは上の検証で報告済み
+  }
 }

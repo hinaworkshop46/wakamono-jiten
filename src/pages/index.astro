@@ -2,8 +2,10 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import SearchBox from '../components/SearchBox.astro';
 import WordCard from '../components/WordCard.astro';
+import HotRanking from '../components/HotRanking.astro';
 import { CATEGORIES } from '../lib/categories.js';
 import { ERAS, eraPath } from '../lib/eras.js';
+import { HEAT_PATH, heat } from '../lib/heat.js';
 import {
   absoluteUrl,
   SITE_NAME,
@@ -52,6 +54,24 @@ const jsonLd = [
       日本年轻人每年都在造新词，中文资料大多只有「年度榜单」一篇长文。这里把每个词拆成独立词条，方便查、方便搜，也标明它出自哪里、现在还算不算「旬」。
     </p>
   </section>
+
+  <HotRanking
+    id="latest"
+    title="最新热词"
+    words={heat.latest.slice(0, 8)}
+    ranked
+    href={HEAT_PATH}
+    note={`更新于 ${heat.updated}。`}
+  />
+
+  <HotRanking
+    id="popular"
+    title="常用热词"
+    words={heat.popular.slice(0, 8)}
+    href={HEAT_PATH}
+  />
+
+  <p class="hot-method">{heat.method}</p>
 
   <section class="section" id="categories" aria-labelledby="categories-title">
     <div class="section-head">

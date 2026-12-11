@@ -1,0 +1,59 @@
+---
+import { withBase } from '../lib/site.js';
+import { primaryStatus, shortDefinition, wordPath } from '../lib/words.js';
+
+const {
+  id,
+  title,
+  words: entries = [],
+  ranked = false,
+  href = null,
+  note = null,
+  layout = 'grid',
+} = Astro.props;
+
+const titleId = `hot-${id}`;
+const listClass = layout === 'list' ? 'hot-list' : 'hot-grid';
+const ListTag = ranked ? 'ol' : 'ul';
+---
+
+<section class:list={['section', 'hot-section']} aria-labelledby={titleId}>
+  <div class="section-head">
+    <h2 id={titleId}>{title}</h2>
+    {href && (
+      <a class="section-link" href={withBase(href)}>完整榜单 →</a>
+    )}
+  </div>
+  {note && <p class="section-note">{note}</p>}
+  {entries.length > 0 ? (
+    <ListTag class={listClass}>
+      {entries.map((word, index) => {
+        const status = primaryStatus(word);
+        return (
+          <li class="hot-item">
+            <a class="hot-link" href={withBase(wordPath(word.slug))}>
+              {ranked && <span class="hot-rank" aria-hidden="true">{index + 1}</span>}
+              <span class="hot-info">
+                <span class="hot-head">
+                  <span class="hot-word" lang="ja">{word.word}</span>
+                  <span class="hot-kana" lang="ja">{word.kana}</span>
+                </span>
+                <span class="hot-meaning">{shortDefinition(word.meaning_zh)}</span>
+                <span class="hot-badges">
+                  <span
+                    class="status-badge"
+                    style={`--status-color:${status.color};--status-bg:${status.bg}`}
+                    title={status.description}
+                  >{status.label}</span>
+                  <span class="era-chip" title={`初出：${word.first_seen}`}>{word.era}</span>
+                </span>
+              </span>
+            </a>
+          </li>
+        );
+      })}
+    </ListTag>
+  ) : (
+    <p class="muted small">榜单正在整理中，稍后补充。</p>
+  )}
+</section>
