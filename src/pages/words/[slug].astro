@@ -39,9 +39,10 @@ const canonicalPath = wordPath(word.slug);
 const title = `「${word.word}」の意味は？中文意思・用法・例文 | 流行語ミニ辞典`;
 
 const examples = Array.isArray(word.examples) ? word.examples : [];
-const lineExample = examples[0] ?? null;
-// 例句が 1 件だけなら、同じ 1 件を掲示板の帖文として使う（文は足さない）。
-const forumExample = examples[1] ?? examples[0] ?? null;
+// LINE は最大 2 件をそのまま会話に、掲示板は第 1 件を帖文に使う（文は足さない）。
+const lineExamples = examples.slice(0, 2);
+const lineExample = lineExamples[0] ?? null;
+const forumExample = examples[0] ?? null;
 
 const tagPool = (word.tags ?? []).filter((tag) => !isEra(tag) && !isStatus(tag));
 const visibleTags = tagPool.slice(0, 3);
@@ -101,11 +102,6 @@ const jsonLd = [
     <Breadcrumbs items={breadcrumbItems} />
 
     <header class="word-header">
-      <p class="word-eyebrow">
-        日本流行语
-        <span class="word-eyebrow-sep" aria-hidden="true">/</span>
-        <a href={withBase(categoryPath(category.slug))}>{category.nameZh}</a>
-      </p>
       <h1 lang="ja">{word.word}</h1>
       <p class="word-reading">
         <span lang="ja">{word.kana}</span>
@@ -113,37 +109,21 @@ const jsonLd = [
         <span class="romaji">{word.romaji}</span>
       </p>
       <p class="word-definition">{shortDefinition(word.meaning_zh)}</p>
-      <div class="word-meta-row meta-line">
-        <span
-          class="meta-status"
-          data-status={status.slug}
-          title={`现在的位置：${status.description}`}
-        >
-          <span class="meta-status-dot" aria-hidden="true"></span>{status.label}
-          <span class="visually-hidden">（{status.description}）</span>
-        </span>
-        <span class="meta-sep" aria-hidden="true">·</span>
-        <a class="meta-link" href={withBase(eraPath(word.era))} title={`初出：${word.first_seen}`}>
-          {word.era}
-        </a>
-        <span class="meta-sep" aria-hidden="true">·</span>
-        <a class="meta-link" href={withBase(categoryPath(category.slug))}>{category.nameZh}</a>
-        <span class="meta-sep" aria-hidden="true">·</span>
-        <span class="meta-plain">{word.pos}</span>
-        {visibleTags.map((tag) => (
-          <>
-            <span class="meta-sep" aria-hidden="true">·</span>
-            <span class="meta-plain">{tag}</span>
-          </>
-        ))}
-        {hiddenTags.length > 0 && (
-          <span class="meta-more" title={`其他标签：${hiddenTags.join('、')}`}>
-            +{hiddenTags.length}
-            <span class="visually-hidden">（其余标签：{hiddenTags.join('、')}）</span>
-          </span>
-        )}
-      </div>
     </header>
+
+    <section class="word-section word-section--examples" aria-labelledby="examples-title">
+      <div class="section-head">
+        <h2 id="examples-title">先看怎么用</h2>
+      </div>
+      {lineExample ? (
+        <div class="example-stack">
+          <LineChat messages={lineExamples} seed={word.slug} />
+          <ForumThread ja={forumExample.ja} zh={forumExample.zh} seed={word.slug} />
+        </div>
+      ) : (
+        <p class="muted small">这个词条还没有例句。</p>
+      )}
+    </section>
 
     <div class="info-grid">
       <section class="info-card" aria-labelledby="meaning-title">
@@ -195,20 +175,36 @@ const jsonLd = [
       </div>
     </dl>
 
-    <section class="word-section word-section--examples" aria-labelledby="examples-title">
-      <div class="section-head">
-        <h2 id="examples-title">例文</h2>
-        <span class="section-kicker">对话里这样说</span>
-      </div>
-      {lineExample ? (
-        <div class="example-stack">
-          <LineChat ja={lineExample.ja} zh={lineExample.zh} seed={word.slug} />
-          <ForumThread ja={forumExample.ja} zh={forumExample.zh} seed={word.slug} />
-        </div>
-      ) : (
-        <p class="muted small">这个词条还没有例句。</p>
+    <div class="word-meta-row meta-line">
+      <span
+        class="meta-status"
+        data-status={status.slug}
+        title={`现在的位置：${status.description}`}
+      >
+        <span class="meta-status-dot" aria-hidden="true"></span>{status.label}
+        <span class="visually-hidden">（{status.description}）</span>
+      </span>
+      <span class="meta-sep" aria-hidden="true">·</span>
+      <a class="meta-link" href={withBase(eraPath(word.era))} title={`初出：${word.first_seen}`}>
+        {word.era}
+      </a>
+      <span class="meta-sep" aria-hidden="true">·</span>
+      <a class="meta-link" href={withBase(categoryPath(category.slug))}>{category.nameZh}</a>
+      <span class="meta-sep" aria-hidden="true">·</span>
+      <span class="meta-plain">{word.pos}</span>
+      {visibleTags.map((tag) => (
+        <>
+          <span class="meta-sep" aria-hidden="true">·</span>
+          <span class="meta-plain">{tag}</span>
+        </>
+      ))}
+      {hiddenTags.length > 0 && (
+        <span class="meta-more" title={`其他标签：${hiddenTags.join('、')}`}>
+          +{hiddenTags.length}
+          <span class="visually-hidden">（其余标签：{hiddenTags.join('、')}）</span>
+        </span>
       )}
-    </section>
+    </div>
 
     <section class="word-section" aria-labelledby="sources-title">
       <h2 id="sources-title">初出与出处</h2>
