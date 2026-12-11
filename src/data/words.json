@@ -11363,7 +11363,21 @@
       "burari"
     ],
     "sourceUrl": "http://zokugo-dict.com/20to/totu_machi.htm",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "凸待ちしてる",
+        "zh": "在等人来找。"
+      },
+      {
+        "from": "me",
+        "ja": "待つだけ？",
+        "zh": "就干等？"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "网络/朋友；对不熟的人别用"
   },
   {
     "slug": "oko",
@@ -11413,7 +11427,21 @@
       "gachikoi"
     ],
     "sourceUrl": "http://zokugo-dict.com/05o/oko.htm",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "もうおこ",
+        "zh": "已经生气了。"
+      },
+      {
+        "from": "me",
+        "ja": "何に？",
+        "zh": "气什么？"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友/自嘲；对上司别用"
   },
   {
     "slug": "kamacho",
@@ -11463,7 +11491,21 @@
       "owakon"
     ],
     "sourceUrl": "http://zokugo-dict.com/06ka/kamacho.htm",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "かまちょ",
+        "zh": "想要人陪。"
+      },
+      {
+        "from": "me",
+        "ja": "今は無理",
+        "zh": "现在不行。"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "亲密朋友；对忙人别用"
   },
   {
     "slug": "semigeinin",
@@ -11509,7 +11551,21 @@
       "guusei"
     ],
     "sourceUrl": "http://zokugo-dict.com/14se/semigeinin.htm",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "セミ芸人、また消えた",
+        "zh": "「蝉艺人」又消失了。"
+      },
+      {
+        "from": "me",
+        "ja": "一発屋",
+        "zh": "一发屋。"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "调侃艺人；别对当事人说"
   },
   {
     "slug": "nokio",
@@ -11557,7 +11613,21 @@
       "tapiru"
     ],
     "sourceUrl": "http://zokugo-dict.com/25no/nokio.htm",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "ノキ男、嘘つき",
+        "zh": "「诺基男」爱说谎。"
+      },
+      {
+        "from": "me",
+        "ja": "鼻伸びる？",
+        "zh": "鼻子会变长？"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友玩笑；对当事人别用"
   },
   {
     "slug": "pocyari-girl",
@@ -11606,7 +11676,21 @@
       "meganejoshi"
     ],
     "sourceUrl": "http://zokugo-dict.com/30ho/pocyari-girl.htm",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "ぽっちゃり女子、可愛い",
+        "zh": "微胖女生很可爱。"
+      },
+      {
+        "from": "me",
+        "ja": "言い方注意",
+        "zh": "注意说法。"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "夸人；别当面评体型"
   },
   {
     "slug": "owakon",
@@ -11655,7 +11739,21 @@
       "twidol"
     ],
     "sourceUrl": "http://zokugo-dict.com/05o/owakon.htm",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "このゲーム、オワコン",
+        "zh": "这游戏过气了。"
+      },
+      {
+        "from": "me",
+        "ja": "まだやってる",
+        "zh": "我还在玩。"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "自嘲/吐槽；别对粉丝说"
   },
   {
     "slug": "satorisedai",
@@ -11703,7 +11801,21 @@
       "kankokumeiku"
     ],
     "sourceUrl": "http://zokugo-dict.com/11sa/satorisedai.htm",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "さとり世代、物欲ない",
+        "zh": "觉悟世代没物欲。"
+      },
+      {
+        "from": "me",
+        "ja": "推しには使う",
+        "zh": "给推花钱。"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "聊世代；别给整代人贴标签"
   },
   {
     "slug": "bakatter",
@@ -11753,7 +11865,21 @@
       "kakiko"
     ],
     "sourceUrl": "http://zokugo-dict.com/26ha/bakatter.htm",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "バカッター、また炎上",
+        "zh": "「蠢推特」又炎上了。"
+      },
+      {
+        "from": "me",
+        "ja": "学習しない",
+        "zh": "不长记性。"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "新闻吐槽；别模仿"
   },
   {
     "slug": "yaguru",
@@ -11802,7 +11928,21 @@
       "azamaru"
     ],
     "sourceUrl": "http://zokugo-dict.com/36ya/yaguru.htm",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "ヤグる、怖い",
+        "zh": "「被当场抓奸」好可怕。"
+      },
+      {
+        "from": "me",
+        "ja": "浮気はバレる",
+        "zh": "出轨会暴露。"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "八卦；当事人面前别用"
   },
   {
     "slug": "aiueo",
@@ -11850,7 +11990,21 @@
       "kankokugao"
     ],
     "sourceUrl": "http://zokugo-dict.com/01a/aiueo.htm",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "愛上男、モテる",
+        "zh": "恋爱高手男很受欢迎。"
+      },
+      {
+        "from": "me",
+        "ja": "名前で得してる",
+        "zh": "靠名字占便宜。"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友/调侃；别对当事人说"
   },
   {
     "slug": "kidoku-through",
@@ -11899,7 +12053,21 @@
       "sasaru"
     ],
     "sourceUrl": "http://zokugo-dict.com/07ki/kidoku_through.htm",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "既読スルーされた",
+        "zh": "被已读不回了。"
+      },
+      {
+        "from": "me",
+        "ja": "忙しいだけ",
+        "zh": "只是忙。"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "恋爱/朋友；对上司别用"
   },
   {
     "slug": "ks",
@@ -11949,7 +12117,21 @@
     "sourceUrl": "http://zokugo-dict.com/09ke/ks.htm",
     "romaji_kind": "acronym",
     "eraConfidence": "exact",
-    "pos_sub": "略語"
+    "pos_sub": "略語",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "KSされた",
+        "zh": "被 KS 了。"
+      },
+      {
+        "from": "me",
+        "ja": "それ、既読スルー",
+        "zh": "那是已读不回。"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "同辈；对上司别用"
   },
   {
     "slug": "supadali",
@@ -11997,7 +12179,21 @@
       "irumi"
     ],
     "sourceUrl": "http://zokugo-dict.com/13su/supadali.htm",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "スパダリ欲しい",
+        "zh": "想要超级达令。"
+      },
+      {
+        "from": "me",
+        "ja": "まず自分",
+        "zh": "先看自己。"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "恋爱玩笑；别对现实伴侣说"
   },
   {
     "slug": "bocchi-kei",
@@ -12045,7 +12241,21 @@
       "shitashiitomodachi"
     ],
     "sourceUrl": "http://zokugo-dict.com/30ho/bocchi_kei.htm",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "ぼっち系の漫画、好き",
+        "zh": "喜欢孤独系漫画。"
+      },
+      {
+        "from": "me",
+        "ja": "共感しすぎ",
+        "zh": "太共情了。"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "自嘲/同好；别对孤独的人说"
   },
   {
     "slug": "masyumaro-girl",
@@ -12094,7 +12304,21 @@
       "ronge"
     ],
     "sourceUrl": "http://zokugo-dict.com/31ma/masyumaro_girl.htm",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "マシュマロ女子、服難しい",
+        "zh": "棉花糖女孩衣服难选。"
+      },
+      {
+        "from": "me",
+        "ja": "素材で選べ",
+        "zh": "按材质选。"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "夸穿搭；别评体型"
   },
   {
     "slug": "reatotu",
@@ -12143,7 +12367,21 @@
       "edaru"
     ],
     "sourceUrl": "http://zokugo-dict.com/40ri/reatotu.htm",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "リア凸、する？",
+        "zh": "要线下见面吗？"
+      },
+      {
+        "from": "me",
+        "ja": "初対面は怖い",
+        "zh": "初次见面可怕。"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "网友见面；安全第一"
   },
   {
     "slug": "nhk",
@@ -12193,7 +12431,21 @@
     "sourceUrl": "http://zokugo-dict.com/04e/nhk.htm",
     "romaji_kind": "acronym",
     "eraConfidence": "exact",
-    "pos_sub": "略語"
+    "pos_sub": "略語",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "NHK、されたい",
+        "zh": "想被「NHK」。"
+      },
+      {
+        "from": "me",
+        "ja": "それは同意？",
+        "zh": "那是同意吗？"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "恋爱玩笑；别对不熟的人说"
   },
   {
     "slug": "often",
@@ -12242,7 +12494,21 @@
       "owakon"
     ],
     "sourceUrl": "http://zokugo-dict.com/05o/often.htm",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "オフトゥン、寝る",
+        "zh": "「被窝」，睡了。"
+      },
+      {
+        "from": "me",
+        "ja": "布団？",
+        "zh": "被子？"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "网络/自嘲；正式场合别用"
   },
   {
     "slug": "sima-pat",
@@ -12291,7 +12557,21 @@
       "epe"
     ],
     "sourceUrl": "http://zokugo-dict.com/12si/sima-pat.htm",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "しまパト、行く",
+        "zh": "去巡思梦乐。"
+      },
+      {
+        "from": "me",
+        "ja": "財布だけ持って",
+        "zh": "只带钱包。"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "购物/朋友；别对店员说"
   },
   {
     "slug": "turatan",
@@ -13604,6 +13884,11 @@
       {
         "title": "原田英語 スラング辞典",
         "url": "https://www.haradaeigo.com/slang/ja/%E3%81%A4%E3%82%81%E3%81%9F"
+      },
+      {
+        "title": "原田英語（トップ）",
+        "url": "https://www.haradaeigo.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -13650,6 +13935,11 @@
       {
         "title": "原田英語 スラング辞典",
         "url": "https://www.haradaeigo.com/slang/ja/%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B9%E4%B8%AD%E6%AD%A2%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B"
+      },
+      {
+        "title": "原田英語（トップ）",
+        "url": "https://www.haradaeigo.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -13695,6 +13985,11 @@
       {
         "title": "原田英語 スラング辞典",
         "url": "https://www.haradaeigo.com/slang/ja/%E3%81%8A%E7%88%B6"
+      },
+      {
+        "title": "原田英語（トップ）",
+        "url": "https://www.haradaeigo.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -13740,6 +14035,11 @@
       {
         "title": "原田英語 スラング辞典",
         "url": "https://www.haradaeigo.com/slang/ja/%E3%83%A9%E3%83%B3%E3%82%AA%E3%83%95"
+      },
+      {
+        "title": "原田英語（トップ）",
+        "url": "https://www.haradaeigo.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -13787,6 +14087,11 @@
       {
         "title": "原田英語 スラング辞典",
         "url": "https://www.haradaeigo.com/slang/ja/%E7%B4%A0%E4%BA%BA%E8%B3%AA%E5%95%8F%E3%81%A7%E6%81%90%E7%B8%AE%E3%81%A7%E3%81%99%E3%81%8C"
+      },
+      {
+        "title": "原田英語（トップ）",
+        "url": "https://www.haradaeigo.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -13833,6 +14138,11 @@
       {
         "title": "原田英語 スラング辞典",
         "url": "https://www.haradaeigo.com/slang/ja/%E7%A0%82%E7%B3%96%E5%AF%BE%E5%BF%9C"
+      },
+      {
+        "title": "原田英語（トップ）",
+        "url": "https://www.haradaeigo.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -13877,6 +14187,11 @@
       {
         "title": "原田英語 スラング辞典",
         "url": "https://www.haradaeigo.com/slang/ja/%E5%88%9D%E3%83%97%E3%83%AA"
+      },
+      {
+        "title": "原田英語（トップ）",
+        "url": "https://www.haradaeigo.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -13923,6 +14238,11 @@
       {
         "title": "原田英語 スラング辞典",
         "url": "https://www.haradaeigo.com/slang/ja/%E6%8E%A8%E3%81%97%E3%82%B0%E3%83%A9"
+      },
+      {
+        "title": "原田英語（トップ）",
+        "url": "https://www.haradaeigo.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -13968,6 +14288,11 @@
       {
         "title": "原田英語 スラング辞典",
         "url": "https://www.haradaeigo.com/slang/ja/%E3%81%A1%E3%82%87%E3%81%88"
+      },
+      {
+        "title": "原田英語（トップ）",
+        "url": "https://www.haradaeigo.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -14014,6 +14339,11 @@
       {
         "title": "原田英語 スラング辞典",
         "url": "https://www.haradaeigo.com/slang/ja/%E3%81%82%E3%81%84%E3%81%86%E3%81%88%E3%81%8A%E3%82%93%E3%81%8C%E3%81%8F"
+      },
+      {
+        "title": "原田英語（トップ）",
+        "url": "https://www.haradaeigo.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -14059,6 +14389,11 @@
       {
         "title": "原田英語 スラング辞典",
         "url": "https://www.haradaeigo.com/slang/ja/%E3%81%86%E3%81%96%E3%81%82"
+      },
+      {
+        "title": "原田英語（トップ）",
+        "url": "https://www.haradaeigo.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -14104,6 +14439,11 @@
       {
         "title": "原田英語 スラング辞典",
         "url": "https://www.haradaeigo.com/slang/ja/%E8%85%B9%E3%81%B8%E3%82%8A"
+      },
+      {
+        "title": "原田英語（トップ）",
+        "url": "https://www.haradaeigo.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -14150,6 +14490,11 @@
       {
         "title": "原田英語 スラング辞典",
         "url": "https://www.haradaeigo.com/slang/ja/%E3%81%8A%E3%82%81%E3%81%99"
+      },
+      {
+        "title": "原田英語（トップ）",
+        "url": "https://www.haradaeigo.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -14197,6 +14542,11 @@
       {
         "title": "原田英語 スラング辞典",
         "url": "https://www.haradaeigo.com/slang/ja/%E3%83%9E%E3%82%BF%E5%9E%A2"
+      },
+      {
+        "title": "原田英語（トップ）",
+        "url": "https://www.haradaeigo.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -14242,6 +14592,11 @@
       {
         "title": "原田英語 スラング辞典",
         "url": "https://www.haradaeigo.com/slang/ja/%E3%81%8F%E3%81%9D%E7%BE%8E%E5%91%B3%E3%81%84"
+      },
+      {
+        "title": "原田英語（トップ）",
+        "url": "https://www.haradaeigo.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -14287,6 +14642,11 @@
       {
         "title": "原田英語 スラング辞典",
         "url": "https://www.haradaeigo.com/slang/ja/%E3%82%B4%E3%82%B8%E3%83%A9%E3%82%A8%E3%83%AB%E3%83%8B%E3%83%BC%E3%83%8B%E3%83%A7"
+      },
+      {
+        "title": "原田英語（トップ）",
+        "url": "https://www.haradaeigo.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -14345,6 +14705,11 @@
       {
         "title": "原田英語 スラング辞典",
         "url": "https://www.haradaeigo.com/slang/ja/%E3%83%81%E3%82%AD%E3%83%B3%E3%83%90%E3%83%8A%E3%83%8A"
+      },
+      {
+        "title": "原田英語（トップ）",
+        "url": "https://www.haradaeigo.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -14392,6 +14757,11 @@
       {
         "title": "原田英語 スラング辞典",
         "url": "https://www.haradaeigo.com/slang/ja/%E3%83%89%E3%83%A9%E3%83%9E%E3%82%AF%E3%82%A4%E3%83%B3"
+      },
+      {
+        "title": "原田英語（トップ）",
+        "url": "https://www.haradaeigo.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -14439,6 +14809,11 @@
       {
         "title": "原田英語 スラング辞典",
         "url": "https://www.haradaeigo.com/slang/ja/%E5%86%B7%E7%AC%91%E7%95%8C%E9%9A%88"
+      },
+      {
+        "title": "原田英語（トップ）",
+        "url": "https://www.haradaeigo.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -14484,6 +14859,11 @@
       {
         "title": "原田英語 スラング辞典",
         "url": "https://www.haradaeigo.com/slang/ja/%E3%81%B1%E3%81%AA%E3%81%84"
+      },
+      {
+        "title": "原田英語（トップ）",
+        "url": "https://www.haradaeigo.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -14528,6 +14908,11 @@
       {
         "title": "原田英語 スラング辞典",
         "url": "https://www.haradaeigo.com/slang/ja/%E3%82%84%E3%81%8D%E3%81%86"
+      },
+      {
+        "title": "原田英語（トップ）",
+        "url": "https://www.haradaeigo.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -14573,6 +14958,11 @@
       {
         "title": "原田英語 スラング辞典",
         "url": "https://www.haradaeigo.com/slang/ja/Yes-%E6%9D%B1%E4%BA%AC"
+      },
+      {
+        "title": "原田英語（トップ）",
+        "url": "https://www.haradaeigo.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -14632,6 +15022,11 @@
       {
         "title": "原田英語 スラング辞典",
         "url": "https://www.haradaeigo.com/slang/ja/%E3%83%91%E3%83%BC%E3%83%97%E3%83%AB%E4%BC%81%E6%A5%AD"
+      },
+      {
+        "title": "原田英語（トップ）",
+        "url": "https://www.haradaeigo.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -14677,6 +15072,11 @@
       {
         "title": "原田英語 スラング辞典",
         "url": "https://www.haradaeigo.com/slang/ja/%E3%81%98%E3%82%83%E3%81%91%E3%81%87"
+      },
+      {
+        "title": "原田英語（トップ）",
+        "url": "https://www.haradaeigo.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -14721,6 +15121,11 @@
       {
         "title": "原田英語 スラング辞典",
         "url": "https://www.haradaeigo.com/slang/ja/%E4%B8%8A%E6%B5%B7%E8%9F%B9%E3%83%80%E3%83%B3%E3%82%B9"
+      },
+      {
+        "title": "原田英語（トップ）",
+        "url": "https://www.haradaeigo.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -14781,6 +15186,11 @@
       {
         "title": "原田英語 スラング辞典",
         "url": "https://www.haradaeigo.com/slang/ja/%E3%83%8B%E3%83%9B%E3%83%B3%E3%82%AA%E3%82%AA%E3%83%87%E3%83%96%E3%83%8D%E3%82%B3"
+      },
+      {
+        "title": "原田英語（トップ）",
+        "url": "https://www.haradaeigo.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -14841,6 +15251,11 @@
       {
         "title": "原田英語 スラング辞典",
         "url": "https://www.haradaeigo.com/slang/ja/%E3%82%AB%E3%83%83%E3%83%97%E3%83%AB%E3%83%97%E3%83%AA"
+      },
+      {
+        "title": "原田英語（トップ）",
+        "url": "https://www.haradaeigo.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -14888,6 +15303,11 @@
       {
         "title": "原田英語 スラング辞典",
         "url": "https://www.haradaeigo.com/slang/ja/%E5%8D%92%E3%83%97%E3%83%AA"
+      },
+      {
+        "title": "原田英語（トップ）",
+        "url": "https://www.haradaeigo.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -14934,6 +15354,11 @@
       {
         "title": "原田英語 スラング辞典",
         "url": "https://www.haradaeigo.com/slang/ja/%E3%83%A1%E3%82%AC%E3%83%8D%E3%82%AB%E3%83%83%E3%83%97%E3%83%AB"
+      },
+      {
+        "title": "原田英語（トップ）",
+        "url": "https://www.haradaeigo.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -14979,6 +15404,11 @@
       {
         "title": "原田英語 スラング辞典",
         "url": "https://www.haradaeigo.com/slang/ja/%E3%83%87%E3%82%A3%E3%82%B0%E3%82%8B"
+      },
+      {
+        "title": "原田英語（トップ）",
+        "url": "https://www.haradaeigo.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -15025,6 +15455,11 @@
       {
         "title": "原田英語 スラング辞典",
         "url": "https://www.haradaeigo.com/slang/ja/%E3%83%A1%E3%82%AC%E3%83%8D%E5%A5%B3%E5%AD%90"
+      },
+      {
+        "title": "原田英語（トップ）",
+        "url": "https://www.haradaeigo.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -15071,6 +15506,11 @@
       {
         "title": "原田英語 スラング辞典",
         "url": "https://www.haradaeigo.com/slang/ja/%E3%83%A1%E3%82%AC%E3%83%8D%E7%94%B7%E5%AD%90"
+      },
+      {
+        "title": "原田英語（トップ）",
+        "url": "https://www.haradaeigo.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -15115,6 +15555,11 @@
       {
         "title": "原田英語 スラング辞典",
         "url": "https://www.haradaeigo.com/slang/ja/%E6%A8%A1%E5%9E%8B%E9%89%84"
+      },
+      {
+        "title": "原田英語（トップ）",
+        "url": "https://www.haradaeigo.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -15161,6 +15606,11 @@
       {
         "title": "原田英語 スラング辞典",
         "url": "https://www.haradaeigo.com/slang/ja/%E3%81%9D%E3%82%93%E3%81%AA%E8%A3%85%E5%82%99%E3%81%A7%E5%A4%A7%E4%B8%88%E5%A4%AB%E3%81%8B"
+      },
+      {
+        "title": "原田英語（トップ）",
+        "url": "https://www.haradaeigo.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -15207,6 +15657,11 @@
       {
         "title": "原田英語 スラング辞典",
         "url": "https://www.haradaeigo.com/slang/ja/%E3%83%9D%E3%83%83%E3%82%AD%E3%83%BC%E3%82%B2%E3%83%BC%E3%83%A0"
+      },
+      {
+        "title": "原田英語（トップ）",
+        "url": "https://www.haradaeigo.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -15252,6 +15707,11 @@
       {
         "title": "原田英語 スラング辞典",
         "url": "https://www.haradaeigo.com/slang/ja/%E8%83%8C%E5%BE%B3%E3%82%B0%E3%83%AB%E3%83%A1"
+      },
+      {
+        "title": "原田英語（トップ）",
+        "url": "https://www.haradaeigo.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -15311,6 +15771,11 @@
       {
         "title": "原田英語 スラング辞典",
         "url": "https://www.haradaeigo.com/slang/ja/%E3%81%A1%E3%82%87%E3%82%8F%E3%82%88%E3%83%BC"
+      },
+      {
+        "title": "原田英語（トップ）",
+        "url": "https://www.haradaeigo.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -15358,6 +15823,11 @@
       {
         "title": "原田英語 スラング辞典",
         "url": "https://www.haradaeigo.com/slang/ja/%E3%81%A1%E3%82%87%E3%82%8F"
+      },
+      {
+        "title": "原田英語（トップ）",
+        "url": "https://www.haradaeigo.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -15403,6 +15873,11 @@
       {
         "title": "原田英語 スラング辞典",
         "url": "https://www.haradaeigo.com/slang/ja/%E3%83%90%E3%82%AB%E3%81%8A%E3%82%82%E3%82%8D%E3%81%84"
+      },
+      {
+        "title": "原田英語（トップ）",
+        "url": "https://www.haradaeigo.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -15447,6 +15922,11 @@
       {
         "title": "原田英語 スラング辞典",
         "url": "https://www.haradaeigo.com/slang/ja/%E8%82%89%E8%82%89%E3%81%97%E3%81%84"
+      },
+      {
+        "title": "原田英語（トップ）",
+        "url": "https://www.haradaeigo.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -15491,6 +15971,11 @@
       {
         "title": "原田英語 スラング辞典",
         "url": "https://www.haradaeigo.com/slang/ja/%E3%82%AC%E3%83%81%E3%81%86%E3%81%BE"
+      },
+      {
+        "title": "原田英語（トップ）",
+        "url": "https://www.haradaeigo.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -15536,6 +16021,11 @@
       {
         "title": "原田英語 スラング辞典",
         "url": "https://www.haradaeigo.com/slang/ja/%E3%81%A0%E3%81%A3%E3%81%9B"
+      },
+      {
+        "title": "原田英語（トップ）",
+        "url": "https://www.haradaeigo.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -15580,6 +16070,11 @@
       {
         "title": "原田英語 スラング辞典",
         "url": "https://www.haradaeigo.com/slang/ja/%E9%8D%B5%E3%83%91%E3%82%AB"
+      },
+      {
+        "title": "原田英語（トップ）",
+        "url": "https://www.haradaeigo.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -15625,6 +16120,11 @@
       {
         "title": "原田英語 スラング辞典",
         "url": "https://www.haradaeigo.com/slang/ja/%E3%82%82%E3%81%86%E3%81%9D%E3%82%8D"
+      },
+      {
+        "title": "原田英語（トップ）",
+        "url": "https://www.haradaeigo.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -15671,6 +16171,11 @@
       {
         "title": "原田英語 スラング辞典",
         "url": "https://www.haradaeigo.com/slang/ja/%E3%81%8A%E3%81%A1%E3%82%85%E3%81%8B%E3%82%8C"
+      },
+      {
+        "title": "原田英語（トップ）",
+        "url": "https://www.haradaeigo.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -15715,6 +16220,11 @@
       {
         "title": "原田英語 スラング辞典",
         "url": "https://www.haradaeigo.com/slang/ja/%E3%81%AA%E3%81%A4%E3%81%8B%E3%81%97"
+      },
+      {
+        "title": "原田英語（トップ）",
+        "url": "https://www.haradaeigo.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -15759,6 +16269,11 @@
       {
         "title": "原田英語 スラング辞典",
         "url": "https://www.haradaeigo.com/slang/ja/%E3%83%92%E3%83%AD%E3%82%A2%E3%82%AB"
+      },
+      {
+        "title": "原田英語（トップ）",
+        "url": "https://www.haradaeigo.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -15805,6 +16320,11 @@
       {
         "title": "原田英語 スラング辞典",
         "url": "https://www.haradaeigo.com/slang/ja/%E3%81%99%E3%82%93%E3%81%AA%E3%81%97"
+      },
+      {
+        "title": "原田英語（トップ）",
+        "url": "https://www.haradaeigo.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -15850,6 +16370,11 @@
       {
         "title": "原田英語 スラング辞典",
         "url": "https://www.haradaeigo.com/slang/ja/%E3%82%82%E3%81%AB%E3%82%87%E3%82%8B"
+      },
+      {
+        "title": "原田英語（トップ）",
+        "url": "https://www.haradaeigo.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -15897,6 +16422,11 @@
       {
         "title": "原田英語 スラング辞典",
         "url": "https://www.haradaeigo.com/slang/ja/%E3%81%BC%E3%83%BC%E3%81%9A"
+      },
+      {
+        "title": "原田英語（トップ）",
+        "url": "https://www.haradaeigo.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -15943,6 +16473,11 @@
       {
         "title": "原田英語 スラング辞典",
         "url": "https://www.haradaeigo.com/slang/ja/%E3%83%95%E3%82%A7%E3%83%AA%E3%83%81%E3%83%B3%E9%A1%94"
+      },
+      {
+        "title": "原田英語（トップ）",
+        "url": "https://www.haradaeigo.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -16001,6 +16536,11 @@
       {
         "title": "原田英語 スラング辞典",
         "url": "https://www.haradaeigo.com/slang/ja/%E3%83%9C%E3%82%A4%E3%83%A1"
+      },
+      {
+        "title": "原田英語（トップ）",
+        "url": "https://www.haradaeigo.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -16047,6 +16587,11 @@
       {
         "title": "原田英語 スラング辞典",
         "url": "https://www.haradaeigo.com/slang/ja/%E3%81%8D%E3%82%82%E3%81%A3"
+      },
+      {
+        "title": "原田英語（トップ）",
+        "url": "https://www.haradaeigo.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -16092,6 +16637,11 @@
       {
         "title": "原田英語 スラング辞典",
         "url": "https://www.haradaeigo.com/slang/ja/%E3%81%93%E3%82%8F%E3%81%A3"
+      },
+      {
+        "title": "原田英語（トップ）",
+        "url": "https://www.haradaeigo.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -16137,6 +16687,11 @@
       {
         "title": "原田英語 スラング辞典",
         "url": "https://www.haradaeigo.com/slang/ja/%E3%81%93%E3%82%8F"
+      },
+      {
+        "title": "原田英語（トップ）",
+        "url": "https://www.haradaeigo.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -16182,6 +16737,11 @@
       {
         "title": "原田英語 スラング辞典",
         "url": "https://www.haradaeigo.com/slang/ja/%E3%81%8D%E3%82%82"
+      },
+      {
+        "title": "原田英語（トップ）",
+        "url": "https://www.haradaeigo.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -16228,6 +16788,11 @@
       {
         "title": "原田英語 スラング辞典",
         "url": "https://www.haradaeigo.com/slang/ja/%E3%82%B9%E3%82%BF%E3%83%80%E9%A1%94"
+      },
+      {
+        "title": "原田英語（トップ）",
+        "url": "https://www.haradaeigo.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -16287,6 +16852,11 @@
       {
         "title": "原田英語 スラング辞典",
         "url": "https://www.haradaeigo.com/slang/ja/%E3%82%A6%E3%82%A3%E3%83%83%E3%82%B7%E3%83%A5%E3%82%B3%E3%82%A2"
+      },
+      {
+        "title": "原田英語（トップ）",
+        "url": "https://www.haradaeigo.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -16332,6 +16902,11 @@
       {
         "title": "原田英語 スラング辞典",
         "url": "https://www.haradaeigo.com/slang/ja/%E3%83%9E%E3%82%AB%E3%83%AD%E3%83%B3%E3%82%B7%E3%83%AA%E3%82%A2%E3%83%AB"
+      },
+      {
+        "title": "原田英語（トップ）",
+        "url": "https://www.haradaeigo.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -16378,6 +16953,11 @@
       {
         "title": "原田英語 スラング辞典",
         "url": "https://www.haradaeigo.com/slang/ja/%E7%94%B7%E8%BB%A2%E3%81%8C%E3%81%97"
+      },
+      {
+        "title": "原田英語（トップ）",
+        "url": "https://www.haradaeigo.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -16422,6 +17002,11 @@
       {
         "title": "原田英語 スラング辞典",
         "url": "https://www.haradaeigo.com/slang/ja/%E3%83%9E%E3%82%B8%E7%A5%9E"
+      },
+      {
+        "title": "原田英語（トップ）",
+        "url": "https://www.haradaeigo.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -16466,6 +17051,11 @@
       {
         "title": "原田英語 スラング辞典",
         "url": "https://www.haradaeigo.com/slang/ja/%E3%83%AD%E3%82%B9%E3%82%B8%E3%82%A7%E3%83%8D"
+      },
+      {
+        "title": "原田英語（トップ）",
+        "url": "https://www.haradaeigo.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -16510,6 +17100,11 @@
       {
         "title": "原田英語 スラング辞典",
         "url": "https://www.haradaeigo.com/slang/ja/%E3%83%AD%E3%83%9E%E3%82%B3%E3%83%A1"
+      },
+      {
+        "title": "原田英語（トップ）",
+        "url": "https://www.haradaeigo.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -16555,6 +17150,11 @@
       {
         "title": "原田英語 スラング辞典",
         "url": "https://www.haradaeigo.com/slang/ja/%E3%81%97%E3%81%8C%E3%81%BF%E3%81%A4%E3%81%8D%E7%A4%BE%E5%93%A1"
+      },
+      {
+        "title": "原田英語（トップ）",
+        "url": "https://www.haradaeigo.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -16613,6 +17213,11 @@
       {
         "title": "原田英語 スラング辞典",
         "url": "https://www.haradaeigo.com/slang/ja/%E5%A3%87%E3%83%8E%E6%B5%A6%E6%A7%8B%E6%96%87"
+      },
+      {
+        "title": "原田英語（トップ）",
+        "url": "https://www.haradaeigo.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -16671,6 +17276,11 @@
       {
         "title": "原田英語 スラング辞典",
         "url": "https://www.haradaeigo.com/slang/ja/%E3%82%82%E3%81%97%E3%83%88%E3%83%A9"
+      },
+      {
+        "title": "原田英語（トップ）",
+        "url": "https://www.haradaeigo.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -16716,6 +17326,11 @@
       {
         "title": "原田英語 スラング辞典",
         "url": "https://www.haradaeigo.com/slang/ja/%E7%9B%B4%E7%BE%8E"
+      },
+      {
+        "title": "原田英語（トップ）",
+        "url": "https://www.haradaeigo.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -16760,6 +17375,11 @@
       {
         "title": "原田英語 スラング辞典",
         "url": "https://www.haradaeigo.com/slang/ja/%E3%83%9E%E3%82%B9%E3%83%86"
+      },
+      {
+        "title": "原田英語（トップ）",
+        "url": "https://www.haradaeigo.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -16807,6 +17427,11 @@
       {
         "title": "原田英語 スラング辞典",
         "url": "https://www.haradaeigo.com/slang/ja/%E6%9C%80%E5%BE%8C%E3%81%AE%E9%A4%83%E5%AD%90%E3%81%8B"
+      },
+      {
+        "title": "原田英語（トップ）",
+        "url": "https://www.haradaeigo.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -16868,6 +17493,11 @@
       {
         "title": "原田英語 スラング辞典",
         "url": "https://www.haradaeigo.com/slang/ja/%E8%89%AF%E3%81%8B%E3%81%A3%E3%81%9F-%E3%81%93%E3%81%AE%E8%B7%9D%E9%9B%A2%E3%81%A7"
+      },
+      {
+        "title": "原田英語（トップ）",
+        "url": "https://www.haradaeigo.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -16928,6 +17558,11 @@
       {
         "title": "原田英語 スラング辞典",
         "url": "https://www.haradaeigo.com/slang/ja/%E3%81%9F%E3%81%AC%E3%81%8D%E3%81%AF%E3%82%82%E3%81%86%E3%81%8A%E3%81%97%E3%81%BE%E3%81%84%E3%81%A7%E3%81%99"
+      },
+      {
+        "title": "原田英語（トップ）",
+        "url": "https://www.haradaeigo.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -16975,6 +17610,11 @@
       {
         "title": "原田英語 スラング辞典",
         "url": "https://www.haradaeigo.com/slang/ja/%E5%86%B7%E7%AC%91%E5%AD%A6%E6%A0%A1"
+      },
+      {
+        "title": "原田英語（トップ）",
+        "url": "https://www.haradaeigo.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -17036,6 +17676,11 @@
       {
         "title": "原田英語 スラング辞典",
         "url": "https://www.haradaeigo.com/slang/ja/%E2%B8%9C(%CB%83-%E1%B4%97-%CB%82-)%E2%B8%9D"
+      },
+      {
+        "title": "原田英語（トップ）",
+        "url": "https://www.haradaeigo.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -17082,6 +17727,11 @@
       {
         "title": "原田英語 スラング辞典",
         "url": "https://www.haradaeigo.com/slang/ja/%E3%82%B5%E3%82%A4%E3%82%B3%E3%83%AD%E3%82%B9%E3%83%86%E3%83%BC%E3%82%AD%E5%85%88%E8%BC%A9"
+      },
+      {
+        "title": "原田英語（トップ）",
+        "url": "https://www.haradaeigo.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -17126,6 +17776,11 @@
       {
         "title": "原田英語 スラング辞典",
         "url": "https://www.haradaeigo.com/slang/ja/%E5%8F%A4%E6%88%A6%E5%A0%B4%E3%81%8B%E3%82%89%E9%80%83%E3%81%92%E3%82%8B%E3%81%AA"
+      },
+      {
+        "title": "原田英語（トップ）",
+        "url": "https://www.haradaeigo.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -17172,6 +17827,11 @@
       {
         "title": "原田英語 スラング辞典",
         "url": "https://www.haradaeigo.com/slang/ja/%E6%96%B0%E3%83%81%E3%83%A3%E3%83%BC%E3%83%B3"
+      },
+      {
+        "title": "原田英語（トップ）",
+        "url": "https://www.haradaeigo.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -17231,6 +17891,11 @@
       {
         "title": "原田英語 スラング辞典",
         "url": "https://www.haradaeigo.com/slang/ja/%E3%81%93%E3%82%8C%E6%AF%92%E3%81%8B%E3%82%82"
+      },
+      {
+        "title": "原田英語（トップ）",
+        "url": "https://www.haradaeigo.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -17292,6 +17957,11 @@
       {
         "title": "原田英語 スラング辞典",
         "url": "https://www.haradaeigo.com/slang/ja/%E3%81%8A%E7%AC%91%E3%81%84%E3%81%AF%E6%B5%81%E8%A1%8C%E3%81%A3%E3%81%A6%E3%81%AA%E3%81%84"
+      },
+      {
+        "title": "原田英語（トップ）",
+        "url": "https://www.haradaeigo.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -17339,6 +18009,11 @@
       {
         "title": "原田英語 スラング辞典",
         "url": "https://www.haradaeigo.com/slang/ja/%E3%82%BB%E3%83%AD%E3%82%AC%E3%82%AD"
+      },
+      {
+        "title": "原田英語（トップ）",
+        "url": "https://www.haradaeigo.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -17397,6 +18072,11 @@
       {
         "title": "原田英語 スラング辞典",
         "url": "https://www.haradaeigo.com/slang/ja/%E8%B6%85%E3%81%8B%E3%81%90%E3%82%84%E5%A7%AB"
+      },
+      {
+        "title": "原田英語（トップ）",
+        "url": "https://www.haradaeigo.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -60331,7 +61011,25 @@
     ],
     "added_in": "wave4",
     "scope": "slang",
-    "risk_level": "注意"
+    "risk_level": "注意",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "ドバイチョコ餅、食べた？",
+        "zh": "吃了迪拜巧克力年糕吗？"
+      },
+      {
+        "from": "me",
+        "ja": "名前だけドバイだよね",
+        "zh": "只有名字是迪拜。"
+      },
+      {
+        "from": "other",
+        "ja": "韓国産なのにね",
+        "zh": "明明是韩国产。"
+      }
+    ],
+    "risk_note": "说别人吃假迪拜是嘲讽"
   },
   {
     "slug": "doparu",
@@ -60441,7 +61139,25 @@
     ],
     "added_in": "wave4",
     "scope": "slang",
-    "risk_level": "注意"
+    "risk_level": "注意",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "トモコレで友達作ってる",
+        "zh": "在《朋友收藏集》里交朋友。"
+      },
+      {
+        "from": "me",
+        "ja": "それ、現実の友達は？",
+        "zh": "现实朋友呢？"
+      },
+      {
+        "from": "other",
+        "ja": "トモコレの中にいる",
+        "zh": "在游戏里。"
+      }
+    ],
+    "risk_note": "自嘲可以，说别人没朋友是冒犯"
   },
   {
     "slug": "nafusabusoku",
@@ -60495,7 +61211,25 @@
     ],
     "added_in": "wave4",
     "scope": "slang",
-    "risk_level": "安全"
+    "risk_level": "安全",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "ナフサ不足でポテチの袋が白黒",
+        "zh": "石脑油不足，薯片袋变黑白。"
+      },
+      {
+        "from": "me",
+        "ja": "味より見た目が先に終わる",
+        "zh": "味道之前先没了外观。"
+      },
+      {
+        "from": "other",
+        "ja": "中身は変わってないのに",
+        "zh": "里面明明没变。"
+      }
+    ],
+    "risk_note": "聊新闻/日常，别当专家"
   },
   {
     "slug": "nyaodane",
@@ -60606,7 +61340,25 @@
     ],
     "added_in": "wave4",
     "scope": "slang",
-    "risk_level": "注意"
+    "risk_level": "注意",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "ほんまやでなんでやねん知らんけど",
+        "zh": "真的啊为啥啊不知道啦。"
+      },
+      {
+        "from": "me",
+        "ja": "三連句、意味は？",
+        "zh": "三连句，什么意思？"
+      },
+      {
+        "from": "other",
+        "ja": "ノリだけ",
+        "zh": "只是节奏。"
+      }
+    ],
+    "risk_note": "同辈玩梗；正式场合别用"
   },
   {
     "slug": "merojoi",
@@ -60659,7 +61411,25 @@
     ],
     "added_in": "wave4",
     "scope": "slang",
-    "risk_level": "安全"
+    "risk_level": "安全",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "メロジョイ、握ったら戻らない",
+        "zh": "低回弹捏捏，握了不回弹。"
+      },
+      {
+        "from": "me",
+        "ja": "それ、ただのヘタレ",
+        "zh": "那只是软塌塌。"
+      },
+      {
+        "from": "other",
+        "ja": "癒やしってそういうこと",
+        "zh": "治愈就是这回事。"
+      }
+    ],
+    "risk_note": "玩具/朋友，别对压力大的人说"
   },
   {
     "slug": "rikuryuu",
@@ -60715,7 +61485,25 @@
     ],
     "added_in": "wave4",
     "scope": "slang",
-    "risk_level": "注意"
+    "risk_level": "注意",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "りくりゅう、金メダル取った",
+        "zh": "璃龙组合拿金牌了。"
+      },
+      {
+        "from": "me",
+        "ja": "名前で応援しやすい",
+        "zh": "名字好应援。"
+      },
+      {
+        "from": "other",
+        "ja": "本名より先に覚えた",
+        "zh": "本名之前先记住这个。"
+      }
+    ],
+    "risk_note": "夸选手；别拉踩其他组合"
   },
   {
     "slug": "ribuuto",
@@ -60822,7 +61610,25 @@
     ],
     "added_in": "wave4",
     "scope": "slang",
-    "risk_level": "注意"
+    "risk_level": "注意",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "ルッキズム風刺画、刺さる",
+        "zh": "外貌主义讽刺画很扎心。"
+      },
+      {
+        "from": "me",
+        "ja": "刺さるけど他人には見せない",
+        "zh": "扎心但不给别人看。"
+      },
+      {
+        "from": "other",
+        "ja": "自戒だから",
+        "zh": "因为是在自省。"
+      }
+    ],
+    "risk_note": "讨论外貌主义；别点评具体人"
   },
   {
     "slug": "roatorippingu",
@@ -60930,7 +61736,25 @@
     ],
     "added_in": "wave4",
     "scope": "slang",
-    "risk_level": "安全"
+    "risk_level": "安全",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "ロンジェビティ、始めた",
+        "zh": "开始实践长寿美学了。"
+      },
+      {
+        "from": "me",
+        "ja": "長生きというより見た目",
+        "zh": "比起长寿更像看脸。"
+      },
+      {
+        "from": "other",
+        "ja": "若く見えるなら得",
+        "zh": "显年轻就赚。"
+      }
+    ],
+    "risk_note": "美容话题；别对年龄焦虑的人说"
   },
   {
     "slug": "hanakotoisshonihanawakunsagasou",
@@ -61040,7 +61864,25 @@
     ],
     "added_in": "wave4",
     "scope": "slang",
-    "risk_level": "安全"
+    "risk_level": "安全",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "我愛羅メイク、濃すぎた",
+        "zh": "我爱罗妆画太浓了。"
+      },
+      {
+        "from": "me",
+        "ja": "それ、愛羅というより熊猫",
+        "zh": "那不像我爱罗像熊猫。"
+      },
+      {
+        "from": "other",
+        "ja": "黒すぎた",
+        "zh": "太黑了。"
+      }
+    ],
+    "risk_note": "妆容/玩梗；别对浓妆的人说"
   },
   {
     "slug": "gaikokujinsettou",
@@ -61094,7 +61936,25 @@
     ],
     "added_in": "wave4",
     "scope": "slang",
-    "risk_level": "注意"
+    "risk_level": "注意",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "外国人窃盗の動画、怖い",
+        "zh": "外国人盗窃视频好可怕。"
+      },
+      {
+        "from": "me",
+        "ja": "それ、古い動画の作り話",
+        "zh": "那是旧视频编的故事。"
+      },
+      {
+        "from": "other",
+        "ja": "拡散だけ先に走る",
+        "zh": "只有扩散先跑。"
+      }
+    ],
+    "risk_note": "新闻警惕；别以国籍概括"
   },
   {
     "slug": "ganbattedoundoun",
@@ -61256,7 +62116,25 @@
     ],
     "added_in": "wave4",
     "scope": "slang",
-    "risk_level": "安全"
+    "risk_level": "安全",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "泣いてる犬ミーム、検索してる",
+        "zh": "哭哭狗梗，它在搜什么。"
+      },
+      {
+        "from": "me",
+        "ja": "犬はスマホ持たない",
+        "zh": "狗不拿手机。"
+      },
+      {
+        "from": "other",
+        "ja": "そこがいい",
+        "zh": "妙就妙在这。"
+      }
+    ],
+    "risk_note": "玩梗；别对真哭的人用"
   },
   {
     "slug": "kuroukyanserukaiwai",
@@ -61364,7 +62242,25 @@
     ],
     "added_in": "wave4",
     "scope": "slang",
-    "risk_level": "注意"
+    "risk_level": "注意",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "現在この名前は使われていません、で勝った",
+        "zh": "用「此名未被使用」赢了。"
+      },
+      {
+        "from": "me",
+        "ja": "どんな名前？",
+        "zh": "什么名字？"
+      },
+      {
+        "from": "other",
+        "ja": "秘密",
+        "zh": "秘密。"
+      }
+    ],
+    "risk_note": "游戏/朋友；别抢别人名字"
   },
   {
     "slug": "kokushobi",
@@ -61414,7 +62310,25 @@
     "tags": [],
     "added_in": "wave4",
     "scope": "slang",
-    "risk_level": "安全"
+    "risk_level": "安全",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "今日、酷暑日だった",
+        "zh": "今天是酷暑日。"
+      },
+      {
+        "from": "me",
+        "ja": "40℃、外に出ない",
+        "zh": "40 度，别出门。"
+      },
+      {
+        "from": "other",
+        "ja": "エアコンが命",
+        "zh": "空调是命。"
+      }
+    ],
+    "risk_note": "聊天气；别轻视中暑风险"
   },
   {
     "slug": "shourinjireeshingu",
@@ -61470,7 +62384,25 @@
     ],
     "added_in": "wave4",
     "scope": "slang",
-    "risk_level": "注意"
+    "risk_level": "注意",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "少林寺レーシング、やめとけ",
+        "zh": "别玩少林寺赛车。"
+      },
+      {
+        "from": "me",
+        "ja": "交番前で叫ぶな",
+        "zh": "别在派出所前喊。"
+      },
+      {
+        "from": "other",
+        "ja": "動画だけ見る",
+        "zh": "只看视频。"
+      }
+    ],
+    "risk_note": "绝对别模仿；违法扰民"
   },
   {
     "slug": "tamagawadekoishitai",
@@ -61524,7 +62456,25 @@
     ],
     "added_in": "wave4",
     "scope": "slang",
-    "risk_level": "注意"
+    "risk_level": "注意",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "多摩川で恋したい、聴いた",
+        "zh": "听了《想在多摩川恋爱》。"
+      },
+      {
+        "from": "me",
+        "ja": "川で恋はハードル高い",
+        "zh": "在河边恋爱门槛高。"
+      },
+      {
+        "from": "other",
+        "ja": "歌だけなら",
+        "zh": "只是歌的话。"
+      }
+    ],
+    "risk_note": "听歌/玩梗；别对多摩川居民说"
   },
   {
     "slug": "tennyokaiwai",
@@ -61632,7 +62582,25 @@
     ],
     "added_in": "wave4",
     "scope": "slang",
-    "risk_level": "注意"
+    "risk_level": "注意",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "点字ネイル、読める？",
+        "zh": "盲文美甲能读吗？"
+      },
+      {
+        "from": "me",
+        "ja": "読めないけど可愛い",
+        "zh": "读不懂但可爱。"
+      },
+      {
+        "from": "other",
+        "ja": "それでいい",
+        "zh": "那就行。"
+      }
+    ],
+    "risk_note": "美甲/同好；别乱读别人指甲"
   },
   {
     "slug": "beppangireikyoku",
@@ -61686,7 +62654,25 @@
     ],
     "added_in": "wave4",
     "scope": "slang",
-    "risk_level": "注意"
+    "risk_level": "注意",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "別班儀礼曲、頭から離れない",
+        "zh": "别班仪式曲甩不掉。"
+      },
+      {
+        "from": "me",
+        "ja": "別班じゃないのに",
+        "zh": "你又不是别班。"
+      },
+      {
+        "from": "other",
+        "ja": "関係なくなる",
+        "zh": "已经无关了。"
+      }
+    ],
+    "risk_note": "剧粉玩梗；别剧透"
   },
   {
     "slug": "houchoukyanserukaiwai",
@@ -61742,7 +62728,25 @@
     ],
     "added_in": "wave4",
     "scope": "slang",
-    "risk_level": "注意"
+    "risk_level": "注意",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "包丁キャンセル界隈、仲間入り",
+        "zh": "加入「不用菜刀圈」。"
+      },
+      {
+        "from": "me",
+        "ja": "洗い物が減るなら正義",
+        "zh": "少洗东西就是正义。"
+      },
+      {
+        "from": "other",
+        "ja": "包丁洗うの面倒",
+        "zh": "洗刀太麻烦。"
+      }
+    ],
+    "risk_note": "自嘲懒；别对认真做饭的人说"
   },
   {
     "slug": "bokuranokachidaomaenomakeda",
@@ -61796,7 +62800,25 @@
     ],
     "added_in": "wave4",
     "scope": "slang",
-    "risk_level": "注意"
+    "risk_level": "注意",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "僕らの勝ちだお前の負けだ",
+        "zh": "我们赢了，你输了。"
+      },
+      {
+        "from": "me",
+        "ja": "ゲームで言うのやめな",
+        "zh": "别在游戏里说。"
+      },
+      {
+        "from": "other",
+        "ja": "声だけなら",
+        "zh": "只是声音的话。"
+      }
+    ],
+    "risk_note": "游戏/朋友；对输的人别认真说"
   },
   {
     "slug": "metsupoozu",
@@ -61852,7 +62874,25 @@
     ],
     "added_in": "wave4",
     "scope": "slang",
-    "risk_level": "注意"
+    "risk_level": "注意",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "滅ポーズ、撮ろう",
+        "zh": "拍「灭」姿势吧。"
+      },
+      {
+        "from": "me",
+        "ja": "まず「滅」って言う",
+        "zh": "先说「灭」。"
+      },
+      {
+        "from": "other",
+        "ja": "それだけで画になる",
+        "zh": "光这样就有画面。"
+      }
+    ],
+    "risk_note": "粉丝/拍照；正式场合别摆"
   },
   {
     "slug": "yorunoodoriko",
@@ -62922,7 +63962,21 @@
       "人間関係"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "dialogue": [
+      {
+        "from": "me",
+        "ja": "シル活って何？",
+        "zh": "「贴纸活动」是什么？"
+      },
+      {
+        "from": "other",
+        "ja": "貼って交換して晒す一連",
+        "zh": "贴、交换、晒的一整套。"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "同好；别硬换别人的稀有"
   },
   {
     "slug": "sutoriiku",
@@ -62975,7 +64029,21 @@
       "人間関係"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "dialogue": [
+      {
+        "from": "me",
+        "ja": "ストリーク、切れた",
+        "zh": "连续记录断了。"
+      },
+      {
+        "from": "other",
+        "ja": "3日で消える",
+        "zh": "三天就消失。"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友/自嘲；别拿它衡量关系"
   },
   {
     "slug": "supikatsu",
@@ -63083,7 +64151,21 @@
       "人間関係"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "dialogue": [
+      {
+        "from": "me",
+        "ja": "スマホ顔隠し、どうやる？",
+        "zh": "手机挡脸怎么弄？"
+      },
+      {
+        "from": "other",
+        "ja": "スマホで下半分隠す",
+        "zh": "用手机遮下半脸。"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "拍照；别对不想露脸的人硬拍"
   },
   {
     "slug": "zonbitabako",
@@ -63136,7 +64218,21 @@
       "人間関係"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "dialogue": [
+      {
+        "from": "me",
+        "ja": "ゾンビたばこって？",
+        "zh": "「僵尸烟」是什么？"
+      },
+      {
+        "from": "other",
+        "ja": "違法薬物、近づくな",
+        "zh": "违法药物，别靠近。"
+      }
+    ],
+    "risk_level": "注意",
+    "risk_note": "警告/科普；绝对别碰"
   },
   {
     "slug": "dopaoji",
@@ -63189,7 +64285,21 @@
       "人間関係"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "dialogue": [
+      {
+        "from": "me",
+        "ja": "ドパオジって私？",
+        "zh": "「多巴胺大叔」是我？"
+      },
+      {
+        "from": "other",
+        "ja": "自覚あるならセーフ",
+        "zh": "有自觉就还好。"
+      }
+    ],
+    "risk_level": "注意",
+    "risk_note": "自嘲；说别人是骂人"
   },
   {
     "slug": "dopajita",
@@ -63290,7 +64400,21 @@
     ],
     "tags": [],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "dialogue": [
+      {
+        "from": "me",
+        "ja": "ニセ警察詐欺、来た",
+        "zh": "假警察诈骗找上门了。"
+      },
+      {
+        "from": "other",
+        "ja": "切るか警察に相談",
+        "zh": "挂掉或找警察。"
+      }
+    ],
+    "risk_level": "注意",
+    "risk_note": "提醒家人；别当玩笑"
   },
   {
     "slug": "nuikatsu",
@@ -63343,7 +64467,21 @@
       "人間関係"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "dialogue": [
+      {
+        "from": "me",
+        "ja": "ぬい活、始めたい",
+        "zh": "想开始「玩偶活」。"
+      },
+      {
+        "from": "other",
+        "ja": "まず推しのぬい",
+        "zh": "先买推的玩偶。"
+      }
+    ],
+    "risk_level": "注意",
+    "risk_note": "同好；别碰别人玩偶"
   },
   {
     "slug": "bamo",
@@ -63398,7 +64536,21 @@
       "人間関係"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "dialogue": [
+      {
+        "from": "me",
+        "ja": "バモって何？",
+        "zh": "「巴莫」是什么？"
+      },
+      {
+        "from": "other",
+        "ja": "スペイン語の「行こう」",
+        "zh": "西班牙语的「走吧」。"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友打气；正式场合别用"
   },
   {
     "slug": "banbikoa",
@@ -63450,7 +64602,21 @@
       "SNS"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "dialogue": [
+      {
+        "from": "me",
+        "ja": "バンビコア、難しくない？",
+        "zh": "小鹿风不难吗？"
+      },
+      {
+        "from": "other",
+        "ja": "小鹿色でまとめれば",
+        "zh": "用鹿色统一就好。"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "穿搭；别评价别人身材"
   },
   {
     "slug": "bijuii",
@@ -63505,7 +64671,21 @@
       "相づち"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "dialogue": [
+      {
+        "from": "me",
+        "ja": "ビジュいいって褒め言葉？",
+        "zh": "「颜值好」是夸奖？"
+      },
+      {
+        "from": "other",
+        "ja": "顔がいいって意味",
+        "zh": "就是脸好看。"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "夸人；对长辈别用"
   },
   {
     "slug": "bijuiijan",
@@ -63558,7 +64738,21 @@
       "人間関係"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "ビジュイイじゃん",
+        "zh": "颜值不错嘛。"
+      },
+      {
+        "from": "me",
+        "ja": "今日だけね",
+        "zh": "只有今天。"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友/粉丝；对不熟的人别用"
   },
   {
     "slug": "bureinrotto",
@@ -63610,7 +64804,21 @@
       "SNS"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "ブレインロット、やばい",
+        "zh": "脑腐太糟了。"
+      },
+      {
+        "from": "me",
+        "ja": "動画見すぎ",
+        "zh": "视频看太多。"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "自嘲；别对认真做内容的人说"
   },
   {
     "slug": "furendofureeshon",
@@ -63717,7 +64925,21 @@
       "感情"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "このカフェ、ホビすぎる",
+        "zh": "这家咖啡店太「爱好号」了。"
+      },
+      {
+        "from": "me",
+        "ja": "世界観が強い",
+        "zh": "世界观很强。"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "夸氛围；别对不熟的人贴标签"
   },
   {
     "slug": "hobiaka",
@@ -63772,7 +64994,21 @@
       "感情"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "ホビ垢、更新した",
+        "zh": "爱好号更新了。"
+      },
+      {
+        "from": "me",
+        "ja": "可愛すぎて別人格",
+        "zh": "可爱到像另一个人。"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "同好；别随便看别人小号"
   },
   {
     "slug": "mejirushiakuse",
@@ -63823,7 +65059,21 @@
       "人間関係"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "めじるしアクセ、なくした",
+        "zh": "标记饰品丢了。"
+      },
+      {
+        "from": "me",
+        "ja": "それ、意味なくない？",
+        "zh": "那还有意义吗？"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友；别拿错别人东西"
   },
   {
     "slug": "mocchurin",
@@ -63876,7 +65126,21 @@
       "感情"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "もっちゅりん、売り切れ",
+        "zh": "糯米甜甜圈卖完了。"
+      },
+      {
+        "from": "me",
+        "ja": "行列で並んだ？",
+        "zh": "排队了吗？"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "美食；别对减肥的人说"
   },
   {
     "slug": "momechin",
@@ -63931,7 +65195,21 @@
       "感情"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "モメチン、買った",
+        "zh": "买了「动量黑猩猩」。"
+      },
+      {
+        "from": "me",
+        "ja": "それ、上がってるだけ",
+        "zh": "那只是在涨。"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "投资自嘲；别给建议"
   },
   {
     "slug": "yaru",
@@ -64038,7 +65316,21 @@
       "感情"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "ヨアジョン、食べたい",
+        "zh": "想吃韩式冻酸奶。"
+      },
+      {
+        "from": "me",
+        "ja": "韓国行った気になる",
+        "zh": "感觉像去了韩国。"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "美食；别对乳制品过敏的人说"
   },
   {
     "slug": "rabutaipushindan",
@@ -64093,7 +65385,21 @@
       "感情"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "ラブタイプ診断、ボス猫だった",
+        "zh": "恋爱类型诊断是「老板猫」。"
+      },
+      {
+        "from": "me",
+        "ja": "当たってる",
+        "zh": "挺准。"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友/恋爱；别当真诊断"
   },
   {
     "slug": "ikuseikyanserukaiwai",
@@ -64146,7 +65452,21 @@
       "人間関係"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "育成キャンセル界隈の上司",
+        "zh": "「不培养圈」的上司。"
+      },
+      {
+        "from": "me",
+        "ja": "それ、ただの放置",
+        "zh": "那只是放任。"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "职场吐槽；上司面前别用"
   },
   {
     "slug": "zangyoukyanserukaiwai",
