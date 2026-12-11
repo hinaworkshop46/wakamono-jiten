@@ -1,9 +1,10 @@
 ---
 /**
- * LINE 風の例文カード。日文原句を相手の吹き出し、その直下に灰色の中文訳注を置く。
- * 外部画像・JS なし、すべて CSS で描く。messages は最大 2 件。
+ * LINE 風の例文カード。dialogue があれば相手/自分を左右に分けた会話、
+ * 無ければ従来どおり messages（相手の 1〜2 件）を左側だけに並べる。
+ * 外部画像・JS なし、すべて CSS で描く。
  */
-const { messages = [], seed = 'word' } = Astro.props;
+const { messages = [], dialogue = null, seed = 'word' } = Astro.props;
 
 const CONTACTS = ['みお', 'はる', 'ゆい', 'あおい', 'さくら', 'ひなた', 'りん', 'かえ'];
 
@@ -16,7 +17,28 @@ const contact = CONTACTS[hash % CONTACTS.length];
 const initial = Array.from(contact)[0];
 const hour = 19 + (hash % 4);
 const minute = (hash >> 5) % 60;
-const stamps = messages.map((_, index) => {
+
+const validDialogue = Array.isArray(dialogue)
+  ? dialogue.filter(
+      (turn) =>
+        turn &&
+        (turn.from === 'other' || turn.from === 'me') &&
+        typeof turn.ja === 'string' &&
+        turn.ja.trim() !== '' &&
+        typeof turn.zh === 'string' &&
+        turn.zh.trim() !== ''
+    )
+  : [];
+
+const turns =
+  validDialogue.length > 0
+    ? validDialogue.slice(0, 4)
+    : messages
+        .filter((message) => message && message.ja && message.zh)
+        .slice(0, 2)
+        .map((message) => ({ from: 'other', ja: message.ja, zh: message.zh }));
+
+const stamps = turns.map((_, index) => {
   const total = hour * 60 + minute + index * 3;
   const h = Math.floor(total / 60) % 24;
   const m = total % 60;
@@ -25,43 +47,59 @@ const stamps = messages.map((_, index) => {
 const firstStamp = stamps[0] ?? '';
 ---
 
-<figure class="example-ui line-chat">
-  <figcaption class="example-caption">
-    <span class="example-index" aria-hidden="true">01</span>
-    示例对话 · LINE
-    <span class="visually-hidden">（日文消息下方是灰色中文译注）</span>
-  </figcaption>
+{turns.length > 0 && (
+  <figure class="example-ui line-chat">
+    <figcaption class="example-caption">
+      <span class="example-index" aria-hidden="true">01</span>
+      示例对话 · LINE
+      <span class="visually-hidden">（示例对话，对方在左，我在右；日文消息下方是灰色中文译注）</span>
+    </figcaption>
 
-  <div class="line-window">
-    <div class="line-statusbar" aria-hidden="true">
-      <span>{firstStamp}</span>
-      <span class="line-signal"><i></i><i></i><i></i></span>
+    <div class="line-window">
+      <div class="line-statusbar" aria-hidden="true">
+        <span>{firstStamp}</span>
+        <span class="line-signal"><i></i><i></i><i></i></span>
+      </div>
+
+      <div class="line-head" aria-hidden="true">
+        <span class="line-back">‹</span>
+        <span class="line-avatar">{initial}</span>
+        <span class="line-contact" lang="ja">{contact}</span>
+        <span class="line-head-dots">···</span>
+      </div>
+
+      <div class="line-thread">
+        <p class="line-day" aria-hidden="true">今日</p>
+
+        {turns.map((turn, index) => {
+          const isMe = turn.from === 'me';
+          const showSender = !isMe && (index === 0 || turns[index - 1].from !== 'other');
+          return (
+            <div class:list={['line-row', { 'line-row--me': isMe }]}>
+              <span
+                class:list={['line-avatar', 'line-avatar--sm', { 'line-avatar--me': isMe }]}
+                aria-hidden="true"
+              >{isMe ? '我' : initial}</span>
+              <div class:list={['line-msg', { 'line-msg--me': isMe }]}>
+                {showSender && (
+                  <span class="line-sender" lang="ja" aria-hidden="true">{contact}</span>
+                )}
+                <span class="visually-hidden">{isMe ? '我：' : '对方：'}</span>
+                <p
+                  class:list={['line-bubble', isMe ? 'line-bubble--out' : 'line-bubble--in']}
+                  lang="ja"
+                >{turn.ja}</p>
+                <span class="line-sub" lang="zh-CN">
+                  <span class="line-sub-tag" aria-hidden="true">中：</span>
+                  <span class="visually-hidden">译注：</span>
+                  {turn.zh}
+                </span>
+                <span class="line-stamp" aria-hidden="true">{stamps[index]}</span>
+              </div>
+            </div>
+          );
+        })}
+      </div>
     </div>
-
-    <div class="line-head" aria-hidden="true">
-      <span class="line-back">‹</span>
-      <span class="line-avatar">{initial}</span>
-      <span class="line-contact" lang="ja">{contact}</span>
-      <span class="line-head-dots">···</span>
-    </div>
-
-    <div class="line-thread">
-      <p class="line-day" aria-hidden="true">今日</p>
-
-      {messages.map((message, index) => (
-        <div class="line-row">
-          <span class="line-avatar line-avatar--sm" aria-hidden="true">{initial}</span>
-          <div class="line-msg">
-            <p class="line-bubble line-bubble--in" lang="ja">{message.ja}</p>
-            <span class="line-sub" lang="zh-CN">
-              <span class="line-sub-tag" aria-hidden="true">中：</span>
-              <span class="visually-hidden">译注：</span>
-              {message.zh}
-            </span>
-            <span class="line-stamp" aria-hidden="true">{stamps[index]}</span>
-          </div>
-        </div>
-      ))}
-    </div>
-  </div>
-</figure>
+  </figure>
+)}
