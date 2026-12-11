@@ -42,6 +42,7 @@ scripts/
   wave16-report.md        wave16 dialogue 60 条 + 单一来源 80 条
   wave17-report.md        wave17 dialogue 80 条 + 单一来源 80 条
   wave18-report.md        wave18 dialogue 120 条 + 单一来源清零
+  wave19-report.md        wave19 第一波 dialogue 60 条
   report.mjs              总数/年代/状态/来源/缺字段/重复统计
   lib/romaji.mjs          かな → ローマ字、slug
   batches/
