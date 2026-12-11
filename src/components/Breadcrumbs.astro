@@ -2,7 +2,7 @@
 import { withBase } from '../lib/site.js';
 
 // items: [{ label, path }] — 最後の要素が現在ページ（path 省略可）
-const { items = [] } = Astro.props;
+const { items = [], showCurrent = true } = Astro.props;
 ---
 
 <nav class="breadcrumbs" aria-label="面包屑">
@@ -12,7 +12,7 @@ const { items = [] } = Astro.props;
       return (
         <li>
           {isLast || !item.path ? (
-            <span aria-current={isLast ? 'page' : undefined}>{item.label}</span>
+            <span aria-current={isLast && showCurrent ? 'page' : undefined}>{item.label}</span>
           ) : (
             <a href={withBase(item.path)}>{item.label}</a>
           )}

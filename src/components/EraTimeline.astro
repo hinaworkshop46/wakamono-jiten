@@ -32,10 +32,7 @@ const picks =
               { 'is-current': isCurrent, 'is-ongoing': isOngoing },
             ]}
           >
-            <a
-              href={withBase(eraPath(era.slug))}
-              aria-current={isCurrent ? 'page' : undefined}
-            >
+            <a href={withBase(eraPath(era.slug))}>
               <span class="era-mini-dot" aria-hidden="true"></span>
               <span class="era-mini-label">{era.label}</span>
             </a>
@@ -64,10 +61,9 @@ const picks =
             <div class="era-stop-head">
               <a class="era-stop-link" href={withBase(eraPath(era.slug))}>
                 <span class="era-stop-label">{era.label}</span>
-                <span class="era-stop-name">{era.name}</span>
-              </a>
-              <span class="era-stop-count">{counts[era.slug]} 个词条</span>
-              {isOngoing && <span class="era-stop-now">正在发生</span>}
+              </a>{' '}
+              <span class="era-stop-count">{counts[era.slug]} 词</span>
+              {isOngoing && <>{' '}<span class="era-stop-now">正在发生</span></>}
             </div>
             {eraWords.length > 0 && (
               <ul class="era-stop-words" aria-label={`${era.name}代表词`}>

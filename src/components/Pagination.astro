@@ -30,7 +30,7 @@ const nextPath = current < total && hrefFor ? hrefFor(current + 1) : null;
             <li class="pager-gap" aria-hidden="true">…</li>
           ) : item === current ? (
             <li>
-              <span class="pager-page current" aria-current="page">{item}</span>
+              <span class="pager-page current">{item}</span>
             </li>
           ) : (
             <li>

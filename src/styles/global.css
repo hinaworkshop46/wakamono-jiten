@@ -1739,11 +1739,6 @@ main {
   letter-spacing: 0.02em;
 }
 
-.era-stop-name {
-  font-size: 0.8rem;
-  color: var(--muted);
-}
-
 .era-stop-count {
   font-size: 0.76rem;
   color: var(--muted);
@@ -2266,6 +2261,10 @@ main {
 
   .brand {
     flex: 0 0 auto;
+  }
+
+  .brand-zh {
+    font-size: 0.8rem;
   }
 
   .site-nav {
