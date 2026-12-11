@@ -51,21 +51,113 @@ const jsonLd = [
     </p>
   </header>
 
-  <HotRanking
-    id="latest-full"
-    title="最新热词榜"
-    words={heat.latest}
-    ranked
-    layout="list"
-  />
+  <div class="hot-tabs" data-hot-tabs>
+    <div class="hot-tablist" role="tablist" aria-label="热词榜">
+      <button
+        class="hot-tab"
+        id="hot-tab-latest"
+        type="button"
+        role="tab"
+        aria-selected="true"
+        aria-controls="hot-panel-latest"
+        tabindex="0"
+        data-hot-target="latest"
+      >最新热词</button>
+      <button
+        class="hot-tab"
+        id="hot-tab-popular"
+        type="button"
+        role="tab"
+        aria-selected="false"
+        aria-controls="hot-panel-popular"
+        tabindex="-1"
+        data-hot-target="popular"
+      >常用热词</button>
+    </div>
 
-  <HotRanking
-    id="popular-full"
-    title="常用热词榜"
-    words={heat.popular}
-    ranked
-    layout="list"
-  />
+    <div
+      class="hot-tabpanel"
+      id="hot-panel-latest"
+      role="tabpanel"
+      aria-labelledby="hot-tab-latest"
+      tabindex="0"
+    >
+      <HotRanking
+        id="latest-full"
+        title="最新热词榜"
+        words={heat.latest}
+        ranked
+        layout="list"
+      />
+    </div>
+
+    <div
+      class="hot-tabpanel"
+      id="hot-panel-popular"
+      role="tabpanel"
+      aria-labelledby="hot-tab-popular"
+      tabindex="0"
+    >
+      <HotRanking
+        id="popular-full"
+        title="常用热词榜"
+        words={heat.popular}
+        ranked
+        layout="list"
+      />
+    </div>
+  </div>
 
   <p class="page-updated">最后更新：{BUILD_DATE}</p>
 </BaseLayout>
+
+<script>
+  const root = document.querySelector('[data-hot-tabs]');
+
+  if (root) {
+    const tabs = Array.from(root.querySelectorAll('[role="tab"]'));
+    const panels = tabs.map((tab) => document.getElementById(tab.getAttribute('aria-controls')));
+    const hashFor = (tab) => tab.dataset.hotTarget ?? '';
+    const indexFromHash = () => {
+      const key = window.location.hash.replace(/^#/, '');
+      const index = tabs.findIndex((tab) => hashFor(tab) === key);
+      return index >= 0 ? index : 0;
+    };
+
+    const activate = (index, { focus = false, updateHash = true } = {}) => {
+      tabs.forEach((tab, i) => {
+        const selected = i === index;
+        tab.setAttribute('aria-selected', String(selected));
+        tab.tabIndex = selected ? 0 : -1;
+        if (panels[i]) panels[i].hidden = !selected;
+      });
+
+      if (focus) tabs[index].focus();
+      if (updateHash) {
+        const key = hashFor(tabs[index]);
+        if (key) window.history.replaceState(null, '', `#${key}`);
+      }
+    };
+
+    tabs.forEach((tab, index) => {
+      tab.addEventListener('click', () => activate(index));
+      tab.addEventListener('keydown', (event) => {
+        const last = tabs.length - 1;
+        let next = null;
+
+        if (event.key === 'ArrowRight') next = index === last ? 0 : index + 1;
+        else if (event.key === 'ArrowLeft') next = index === 0 ? last : index - 1;
+        else if (event.key === 'Home') next = 0;
+        else if (event.key === 'End') next = last;
+
+        if (next !== null) {
+          event.preventDefault();
+          activate(next, { focus: true });
+        }
+      });
+    });
+
+    activate(indexFromHash(), { updateHash: false });
+    window.addEventListener('hashchange', () => activate(indexFromHash(), { updateHash: false }));
+  }
+</script>
