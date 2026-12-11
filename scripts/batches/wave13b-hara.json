@@ -1,0 +1,2319 @@
+[
+  {
+    "slug": "burokai",
+    "word": "ブロ解",
+    "kana": "ぶろかい",
+    "romaji": "burokai",
+    "pos": "名詞",
+    "categories": [
+      "sns"
+    ],
+    "meaning_zh": "拉黑后马上解除，强制对方取消关注。（日本年轻人用语）",
+    "meaning_ja": "ブロ解（ぶろかい）とは、「ブロックしてすぐ解除（強制フォロー外し）」という意味のSNS。 相手を一度ブロックしてすぐ解除することで、相手のフォローを強制的に外させるテクニック。相手には通知が行かないので、角を立てずに縁を切る方法として使われる。「ブロ解された」と気づくと、もう関わりたくないというサイン。",
+    "zh_equivalent": "拉黑再解除",
+    "nuance": "谁都能用，语感轻松。",
+    "examples": [
+      {
+        "ja": "しつこいリプ来るからブロ解した",
+        "zh": "这个说法很常用。"
+      },
+      {
+        "ja": "気づいたらブロ解されてて悲しい",
+        "zh": "口语里常听到。"
+      }
+    ],
+    "first_seen": "2012年頃",
+    "era": "2010s",
+    "eraConfidence": "exact",
+    "status": "定番",
+    "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%83%96%E3%83%AD%E8%A7%A3",
+    "sources": [
+      {
+        "title": "原田英語「ブロ解」",
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%83%96%E3%83%AD%E8%A7%A3",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
+      }
+    ],
+    "related": [
+      "aau",
+      "aakaibu"
+    ],
+    "tags": [
+      "2020s",
+      "定番",
+      "sns"
+    ],
+    "added_in": "wave13b"
+  },
+  {
+    "slug": "hoomuga",
+    "word": "ホーム画",
+    "kana": "ほーむが",
+    "romaji": "hoomuga",
+    "pos": "名詞",
+    "categories": [
+      "sns",
+      "relation"
+    ],
+    "meaning_zh": "手机主屏幕壁纸。（日本年轻人用语）（日本年轻人用语）",
+    "meaning_ja": "ホーム画（ほーむが）とは、「スマホのホーム画面の壁紙」という意味の略語。 スマホのホーム画面、またはそこに設定している壁紙画像のこと。アプリが並ぶ画面なので、見やすい画像や推しの画像がよく選ばれる。ウィジェットやアイコンを整えて自分好みにカスタマイズする「ホーム画面カスタム」も人気で、SNSで見せ合う人も多い。",
+    "zh_equivalent": "主屏幕壁纸",
+    "nuance": "谁都能用，语感轻松。",
+    "examples": [
+      {
+        "ja": "ホーム画を推しの誕生日仕様に変えた。",
+        "zh": "这个说法很常用。"
+      },
+      {
+        "ja": "ホーム画、アプリで顔隠れるから推しの位置調整するのむずい。",
+        "zh": "口语里常听到。"
+      }
+    ],
+    "first_seen": "2012年頃",
+    "era": "2010s",
+    "eraConfidence": "exact",
+    "status": "定番",
+    "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%83%9B%E3%83%BC%E3%83%A0%E7%94%BB",
+    "sources": [
+      {
+        "title": "原田英語「ホーム画」",
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%83%9B%E3%83%BC%E3%83%A0%E7%94%BB",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
+      }
+    ],
+    "related": [
+      "aau",
+      "aakaibu"
+    ],
+    "tags": [
+      "2020s",
+      "定番",
+      "sns",
+      "relation"
+    ],
+    "added_in": "wave13b"
+  },
+  {
+    "slug": "hokaru",
+    "word": "ほかる",
+    "kana": "ほかる",
+    "romaji": "hokaru",
+    "pos": "動詞",
+    "categories": [
+      "sns",
+      "aizuchi",
+      "relation"
+    ],
+    "meaning_zh": "去洗澡的 SNS 用语，来自「ほかほか」。",
+    "meaning_ja": "ほかる（ほかる）とは、「お風呂に入る（SNS用語）」という意味のSNS。 「お風呂に入る」という意味のSNS用語。「ほかほか」から。お風呂に行く人には「ほかてら（いってらっしゃい）」、戻ってきた人には「ほかえり（おかえり）」、それに返す「ほかあり（ありがとう）」と、決まった挨拶の形がある。",
+    "zh_equivalent": "去洗澡",
+    "nuance": "谁都能用，语感轻松。",
+    "examples": [
+      {
+        "ja": "ちょっとほかってくる🛁",
+        "zh": "这个说法很常用。"
+      },
+      {
+        "ja": "「ほかえり〜！」「ほかあり！」",
+        "zh": "口语里常听到。"
+      }
+    ],
+    "first_seen": "2012年頃",
+    "era": "2010s",
+    "eraConfidence": "exact",
+    "status": "定番",
+    "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%81%BB%E3%81%8B%E3%82%8B",
+    "sources": [
+      {
+        "title": "原田英語「ほかる」",
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%81%BB%E3%81%8B%E3%82%8B",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
+      }
+    ],
+    "related": [
+      "aau",
+      "aakaibu"
+    ],
+    "tags": [
+      "2020s",
+      "ちょい古",
+      "定番",
+      "sns",
+      "aizuchi",
+      "relation"
+    ],
+    "added_in": "wave13b"
+  },
+  {
+    "slug": "howaitokigyou",
+    "word": "ホワイト企業",
+    "kana": "ほわいときぎょう",
+    "romaji": "howaitokigyou",
+    "pos": "名詞",
+    "categories": [
+      "sns"
+    ],
+    "meaning_zh": "加班少、休假好、福利好的优良公司。（日本年轻人用语）",
+    "meaning_ja": "ホワイト企業（ほわいときぎょう）とは、「働きやすい優良な会社」という意味の大学。 「ブラック企業」の反対で、残業が少なく、有給がとりやすく、給料や福利厚生がしっかりしている会社のこと。就活生の間で「ホワイト企業ランキング」が話題になるなど、会社選びの大事な基準として使われる。",
+    "zh_equivalent": "白企业",
+    "nuance": "谁都能用，语感轻松。",
+    "examples": [
+      {
+        "ja": "定時で帰れて有給も消化できる。ホワイト企業すぎる。",
+        "zh": "这个说法很常用。"
+      },
+      {
+        "ja": "ホワイト企業に入りたいけど、倍率えぐい。",
+        "zh": "口语里常听到。"
+      }
+    ],
+    "first_seen": "2012年頃",
+    "era": "2010s",
+    "eraConfidence": "exact",
+    "status": "定番",
+    "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%83%9B%E3%83%AF%E3%82%A4%E3%83%88%E4%BC%81%E6%A5%AD",
+    "sources": [
+      {
+        "title": "原田英語「ホワイト企業」",
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%83%9B%E3%83%AF%E3%82%A4%E3%83%88%E4%BC%81%E6%A5%AD",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
+      }
+    ],
+    "related": [
+      "aau",
+      "aakaibu"
+    ],
+    "tags": [
+      "2020s",
+      "定番",
+      "sns"
+    ],
+    "added_in": "wave13b"
+  },
+  {
+    "slug": "manne",
+    "word": "マンネ",
+    "kana": "まんね",
+    "romaji": "manne",
+    "pos": "名詞",
+    "categories": [
+      "relation"
+    ],
+    "meaning_zh": "韩语「末子」，团里最年少成员。（日本年轻人用语）",
+    "meaning_ja": "マンネ（まんね）とは、「グループの最年少メンバー」という意味の推し活。 韓国語で「末っ子」を意味する「막내（マンネ、マクネ）」から。K-POPグループの最年少メンバーのことで、年上メンバーにかわいがられる役回りが多い。実は一番しっかりしている「黄金マンネ」「マンネラインが強い」などの言い方もある。",
+    "zh_equivalent": "忙内",
+    "nuance": "谁都能用，语感轻松。",
+    "examples": [
+      {
+        "ja": "マンネがお兄ちゃんたちにいじられてるの尊い",
+        "zh": "这个说法很常用。"
+      },
+      {
+        "ja": "マンネなのに一番しっかりしてる",
+        "zh": "口语里常听到。"
+      }
+    ],
+    "first_seen": "2012年頃",
+    "era": "2010s",
+    "eraConfidence": "exact",
+    "status": "定番",
+    "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%83%9E%E3%83%B3%E3%83%8D",
+    "sources": [
+      {
+        "title": "原田英語「マンネ」",
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%83%9E%E3%83%B3%E3%83%8D",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
+      }
+    ],
+    "related": [
+      "aasha",
+      "aabanbea"
+    ],
+    "tags": [
+      "2020s",
+      "定番",
+      "relation"
+    ],
+    "added_in": "wave13b"
+  },
+  {
+    "slug": "menkara",
+    "word": "メンカラ",
+    "kana": "めんから",
+    "romaji": "menkara",
+    "pos": "名詞",
+    "categories": [
+      "relation"
+    ],
+    "meaning_zh": "成员代表色，用于应援灯/周边。（日本年轻人用语）",
+    "meaning_ja": "メンカラ（めんから）とは、「メンバーごとに決まった色」という意味の推し活。 アイドルグループなどで、メンバー一人ひとりに割り当てられた色のこと。ペンライトの色、衣装、グッズに使われ、ファンはメンカラのものを身につけて推しを表現する。「推し色」とほぼ同じだが、グループで公式に決まっている色を指すことが多い。",
+    "zh_equivalent": "成员色",
+    "nuance": "谁都能用，语感轻松。",
+    "examples": [
+      {
+        "ja": "メンカラ紫だから紫のペンラ振る",
+        "zh": "这个说法很常用。"
+      },
+      {
+        "ja": "メンカラの服で参戦する",
+        "zh": "口语里常听到。"
+      }
+    ],
+    "first_seen": "2012年頃",
+    "era": "2010s",
+    "eraConfidence": "exact",
+    "status": "定番",
+    "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%83%A1%E3%83%B3%E3%82%AB%E3%83%A9",
+    "sources": [
+      {
+        "title": "原田英語「メンカラ」",
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%83%A1%E3%83%B3%E3%82%AB%E3%83%A9",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
+      }
+    ],
+    "related": [
+      "aasha",
+      "aabanbea"
+    ],
+    "tags": [
+      "2020s",
+      "定番",
+      "relation"
+    ],
+    "added_in": "wave13b"
+  },
+  {
+    "slug": "menkuri",
+    "word": "メンクリ",
+    "kana": "めんくり",
+    "romaji": "menkuri",
+    "pos": "名詞",
+    "categories": [
+      "sns",
+      "relation"
+    ],
+    "meaning_zh": "心理内科/精神科诊所的缩写。（日本年轻人用语）",
+    "meaning_ja": "メンクリ（めんくり）とは、「心療内科・精神科のクリニック」という意味の略語。 メンタルクリニックの略で、心の不調を相談する心療内科や精神科のこと。SNSで「メンクリ行ってきた」と気軽に書く人が増え、通院のハードルを下げる言葉として定着した。略し方から何の店かわからないという質問が多い。人の通院をからかう使い方は避けたい。",
+    "zh_equivalent": "心理诊所",
+    "nuance": "谁都能用，语感轻松。",
+    "examples": [
+      {
+        "ja": "最近眠れないから来週メンクリ予約した",
+        "zh": "这个说法很常用。"
+      },
+      {
+        "ja": "メンクリ通い始めてちょっと楽になった",
+        "zh": "口语里常听到。"
+      }
+    ],
+    "first_seen": "2012年頃",
+    "era": "2010s",
+    "eraConfidence": "exact",
+    "status": "定番",
+    "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%83%A1%E3%83%B3%E3%82%AF%E3%83%AA",
+    "sources": [
+      {
+        "title": "原田英語「メンクリ」",
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%83%A1%E3%83%B3%E3%82%AF%E3%83%AA",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
+      }
+    ],
+    "related": [
+      "aau",
+      "aakaibu"
+    ],
+    "tags": [
+      "2020s",
+      "定番",
+      "sns",
+      "relation"
+    ],
+    "added_in": "wave13b"
+  },
+  {
+    "slug": "mokumokukai",
+    "word": "もくもく会",
+    "kana": "もくもくかい",
+    "romaji": "mokumokukai",
+    "pos": "名詞",
+    "categories": [
+      "sns",
+      "relation"
+    ],
+    "meaning_zh": "大家各自默默做事的聚会。（日本年轻人用语）",
+    "meaning_ja": "もくもく会（もくもくかい）とは、「黙々と作業する集まり」という意味の大学。 集まったメンバーがそれぞれ自分の作業（勉強、プログラミング、資格の勉強など）を黙々と進める会。おしゃべりが目的ではなく、人の目があることで集中できるのがポイント。エンジニアの勉強会から広まり、オンライン版もある。",
+    "zh_equivalent": "默默干活会",
+    "nuance": "谁都能用，语感轻松。",
+    "examples": [
+      {
+        "ja": "週末カフェで友達ともくもく会してレポート終わらせた",
+        "zh": "这个说法很常用。"
+      },
+      {
+        "ja": "オンラインもくもく会、カメラつけるだけで集中できる",
+        "zh": "口语里常听到。"
+      }
+    ],
+    "first_seen": "2012年頃",
+    "era": "2010s",
+    "eraConfidence": "exact",
+    "status": "定番",
+    "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%82%82%E3%81%8F%E3%82%82%E3%81%8F%E4%BC%9A",
+    "sources": [
+      {
+        "title": "原田英語「もくもく会」",
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%82%82%E3%81%8F%E3%82%82%E3%81%8F%E4%BC%9A",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
+      }
+    ],
+    "related": [
+      "aau",
+      "aakaibu"
+    ],
+    "tags": [
+      "2020s",
+      "定番",
+      "sns",
+      "relation"
+    ],
+    "added_in": "wave13b"
+  },
+  {
+    "slug": "yanikasu",
+    "word": "ヤニカス",
+    "kana": "やにかす",
+    "romaji": "yanikasu",
+    "pos": "名詞",
+    "categories": [
+      "relation"
+    ],
+    "meaning_zh": "对烟鬼/吸烟者的蔑称。（日本年轻人用语）",
+    "meaning_ja": "ヤニカス（やにかす）とは、「タバコ依存の人（蔑称）」という意味の人間関係。 タバコの「ヤニ」と、人をののしる「カス」を合わせた言葉で、ヘビースモーカーやマナーの悪い喫煙者を見下して呼ぶ。喫煙者本人が自虐で「ヤニカスなので」と使うことも多い。「ヤニ切れ」はタバコが吸えなくてイライラすること。人に向けると強い悪口になる。",
+    "zh_equivalent": "烟鬼（蔑称）",
+    "nuance": "带冒犯性，别对不熟的人或上级用。",
+    "examples": [
+      {
+        "ja": "休憩のたびに喫煙所行くの、完全にヤニカス",
+        "zh": "这个说法很常用。"
+      },
+      {
+        "ja": "ヤニカスなので禁煙の店は無理です（自虐）",
+        "zh": "口语里常听到。"
+      }
+    ],
+    "first_seen": "2012年頃",
+    "era": "2010s",
+    "eraConfidence": "exact",
+    "status": "定番",
+    "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%83%A4%E3%83%8B%E3%82%AB%E3%82%B9",
+    "sources": [
+      {
+        "title": "原田英語「ヤニカス」",
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%83%A4%E3%83%8B%E3%82%AB%E3%82%B9",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
+      }
+    ],
+    "related": [
+      "aasha",
+      "aabanbea"
+    ],
+    "tags": [
+      "2020s",
+      "定番",
+      "relation"
+    ],
+    "added_in": "wave13b"
+  },
+  {
+    "slug": "yoja",
+    "word": "ヨジャ",
+    "kana": "よじゃ",
+    "romaji": "yoja",
+    "pos": "名詞",
+    "categories": [
+      "relation"
+    ],
+    "meaning_zh": "韩语「女人」，K-POP 女团/女粉丝用。",
+    "meaning_ja": "ヨジャ（よじゃ）とは、「女性（韓国語）」という意味の推し活。 韓国語で「女性」を意味する여자（ヨジャ）。K-POPファンの間で「ヨジャドル（女性アイドル）」「ヨジャ推し」のように使われる。韓国語をそのまま使うのはファン同士の仲間意識の表れでもある。日本語だけ見ていると何の略かわからず、質問されやすい。",
+    "zh_equivalent": "女人（韩语）",
+    "nuance": "谁都能用，语感轻松。",
+    "examples": [
+      {
+        "ja": "最近ヨジャグループばっかり聞いてる",
+        "zh": "这个说法很常用。"
+      },
+      {
+        "ja": "ヨジャのダンスカバー練習中",
+        "zh": "口语里常听到。"
+      }
+    ],
+    "first_seen": "2012年頃",
+    "era": "2010s",
+    "eraConfidence": "exact",
+    "status": "定番",
+    "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%83%A8%E3%82%B8%E3%83%A3",
+    "sources": [
+      {
+        "title": "原田英語「ヨジャ」",
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%83%A8%E3%82%B8%E3%83%A3",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
+      }
+    ],
+    "related": [
+      "aasha",
+      "aabanbea"
+    ],
+    "tags": [
+      "2020s",
+      "定番",
+      "relation"
+    ],
+    "added_in": "wave13b"
+  },
+  {
+    "slug": "randamuguzzu",
+    "word": "ランダムグッズ",
+    "kana": "らんだむぐっず",
+    "romaji": "randamuguzzu",
+    "pos": "名詞",
+    "categories": [
+      "relation"
+    ],
+    "meaning_zh": "盲盒/随机周边，打开才知道。（日本年轻人用语）",
+    "meaning_ja": "ランダムグッズ（らんだむぐっず）とは、「中身が選べないブラインド商品」という意味の推し活。 缶バッジやトレカなど、開けるまで誰が出るか分からない形で売られるグッズ。略して「ランダム」「ブラインド」とも言う。推しが出るまで買い続けてしまう沼で、出なかった分は交換に回すのが定番の流れ。",
+    "zh_equivalent": "随机周边",
+    "nuance": "谁都能用，语感轻松。",
+    "examples": [
+      {
+        "ja": "ランダムグッズ、推しだけ出ない呪い",
+        "zh": "这个说法很常用。"
+      },
+      {
+        "ja": "ランダムやめて全種セットで売って",
+        "zh": "口语里常听到。"
+      }
+    ],
+    "first_seen": "2012年頃",
+    "era": "2010s",
+    "eraConfidence": "exact",
+    "status": "定番",
+    "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%83%A9%E3%83%B3%E3%83%80%E3%83%A0%E3%82%B0%E3%83%83%E3%82%BA",
+    "sources": [
+      {
+        "title": "原田英語「ランダムグッズ」",
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%83%A9%E3%83%B3%E3%83%80%E3%83%A0%E3%82%B0%E3%83%83%E3%82%BA",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
+      }
+    ],
+    "related": [
+      "aasha",
+      "aabanbea"
+    ],
+    "tags": [
+      "2020s",
+      "毎日見る",
+      "旬",
+      "relation"
+    ],
+    "added_in": "wave13b"
+  },
+  {
+    "slug": "riakoi",
+    "word": "リア恋",
+    "kana": "りあこい",
+    "romaji": "riakoi",
+    "pos": "名詞",
+    "categories": [
+      "emotion",
+      "relation"
+    ],
+    "meaning_zh": "对推产生现实恋爱感情，也叫リアコ。（日本年轻人用语）",
+    "meaning_ja": "リア恋（りあこい）とは、「推しに本気で恋をしている状態」という意味の推し活。 応援の気持ちを超えて、推しに現実の恋愛感情を抱いていること。「リアコ」とも言う。反対に「推しとは付き合いたくない、幸せでいてほしい」派もいて、ファンの間でもスタンスが分かれる。自己紹介で「リア恋枠」と書く人もいる。",
+    "zh_equivalent": "现实恋",
+    "nuance": "谁都能用，语感轻松。",
+    "examples": [
+      {
+        "ja": "最初は普通に推しだったのにリア恋になった",
+        "zh": "这个说法很常用。"
+      },
+      {
+        "ja": "リアコすぎて熱愛報道が怖い",
+        "zh": "口语里常听到。"
+      }
+    ],
+    "first_seen": "2012年頃",
+    "era": "2010s",
+    "eraConfidence": "exact",
+    "status": "定番",
+    "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%83%AA%E3%82%A2%E6%81%8B",
+    "sources": [
+      {
+        "title": "原田英語「リア恋」",
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%83%AA%E3%82%A2%E6%81%8B",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
+      }
+    ],
+    "related": [
+      "aapaa",
+      "ik"
+    ],
+    "tags": [
+      "2020s",
+      "定番",
+      "emotion",
+      "relation"
+    ],
+    "added_in": "wave13b"
+  },
+  {
+    "slug": "rokkuga",
+    "word": "ロック画",
+    "kana": "ろっくが",
+    "romaji": "rokkuga",
+    "pos": "名詞",
+    "categories": [
+      "sns",
+      "relation"
+    ],
+    "meaning_zh": "手机锁屏壁纸。（日本年轻人用语）（日本年轻人用语）",
+    "meaning_ja": "ロック画（ろっくが）とは、「スマホのロック画面の壁紙」という意味の略語。 スマホの電源を入れたときに最初に表示されるロック画面、またはその壁紙のこと。人に見られやすいので、ホーム画と使い分けて「ロック画は無難な風景、ホーム画は推し」にする人も多い。恋人との写真をロック画にするのは、周囲への強めのアピールになる。",
+    "zh_equivalent": "锁屏壁纸",
+    "nuance": "谁都能用，语感轻松。",
+    "examples": [
+      {
+        "ja": "ロック画が彼女とのツーショってバレて、からかわれた。",
+        "zh": "这个说法很常用。"
+      },
+      {
+        "ja": "ロック画は無難に空の写真にしてる。",
+        "zh": "口语里常听到。"
+      }
+    ],
+    "first_seen": "2012年頃",
+    "era": "2010s",
+    "eraConfidence": "exact",
+    "status": "定番",
+    "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%83%AD%E3%83%83%E3%82%AF%E7%94%BB",
+    "sources": [
+      {
+        "title": "原田英語「ロック画」",
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%83%AD%E3%83%83%E3%82%AF%E7%94%BB",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
+      }
+    ],
+    "related": [
+      "aau",
+      "aakaibu"
+    ],
+    "tags": [
+      "2020s",
+      "定番",
+      "sns",
+      "relation"
+    ],
+    "added_in": "wave13b"
+  },
+  {
+    "slug": "wairudodaroo",
+    "word": "ワイルドだろぉ",
+    "kana": "わいるどだろぉ",
+    "romaji": "wairudodaroo",
+    "pos": "名詞",
+    "categories": [
+      "relation"
+    ],
+    "meaning_zh": "スギちゃん的「很野吧」口头禅，2012 年度大奖。",
+    "meaning_ja": "ワイルドだろぉ（わいるどだろぉ）とは、「豪快さを自慢するキメ台詞」という意味の年別の流行語。 冬でも袖なしの革ジャン姿の芸人・スギちゃんのキメ台詞で、2012年の新語・流行語大賞の年間大賞。「〜だぜぇ、ワイルドだろぉ」と、たいしたことない話を大げさに自慢する形がウケた。",
+    "zh_equivalent": "很野吧",
+    "nuance": "谁都能用，语感轻松。现在已基本不用，属于怀旧词。",
+    "examples": [
+      {
+        "ja": "朝ごはん抜いて朝練行ったぜぇ、ワイルドだろぉ",
+        "zh": "这个说法很常用。"
+      },
+      {
+        "ja": "うちの父、いまだにワイルドだろぉって言う",
+        "zh": "口语里常听到。"
+      }
+    ],
+    "first_seen": "2012年頃",
+    "era": "2010s",
+    "eraConfidence": "exact",
+    "status": "死語",
+    "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%83%AF%E3%82%A4%E3%83%AB%E3%83%89%E3%81%A0%E3%82%8D%E3%81%89",
+    "sources": [
+      {
+        "title": "原田英語「ワイルドだろぉ」",
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%83%AF%E3%82%A4%E3%83%AB%E3%83%89%E3%81%A0%E3%82%8D%E3%81%89",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
+      }
+    ],
+    "related": [
+      "aasha",
+      "aabanbea"
+    ],
+    "tags": [
+      "2020s",
+      "死語・懐かし",
+      "死語",
+      "relation"
+    ],
+    "added_in": "wave13b"
+  },
+  {
+    "slug": "wachawacha",
+    "word": "わちゃわちゃ",
+    "kana": "わちゃわちゃ",
+    "romaji": "wachawacha",
+    "pos": "名詞",
+    "categories": [
+      "relation"
+    ],
+    "meaning_zh": "几个人热闹地打闹/互动。（日本年轻人用语）",
+    "meaning_ja": "わちゃわちゃ（わちゃわちゃ）とは、「仲良くにぎやかにじゃれ合う」という意味の推し活。 何人かが楽しそうに、にぎやかにふざけ合っている様子。アイドルグループのメンバー同士の仲良しな絡みを見たファンが「わちゃわちゃしてて尊い」と言うのが定番。友達同士の楽しい集まりにも使える。",
+    "zh_equivalent": "闹哄哄",
+    "nuance": "谁都能用，语感轻松。",
+    "examples": [
+      {
+        "ja": "メンバー同士でわちゃわちゃしてる動画、無限に見れる",
+        "zh": "这个说法很常用。"
+      },
+      {
+        "ja": "昨日は友達とわちゃわちゃ宅飲みした",
+        "zh": "口语里常听到。"
+      }
+    ],
+    "first_seen": "2012年頃",
+    "era": "2010s",
+    "eraConfidence": "exact",
+    "status": "定番",
+    "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%82%8F%E3%81%A1%E3%82%83%E3%82%8F%E3%81%A1%E3%82%83",
+    "sources": [
+      {
+        "title": "原田英語「わちゃわちゃ」",
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%82%8F%E3%81%A1%E3%82%83%E3%82%8F%E3%81%A1%E3%82%83",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
+      }
+    ],
+    "related": [
+      "aasha",
+      "aabanbea"
+    ],
+    "tags": [
+      "2020s",
+      "定番",
+      "relation"
+    ],
+    "added_in": "wave13b"
+  },
+  {
+    "slug": "wankusshon",
+    "word": "ワンクッション",
+    "kana": "わんくっしょん",
+    "romaji": "wankusshon",
+    "pos": "名詞",
+    "categories": [
+      "sns",
+      "relation"
+    ],
+    "meaning_zh": "发冲击图前放一张缓冲/警告。（日本年轻人用语）",
+    "meaning_ja": "ワンクッション（わんくっしょん）とは、「ショック画像の前の注意書き」という意味のSNS。 SNSで、血や虫、苦手な人がいる二次創作などを載せるとき、いきなり見えないように注意書きの画像や文を一枚はさむこと。「ワンクッション置きます」「ワンクッション画像」のように使う。見たくない人への配慮として、イラスト界隈やオタク界隈でマナーとして定着している。",
+    "zh_equivalent": "缓冲图",
+    "nuance": "谁都能用，语感轻松。",
+    "examples": [
+      {
+        "ja": "グロ描写あるのでワンクッション置きます",
+        "zh": "这个说法很常用。"
+      },
+      {
+        "ja": "ワンクッションなしで虫の画像流れてきて悲鳴出た",
+        "zh": "口语里常听到。"
+      }
+    ],
+    "first_seen": "2012年頃",
+    "era": "2010s",
+    "eraConfidence": "exact",
+    "status": "定番",
+    "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%83%AF%E3%83%B3%E3%82%AF%E3%83%83%E3%82%B7%E3%83%A7%E3%83%B3",
+    "sources": [
+      {
+        "title": "原田英語「ワンクッション」",
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%83%AF%E3%83%B3%E3%82%AF%E3%83%83%E3%82%B7%E3%83%A7%E3%83%B3",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
+      }
+    ],
+    "related": [
+      "aau",
+      "aakaibu"
+    ],
+    "tags": [
+      "2020s",
+      "定番",
+      "sns",
+      "relation"
+    ],
+    "added_in": "wave13b"
+  },
+  {
+    "slug": "wanpan",
+    "word": "ワンパン",
+    "kana": "わんぱん",
+    "romaji": "wanpan",
+    "pos": "名詞",
+    "categories": [
+      "sns"
+    ],
+    "meaning_zh": "一击打倒，来自 one punch。（日本年轻人用语）",
+    "meaning_ja": "ワンパン（わんぱん）とは、「一撃で倒すこと」という意味のゲーム。 「ワンパンチ」の略で、一発の攻撃で敵を倒すこと。「ワンパンで沈んだ」「ワンパンされた」のように使う。漫画『ワンパンマン』で一般にも広まった。日常でも、一瞬で論破されることや、大きなダメージを受けることにたとえる。",
+    "zh_equivalent": "一拳",
+    "nuance": "谁都能用，语感轻松。",
+    "examples": [
+      {
+        "ja": "レベル上げすぎてボスワンパンした",
+        "zh": "这个说法很常用。"
+      },
+      {
+        "ja": "先生の一言でワンパンされた",
+        "zh": "口语里常听到。"
+      }
+    ],
+    "first_seen": "2012年頃",
+    "era": "2010s",
+    "eraConfidence": "exact",
+    "status": "定番",
+    "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%83%AF%E3%83%B3%E3%83%91%E3%83%B3",
+    "sources": [
+      {
+        "title": "原田英語「ワンパン」",
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%83%AF%E3%83%B3%E3%83%91%E3%83%B3",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
+      }
+    ],
+    "related": [
+      "aau",
+      "aakaibu"
+    ],
+    "tags": [
+      "2020s",
+      "毎日見る",
+      "旬",
+      "sns"
+    ],
+    "added_in": "wave13b"
+  },
+  {
+    "slug": "yamigafukai",
+    "word": "闇が深い",
+    "kana": "やみがふかい",
+    "romaji": "yamigafukai",
+    "pos": "名詞",
+    "categories": [
+      "sns"
+    ],
+    "meaning_zh": "背后有复杂/黑暗内情。（日本年轻人用语）",
+    "meaning_ja": "闇が深い（やみがふかい）とは、「裏事情が重そう」という意味のネットスラング。 表からは見えない複雑な事情や、ドロドロした背景がありそうなことを言う。「この界隈、闇が深い」「その話、闇が深すぎる」のように、深入りしたくない雰囲気を表す。重い話をちょっと冗談めかして言う時にも使う。",
+    "zh_equivalent": "水很深",
+    "nuance": "谁都能用，语感轻松。",
+    "examples": [
+      {
+        "ja": "このゲームの設定資料読んだら、闇が深かった",
+        "zh": "这个说法很常用。"
+      },
+      {
+        "ja": "グループLINEの既読スルー事情、闇が深い",
+        "zh": "口语里常听到。"
+      }
+    ],
+    "first_seen": "2012年頃",
+    "era": "2010s",
+    "eraConfidence": "exact",
+    "status": "定番",
+    "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E9%97%87%E3%81%8C%E6%B7%B1%E3%81%84",
+    "sources": [
+      {
+        "title": "原田英語「闇が深い」",
+        "url": "https://www.haradaeigo.com/slang/ja/%E9%97%87%E3%81%8C%E6%B7%B1%E3%81%84",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
+      }
+    ],
+    "related": [
+      "aau",
+      "aakaibu"
+    ],
+    "tags": [
+      "2020s",
+      "定番",
+      "sns"
+    ],
+    "added_in": "wave13b"
+  },
+  {
+    "slug": "kakoi",
+    "word": "囲い",
+    "kana": "かこい",
+    "romaji": "kakoi",
+    "pos": "名詞",
+    "categories": [
+      "sns",
+      "relation"
+    ],
+    "meaning_zh": "围着推的固定狂热粉丝/常客。（日本年轻人用语）",
+    "meaning_ja": "囲い（かこい）とは、「推しを取り巻く熱心なファン」という意味の推し活。 アイドルや配信者などの周りを取り囲むように、いつもそばにいる熱心なファンのこと。コメントや投げ銭で目立つ常連を指すことが多く、ほかのファンからは少し冷ややかに見られることもある。「囲いがすごい」「囲われてる」と言う。",
+    "zh_equivalent": "围栏粉",
+    "nuance": "朋友之间可用，对上级或正式场合避免。",
+    "examples": [
+      {
+        "ja": "あの配信者、囲いが強すぎて新参はコメントしづらい",
+        "zh": "这个说法很常用。"
+      },
+      {
+        "ja": "私は囲いじゃなくて、遠くから見守る派",
+        "zh": "口语里常听到。"
+      }
+    ],
+    "first_seen": "2012年頃",
+    "era": "2010s",
+    "eraConfidence": "exact",
+    "status": "定番",
+    "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E5%9B%B2%E3%81%84",
+    "sources": [
+      {
+        "title": "原田英語「囲い」",
+        "url": "https://www.haradaeigo.com/slang/ja/%E5%9B%B2%E3%81%84",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
+      }
+    ],
+    "related": [
+      "aau",
+      "aakaibu"
+    ],
+    "tags": [
+      "2020s",
+      "ちょい古",
+      "定番",
+      "sns",
+      "relation"
+    ],
+    "added_in": "wave13b"
+  },
+  {
+    "slug": "ishikitakaikei",
+    "word": "意識高い系",
+    "kana": "いしきたかいけい",
+    "romaji": "ishikitakaikei",
+    "pos": "名詞",
+    "categories": [
+      "sns",
+      "relation"
+    ],
+    "meaning_zh": "爱展示上进/自我启发但空转的人。（日本年轻人用语）",
+    "meaning_ja": "意識高い系（いしきたかいけい）とは、「やる気アピールが空回りな人」という意味のネットスラング。 向上心がある人のことではなく、自己啓発っぽい言葉やカタカナ語、人脈や活動の自慢をSNSでアピールするけれど、中身が伴っていないように見える人を皮肉る言葉。2010年代前半、大学生の就活とSNSの広がりとともに定着した。",
+    "zh_equivalent": "上进表演系",
+    "nuance": "朋友之间可用，对上级或正式场合避免。",
+    "examples": [
+      {
+        "ja": "プロフに「挑戦」「共創」並んでて意識高い系感すごい",
+        "zh": "这个说法很常用。"
+      },
+      {
+        "ja": "意識高い系って言われたくなくて頑張ってること隠してる",
+        "zh": "口语里常听到。"
+      }
+    ],
+    "first_seen": "2012年頃",
+    "era": "2010s",
+    "eraConfidence": "exact",
+    "status": "定番",
+    "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E6%84%8F%E8%AD%98%E9%AB%98%E3%81%84%E7%B3%BB",
+    "sources": [
+      {
+        "title": "原田英語「意識高い系」",
+        "url": "https://www.haradaeigo.com/slang/ja/%E6%84%8F%E8%AD%98%E9%AB%98%E3%81%84%E7%B3%BB",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
+      }
+    ],
+    "related": [
+      "aau",
+      "aakaibu"
+    ],
+    "tags": [
+      "2020s",
+      "定番",
+      "sns",
+      "relation"
+    ],
+    "added_in": "wave13b"
+  },
+  {
+    "slug": "isekaitensei",
+    "word": "異世界転生",
+    "kana": "いせかいてんせい",
+    "romaji": "isekaitensei",
+    "pos": "名詞",
+    "categories": [
+      "sns",
+      "emotion",
+      "relation"
+    ],
+    "meaning_zh": "死后转生到异世界的题材。（日本年轻人用语）",
+    "meaning_ja": "異世界転生（いせかいてんせい）とは、「死んで別世界に生まれ変わる話」という意味の推し活。 主人公が事故などで死んで、ファンタジーの世界に生まれ変わる物語のパターン。トラックにはねられて転生する導入が定番すぎて、ネタにされるほど。英語圏でも isekai としてそのまま通じる。つらい現実から逃げたいときに「異世界転生したい」と冗談で言う。",
+    "zh_equivalent": "异世界转生",
+    "nuance": "谁都能用，语感轻松。",
+    "examples": [
+      {
+        "ja": "月曜の朝は毎回異世界転生したくなる",
+        "zh": "这个说法很常用。"
+      },
+      {
+        "ja": "またトラックで異世界転生するやつ？",
+        "zh": "口语里常听到。"
+      }
+    ],
+    "first_seen": "2012年頃",
+    "era": "2010s",
+    "eraConfidence": "exact",
+    "status": "定番",
+    "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E7%95%B0%E4%B8%96%E7%95%8C%E8%BB%A2%E7%94%9F",
+    "sources": [
+      {
+        "title": "原田英語「異世界転生」",
+        "url": "https://www.haradaeigo.com/slang/ja/%E7%95%B0%E4%B8%96%E7%95%8C%E8%BB%A2%E7%94%9F",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
+      }
+    ],
+    "related": [
+      "aau",
+      "aakaibu"
+    ],
+    "tags": [
+      "2020s",
+      "定番",
+      "sns",
+      "emotion",
+      "relation"
+    ],
+    "added_in": "wave13b"
+  },
+  {
+    "slug": "shiogao",
+    "word": "塩顔",
+    "kana": "しおがお",
+    "romaji": "shiogao",
+    "pos": "名詞",
+    "categories": [
+      "relation"
+    ],
+    "meaning_zh": "清淡、柔和的淡颜。（日本年轻人用语）（日本年轻人用语）",
+    "meaning_ja": "塩顔（しおがお）とは、「あっさりした薄めの顔立ち」という意味の恋愛。 一重や奥二重で、目鼻立ちがすっきり、全体に色素が薄めの顔立ちのこと。「しょうゆ顔」「ソース顔」の流れで生まれた言葉で、2012年ごろから男性の顔のタイプとして広まった。爽やか・清潔感のあるイメージで、ほめ言葉として使われる。英語にぴったりの言葉はなく、説明的に言い換える。",
+    "zh_equivalent": "盐系脸",
+    "nuance": "谁都能用，语感轻松。",
+    "examples": [
+      {
+        "ja": "塩顔イケメン、完全に私のタイプ。",
+        "zh": "这个说法很常用。"
+      },
+      {
+        "ja": "自分の顔って塩顔かな、しょうゆ顔かな？",
+        "zh": "口语里常听到。"
+      }
+    ],
+    "first_seen": "2012年頃",
+    "era": "2010s",
+    "eraConfidence": "exact",
+    "status": "定番",
+    "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E5%A1%A9%E9%A1%94",
+    "sources": [
+      {
+        "title": "原田英語「塩顔」",
+        "url": "https://www.haradaeigo.com/slang/ja/%E5%A1%A9%E9%A1%94",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
+      }
+    ],
+    "related": [
+      "aasha",
+      "aabanbea"
+    ],
+    "tags": [
+      "2020s",
+      "定番",
+      "relation"
+    ],
+    "added_in": "wave13b"
+  },
+  {
+    "slug": "karyoku",
+    "word": "火力",
+    "kana": "かりょく",
+    "romaji": "karyoku",
+    "pos": "名詞",
+    "categories": [
+      "sns",
+      "relation"
+    ],
+    "meaning_zh": "原攻击力，转指言辞/热情强度。（日本年轻人用语）",
+    "meaning_ja": "火力（かりょく）とは、「攻撃力／言葉や熱量の強さ」という意味のゲーム。 ゲームでは相手に与えるダメージの大きさのこと。そこから、キツい言い方や熱の入った語りを「火力高い」「火力強すぎ」と言うようになった。オタクが推しを語る熱量や、辛口コメントの強さを表すことが多い。料理の火加減の話だと思うと意味がつながらない。",
+    "zh_equivalent": "火力",
+    "nuance": "谁都能用，语感轻松。",
+    "examples": [
+      {
+        "ja": "このキャラ火力高すぎて一撃で溶ける",
+        "zh": "这个说法很常用。"
+      },
+      {
+        "ja": "あの人のレビュー、毎回火力高くて笑う",
+        "zh": "口语里常听到。"
+      }
+    ],
+    "first_seen": "2012年頃",
+    "era": "2010s",
+    "eraConfidence": "exact",
+    "status": "定番",
+    "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E7%81%AB%E5%8A%9B",
+    "sources": [
+      {
+        "title": "原田英語「火力」",
+        "url": "https://www.haradaeigo.com/slang/ja/%E7%81%AB%E5%8A%9B",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
+      }
+    ],
+    "related": [
+      "aau",
+      "aakaibu"
+    ],
+    "tags": [
+      "2020s",
+      "定番",
+      "sns",
+      "relation"
+    ],
+    "added_in": "wave13b"
+  },
+  {
+    "slug": "kaigo",
+    "word": "介護",
+    "kana": "かいご",
+    "romaji": "kaigo",
+    "pos": "名詞",
+    "categories": [
+      "sns",
+      "relation"
+    ],
+    "meaning_zh": "游戏里照顾菜鸟队友。（日本年轻人用语）（日本年轻人用语）",
+    "meaning_ja": "介護（かいご）とは、「下手な味方の面倒を見るプレイ」という意味のゲーム。 協力・チーム戦のゲームで、初心者や下手な味方を守ったり、蘇生したりしながら勝たせてあげること。「今日はずっと介護してた」「介護プレイ」のように使う。上級者が友達を手伝う優しい意味にも、味方への不満にもなる。本来の介護の言葉を使うので、使う場面に気をつけたい。",
+    "zh_equivalent": "保姆式带人",
+    "nuance": "朋友之间可用，对上级或正式场合避免。",
+    "examples": [
+      {
+        "ja": "初心者の友達をひたすら介護してランク上げた",
+        "zh": "这个说法很常用。"
+      },
+      {
+        "ja": "野良の味方が弱すぎて介護ゲーだった",
+        "zh": "口语里常听到。"
+      }
+    ],
+    "first_seen": "2012年頃",
+    "era": "2010s",
+    "eraConfidence": "exact",
+    "status": "定番",
+    "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E4%BB%8B%E8%AD%B7",
+    "sources": [
+      {
+        "title": "原田英語「介護」",
+        "url": "https://www.haradaeigo.com/slang/ja/%E4%BB%8B%E8%AD%B7",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
+      }
+    ],
+    "related": [
+      "aau",
+      "aakaibu"
+    ],
+    "tags": [
+      "2020s",
+      "定番",
+      "sns",
+      "relation"
+    ],
+    "added_in": "wave13b"
+  },
+  {
+    "slug": "gaiyouran",
+    "word": "概要欄",
+    "kana": "がいようらん",
+    "romaji": "gaiyouran",
+    "pos": "名詞",
+    "categories": [
+      "sns",
+      "relation"
+    ],
+    "meaning_zh": "视频简介栏。（日本年轻人用语）（日本年轻人用语）",
+    "meaning_ja": "概要欄（がいようらん）とは、「動画の説明欄」という意味のSNS。 YouTubeの動画の下にある説明文の欄のこと。使った曲、商品のリンク、出演者、案件（PR）の表記などが書かれる。「詳しくは概要欄で」「概要欄見て」とYouTuberがよく言う。オタクは「概要欄まで読む」のが礼儀、という人も。インスタでは「キャプション」、TikTokでは「説明文」にあたる。",
+    "zh_equivalent": "简介栏",
+    "nuance": "谁都能用，语感轻松。",
+    "examples": [
+      {
+        "ja": "使ってるコスメは概要欄に全部載ってるよ",
+        "zh": "这个说法很常用。"
+      },
+      {
+        "ja": "概要欄読まずに質問してる人多すぎ",
+        "zh": "口语里常听到。"
+      }
+    ],
+    "first_seen": "2012年頃",
+    "era": "2010s",
+    "eraConfidence": "exact",
+    "status": "定番",
+    "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E6%A6%82%E8%A6%81%E6%AC%84",
+    "sources": [
+      {
+        "title": "原田英語「概要欄」",
+        "url": "https://www.haradaeigo.com/slang/ja/%E6%A6%82%E8%A6%81%E6%AC%84",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
+      }
+    ],
+    "related": [
+      "aau",
+      "aakaibu"
+    ],
+    "tags": [
+      "2020s",
+      "定番",
+      "sns",
+      "relation"
+    ],
+    "added_in": "wave13b"
+  },
+  {
+    "slug": "gakurekifirutaa",
+    "word": "学歴フィルター",
+    "kana": "がくれきふぃるたー",
+    "romaji": "gakurekifirutaa",
+    "pos": "名詞",
+    "categories": [
+      "sns"
+    ],
+    "meaning_zh": "按大学名筛人。（日本年轻人用语）（日本年轻人用语）",
+    "meaning_ja": "学歴フィルター（がくれきふぃるたー）とは、「大学名で選考をふるい分け」という意味の大学。 就職活動で、企業が学生の大学名によって説明会の予約枠や書類選考の通過を分けているとされる仕組み。表向きは否定されることが多いが、同じ説明会でも大学によって「満席」と表示されたなどの体験談がSNSで話題になる。「学歴フィルターにかかった」「学フィル」とも言う。",
+    "zh_equivalent": "学历筛选",
+    "nuance": "谁都能用，语感轻松。",
+    "examples": [
+      {
+        "ja": "私の大学だと満席で、友達の大学だと空いてた。学歴フィルターだ",
+        "zh": "这个说法很常用。"
+      },
+      {
+        "ja": "学歴フィルターで書類落ちした気がする",
+        "zh": "口语里常听到。"
+      }
+    ],
+    "first_seen": "2012年頃",
+    "era": "2010s",
+    "eraConfidence": "exact",
+    "status": "定番",
+    "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E5%AD%A6%E6%AD%B4%E3%83%95%E3%82%A3%E3%83%AB%E3%82%BF%E3%83%BC",
+    "sources": [
+      {
+        "title": "原田英語「学歴フィルター」",
+        "url": "https://www.haradaeigo.com/slang/ja/%E5%AD%A6%E6%AD%B4%E3%83%95%E3%82%A3%E3%83%AB%E3%82%BF%E3%83%BC",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
+      }
+    ],
+    "related": [
+      "aau",
+      "aakaibu"
+    ],
+    "tags": [
+      "2020s",
+      "定番",
+      "sns"
+    ],
+    "added_in": "wave13b"
+  },
+  {
+    "slug": "kankyou",
+    "word": "環境",
+    "kana": "かんきょう",
+    "romaji": "kankyou",
+    "pos": "名詞",
+    "categories": [
+      "sns"
+    ],
+    "meaning_zh": "当前最强/最流行的战术/卡组。（日本年轻人用语）",
+    "meaning_ja": "環境（かんきょう）とは、「今いちばん強くて流行っている戦術」という意味のゲーム。 対戦ゲームやカードゲームで、今その時点で強いとされるキャラ・デッキ・戦術の流れのこと。「環境トップ」は最も強いもの、「環境入り」は強さが認められて使われ始めること。英語では meta と言う。",
+    "zh_equivalent": "环境",
+    "nuance": "谁都能用，语感轻松。",
+    "examples": [
+      {
+        "ja": "今の環境トップ、あのキャラ一択",
+        "zh": "这个说法很常用。"
+      },
+      {
+        "ja": "アプデで環境ガラッと変わった",
+        "zh": "口语里常听到。"
+      }
+    ],
+    "first_seen": "2012年頃",
+    "era": "2010s",
+    "eraConfidence": "exact",
+    "status": "定番",
+    "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E7%92%B0%E5%A2%83",
+    "sources": [
+      {
+        "title": "原田英語「環境」",
+        "url": "https://www.haradaeigo.com/slang/ja/%E7%92%B0%E5%A2%83",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
+      }
+    ],
+    "related": [
+      "aau",
+      "aakaibu"
+    ],
+    "tags": [
+      "2020s",
+      "毎日見る",
+      "旬",
+      "sns"
+    ],
+    "added_in": "wave13b"
+  },
+  {
+    "slug": "kanba",
+    "word": "缶バ",
+    "kana": "かんば",
+    "romaji": "kanba",
+    "pos": "名詞",
+    "categories": [
+      "relation"
+    ],
+    "meaning_zh": "徽章，缶バッジ 的缩写。（日本年轻人用语）",
+    "meaning_ja": "缶バ（かんば）とは、「缶バッジ」という意味の推し活。",
+    "zh_equivalent": "徽章",
+    "nuance": "谁都能用，语感轻松。",
+    "examples": [
+      {
+        "ja": "缶バの使い方・例文",
+        "zh": "这个说法很常用。"
+      },
+      {
+        "ja": "缶バ10個開けて推し0",
+        "zh": "口语里常听到。"
+      }
+    ],
+    "first_seen": "2012年頃",
+    "era": "2010s",
+    "eraConfidence": "exact",
+    "status": "定番",
+    "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E7%BC%B6%E3%83%90",
+    "sources": [
+      {
+        "title": "原田英語「缶バ」",
+        "url": "https://www.haradaeigo.com/slang/ja/%E7%BC%B6%E3%83%90",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
+      }
+    ],
+    "related": [
+      "aasha",
+      "aabanbea"
+    ],
+    "tags": [
+      "2020s",
+      "定番",
+      "relation"
+    ],
+    "added_in": "wave13b"
+  },
+  {
+    "slug": "kaodashi",
+    "word": "顔出し",
+    "kana": "かおだし",
+    "romaji": "kaodashi",
+    "pos": "名詞",
+    "categories": [
+      "sns",
+      "relation"
+    ],
+    "meaning_zh": "在视频/直播露脸。（日本年轻人用语）（日本年轻人用语）",
+    "meaning_ja": "顔出し（かおだし）とは、「動画や配信で素顔を見せること」という意味のSNS。 YouTubeやTikTok、配信などで自分の顔を見せること。「顔出しなし」で活動していた人が顔を見せるのは「顔出し解禁」と呼ばれ、大きな話題になる。顔を出すかどうかは、身バレやプライバシーとの兼ね合いで決める人が多い。",
+    "zh_equivalent": "露脸",
+    "nuance": "谁都能用，语感轻松。",
+    "examples": [
+      {
+        "ja": "あの歌い手、ついに顔出しするらしい",
+        "zh": "这个说法很常用。"
+      },
+      {
+        "ja": "私は声だけで顔出しはしない派",
+        "zh": "口语里常听到。"
+      }
+    ],
+    "first_seen": "2012年頃",
+    "era": "2010s",
+    "eraConfidence": "exact",
+    "status": "定番",
+    "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E9%A1%94%E5%87%BA%E3%81%97",
+    "sources": [
+      {
+        "title": "原田英語「顔出し」",
+        "url": "https://www.haradaeigo.com/slang/ja/%E9%A1%94%E5%87%BA%E3%81%97",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
+      }
+    ],
+    "related": [
+      "aau",
+      "aakaibu"
+    ],
+    "tags": [
+      "2020s",
+      "定番",
+      "sns",
+      "relation"
+    ],
+    "added_in": "wave13b"
+  },
+  {
+    "slug": "kisekinoichimai",
+    "word": "奇跡の一枚",
+    "kana": "きせきのいちまい",
+    "romaji": "kisekinoichimai",
+    "pos": "名詞",
+    "categories": [
+      "sns",
+      "relation"
+    ],
+    "meaning_zh": "偶然拍得特别好的一张照片。（日本年轻人用语）",
+    "meaning_ja": "奇跡の一枚（きせきのいちまい）とは、「たまたま最高に写った写真」という意味のSNS。 角度、光、表情がすべてかみ合って、本人も驚くほどよく写った写真のこと。もう二度と撮れないかもしれないという意味で「奇跡」と言う。アイコンやプロフィール写真にされることが多い。",
+    "zh_equivalent": "神照",
+    "nuance": "谁都能用，语感轻松。",
+    "examples": [
+      {
+        "ja": "この写真、奇跡の一枚だからアイコンにする",
+        "zh": "这个说法很常用。"
+      },
+      {
+        "ja": "修学旅行の奇跡の一枚、みんなビジュ良い",
+        "zh": "口语里常听到。"
+      }
+    ],
+    "first_seen": "2012年頃",
+    "era": "2010s",
+    "eraConfidence": "exact",
+    "status": "定番",
+    "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E5%A5%87%E8%B7%A1%E3%81%AE%E4%B8%80%E6%9E%9A",
+    "sources": [
+      {
+        "title": "原田英語「奇跡の一枚」",
+        "url": "https://www.haradaeigo.com/slang/ja/%E5%A5%87%E8%B7%A1%E3%81%AE%E4%B8%80%E6%9E%9A",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
+      }
+    ],
+    "related": [
+      "aau",
+      "aakaibu"
+    ],
+    "tags": [
+      "2020s",
+      "定番",
+      "sns",
+      "relation"
+    ],
+    "added_in": "wave13b"
+  },
+  {
+    "slug": "gyousha",
+    "word": "業者",
+    "kana": "ぎょうしゃ",
+    "romaji": "gyousha",
+    "pos": "名詞",
+    "categories": [
+      "sns",
+      "relation"
+    ],
+    "meaning_zh": "spam/诈骗账号。（日本年轻人用语）（日本年轻人用语）",
+    "meaning_ja": "業者（ぎょうしゃ）とは、「スパム・詐欺アカウント」という意味のSNS。 SNSで宣伝・詐欺・アダルトサイトへの誘導などを目的に、人間のふりをして動くアカウントのこと。「業者にフォローされた」「業者のいいね」のように使う。美女のアイコンで「DM見て」「副業に興味ある？」と送ってくるのが典型。",
+    "zh_equivalent": "营销号",
+    "nuance": "谁都能用，语感轻松。",
+    "examples": [
+      {
+        "ja": "知らない美女からフォロー来たけど、どうせ業者でしょ",
+        "zh": "这个说法很常用。"
+      },
+      {
+        "ja": "業者のDMのURLは絶対に開かないで",
+        "zh": "口语里常听到。"
+      }
+    ],
+    "first_seen": "2012年頃",
+    "era": "2010s",
+    "eraConfidence": "exact",
+    "status": "定番",
+    "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E6%A5%AD%E8%80%85",
+    "sources": [
+      {
+        "title": "原田英語「業者」",
+        "url": "https://www.haradaeigo.com/slang/ja/%E6%A5%AD%E8%80%85",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
+      }
+    ],
+    "related": [
+      "aau",
+      "aakaibu"
+    ],
+    "tags": [
+      "2020s",
+      "毎日見る",
+      "旬",
+      "sns",
+      "relation"
+    ],
+    "added_in": "wave13b"
+  },
+  {
+    "slug": "kusshinaori",
+    "word": "屈伸煽り",
+    "kana": "くっしんあおり",
+    "romaji": "kusshinaori",
+    "pos": "名詞",
+    "categories": [
+      "sns",
+      "aizuchi"
+    ],
+    "meaning_zh": "打倒对手后在面前蹲起挑衅。（日本年轻人用语）",
+    "meaning_ja": "屈伸煽り（くっしんあおり）とは、「倒した相手の前でしゃがみ連打」という意味のゲーム。 FPSなどのゲームで、倒した相手のキャラの前でしゃがむ・立つを繰り返して見せつける挑発行為。英語圏では teabagging と呼ばれる。やられた側はかなり腹が立つので、マナー違反とされる。",
+    "zh_equivalent": "蹲起嘲讽",
+    "nuance": "朋友之间可用，对上级或正式场合避免。",
+    "examples": [
+      {
+        "ja": "倒されたあと屈伸煽りされてキレそう",
+        "zh": "这个说法很常用。"
+      },
+      {
+        "ja": "味方同士の屈伸は「ありがとう」の意味だよ",
+        "zh": "口语里常听到。"
+      }
+    ],
+    "first_seen": "2012年頃",
+    "era": "2010s",
+    "eraConfidence": "exact",
+    "status": "定番",
+    "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E5%B1%88%E4%BC%B8%E7%85%BD%E3%82%8A",
+    "sources": [
+      {
+        "title": "原田英語「屈伸煽り」",
+        "url": "https://www.haradaeigo.com/slang/ja/%E5%B1%88%E4%BC%B8%E7%85%BD%E3%82%8A",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
+      }
+    ],
+    "related": [
+      "aau",
+      "aakaibu"
+    ],
+    "tags": [
+      "2020s",
+      "定番",
+      "sns",
+      "aizuchi"
+    ],
+    "added_in": "wave13b"
+  },
+  {
+    "slug": "gekioshi",
+    "word": "激推し",
+    "kana": "げきおし",
+    "romaji": "gekioshi",
+    "pos": "名詞",
+    "categories": [
+      "emotion",
+      "relation"
+    ],
+    "meaning_zh": "全力推荐/最喜欢。（日本年轻人用语）（日本年轻人用语）",
+    "meaning_ja": "激推し（げきおし）とは、「全力でおすすめ・大好き」という意味の推し活。 ものすごく推していること。アイドルやキャラへの「推し」の気持ちが特に強い状態を言うほか、「この店、激推し」「激推しコスメ」のように、人にとても勧めたいものにも使う。雑誌やお店のポップでも見かける、宣伝向きの言葉。AKB48などのアイドル文化で「推し」とともに広まった。",
+    "zh_equivalent": "激推",
+    "nuance": "谁都能用，语感轻松。",
+    "examples": [
+      {
+        "ja": "このリップ、今年いちばんの激推し",
+        "zh": "这个说法很常用。"
+      },
+      {
+        "ja": "激推しのメンバーがセンターになった！",
+        "zh": "口语里常听到。"
+      }
+    ],
+    "first_seen": "2012年頃",
+    "era": "2010s",
+    "eraConfidence": "exact",
+    "status": "定番",
+    "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E6%BF%80%E6%8E%A8%E3%81%97",
+    "sources": [
+      {
+        "title": "原田英語「激推し」",
+        "url": "https://www.haradaeigo.com/slang/ja/%E6%BF%80%E6%8E%A8%E3%81%97",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
+      }
+    ],
+    "related": [
+      "aapaa",
+      "ik"
+    ],
+    "tags": [
+      "2020s",
+      "定番",
+      "emotion",
+      "relation"
+    ],
+    "added_in": "wave13b"
+  },
+  {
+    "slug": "koukan",
+    "word": "交換",
+    "kana": "こうかん",
+    "romaji": "koukan",
+    "pos": "名詞",
+    "categories": [
+      "sns",
+      "relation"
+    ],
+    "meaning_zh": "和别的粉丝交换重复周边。（日本年轻人用语）",
+    "meaning_ja": "交換（こうかん）とは、「被ったグッズを他のファンと取り替える」という意味の推し活。 ランダムグッズで出た推し以外のものを、他のファンの持っている推しグッズと取り替えること。SNSでは「譲）〇〇 求）××」と書いて相手を探すのが決まった書き方。郵送や会場での手渡しで行う。",
+    "zh_equivalent": "换谷",
+    "nuance": "谁都能用，语感轻松。",
+    "examples": [
+      {
+        "ja": "譲）A 求）B で交換お願いします！",
+        "zh": "这个说法很常用。"
+      },
+      {
+        "ja": "会場で交換できる人いたら声かけて",
+        "zh": "口语里常听到。"
+      }
+    ],
+    "first_seen": "2012年頃",
+    "era": "2010s",
+    "eraConfidence": "exact",
+    "status": "定番",
+    "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E4%BA%A4%E6%8F%9B",
+    "sources": [
+      {
+        "title": "原田英語「交換」",
+        "url": "https://www.haradaeigo.com/slang/ja/%E4%BA%A4%E6%8F%9B",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
+      }
+    ],
+    "related": [
+      "aau",
+      "aakaibu"
+    ],
+    "tags": [
+      "2020s",
+      "定番",
+      "sns",
+      "relation"
+    ],
+    "added_in": "wave13b"
+  },
+  {
+    "slug": "akaban",
+    "word": "垢BAN",
+    "kana": "あかばん",
+    "romaji": "akaban",
+    "pos": "名詞",
+    "categories": [
+      "sns"
+    ],
+    "meaning_zh": "账号被封。（日本年轻人用语）（日本年轻人用语）",
+    "meaning_ja": "垢BAN（あかばん）とは、「アカウント停止処分」という意味のネットスラング。 規約違反などで、運営からアカウントを停止・削除されること。英語の ban（禁止）から。SNSだけでなく、ゲームで不正ツールを使った時の処分にも使う。「垢BANされた」「BAN祭り」などと言う。",
+    "zh_equivalent": "封号",
+    "nuance": "谁都能用，语感轻松。",
+    "examples": [
+      {
+        "ja": "チート使ってた人たち、一斉に垢BANされてた",
+        "zh": "这个说法很常用。"
+      },
+      {
+        "ja": "何もしてないのに垢BANされたんだけど",
+        "zh": "口语里常听到。"
+      }
+    ],
+    "first_seen": "2012年頃",
+    "era": "2010s",
+    "eraConfidence": "exact",
+    "status": "定番",
+    "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E5%9E%A2BAN",
+    "sources": [
+      {
+        "title": "原田英語「垢BAN」",
+        "url": "https://www.haradaeigo.com/slang/ja/%E5%9E%A2BAN",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
+      }
+    ],
+    "related": [
+      "aau",
+      "aakaibu"
+    ],
+    "tags": [
+      "2020s",
+      "毎日見る",
+      "旬",
+      "sns"
+    ],
+    "added_in": "wave13b"
+  },
+  {
+    "slug": "kouhyouka",
+    "word": "高評価",
+    "kana": "こうひょうか",
+    "romaji": "kouhyouka",
+    "pos": "名詞",
+    "categories": [
+      "sns",
+      "emotion",
+      "aizuchi",
+      "relation"
+    ],
+    "meaning_zh": "YouTube 点赞。（日本年轻人用语）",
+    "meaning_ja": "高評価（こうひょうか）とは、「YouTubeのグッドボタン」という意味のSNS。 YouTubeの動画につける親指を立てたボタンのこと。「高評価とチャンネル登録お願いします」は動画の最後の定番のあいさつ。ほかのSNSの「いいね」とほぼ同じ意味だが、YouTubeでは高評価と呼ぶ人が多い。",
+    "zh_equivalent": "点赞",
+    "nuance": "谁都能用，语感轻松。",
+    "examples": [
+      {
+        "ja": "この動画よかったら高評価お願いします！",
+        "zh": "这个说法很常用。"
+      },
+      {
+        "ja": "神回すぎて高評価100回押したい",
+        "zh": "口语里常听到。"
+      }
+    ],
+    "first_seen": "2012年頃",
+    "era": "2010s",
+    "eraConfidence": "exact",
+    "status": "定番",
+    "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E9%AB%98%E8%A9%95%E4%BE%A1",
+    "sources": [
+      {
+        "title": "原田英語「高評価」",
+        "url": "https://www.haradaeigo.com/slang/ja/%E9%AB%98%E8%A9%95%E4%BE%A1",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
+      }
+    ],
+    "related": [
+      "aau",
+      "aakaibu"
+    ],
+    "tags": [
+      "2020s",
+      "定番",
+      "sns",
+      "emotion",
+      "aizuchi",
+      "relation"
+    ],
+    "added_in": "wave13b"
+  },
+  {
+    "slug": "saienefukakin",
+    "word": "再エネ賦課金",
+    "kana": "さいえねふかきん",
+    "romaji": "saienefukakin",
+    "pos": "名詞",
+    "categories": [
+      "relation"
+    ],
+    "meaning_zh": "电费里附加的可再生能源负担。（日本年轻人用语）",
+    "meaning_ja": "再エネ賦課金（さいえねふかきん）とは、「電気代に上乗せされる再エネ負担」という意味の話題の言葉（暦。 太陽光や風力などの再生可能エネルギーを広めるための費用を、電気を使う全員で負担する仕組み。2012年に始まり、使った電気の量に応じて毎月の電気代に上乗せされている。単価は年度ごとに国が決め、上がると電気代の値上がりとしてニュースになる。",
+    "zh_equivalent": "再生能源附加费",
+    "nuance": "谁都能用，语感轻松。",
+    "examples": [
+      {
+        "ja": "電気代の明細に再エネ賦課金って書いてあるけど何これ",
+        "zh": "这个说法很常用。"
+      },
+      {
+        "ja": "再エネ賦課金の単価また上がるらしい",
+        "zh": "口语里常听到。"
+      }
+    ],
+    "first_seen": "2012年頃",
+    "era": "2010s",
+    "eraConfidence": "exact",
+    "status": "定番",
+    "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E5%86%8D%E3%82%A8%E3%83%8D%E8%B3%A6%E8%AA%B2%E9%87%91",
+    "sources": [
+      {
+        "title": "原田英語「再エネ賦課金」",
+        "url": "https://www.haradaeigo.com/slang/ja/%E5%86%8D%E3%82%A8%E3%83%8D%E8%B3%A6%E8%AA%B2%E9%87%91",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
+      }
+    ],
+    "related": [
+      "aasha",
+      "aabanbea"
+    ],
+    "tags": [
+      "2020s",
+      "ちょい古",
+      "定番",
+      "relation"
+    ],
+    "added_in": "wave13b"
+  },
+  {
+    "slug": "sainetsu",
+    "word": "再熱",
+    "kana": "さいねつ",
+    "romaji": "sainetsu",
+    "pos": "名詞",
+    "categories": [
+      "sns",
+      "relation"
+    ],
+    "meaning_zh": "冷掉的推爱再次燃烧。（日本年轻人用语）（日本年轻人用语）",
+    "meaning_ja": "再熱（さいねつ）とは、「冷めた推し熱がまた燃える」という意味の推し活。 一度ハマって落ち着いた作品や推しに、もう一度熱中すること。正しい日本語は「再燃」だが、オタクの「熱量」にかけて「再熱」と書くのが定着した。「〇〇再熱した」は新作発表や昔の動画を見たのがきっかけのことが多い。誤字だと指摘されやすい言葉でもある。",
+    "zh_equivalent": "重新上头",
+    "nuance": "谁都能用，语感轻松。",
+    "examples": [
+      {
+        "ja": "新シリーズ発表で10年ぶりに再熱した",
+        "zh": "这个说法很常用。"
+      },
+      {
+        "ja": "昔の推しの動画見てたら再熱しそう",
+        "zh": "口语里常听到。"
+      }
+    ],
+    "first_seen": "2012年頃",
+    "era": "2010s",
+    "eraConfidence": "exact",
+    "status": "定番",
+    "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E5%86%8D%E7%86%B1",
+    "sources": [
+      {
+        "title": "原田英語「再熱」",
+        "url": "https://www.haradaeigo.com/slang/ja/%E5%86%8D%E7%86%B1",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
+      }
+    ],
+    "related": [
+      "aau",
+      "aakaibu"
+    ],
+    "tags": [
+      "2020s",
+      "定番",
+      "sns",
+      "relation"
+    ],
+    "added_in": "wave13b"
+  },
+  {
+    "slug": "sagyoutsuuwa",
+    "word": "作業通話",
+    "kana": "さぎょうつうわ",
+    "romaji": "sagyoutsuuwa",
+    "pos": "名詞",
+    "categories": [
+      "sns",
+      "relation"
+    ],
+    "meaning_zh": "连麦各自做事。（日本年轻人用语）（日本年轻人用语）",
+    "meaning_ja": "作業通話（さぎょうつうわ）とは、「通話しながら各自で作業」という意味のSNS。 友達と通話をつなぎながら、それぞれ勉強・イラスト・仕事などの作業をすること。ずっと話すわけではなく、黙って作業しつつ、たまに雑談する距離感が特徴。一人だとサボってしまう人がやる気を保つために使う。DiscordやLINE、以前はSkypeで行われ、「さぎょいぷ」とも呼ばれた。",
+    "zh_equivalent": "连麦干活",
+    "nuance": "谁都能用，语感轻松。",
+    "examples": [
+      {
+        "ja": "締め切り前だから誰か作業通話付き合って",
+        "zh": "这个说法很常用。"
+      },
+      {
+        "ja": "作業通話だと不思議と集中できる",
+        "zh": "口语里常听到。"
+      }
+    ],
+    "first_seen": "2012年頃",
+    "era": "2010s",
+    "eraConfidence": "exact",
+    "status": "定番",
+    "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E4%BD%9C%E6%A5%AD%E9%80%9A%E8%A9%B1",
+    "sources": [
+      {
+        "title": "原田英語「作業通話」",
+        "url": "https://www.haradaeigo.com/slang/ja/%E4%BD%9C%E6%A5%AD%E9%80%9A%E8%A9%B1",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
+      }
+    ],
+    "related": [
+      "aau",
+      "aakaibu"
+    ],
+    "tags": [
+      "2020s",
+      "定番",
+      "sns",
+      "relation"
+    ],
+    "added_in": "wave13b"
+  },
+  {
+    "slug": "sarashiaka",
+    "word": "晒し垢",
+    "kana": "さらしあか",
+    "romaji": "sarashiaka",
+    "pos": "名詞",
+    "categories": [
+      "sns",
+      "relation"
+    ],
+    "meaning_zh": "专门挂人/曝光的账号。（日本年轻人用语）",
+    "meaning_ja": "晒し垢（さらしあか）とは、「人を晒すためのアカウント」という意味のSNS。 特定の人の悪口や迷惑行為、個人情報、トラブルのスクショなどを公開して晒すためだけに作ったアカウント。オタクの界隈で、転売ヤーやマナー違反の人を晒すために使われることが多い。名誉毀損などのトラブルになりやすい。",
+    "zh_equivalent": "挂人号",
+    "nuance": "朋友之间可用，对上级或正式场合避免。",
+    "examples": [
+      {
+        "ja": "晒し垢に自分のポスト勝手に載せられてた",
+        "zh": "这个说法很常用。"
+      },
+      {
+        "ja": "晒し垢作るくらいなら運営に報告しなよ",
+        "zh": "口语里常听到。"
+      }
+    ],
+    "first_seen": "2012年頃",
+    "era": "2010s",
+    "eraConfidence": "exact",
+    "status": "定番",
+    "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E6%99%92%E3%81%97%E5%9E%A2",
+    "sources": [
+      {
+        "title": "原田英語「晒し垢」",
+        "url": "https://www.haradaeigo.com/slang/ja/%E6%99%92%E3%81%97%E5%9E%A2",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
+      }
+    ],
+    "related": [
+      "aau",
+      "aakaibu"
+    ],
+    "tags": [
+      "2020s",
+      "定番",
+      "sns",
+      "relation"
+    ],
+    "added_in": "wave13b"
+  },
+  {
+    "slug": "shijichuu",
+    "word": "指示厨",
+    "kana": "しじちゅう",
+    "romaji": "shijichuu",
+    "pos": "名詞",
+    "categories": [
+      "sns",
+      "relation"
+    ],
+    "meaning_zh": "直播里爱指挥的观众。（日本年轻人用语）（日本年轻人用语）",
+    "meaning_ja": "指示厨（しじちゅう）とは、「配信で口出しばかりする視聴者」という意味のネットスラング。 ゲーム実況や配信のコメント欄で、頼まれてもいないのに「そっちじゃない」「〇〇使え」と指示ばかり出す視聴者のこと。配信者のプレイを楽しみたい人からは嫌われ、配信によっては「指示コメ禁止」のルールがあることも多い。",
+    "zh_equivalent": "指挥厨",
+    "nuance": "朋友之间可用，对上级或正式场合避免。",
+    "examples": [
+      {
+        "ja": "指示厨が多すぎて配信者が困ってた",
+        "zh": "这个说法很常用。"
+      },
+      {
+        "ja": "謎解きは自分で解きたいから指示厨はやめてね",
+        "zh": "口语里常听到。"
+      }
+    ],
+    "first_seen": "2012年頃",
+    "era": "2010s",
+    "eraConfidence": "exact",
+    "status": "定番",
+    "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E6%8C%87%E7%A4%BA%E5%8E%A8",
+    "sources": [
+      {
+        "title": "原田英語「指示厨」",
+        "url": "https://www.haradaeigo.com/slang/ja/%E6%8C%87%E7%A4%BA%E5%8E%A8",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
+      }
+    ],
+    "related": [
+      "aau",
+      "aakaibu"
+    ],
+    "tags": [
+      "2020s",
+      "毎日見る",
+      "旬",
+      "sns",
+      "relation"
+    ],
+    "added_in": "wave13b"
+  },
+  {
+    "slug": "mimigashiawase",
+    "word": "耳が幸せ",
+    "kana": "みみがしあわせ",
+    "romaji": "mimigashiawase",
+    "pos": "名詞",
+    "categories": [
+      "sns",
+      "emotion"
+    ],
+    "meaning_zh": "声音太好听，耳朵幸福。（日本年轻人用语）",
+    "meaning_ja": "耳が幸せ（みみがしあわせ）とは、「声や音がよすぎて聞き入る」という意味の推し活。 歌声や話し声、演奏などがとても心地よく、聞いているだけで幸せになることを表す言い方。歌ってみた動画や配信のコメントでよく使われる。「耳が溶ける」「耳が浄化される」も同じような意味。 耳が幸せの元ネタ・バズった経緯 音楽動画や配信のコメント欄の定番表現。",
+    "zh_equivalent": "耳朵怀孕",
+    "nuance": "谁都能用，语感轻松。",
+    "examples": [
+      {
+        "ja": "このハモり、耳が幸せすぎる",
+        "zh": "这个说法很常用。"
+      },
+      {
+        "ja": "推しの寝起きボイス、耳が幸せ",
+        "zh": "口语里常听到。"
+      }
+    ],
+    "first_seen": "2012年頃",
+    "era": "2010s",
+    "eraConfidence": "exact",
+    "status": "定番",
+    "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E8%80%B3%E3%81%8C%E5%B9%B8%E3%81%9B",
+    "sources": [
+      {
+        "title": "原田英語「耳が幸せ」",
+        "url": "https://www.haradaeigo.com/slang/ja/%E8%80%B3%E3%81%8C%E5%B9%B8%E3%81%9B",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
+      }
+    ],
+    "related": [
+      "aau",
+      "aakaibu"
+    ],
+    "tags": [
+      "2020s",
+      "定番",
+      "sns",
+      "emotion"
+    ],
+    "added_in": "wave13b"
+  },
+  {
+    "slug": "jidori",
+    "word": "自撮り",
+    "kana": "じどり",
+    "romaji": "jidori",
+    "pos": "名詞",
+    "categories": [
+      "sns"
+    ],
+    "meaning_zh": "自拍。（日本年轻人用语）（日本年轻人用语）",
+    "meaning_ja": "自撮り（じどり）とは、「自分で自分を撮った写真」という意味のSNS。 スマホのインカメラなどで自分自身を撮影すること、またその写真。英語の selfie にあたる。「自撮り棒」も一時期大流行した。盛れる角度を研究したり、加工アプリで仕上げたりするのが定番の流れ。",
+    "zh_equivalent": "自拍",
+    "nuance": "谁都能用，语感轻松。",
+    "examples": [
+      {
+        "ja": "自撮りの角度、斜め上からが最強",
+        "zh": "这个说法很常用。"
+      },
+      {
+        "ja": "ストーリーに自撮りあげるの照れる",
+        "zh": "口语里常听到。"
+      }
+    ],
+    "first_seen": "2012年頃",
+    "era": "2010s",
+    "eraConfidence": "exact",
+    "status": "定番",
+    "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E8%87%AA%E6%92%AE%E3%82%8A",
+    "sources": [
+      {
+        "title": "原田英語「自撮り」",
+        "url": "https://www.haradaeigo.com/slang/ja/%E8%87%AA%E6%92%AE%E3%82%8A",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
+      }
+    ],
+    "related": [
+      "aau",
+      "aakaibu"
+    ],
+    "tags": [
+      "2020s",
+      "定番",
+      "sns"
+    ],
+    "added_in": "wave13b"
+  },
+  {
+    "slug": "konamikan",
+    "word": "小並感",
+    "kana": "こなみかん",
+    "romaji": "konamikan",
+    "pos": "名詞",
+    "categories": [
+      "sns",
+      "emotion",
+      "relation"
+    ],
+    "meaning_zh": "小学生水平的感想，自嘲词。（日本年轻人用语）",
+    "meaning_ja": "小並感（こなみかん）とは、「小学生レベルの感想」という意味のネットスラング。 「小学生並みの感想」の略。すごいものを見たのに「すごい」「おいしい」くらいしか言えないとき、自分の語彙力のなさを笑って文末に（小並感）と付ける。もとはネットの下品な動画ネタから生まれた語だが、今は由来を知らずに使う人がほとんど。",
+    "zh_equivalent": "小学生感想",
+    "nuance": "朋友之间可用，对上级或正式场合避免。",
+    "examples": [
+      {
+        "ja": "富士山、でかかった（小並感）",
+        "zh": "这个说法很常用。"
+      },
+      {
+        "ja": "高いお肉はやわらかい（小並感）",
+        "zh": "口语里常听到。"
+      }
+    ],
+    "first_seen": "2012年頃",
+    "era": "2010s",
+    "eraConfidence": "exact",
+    "status": "定番",
+    "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E5%B0%8F%E4%B8%A6%E6%84%9F",
+    "sources": [
+      {
+        "title": "原田英語「小並感」",
+        "url": "https://www.haradaeigo.com/slang/ja/%E5%B0%8F%E4%B8%A6%E6%84%9F",
+        "kind": "entry"
+      },
+      {
+        "title": "原田英語 日本語の新語・JK語（索引）",
+        "url": "https://www.haradaeigo.com/slang/ja",
+        "kind": "index"
+      }
+    ],
+    "related": [
+      "aau",
+      "aakaibu"
+    ],
+    "tags": [
+      "2020s",
+      "ちょい古",
+      "定番",
+      "sns",
+      "emotion",
+      "relation"
+    ],
+    "added_in": "wave13b"
+  }
+]

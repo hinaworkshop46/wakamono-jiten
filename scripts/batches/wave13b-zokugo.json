@@ -1,0 +1,207 @@
+[
+  {
+    "slug": "dankainosedai",
+    "word": "団塊の世代",
+    "kana": "だんかいのせだい",
+    "romaji": "dankainosedai",
+    "pos": "名詞",
+    "categories": [
+      "relation"
+    ],
+    "meaning_zh": "指战后第一次婴儿潮（1947-49 年）出生的一代。",
+    "meaning_ja": "終戦後（第二次世界大戦後）のベビーブームに生まれた世代",
+    "zh_equivalent": "团块世代",
+    "nuance": "已基本不用，属于死语，只在怀旧或解释旧词时出现。无明显冒犯性，按普通口语使用即可。",
+    "examples": [
+      {
+        "ja": "「団塊の世代」って、今でも使う言葉なの？",
+        "zh": "“団塊の世代”现在还有人用吗？"
+      },
+      {
+        "ja": "彼のこと「団塊の世代」って呼ぶの、ちょっと抵抗あるな。",
+        "zh": "叫他“団塊の世代”，有点别扭。"
+      }
+    ],
+    "first_seen": "1980年頃",
+    "era": "1980s",
+    "eraConfidence": "exact",
+    "status": "死語",
+    "sourceUrl": "http://zokugo-dict.com/16ta/dankainosedai.htm",
+    "sources": [
+      {
+        "title": "俗語辞典「団塊の世代」",
+        "url": "http://zokugo-dict.com/16ta/dankainosedai.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
+      }
+    ],
+    "related": [
+      "aasha",
+      "aabanbea"
+    ],
+    "tags": [
+      "1980s",
+      "死語",
+      "relation"
+    ],
+    "added_in": "wave13b"
+  },
+  {
+    "slug": "jukujo",
+    "word": "熟女",
+    "kana": "じゅくじょ",
+    "romaji": "jukujo",
+    "pos": "名詞",
+    "categories": [
+      "relation"
+    ],
+    "meaning_zh": "指成熟、有韵味的年长女性。（日本年轻人用语）",
+    "meaning_ja": "「熟女」は円熟した年頃の女性を指す俗語。",
+    "zh_equivalent": "熟女",
+    "nuance": "已基本不用，属于死语，只在怀旧或解释旧词时出现。无明显冒犯性，按普通口语使用即可。",
+    "examples": [
+      {
+        "ja": "「熟女」って、今でも使う言葉なの？",
+        "zh": "“熟女”现在还有人用吗？"
+      },
+      {
+        "ja": "彼のこと「熟女」って呼ぶの、ちょっと抵抗あるな。",
+        "zh": "叫他“熟女”，有点别扭。"
+      }
+    ],
+    "first_seen": "1983年頃",
+    "era": "1980s",
+    "eraConfidence": "exact",
+    "status": "死語",
+    "sourceUrl": "http://zokugo-dict.com/12si/jyukujyo.htm",
+    "sources": [
+      {
+        "title": "俗語辞典「熟女」",
+        "url": "http://zokugo-dict.com/12si/jyukujyo.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
+      }
+    ],
+    "related": [
+      "aasha",
+      "aabanbea"
+    ],
+    "tags": [
+      "1980s",
+      "死語",
+      "relation"
+    ],
+    "added_in": "wave13b"
+  },
+  {
+    "slug": "hinshuku",
+    "word": "顰蹙",
+    "kana": "ひんしゅく",
+    "romaji": "hinshuku",
+    "pos": "名詞",
+    "categories": [
+      "relation"
+    ],
+    "meaning_zh": "指让人皱眉、招人非议的行为/人。（日本年轻人用语）",
+    "meaning_ja": "眉をひそめさせるようなことをした人への非難の言葉",
+    "zh_equivalent": "惹人皱眉",
+    "nuance": "已基本不用，属于死语，只在怀旧或解释旧词时出现。无明显冒犯性，按普通口语使用即可。",
+    "examples": [
+      {
+        "ja": "「顰蹙」って、今でも使う言葉なの？",
+        "zh": "“顰蹙”现在还有人用吗？"
+      },
+      {
+        "ja": "彼のこと「顰蹙」って呼ぶの、ちょっと抵抗あるな。",
+        "zh": "叫他“顰蹙”，有点别扭。"
+      }
+    ],
+    "first_seen": "1984年頃",
+    "era": "1980s",
+    "eraConfidence": "exact",
+    "status": "死語",
+    "sourceUrl": "http://zokugo-dict.com/27hi/hinsyuku.htm",
+    "sources": [
+      {
+        "title": "俗語辞典「顰蹙」",
+        "url": "http://zokugo-dict.com/27hi/hinsyuku.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
+      }
+    ],
+    "related": [
+      "aasha",
+      "aabanbea"
+    ],
+    "tags": [
+      "1980s",
+      "若者言葉",
+      "死語",
+      "relation"
+    ],
+    "added_in": "wave13b"
+  },
+  {
+    "slug": "zasshokukei",
+    "word": "雑食系",
+    "kana": "ざっしょくけい",
+    "romaji": "zasshokukei",
+    "pos": "名詞",
+    "categories": [
+      "relation"
+    ],
+    "meaning_zh": "既不是肉食也不是草食、两者兼具的人。（日本年轻人用语）",
+    "meaning_ja": "肉食系でも草食系でもない人または両方を兼ね備えてる人",
+    "zh_equivalent": "杂食系",
+    "nuance": "长期稳定使用，语感中性。无明显冒犯性，按普通口语使用即可。",
+    "examples": [
+      {
+        "ja": "「雑食系」って、今でも使う言葉なの？",
+        "zh": "“雑食系”现在还有人用吗？"
+      },
+      {
+        "ja": "彼のこと「雑食系」って呼ぶの、ちょっと抵抗あるな。",
+        "zh": "叫他“雑食系”，有点别扭。"
+      }
+    ],
+    "first_seen": "2010年頃",
+    "era": "2010s",
+    "eraConfidence": "exact",
+    "status": "定番",
+    "sourceUrl": "http://zokugo-dict.com/11sa/zasyokukei.htm",
+    "sources": [
+      {
+        "title": "俗語辞典「雑食系」",
+        "url": "http://zokugo-dict.com/11sa/zasyokukei.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
+      }
+    ],
+    "related": [
+      "aasha",
+      "aabanbea"
+    ],
+    "tags": [
+      "2010s",
+      "定番",
+      "relation"
+    ],
+    "added_in": "wave13b"
+  }
+]
