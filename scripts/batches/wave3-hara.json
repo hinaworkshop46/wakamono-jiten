@@ -50,7 +50,8 @@
       "sns",
       "relation"
     ],
-    "buzz": "定番"
+    "buzz": "定番",
+    "added_in": "wave3"
   },
   {
     "slug": "itarianbureinrotto",
@@ -103,7 +104,8 @@
       "sns",
       "relation"
     ],
-    "buzz": "定番"
+    "buzz": "定番",
+    "added_in": "wave3"
   },
   {
     "slug": "irechigaigujjobu",
@@ -157,7 +159,8 @@
       "sns",
       "relation"
     ],
-    "buzz": "定番"
+    "buzz": "定番",
+    "added_in": "wave3"
   },
   {
     "slug": "egushugi",
@@ -209,7 +212,8 @@
       "JK語",
       "emotion"
     ],
-    "buzz": "定番"
+    "buzz": "定番",
+    "added_in": "wave3"
   },
   {
     "slug": "oiragaikushikaneena",
@@ -268,7 +272,8 @@
       "relation"
     ],
     "buzz": "ちょい古",
-    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）"
+    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）",
+    "added_in": "wave3"
   },
   {
     "slug": "oorudomedia",
@@ -319,7 +324,8 @@
       "定番",
       "sns"
     ],
-    "buzz": "定番"
+    "buzz": "定番",
+    "added_in": "wave3"
   },
   {
     "slug": "okomeken",
@@ -370,7 +376,8 @@
       "定番",
       "relation"
     ],
-    "buzz": "定番"
+    "buzz": "定番",
+    "added_in": "wave3"
   },
   {
     "slug": "otokokeshi",
@@ -425,7 +432,8 @@
       "relation"
     ],
     "buzz": "ちょい古",
-    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）"
+    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）",
+    "added_in": "wave3"
   },
   {
     "slug": "onkaji",
@@ -478,7 +486,8 @@
       "sns",
       "relation"
     ],
-    "buzz": "定番"
+    "buzz": "定番",
+    "added_in": "wave3"
   },
   {
     "slug": "kaijidana",
@@ -535,7 +544,8 @@
       "aizuchi",
       "relation"
     ],
-    "buzz": "定番"
+    "buzz": "定番",
+    "added_in": "wave3"
   },
   {
     "slug": "kinkyuujuuryou",
@@ -588,7 +598,8 @@
       "sns",
       "relation"
     ],
-    "buzz": "定番"
+    "buzz": "定番",
+    "added_in": "wave3"
   },
   {
     "slug": "kenryokukoubai",
@@ -639,7 +650,8 @@
       "定番",
       "relation"
     ],
-    "buzz": "定番"
+    "buzz": "定番",
+    "added_in": "wave3"
   },
   {
     "slug": "kouhatsujishinchuuijouhou",
@@ -690,7 +702,8 @@
       "定番",
       "aizuchi"
     ],
-    "buzz": "定番"
+    "buzz": "定番",
+    "added_in": "wave3"
   },
   {
     "slug": "kokokomai",
@@ -741,7 +754,8 @@
       "定番",
       "relation"
     ],
-    "buzz": "定番"
+    "buzz": "定番",
+    "added_in": "wave3"
   },
   {
     "slug": "shiguma",
@@ -796,7 +810,8 @@
       "emotion",
       "relation"
     ],
-    "buzz": "定番"
+    "buzz": "定番",
+    "added_in": "wave3"
   },
   {
     "slug": "jitsuryokunobouryoku",
@@ -851,7 +866,8 @@
       "emotion",
       "relation"
     ],
-    "buzz": "定番"
+    "buzz": "定番",
+    "added_in": "wave3"
   },
   {
     "slug": "jiburifuu",
@@ -904,7 +920,8 @@
       "sns",
       "relation"
     ],
-    "buzz": "定番"
+    "buzz": "定番",
+    "added_in": "wave3"
   },
   {
     "slug": "shouwahyakunen",
@@ -957,7 +974,8 @@
       "relation"
     ],
     "buzz": "ちょい古",
-    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）"
+    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）",
+    "added_in": "wave3"
   },
   {
     "slug": "zuiikeiyaku",
@@ -1010,7 +1028,8 @@
       "relation"
     ],
     "buzz": "ちょい古",
-    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）"
+    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）",
+    "added_in": "wave3"
   },
   {
     "slug": "taikenkakusa",
@@ -1063,7 +1082,8 @@
       "sns",
       "relation"
     ],
-    "buzz": "定番"
+    "buzz": "定番",
+    "added_in": "wave3"
   },
   {
     "slug": "deshinuu",
@@ -1121,7 +1141,8 @@
       "aizuchi",
       "relation"
     ],
-    "buzz": "定番"
+    "buzz": "定番",
+    "added_in": "wave3"
   },
   {
     "slug": "tountountounsafuuru",
@@ -1174,7 +1195,8 @@
       "sns",
       "relation"
     ],
-    "buzz": "定番"
+    "buzz": "定番",
+    "added_in": "wave3"
   },
   {
     "slug": "dokautsu",
@@ -1225,7 +1247,8 @@
       "定番",
       "sns"
     ],
-    "buzz": "定番"
+    "buzz": "定番",
+    "added_in": "wave3"
   },
   {
     "slug": "tomozure",
@@ -1280,7 +1303,8 @@
       "relation"
     ],
     "buzz": "ちょい古",
-    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）"
+    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）",
+    "added_in": "wave3"
   },
   {
     "slug": "nagasodeokudasai",
@@ -1333,7 +1357,8 @@
       "relation"
     ],
     "buzz": "ちょい古",
-    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）"
+    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）",
+    "added_in": "wave3"
   },
   {
     "slug": "natsumoude",
@@ -1388,7 +1413,8 @@
       "relation"
     ],
     "buzz": "ちょい古",
-    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）"
+    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）",
+    "added_in": "wave3"
   },
   {
     "slug": "narutodansu",
@@ -1443,7 +1469,8 @@
       "emotion",
       "relation"
     ],
-    "buzz": "定番"
+    "buzz": "定番",
+    "added_in": "wave3"
   },
   {
     "slug": "niki-2",
@@ -1494,7 +1521,8 @@
       "定番",
       "sns"
     ],
-    "buzz": "定番"
+    "buzz": "定番",
+    "added_in": "wave3"
   },
   {
     "slug": "hataraitehataraitehataraitehataraitehataraitemairimasu",
@@ -1547,7 +1575,8 @@
       "sns",
       "relation"
     ],
-    "buzz": "定番"
+    "buzz": "定番",
+    "added_in": "wave3"
   },
   {
     "slug": "bichikumai",
@@ -1598,7 +1627,8 @@
       "定番",
       "relation"
     ],
-    "buzz": "定番"
+    "buzz": "定番",
+    "added_in": "wave3"
   },
   {
     "slug": "figyuaka",
@@ -1649,7 +1679,8 @@
       "定番",
       "sns"
     ],
-    "buzz": "定番"
+    "buzz": "定番",
+    "added_in": "wave3"
   },
   {
     "slug": "hoitarane",
@@ -1702,7 +1733,8 @@
       "relation"
     ],
     "buzz": "ちょい古",
-    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）"
+    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）",
+    "added_in": "wave3"
   },
   {
     "slug": "maitaipu",
@@ -1757,7 +1789,8 @@
       "emotion",
       "relation"
     ],
-    "buzz": "定番"
+    "buzz": "定番",
+    "added_in": "wave3"
   },
   {
     "slug": "myakumyaku",
@@ -1812,7 +1845,8 @@
       "emotion",
       "relation"
     ],
-    "buzz": "定番"
+    "buzz": "定番",
+    "added_in": "wave3"
   },
   {
     "slug": "rabubu",
@@ -1867,7 +1901,8 @@
       "emotion",
       "relation"
     ],
-    "buzz": "定番"
+    "buzz": "定番",
+    "added_in": "wave3"
   },
   {
     "slug": "rikabariiuea",
@@ -1920,7 +1955,8 @@
       "sns",
       "relation"
     ],
-    "buzz": "定番"
+    "buzz": "定番",
+    "added_in": "wave3"
   },
   {
     "slug": "ryouteniotokodeesu",
@@ -1977,7 +2013,8 @@
       "relation"
     ],
     "buzz": "ちょい古",
-    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）"
+    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）",
+    "added_in": "wave3"
   },
   {
     "slug": "atarimaekaiwai",
@@ -2032,7 +2069,8 @@
       "emotion",
       "relation"
     ],
-    "buzz": "定番"
+    "buzz": "定番",
+    "added_in": "wave3"
   },
   {
     "slug": "inbaundon",
@@ -2085,7 +2123,8 @@
       "relation"
     ],
     "buzz": "ちょい古",
-    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）"
+    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）",
+    "added_in": "wave3"
   },
   {
     "slug": "inpure",
@@ -2139,7 +2178,8 @@
       "sns",
       "relation"
     ],
-    "buzz": "毎日見る"
+    "buzz": "毎日見る",
+    "added_in": "wave3"
   },
   {
     "slug": "uragane",
@@ -2190,7 +2230,8 @@
       "定番",
       "sns"
     ],
-    "buzz": "定番"
+    "buzz": "定番",
+    "added_in": "wave3"
   },
   {
     "slug": "eeaieejento",
@@ -2244,7 +2285,8 @@
       "sns",
       "relation"
     ],
-    "buzz": "今バズり中"
+    "buzz": "今バズり中",
+    "added_in": "wave3"
   },
   {
     "slug": "eeekkusu",
@@ -2295,7 +2337,8 @@
       "定番",
       "sns"
     ],
-    "buzz": "定番"
+    "buzz": "定番",
+    "added_in": "wave3"
   },
   {
     "slug": "ottamagettodaun",
@@ -2351,7 +2394,8 @@
       "relation"
     ],
     "buzz": "ちょい古",
-    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）"
+    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）",
+    "added_in": "wave3"
   },
   {
     "slug": "kaitenkaiwai",
@@ -2406,7 +2450,8 @@
       "relation"
     ],
     "buzz": "ちょい古",
-    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）"
+    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）",
+    "added_in": "wave3"
   },
   {
     "slug": "kaonai",
@@ -2459,7 +2504,8 @@
       "emotion",
       "relation"
     ],
-    "buzz": "定番"
+    "buzz": "定番",
+    "added_in": "wave3"
   },
   {
     "slug": "kikikanmottahougaii",
@@ -2512,7 +2558,8 @@
       "sns",
       "relation"
     ],
-    "buzz": "定番"
+    "buzz": "定番",
+    "added_in": "wave3"
   },
   {
     "slug": "kikuchifuumakoubun",
@@ -2569,7 +2616,8 @@
       "relation"
     ],
     "buzz": "ちょい古",
-    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）"
+    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）",
+    "added_in": "wave3"
   },
   {
     "slug": "kibishiitte",
@@ -2622,7 +2670,8 @@
       "sns",
       "aizuchi"
     ],
-    "buzz": "定番"
+    "buzz": "定番",
+    "added_in": "wave3"
   },
   {
     "slug": "kyodaijishinchuui",
@@ -2673,7 +2722,8 @@
       "定番",
       "aizuchi"
     ],
-    "buzz": "定番"
+    "buzz": "定番",
+    "added_in": "wave3"
   },
   {
     "slug": "girihappii",
@@ -2728,7 +2778,8 @@
       "emotion",
       "relation"
     ],
-    "buzz": "定番"
+    "buzz": "定番",
+    "added_in": "wave3"
   },
   {
     "slug": "kuuringusherutaa",
@@ -2779,7 +2830,8 @@
       "定番",
       "relation"
     ],
-    "buzz": "定番"
+    "buzz": "定番",
+    "added_in": "wave3"
   },
   {
     "slug": "komochisama",
@@ -2830,7 +2882,8 @@
       "定番",
       "relation"
     ],
-    "buzz": "定番"
+    "buzz": "定番",
+    "added_in": "wave3"
   },
   {
     "slug": "shizenkaiwai",
@@ -2885,7 +2938,8 @@
       "emotion",
       "relation"
     ],
-    "buzz": "定番"
+    "buzz": "定番",
+    "added_in": "wave3"
   },
   {
     "slug": "jiburikaiwai",
@@ -2940,7 +2994,8 @@
       "emotion"
     ],
     "buzz": "ちょい古",
-    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）"
+    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）",
+    "added_in": "wave3"
   },
   {
     "slug": "jarazuke",
@@ -2994,7 +3049,8 @@
       "sns",
       "relation"
     ],
-    "buzz": "毎日見る"
+    "buzz": "毎日見る",
+    "added_in": "wave3"
   },
   {
     "slug": "shoroujapan",
@@ -3046,7 +3102,8 @@
       "死語",
       "relation"
     ],
-    "buzz": "死語・懐かし"
+    "buzz": "死語・懐かし",
+    "added_in": "wave3"
   },
   {
     "slug": "shinshihei",
@@ -3099,7 +3156,8 @@
       "relation"
     ],
     "buzz": "ちょい古",
-    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）"
+    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）",
+    "added_in": "wave3"
   },
   {
     "slug": "shinniisa",
@@ -3155,7 +3213,8 @@
       "emotion",
       "relation"
     ],
-    "buzz": "毎日見る"
+    "buzz": "毎日見る",
+    "added_in": "wave3"
   },
   {
     "slug": "suimakurippu",
@@ -3206,7 +3265,8 @@
       "定番",
       "relation"
     ],
-    "buzz": "定番"
+    "buzz": "定番",
+    "added_in": "wave3"
   },
   {
     "slug": "sentakugeemu",
@@ -3261,7 +3321,8 @@
       "relation"
     ],
     "buzz": "ちょい古",
-    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）"
+    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）",
+    "added_in": "wave3"
   },
   {
     "slug": "sofutorougai",
@@ -3314,7 +3375,8 @@
       "sns",
       "relation"
     ],
-    "buzz": "定番"
+    "buzz": "定番",
+    "added_in": "wave3"
   },
   {
     "slug": "chiimutomodachi",
@@ -3368,7 +3430,8 @@
       "sns",
       "relation"
     ],
-    "buzz": "死語・懐かし"
+    "buzz": "死語・懐かし",
+    "added_in": "wave3"
   },
   {
     "slug": "chipichapa",
@@ -3423,7 +3486,8 @@
       "relation"
     ],
     "buzz": "ちょい古",
-    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）"
+    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）",
+    "added_in": "wave3"
   },
   {
     "slug": "chaan",
@@ -3480,7 +3544,8 @@
       "aizuchi"
     ],
     "buzz": "ちょい古",
-    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）"
+    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）",
+    "added_in": "wave3"
   },
   {
     "slug": "teiidooorora",
@@ -3531,7 +3596,8 @@
       "定番",
       "sns"
     ],
-    "buzz": "定番"
+    "buzz": "定番",
+    "added_in": "wave3"
   },
   {
     "slug": "teigakugenzei",
@@ -3584,7 +3650,8 @@
       "relation"
     ],
     "buzz": "ちょい古",
-    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）"
+    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）",
+    "added_in": "wave3"
   },
   {
     "slug": "dokaguikizetsubu",
@@ -3637,7 +3704,8 @@
       "sns",
       "relation"
     ],
-    "buzz": "定番"
+    "buzz": "定番",
+    "added_in": "wave3"
   },
   {
     "slug": "dokushinzei",
@@ -3691,7 +3759,8 @@
       "sns",
       "relation"
     ],
-    "buzz": "毎日見る"
+    "buzz": "毎日見る",
+    "added_in": "wave3"
   },
   {
     "slug": "tokuryuu",
@@ -3744,7 +3813,8 @@
       "sns"
     ],
     "buzz": "ちょい古",
-    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）"
+    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）",
+    "added_in": "wave3"
   },
   {
     "slug": "dobaichoko",
@@ -3796,7 +3866,8 @@
       "旬",
       "sns"
     ],
-    "buzz": "毎日見る"
+    "buzz": "毎日見る",
+    "added_in": "wave3"
   },
   {
     "slug": "nankaitorafujishinrinjijouhou",
@@ -3848,7 +3919,8 @@
       "旬",
       "relation"
     ],
-    "buzz": "毎日見る"
+    "buzz": "毎日見る",
+    "added_in": "wave3"
   },
   {
     "slug": "nijuukakaku",
@@ -3899,7 +3971,8 @@
       "定番",
       "relation"
     ],
-    "buzz": "定番"
+    "buzz": "定番",
+    "added_in": "wave3"
   },
   {
     "slug": "nekomiimu",
@@ -3954,7 +4027,8 @@
       "relation"
     ],
     "buzz": "ちょい古",
-    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）"
+    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）",
+    "added_in": "wave3"
   },
   {
     "slug": "necchuushoutokubetsukeikaiaraato",
@@ -4005,7 +4079,8 @@
       "定番",
       "relation"
     ],
-    "buzz": "定番"
+    "buzz": "定番",
+    "added_in": "wave3"
   },
   {
     "slug": "bakugaibuirogu",
@@ -4058,7 +4133,8 @@
       "sns",
       "relation"
     ],
-    "buzz": "定番"
+    "buzz": "定番",
+    "added_in": "wave3"
   },
   {
     "slug": "hachibandeguchi",
@@ -4113,7 +4189,8 @@
       "aizuchi",
       "relation"
     ],
-    "buzz": "定番"
+    "buzz": "定番",
+    "added_in": "wave3"
   },
   {
     "slug": "biyonsekaramamoru",
@@ -4167,7 +4244,8 @@
       "sns",
       "relation"
     ],
-    "buzz": "死語・懐かし"
+    "buzz": "死語・懐かし",
+    "added_in": "wave3"
   },
   {
     "slug": "fifutiififutii",
@@ -4220,7 +4298,9 @@
       "relation"
     ],
     "buzz": "ちょい古",
-    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）"
+    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）",
+    "scope": "person",
+    "added_in": "wave3"
   },
   {
     "slug": "pukupukukaiwai",
@@ -4275,7 +4355,8 @@
       "emotion",
       "relation"
     ],
-    "buzz": "定番"
+    "buzz": "定番",
+    "added_in": "wave3"
   },
   {
     "slug": "futehodo",
@@ -4328,7 +4409,8 @@
       "emotion"
     ],
     "buzz": "ちょい古",
-    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）"
+    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）",
+    "added_in": "wave3"
   },
   {
     "slug": "burinbanbanbon",
@@ -4381,7 +4463,8 @@
       "sns"
     ],
     "buzz": "ちょい古",
-    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）"
+    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）",
+    "added_in": "wave3"
   },
   {
     "slug": "furokyan",
@@ -4433,7 +4516,8 @@
       "旬",
       "sns"
     ],
-    "buzz": "毎日見る"
+    "buzz": "毎日見る",
+    "added_in": "wave3"
   },
   {
     "slug": "furokyanserukaiwai",
@@ -4488,7 +4572,8 @@
       "emotion",
       "relation"
     ],
-    "buzz": "定番"
+    "buzz": "定番",
+    "added_in": "wave3"
   },
   {
     "slug": "heiseijoji",
@@ -4544,7 +4629,8 @@
       "emotion",
       "relation"
     ],
-    "buzz": "定番"
+    "buzz": "定番",
+    "added_in": "wave3"
   },
   {
     "slug": "howaitoanken",
@@ -4597,7 +4683,8 @@
       "sns",
       "aizuchi"
     ],
-    "buzz": "定番"
+    "buzz": "定番",
+    "added_in": "wave3"
   },
   {
     "slug": "honmanii",
@@ -4651,7 +4738,8 @@
       "emotion",
       "relation"
     ],
-    "buzz": "定番"
+    "buzz": "定番",
+    "added_in": "wave3"
   },
   {
     "slug": "majimajimajingaa",
@@ -4707,7 +4795,8 @@
       "relation"
     ],
     "buzz": "ちょい古",
-    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）"
+    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）",
+    "added_in": "wave3"
   },
   {
     "slug": "mamakaiwai",
@@ -4762,7 +4851,8 @@
       "relation"
     ],
     "buzz": "ちょい古",
-    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）"
+    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）",
+    "added_in": "wave3"
   },
   {
     "slug": "maruhara",
@@ -4818,7 +4908,8 @@
       "emotion",
       "relation"
     ],
-    "buzz": "毎日見る"
+    "buzz": "毎日見る",
+    "added_in": "wave3"
   },
   {
     "slug": "marumarukyanserukaiwai",
@@ -4874,7 +4965,8 @@
       "emotion",
       "relation"
     ],
-    "buzz": "毎日見る"
+    "buzz": "毎日見る",
+    "added_in": "wave3"
   },
   {
     "slug": "meigenganokosenakatta",
@@ -4926,7 +5018,8 @@
       "死語",
       "emotion"
     ],
-    "buzz": "死語・懐かし"
+    "buzz": "死語・懐かし",
+    "added_in": "wave3"
   },
   {
     "slug": "moueedeshou",
@@ -4979,7 +5072,8 @@
       "relation"
     ],
     "buzz": "ちょい古",
-    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）"
+    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）",
+    "added_in": "wave3"
   },
   {
     "slug": "riage",
@@ -5030,7 +5124,8 @@
       "定番",
       "relation"
     ],
-    "buzz": "定番"
+    "buzz": "定番",
+    "added_in": "wave3"
   },
   {
     "slug": "reiwanokomesoudou",
@@ -5083,7 +5178,8 @@
       "relation"
     ],
     "buzz": "ちょい古",
-    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）"
+    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）",
+    "added_in": "wave3"
   },
   {
     "slug": "wakanno",
@@ -5139,7 +5235,8 @@
       "aizuchi",
       "relation"
     ],
-    "buzz": "定番"
+    "buzz": "定番",
+    "added_in": "wave3"
   },
   {
     "slug": "aabanbea",
@@ -5192,7 +5289,8 @@
       "sns",
       "relation"
     ],
-    "buzz": "定番"
+    "buzz": "定番",
+    "added_in": "wave3"
   },
   {
     "slug": "akogarerunooyamemashou",
@@ -5245,7 +5343,8 @@
       "emotion"
     ],
     "buzz": "ちょい古",
-    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）"
+    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）",
+    "added_in": "wave3"
   },
   {
     "slug": "atarashiisenzen",
@@ -5299,7 +5398,8 @@
       "emotion",
       "relation"
     ],
-    "buzz": "死語・懐かし"
+    "buzz": "死語・懐かし",
+    "added_in": "wave3"
   },
   {
     "slug": "itadakijoshi",
@@ -5354,7 +5454,8 @@
       "relation"
     ],
     "buzz": "ちょい古",
-    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）"
+    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）",
+    "added_in": "wave3"
   },
   {
     "slug": "inpukasegi",
@@ -5406,7 +5507,8 @@
       "旬",
       "sns"
     ],
-    "buzz": "毎日見る"
+    "buzz": "毎日見る",
+    "added_in": "wave3"
   },
   {
     "slug": "inpurezonbi",
@@ -5458,7 +5560,8 @@
       "旬",
       "sns"
     ],
-    "buzz": "毎日見る"
+    "buzz": "毎日見る",
+    "added_in": "wave3"
   },
   {
     "slug": "inboisu",
@@ -5509,7 +5612,8 @@
       "定番",
       "relation"
     ],
-    "buzz": "定番"
+    "buzz": "定番",
+    "added_in": "wave3"
   },
   {
     "slug": "uchukushii",
@@ -5562,7 +5666,8 @@
       "死語",
       "relation"
     ],
-    "buzz": "死語・懐かし"
+    "buzz": "死語・懐かし",
+    "added_in": "wave3"
   },
   {
     "slug": "urikake",
@@ -5615,7 +5720,8 @@
       "sns",
       "relation"
     ],
-    "buzz": "定番"
+    "buzz": "定番",
+    "added_in": "wave3"
   },
   {
     "slug": "eeaikakou",
@@ -5667,7 +5773,8 @@
       "旬",
       "sns"
     ],
-    "buzz": "毎日見る"
+    "buzz": "毎日見る",
+    "added_in": "wave3"
   },
   {
     "slug": "esuenuesugatatoushisagi",
@@ -5720,7 +5827,8 @@
       "sns",
       "relation"
     ],
-    "buzz": "定番"
+    "buzz": "定番",
+    "added_in": "wave3"
   },
   {
     "slug": "outen",
@@ -5775,7 +5883,8 @@
       "emotion",
       "relation"
     ],
-    "buzz": "定番"
+    "buzz": "定番",
+    "added_in": "wave3"
   },
   {
     "slug": "oorudokondeji",
@@ -5831,7 +5940,8 @@
       "emotion",
       "relation"
     ],
-    "buzz": "毎日見る"
+    "buzz": "毎日見る",
+    "added_in": "wave3"
   },
   {
     "slug": "kaeruka-2",
@@ -5886,7 +5996,8 @@
       "emotion",
       "relation"
     ],
-    "buzz": "定番"
+    "buzz": "定番",
+    "added_in": "wave3"
   },
   {
     "slug": "kawaikutegomen",
@@ -5941,7 +6052,8 @@
       "emotion",
       "aizuchi"
     ],
-    "buzz": "定番"
+    "buzz": "定番",
+    "added_in": "wave3"
   },
   {
     "slug": "kyuushokumushouka",
@@ -5992,7 +6104,8 @@
       "定番",
       "relation"
     ],
-    "buzz": "定番"
+    "buzz": "定番",
+    "added_in": "wave3"
   },
   {
     "slug": "kubifuridansu",
@@ -6046,7 +6159,8 @@
       "sns",
       "relation"
     ],
-    "buzz": "死語・懐かし"
+    "buzz": "死語・懐かし",
+    "added_in": "wave3"
   },
   {
     "slug": "gengoka",
@@ -6101,7 +6215,8 @@
       "emotion",
       "relation"
     ],
-    "buzz": "定番"
+    "buzz": "定番",
+    "added_in": "wave3"
   },
   {
     "slug": "kokusaidenwasagi",
@@ -6156,7 +6271,8 @@
       "aizuchi",
       "relation"
     ],
-    "buzz": "定番"
+    "buzz": "定番",
+    "added_in": "wave3"
   },
   {
     "slug": "komyuno",
@@ -6210,7 +6326,8 @@
       "sns",
       "relation"
     ],
-    "buzz": "毎日見る"
+    "buzz": "毎日見る",
+    "added_in": "wave3"
   },
   {
     "slug": "gorui",
@@ -6262,7 +6379,8 @@
       "死語",
       "relation"
     ],
-    "buzz": "死語・懐かし"
+    "buzz": "死語・懐かし",
+    "added_in": "wave3"
   },
   {
     "slug": "shigodeki",
@@ -6315,7 +6433,8 @@
       "sns",
       "relation"
     ],
-    "buzz": "定番"
+    "buzz": "定番",
+    "added_in": "wave3"
   },
   {
     "slug": "shijintaihokei",
@@ -6370,7 +6489,8 @@
       "relation"
     ],
     "buzz": "ちょい古",
-    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）"
+    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）",
+    "added_in": "wave3"
   },
   {
     "slug": "shizukanataishoku",
@@ -6424,7 +6544,8 @@
       "sns",
       "relation"
     ],
-    "buzz": "毎日見る"
+    "buzz": "毎日見る",
+    "added_in": "wave3"
   },
   {
     "slug": "sushitero",
@@ -6479,7 +6600,8 @@
       "relation"
     ],
     "buzz": "ちょい古",
-    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）"
+    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）",
+    "added_in": "wave3"
   },
   {
     "slug": "sutogura",
@@ -6533,7 +6655,8 @@
       "sns",
       "relation"
     ],
-    "buzz": "毎日見る"
+    "buzz": "毎日見る",
+    "added_in": "wave3"
   },
   {
     "slug": "sutoriitosunappu",
@@ -6586,7 +6709,8 @@
       "sns",
       "relation"
     ],
-    "buzz": "定番"
+    "buzz": "定番",
+    "added_in": "wave3"
   },
   {
     "slug": "supepa",
@@ -6637,7 +6761,8 @@
       "定番",
       "relation"
     ],
-    "buzz": "定番"
+    "buzz": "定番",
+    "added_in": "wave3"
   },
   {
     "slug": "surikkubakku",
@@ -6690,7 +6815,8 @@
       "sns"
     ],
     "buzz": "ちょい古",
-    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）"
+    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）",
+    "added_in": "wave3"
   },
   {
     "slug": "seiseieeai",
@@ -6742,7 +6868,8 @@
       "旬",
       "sns"
     ],
-    "buzz": "毎日見る"
+    "buzz": "毎日見る",
+    "added_in": "wave3"
   },
   {
     "slug": "chikyuufuttouka",
@@ -6795,7 +6922,8 @@
       "relation"
     ],
     "buzz": "ちょい古",
-    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）"
+    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）",
+    "added_in": "wave3"
   },
   {
     "slug": "chattojiipiitii",
@@ -6851,7 +6979,8 @@
       "aizuchi",
       "relation"
     ],
-    "buzz": "毎日見る"
+    "buzz": "毎日見る",
+    "added_in": "wave3"
   },
   {
     "slug": "douinmeiku",
@@ -6904,7 +7033,8 @@
       "sns",
       "relation"
     ],
-    "buzz": "定番"
+    "buzz": "定番",
+    "added_in": "wave3"
   },
   {
     "slug": "naazenaaze",
@@ -6960,7 +7090,8 @@
       "emotion",
       "aizuchi"
     ],
-    "buzz": "死語・懐かし"
+    "buzz": "死語・懐かし",
+    "added_in": "wave3"
   },
   {
     "slug": "nisennijuuyonenmondai",
@@ -7011,7 +7142,8 @@
       "定番",
       "relation"
     ],
-    "buzz": "定番"
+    "buzz": "定番",
+    "added_in": "wave3"
   },
   {
     "slug": "neochimochimochi",
@@ -7064,7 +7196,8 @@
       "sns",
       "relation"
     ],
-    "buzz": "定番"
+    "buzz": "定番",
+    "added_in": "wave3"
   },
   {
     "slug": "nenshuunokabe",
@@ -7116,7 +7249,8 @@
       "旬",
       "relation"
     ],
-    "buzz": "毎日見る"
+    "buzz": "毎日見る",
+    "added_in": "wave3"
   },
   {
     "slug": "nonderi",
@@ -7172,7 +7306,8 @@
       "emotion",
       "relation"
     ],
-    "buzz": "毎日見る"
+    "buzz": "毎日見る",
+    "added_in": "wave3"
   },
   {
     "slug": "harushineeshon",
@@ -7223,7 +7358,8 @@
       "定番",
       "sns"
     ],
-    "buzz": "定番"
+    "buzz": "定番",
+    "added_in": "wave3"
   },
   {
     "slug": "bareekoa",
@@ -7276,7 +7412,8 @@
       "relation"
     ],
     "buzz": "ちょい古",
-    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）"
+    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）",
+    "added_in": "wave3"
   },
   {
     "slug": "hikinikudesu",
@@ -7330,7 +7467,8 @@
       "sns",
       "aizuchi"
     ],
-    "buzz": "死語・懐かし"
+    "buzz": "死語・懐かし",
+    "added_in": "wave3"
   },
   {
     "slug": "hisukoubun",
@@ -7389,7 +7527,8 @@
       "relation"
     ],
     "buzz": "ちょい古",
-    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）"
+    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）",
+    "added_in": "wave3"
   },
   {
     "slug": "fukihara",
@@ -7442,7 +7581,8 @@
       "sns",
       "emotion"
     ],
-    "buzz": "定番"
+    "buzz": "定番",
+    "added_in": "wave3"
   },
   {
     "slug": "purui",
@@ -7495,7 +7635,8 @@
       "sns",
       "relation"
     ],
-    "buzz": "定番"
+    "buzz": "定番",
+    "added_in": "wave3"
   },
   {
     "slug": "puronputo",
@@ -7550,7 +7691,8 @@
       "relation"
     ],
     "buzz": "今バズり中",
-    "status_basis": "来源バズ度=今バズり中（2026 回热，非首次流行）"
+    "status_basis": "来源バズ度=今バズり中（2026 回热，非首次流行）",
+    "added_in": "wave3"
   },
   {
     "slug": "mainahokenshou",
@@ -7602,7 +7744,8 @@
       "旬",
       "relation"
     ],
-    "buzz": "毎日見る"
+    "buzz": "毎日見る",
+    "added_in": "wave3"
   },
   {
     "slug": "miimu",
@@ -7658,7 +7801,8 @@
       "aizuchi",
       "relation"
     ],
-    "buzz": "毎日見る"
+    "buzz": "毎日見る",
+    "added_in": "wave3"
   },
   {
     "slug": "yakuzen",
@@ -7711,7 +7855,8 @@
       "sns",
       "relation"
     ],
-    "buzz": "定番"
+    "buzz": "定番",
+    "added_in": "wave3"
   },
   {
     "slug": "yonenburi",
@@ -7763,7 +7908,8 @@
       "死語",
       "relation"
     ],
-    "buzz": "死語・懐かし"
+    "buzz": "死語・懐かし",
+    "added_in": "wave3"
   },
   {
     "slug": "riposuto",
@@ -7816,7 +7962,8 @@
       "sns",
       "relation"
     ],
-    "buzz": "定番"
+    "buzz": "定番",
+    "added_in": "wave3"
   },
   {
     "slug": "wassaa",
@@ -7872,7 +8019,8 @@
       "aizuchi",
       "relation"
     ],
-    "buzz": "毎日見る"
+    "buzz": "毎日見る",
+    "added_in": "wave3"
   },
   {
     "slug": "wanhonneiru",
@@ -7925,7 +8073,8 @@
       "sns",
       "relation"
     ],
-    "buzz": "定番"
+    "buzz": "定番",
+    "added_in": "wave3"
   },
   {
     "slug": "ichiihakomeran",
@@ -7978,7 +8127,8 @@
       "sns",
       "emotion"
     ],
-    "buzz": "定番"
+    "buzz": "定番",
+    "added_in": "wave3"
   },
   {
     "slug": "eeaieshi",
@@ -8032,7 +8182,8 @@
       "sns",
       "relation"
     ],
-    "buzz": "毎日見る"
+    "buzz": "毎日見る",
+    "added_in": "wave3"
   },
   {
     "slug": "emubiitiiai",
@@ -8088,7 +8239,8 @@
       "emotion",
       "relation"
     ],
-    "buzz": "毎日見る"
+    "buzz": "毎日見る",
+    "added_in": "wave3"
   },
   {
     "slug": "kaiwaikyoku",
@@ -8142,7 +8294,8 @@
       "sns",
       "relation"
     ],
-    "buzz": "毎日見る"
+    "buzz": "毎日見る",
+    "added_in": "wave3"
   },
   {
     "slug": "kaopantsu",
@@ -8196,7 +8349,8 @@
       "emotion",
       "relation"
     ],
-    "buzz": "死語・懐かし"
+    "buzz": "死語・懐かし",
+    "added_in": "wave3"
   },
   {
     "slug": "gasorinhojokin",
@@ -8247,7 +8401,8 @@
       "定番",
       "relation"
     ],
-    "buzz": "定番"
+    "buzz": "定番",
+    "added_in": "wave3"
   },
   {
     "slug": "kataomoihaato",
@@ -8304,7 +8459,8 @@
       "relation"
     ],
     "buzz": "ちょい古",
-    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）"
+    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）",
+    "added_in": "wave3"
   },
   {
     "slug": "kawachii-2",
@@ -8356,7 +8512,8 @@
       "JK語",
       "emotion"
     ],
-    "buzz": "定番"
+    "buzz": "定番",
+    "added_in": "wave3"
   },
   {
     "slug": "kankokupuri",
@@ -8410,7 +8567,8 @@
       "sns",
       "relation"
     ],
-    "buzz": "毎日見る"
+    "buzz": "毎日見る",
+    "added_in": "wave3"
   },
   {
     "slug": "kitsunedansu",
@@ -8464,7 +8622,8 @@
       "sns",
       "relation"
     ],
-    "buzz": "死語・懐かし"
+    "buzz": "死語・懐かし",
+    "added_in": "wave3"
   },
   {
     "slug": "kyapai",
@@ -8515,7 +8674,8 @@
       "定番",
       "emotion"
     ],
-    "buzz": "定番"
+    "buzz": "定番",
+    "added_in": "wave3"
   },
   {
     "slug": "gyarupiisu",
@@ -8568,7 +8728,8 @@
       "sns",
       "aizuchi"
     ],
-    "buzz": "定番"
+    "buzz": "定番",
+    "added_in": "wave3"
   },
   {
     "slug": "jiiekkusu",
@@ -8621,7 +8782,8 @@
       "sns",
       "relation"
     ],
-    "buzz": "定番"
+    "buzz": "定番",
+    "added_in": "wave3"
   },
   {
     "slug": "shurinkufureeshon",
@@ -8674,7 +8836,8 @@
       "relation"
     ],
     "buzz": "ちょい古",
-    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）"
+    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）",
+    "added_in": "wave3"
   },
   {
     "slug": "junyokumeiku",
@@ -8729,7 +8892,8 @@
       "relation"
     ],
     "buzz": "ちょい古",
-    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）"
+    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）",
+    "added_in": "wave3"
   },
   {
     "slug": "sukimabaito",
@@ -8783,7 +8947,8 @@
       "sns",
       "relation"
     ],
-    "buzz": "毎日見る"
+    "buzz": "毎日見る",
+    "added_in": "wave3"
   },
   {
     "slug": "sutosaba",
@@ -8837,7 +9002,8 @@
       "sns",
       "relation"
     ],
-    "buzz": "毎日見る"
+    "buzz": "毎日見る",
+    "added_in": "wave3"
   },
   {
     "slug": "sumahoshorudaa",
@@ -8890,7 +9056,8 @@
       "sns",
       "relation"
     ],
-    "buzz": "定番"
+    "buzz": "定番",
+    "added_in": "wave3"
   },
   {
     "slug": "chuki",
@@ -8948,7 +9115,8 @@
       "relation"
     ],
     "buzz": "ちょい古",
-    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）"
+    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）",
+    "added_in": "wave3"
   },
   {
     "slug": "chounettaiya",
@@ -8999,7 +9167,8 @@
       "定番",
       "sns"
     ],
-    "buzz": "定番"
+    "buzz": "定番",
+    "added_in": "wave3"
   },
   {
     "slug": "temaedori",
@@ -9052,7 +9221,8 @@
       "aizuchi"
     ],
     "buzz": "ちょい古",
-    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）"
+    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）",
+    "added_in": "wave3"
   },
   {
     "slug": "tenshikaiwai",
@@ -9107,7 +9277,8 @@
       "emotion",
       "relation"
     ],
-    "buzz": "定番"
+    "buzz": "定番",
+    "added_in": "wave3"
   },
   {
     "slug": "denshichoubohozonhou",
@@ -9162,7 +9333,8 @@
       "relation"
     ],
     "buzz": "ちょい古",
-    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）"
+    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）",
+    "added_in": "wave3"
   },
   {
     "slug": "tokkyuujubutsu",
@@ -9215,7 +9387,8 @@
       "sns",
       "emotion"
     ],
-    "buzz": "定番"
+    "buzz": "定番",
+    "added_in": "wave3"
   },
   {
     "slug": "naunau",
@@ -9265,7 +9438,8 @@
       "relation"
     ],
     "buzz": "定番",
-    "romaji_kind": "acronym"
+    "romaji_kind": "acronym",
+    "added_in": "wave3"
   },
   {
     "slug": "neagerasshu",
@@ -9317,7 +9491,8 @@
       "旬",
       "relation"
     ],
-    "buzz": "毎日見る"
+    "buzz": "毎日見る",
+    "added_in": "wave3"
   },
   {
     "slug": "nendokakou",
@@ -9373,7 +9548,8 @@
       "emotion",
       "relation"
     ],
-    "buzz": "死語・懐かし"
+    "buzz": "死語・懐かし",
+    "added_in": "wave3"
   },
   {
     "slug": "bakurokei",
@@ -9426,7 +9602,8 @@
       "sns",
       "relation"
     ],
-    "buzz": "定番"
+    "buzz": "定番",
+    "added_in": "wave3"
   },
   {
     "slug": "hadakanri",
@@ -9478,7 +9655,8 @@
       "旬",
       "sns"
     ],
-    "buzz": "毎日見る"
+    "buzz": "毎日見る",
+    "added_in": "wave3"
   },
   {
     "slug": "hatachinotsudoi",
@@ -9529,7 +9707,8 @@
       "定番",
       "relation"
     ],
-    "buzz": "定番"
+    "buzz": "定番",
+    "added_in": "wave3"
   },
   {
     "slug": "hannoushuu",
@@ -9584,7 +9763,8 @@
       "emotion",
       "relation"
     ],
-    "buzz": "定番"
+    "buzz": "定番",
+    "added_in": "wave3"
   },
   {
     "slug": "biiriaru",
@@ -9637,7 +9817,8 @@
       "sns",
       "relation"
     ],
-    "buzz": "定番"
+    "buzz": "定番",
+    "added_in": "wave3"
   },
   {
     "slug": "bukkadaka",
@@ -9690,7 +9871,8 @@
       "relation"
     ],
     "buzz": "今バズり中",
-    "status_basis": "来源バズ度=今バズり中（2026 回热，非首次流行）"
+    "status_basis": "来源バズ度=今バズり中（2026 回热，非首次流行）",
+    "added_in": "wave3"
   },
   {
     "slug": "bukkadakataisaku",
@@ -9742,7 +9924,8 @@
       "旬",
       "sns"
     ],
-    "buzz": "毎日見る"
+    "buzz": "毎日見る",
+    "added_in": "wave3"
   },
   {
     "slug": "murakamisama",
@@ -9794,7 +9977,9 @@
       "死語",
       "relation"
     ],
-    "buzz": "死語・懐かし"
+    "buzz": "死語・懐かし",
+    "scope": "person",
+    "added_in": "wave3"
   },
   {
     "slug": "risukiringu",
@@ -9848,7 +10033,8 @@
       "sns",
       "relation"
     ],
-    "buzz": "毎日見る"
+    "buzz": "毎日見る",
+    "added_in": "wave3"
   },
   {
     "slug": "waruienyasu",
@@ -9901,7 +10087,8 @@
       "relation"
     ],
     "buzz": "ちょい古",
-    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）"
+    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）",
+    "added_in": "wave3"
   },
   {
     "slug": "asease",
@@ -9955,7 +10142,8 @@
       "relation"
     ],
     "buzz": "ちょい古",
-    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）"
+    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）",
+    "added_in": "wave3"
   },
   {
     "slug": "werubiiingu",
@@ -10011,7 +10199,8 @@
       "emotion",
       "relation"
     ],
-    "buzz": "毎日見る"
+    "buzz": "毎日見る",
+    "added_in": "wave3"
   },
   {
     "slug": "usseewa",
@@ -10064,7 +10253,8 @@
       "relation"
     ],
     "buzz": "ちょい古",
-    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）"
+    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）",
+    "added_in": "wave3"
   },
   {
     "slug": "urufukatto",
@@ -10117,7 +10307,8 @@
       "sns",
       "relation"
     ],
-    "buzz": "定番"
+    "buzz": "定番",
+    "added_in": "wave3"
   },
   {
     "slug": "oshikatsu",
@@ -10172,7 +10363,8 @@
       "relation"
     ],
     "buzz": "今バズり中",
-    "status_basis": "来源バズ度=今バズり中（2026 回热，非首次流行）"
+    "status_basis": "来源バズ度=今バズり中（2026 回热，非首次流行）",
+    "added_in": "wave3"
   },
   {
     "slug": "obasankoubun",
@@ -10227,7 +10419,8 @@
       "aizuchi",
       "relation"
     ],
-    "buzz": "定番"
+    "buzz": "定番",
+    "added_in": "wave3"
   },
   {
     "slug": "oyagacha",
@@ -10280,7 +10473,8 @@
       "sns",
       "relation"
     ],
-    "buzz": "定番"
+    "buzz": "定番",
+    "added_in": "wave3"
   },
   {
     "slug": "ongenka",
@@ -10331,7 +10525,8 @@
       "定番",
       "sns"
     ],
-    "buzz": "定番"
+    "buzz": "定番",
+    "added_in": "wave3"
   },
   {
     "slug": "kikikuru",
@@ -10382,7 +10577,8 @@
       "定番",
       "sns"
     ],
-    "buzz": "定番"
+    "buzz": "定番",
+    "added_in": "wave3"
   },
   {
     "slug": "kimazu",
@@ -10434,7 +10630,8 @@
       "JK語",
       "emotion"
     ],
-    "buzz": "定番"
+    "buzz": "定番",
+    "added_in": "wave3"
   },
   {
     "slug": "kimazetto",
@@ -10487,7 +10684,8 @@
       "死語",
       "sns"
     ],
-    "buzz": "死語・懐かし"
+    "buzz": "死語・懐かし",
+    "added_in": "wave3"
   },
   {
     "slug": "gyarumaindo",
@@ -10543,7 +10741,8 @@
       "emotion",
       "relation"
     ],
-    "buzz": "毎日見る"
+    "buzz": "毎日見る",
+    "added_in": "wave3"
   },
   {
     "slug": "kyoutsuutesuto",
@@ -10595,7 +10794,8 @@
       "旬",
       "sns"
     ],
-    "buzz": "毎日見る"
+    "buzz": "毎日見る",
+    "added_in": "wave3"
   },
   {
     "slug": "kyoute",
@@ -10647,7 +10847,8 @@
       "旬",
       "relation"
     ],
-    "buzz": "毎日見る"
+    "buzz": "毎日見る",
+    "added_in": "wave3"
   },
   {
     "slug": "kinkyuuanzenkakuho",
@@ -10700,7 +10901,8 @@
       "relation"
     ],
     "buzz": "ちょい古",
-    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）"
+    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）",
+    "added_in": "wave3"
   },
   {
     "slug": "kunigacha",
@@ -10753,7 +10955,8 @@
       "sns",
       "relation"
     ],
-    "buzz": "定番"
+    "buzz": "定番",
+    "added_in": "wave3"
   },
   {
     "slug": "kubirehea",
@@ -10804,7 +11007,8 @@
       "定番",
       "relation"
     ],
-    "buzz": "定番"
+    "buzz": "定番",
+    "added_in": "wave3"
   },
   {
     "slug": "gurishita",
@@ -10857,7 +11061,8 @@
       "sns",
       "relation"
     ],
-    "buzz": "定番"
+    "buzz": "定番",
+    "added_in": "wave3"
   },
   {
     "slug": "kuroffuru",
@@ -10910,7 +11115,8 @@
       "relation"
     ],
     "buzz": "ちょい古",
-    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）"
+    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）",
+    "added_in": "wave3"
   },
   {
     "slug": "koureishatouhinan",
@@ -10963,7 +11169,8 @@
       "relation"
     ],
     "buzz": "ちょい古",
-    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）"
+    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）",
+    "added_in": "wave3"
   },
   {
     "slug": "kogacha",
@@ -11020,7 +11227,8 @@
       "relation"
     ],
     "buzz": "ちょい古",
-    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）"
+    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）",
+    "added_in": "wave3"
   },
   {
     "slug": "gonzeme",
@@ -11073,7 +11281,8 @@
       "relation"
     ],
     "buzz": "ちょい古",
-    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）"
+    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）",
+    "added_in": "wave3"
   },
   {
     "slug": "jeepiishiizetto",
@@ -11124,7 +11333,8 @@
       "定番",
       "relation"
     ],
-    "buzz": "定番"
+    "buzz": "定番",
+    "added_in": "wave3"
   },
   {
     "slug": "joushigacha",
@@ -11175,7 +11385,8 @@
       "定番",
       "relation"
     ],
-    "buzz": "定番"
+    "buzz": "定番",
+    "added_in": "wave3"
   },
   {
     "slug": "shootaimu",
@@ -11228,7 +11439,9 @@
       "relation"
     ],
     "buzz": "ちょい古",
-    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）"
+    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）",
+    "scope": "person",
+    "added_in": "wave3"
   },
   {
     "slug": "shooto",
@@ -11282,7 +11495,8 @@
       "sns",
       "relation"
     ],
-    "buzz": "毎日見る"
+    "buzz": "毎日見る",
+    "added_in": "wave3"
   },
   {
     "slug": "jinryuu",
@@ -11336,7 +11550,8 @@
       "aizuchi",
       "relation"
     ],
-    "buzz": "死語・懐かし"
+    "buzz": "死語・懐かし",
+    "added_in": "wave3"
   },
   {
     "slug": "serufushashinkan",
@@ -11389,7 +11604,8 @@
       "sns",
       "relation"
     ],
-    "buzz": "定番"
+    "buzz": "定番",
+    "added_in": "wave3"
   },
   {
     "slug": "sobaakyuriasu",
@@ -11442,7 +11658,8 @@
       "relation"
     ],
     "buzz": "ちょい古",
-    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）"
+    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）",
+    "added_in": "wave3"
   },
   {
     "slug": "soretteanatanokansoudesuyone",
@@ -11495,7 +11712,8 @@
       "sns",
       "relation"
     ],
-    "buzz": "定番"
+    "buzz": "定番",
+    "added_in": "wave3"
   },
   {
     "slug": "tasekishikou",
@@ -11549,7 +11767,8 @@
       "sns",
       "relation"
     ],
-    "buzz": "毎日見る"
+    "buzz": "毎日見る",
+    "added_in": "wave3"
   },
   {
     "slug": "chiikawakoubun",
@@ -11604,7 +11823,8 @@
       "emotion",
       "aizuchi"
     ],
-    "buzz": "定番"
+    "buzz": "定番",
+    "added_in": "wave3"
   },
   {
     "slug": "chuugokumeiku",
@@ -11657,7 +11877,8 @@
       "sns",
       "relation"
     ],
-    "buzz": "定番"
+    "buzz": "定番",
+    "added_in": "wave3"
   },
   {
     "slug": "tokangokko",
@@ -11710,7 +11931,8 @@
       "死語",
       "relation"
     ],
-    "buzz": "死語・懐かし"
+    "buzz": "死語・懐かし",
+    "added_in": "wave3"
   },
   {
     "slug": "totonou",
@@ -11766,7 +11988,8 @@
       "emotion",
       "aizuchi"
     ],
-    "buzz": "毎日見る"
+    "buzz": "毎日見る",
+    "added_in": "wave3"
   },
   {
     "slug": "donyoko",
@@ -11821,7 +12044,8 @@
       "relation"
     ],
     "buzz": "ちょい古",
-    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）"
+    "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）",
+    "added_in": "wave3"
   },
   {
     "slug": "neoshouwa",
@@ -11874,7 +12098,8 @@
       "sns",
       "relation"
     ],
-    "buzz": "定番"
+    "buzz": "定番",
+    "added_in": "wave3"
   },
   {
     "slug": "necchuushoukeikaiaraato",
@@ -11926,7 +12151,8 @@
       "旬",
       "aizuchi"
     ],
-    "buzz": "毎日見る"
+    "buzz": "毎日見る",
+    "added_in": "wave3"
   },
   {
     "slug": "haizokugacha",
@@ -11979,7 +12205,8 @@
       "sns",
       "relation"
     ],
-    "buzz": "定番"
+    "buzz": "定番",
+    "added_in": "wave3"
   },
   {
     "slug": "baisokushichou",
@@ -12032,7 +12259,8 @@
       "sns",
       "relation"
     ],
-    "buzz": "定番"
+    "buzz": "定番",
+    "added_in": "wave3"
   },
   {
     "slug": "haiburiddokinmu",
@@ -12084,7 +12312,8 @@
       "旬",
       "relation"
     ],
-    "buzz": "毎日見る"
+    "buzz": "毎日見る",
+    "added_in": "wave3"
   },
   {
     "slug": "bachiboko",
@@ -12139,7 +12368,8 @@
       "emotion",
       "relation"
     ],
-    "buzz": "定番"
+    "buzz": "定番",
+    "added_in": "wave3"
   },
   {
     "slug": "hikamani",
@@ -12192,7 +12422,8 @@
       "sns",
       "relation"
     ],
-    "buzz": "定番"
+    "buzz": "定番",
+    "added_in": "wave3"
   },
   {
     "slug": "bijubakuhatsu",
@@ -12245,7 +12476,8 @@
       "sns",
       "relation"
     ],
-    "buzz": "定番"
+    "buzz": "定番",
+    "added_in": "wave3"
   },
   {
     "slug": "hinanshiji",
@@ -12296,6 +12528,7 @@
       "定番",
       "relation"
     ],
-    "buzz": "定番"
+    "buzz": "定番",
+    "added_in": "wave3"
   }
 ]

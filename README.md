@@ -145,9 +145,11 @@ node scripts/validate.mjs && node scripts/report.mjs
    - 必填字符串：`word` / `kana` / `romaji` / `pos` / `meaning_zh` / `meaning_ja` / `zh_equivalent` / `nuance` / `first_seen` / `sourceUrl`
    - `categories`：至少 1 个，只能取 `emotion`、`aizuchi`、`sns`、`relation`（也接受对应的中文表记）
    - `era`：`1980s` / `1990s` / `2000s` / `2010s` / `2020s` / `2026` 之一，决定年代页与首页「最新收录」排序
-   - `eraConfidence`（可选）：`exact`（源站有确切年份）/ `inferred`（按昭和/平成推定），供复核
+   - `eraConfidence`（必填）：`exact`（源站有确切年份）/ `inferred`（只有「〜年代」或推定）
    - `era_basis`（可选）：`first_seen` 是复合值、或早于 1980s 时，写明取哪个年代
    - `buzz` / `status_basis`（可选）：原田英语 `バズ度` 与人工复核依据
+   - `added_in`（可选）：`wave3` 等批次标记，用于区分新规与历史来源要求
+   - `scope`（可选）：`work` / `person` / `slang` / `net` / `sns`；作品/人物必须标，`general` 普通词不入库
    - `romaji_kind`（可选）：`acronym` / `english` / `symbol` / `legacy`，用于缩写等不按 kana 生成的形式
    - `status`：`旬` / `定番` / `死語` 之一，显示在词条页与卡片徽标上
    - `examples`：1–2 组，`ja` / `zh` 不能为空；`ja` ≤ 30 字，口语化（会被渲染成聊天界面）
