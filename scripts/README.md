@@ -32,6 +32,8 @@ scripts/
   wave10-report.md        wave10 1990s 修复报告（净增 25）
   wave10b-report.md       wave10b 243 条统计
   wave11-report.md        wave11 新語・流行語大賞 C 源 10 条
+  wave12-sources.json     wave12 补第二来源的 80 条清单
+  wave12-report.md        wave12 单一来源回填报告
   report.mjs              总数/年代/状态/来源/缺字段/重复统计
   lib/romaji.mjs          かな → ローマ字、slug
   batches/
