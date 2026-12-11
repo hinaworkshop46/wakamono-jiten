@@ -120,14 +120,10 @@ const jsonLd = [
       <a class="section-link" href={withBase('/words/')}>全部词条 →</a>
     </div>
     <ul class="category-grid">
-      {CATEGORIES.map((category) => (
+      {CATEGORIES.map((category, index) => (
         <li>
-          <a
-            class="category-card"
-            href={withBase(categoryPath(category.slug))}
-            style={`--cat-color:${category.color};--cat-bg:${category.bg}`}
-          >
-            <span class="category-icon" aria-hidden="true">{category.emoji}</span>
+          <a class="category-card" href={withBase(categoryPath(category.slug))}>
+            <span class="category-index" aria-hidden="true">{String(index + 1).padStart(2, '0')}</span>
             <span class="category-name">{category.nameZh}</span>
             <span class="category-name-ja" lang="ja">{category.name}</span>
             <span class="category-count">{counts[category.slug]} 个词条</span>
@@ -146,11 +142,7 @@ const jsonLd = [
     <ul class="era-grid">
       {ERAS.map((era) => (
         <li>
-          <a
-            class="era-card"
-            href={withBase(eraPath(era.slug))}
-            style={`--cat-color:${era.color};--cat-bg:${era.bg}`}
-          >
+          <a class="era-card" href={withBase(eraPath(era.slug))}>
             <span class="era-label">{era.label}</span>
             <span class="era-name">{era.name}</span>
             <span class="era-count">{eras[era.slug]} 个词条</span>
@@ -163,7 +155,7 @@ const jsonLd = [
 
   <section class="cta-band" aria-labelledby="all-words-title">
     <div>
-      <p class="cta-kicker">📚 收录中</p>
+      <p class="cta-kicker">收录中</p>
       <h2 id="all-words-title">全部 {words.length} 个词条，慢慢逛</h2>
       <p class="cta-copy">
         {CATEGORIES.length} 个分类 · {ERAS.length} 个年代 · 按五十音顺整理，查到一个就能顺手截图存下来。

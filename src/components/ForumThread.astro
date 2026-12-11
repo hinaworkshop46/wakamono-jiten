@@ -3,6 +3,8 @@
  * 掲示板（5ch 風）の例文カード。帖文＝日文原句、灰色の一行＝中文注釈、
  * その下に短い反応だけを 2 件置く。捏造した情報は足さない。
  */
+import { BUILD_DATE } from '../lib/site.js';
+
 const { ja, zh, seed = 'word' } = Astro.props;
 
 const REACTIONS = ['それな', 'わかる', 'たしかに', '草'];
@@ -26,6 +28,10 @@ const hash = (() => {
   return value;
 })();
 
+const WEEKDAYS = ['日', '月', '火', '水', '木', '金', '土'];
+const buildDay = new Date(`${BUILD_DATE}T00:00:00Z`);
+const dateLabel = `${BUILD_DATE.replaceAll('-', '/')}(${WEEKDAYS[buildDay.getUTCDay()]})`;
+
 const baseMinute = 5 + (hash % 45);
 const baseSecond = (hash >> 5) % 60;
 const baseCenti = (hash >> 9) % 100;
@@ -36,7 +42,7 @@ function stamp(offsetMinutes, secondOffset) {
   const minute = totalMinutes % 60;
   const second = (baseSecond + secondOffset) % 60;
   const centi = String((baseCenti + secondOffset * 7) % 100).padStart(2, '0');
-  return `2026/12/11(金) ${String(hour).padStart(2, '0')}:${String(minute).padStart(
+  return `${dateLabel} ${String(hour).padStart(2, '0')}:${String(minute).padStart(
     2,
     '0'
   )}:${String(second).padStart(2, '0')}.${centi}`;

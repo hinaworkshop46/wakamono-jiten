@@ -29,7 +29,7 @@ const jsonLd = [
   <Breadcrumbs items={[{ label: '首页', path: '/' }, { label: '按年代浏览' }]} />
 
   <header class="page-header">
-    <p class="page-eyebrow">🕰️ 年代入口</p>
+    <p class="page-eyebrow">年代入口</p>
     <h1>按年代浏览</h1>
     <p class="page-lead">
       按词条的初出年代分组，从 1990 年代到 2026 年。每个年代页列出该年代的词条，并标注现在的使用状态。
@@ -40,11 +40,7 @@ const jsonLd = [
   <ul class="era-grid">
     {ERAS.map((era) => (
       <li>
-        <a
-          class="era-card"
-          href={withBase(eraPath(era.slug))}
-          style={`--cat-color:${era.color};--cat-bg:${era.bg}`}
-        >
+        <a class="era-card" href={withBase(eraPath(era.slug))}>
           <span class="era-label">{era.label}</span>
           <span class="era-name">{era.name}</span>
           <span class="era-count">{eras[era.slug]} 个词条</span>

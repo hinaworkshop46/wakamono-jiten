@@ -48,7 +48,7 @@ const jsonLd = [
   <Breadcrumbs items={[{ label: '首页', path: '/' }, { label: era.name }]} />
 
   <header class="page-header">
-    <p class="page-eyebrow">🕰️ {era.label} · 年代</p>
+    <p class="page-eyebrow">{era.label} · 年代</p>
     <h1>{era.name}的流行语</h1>
     <p class="page-lead">{era.feature}</p>
     <p class="page-count">{isEmpty ? '正在收录中' : `共 ${entries.length} 个词条`}</p>
