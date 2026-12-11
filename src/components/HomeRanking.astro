@@ -1,0 +1,31 @@
+---
+import { withBase } from '../lib/site.js';
+import { shortDefinition, wordPath } from '../lib/words.js';
+
+// 首页专用：单列一行一词的榜单（名次 + 日文词 + 假名 + 一行中文释义）。
+const { id, title, words: entries = [], href = null } = Astro.props;
+const titleId = `home-hot-${id}`;
+---
+
+<section class="section home-hot-section" aria-labelledby={titleId}>
+  <div class="section-head">
+    <h2 id={titleId}>{title}</h2>
+    {href && <a class="section-link" href={withBase(href)}>完整榜单 →</a>}
+  </div>
+  {entries.length > 0 ? (
+    <ol class="home-hot-list">
+      {entries.map((word, index) => (
+        <li class="home-hot-item">
+          <a class="home-hot-link" href={withBase(wordPath(word.slug))}>
+            <span class="home-hot-rank" aria-hidden="true">{index + 1}</span>
+            <span class="home-hot-word" lang="ja">{word.word}</span>
+            <span class="home-hot-kana" lang="ja">{word.kana}</span>
+            <span class="home-hot-meaning">{shortDefinition(word.meaning_zh)}</span>
+          </a>
+        </li>
+      ))}
+    </ol>
+  ) : (
+    <p class="muted small">榜单正在整理中，稍后补充。</p>
+  )}
+</section>
