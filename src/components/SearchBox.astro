@@ -2,7 +2,12 @@
 import { withBase } from '../lib/site.js';
 ---
 
-<div class="search" data-search data-index={withBase('/search-index.json')} data-base={withBase('/')}>
+<div
+  class="search"
+  data-search
+  data-manifest={withBase('/search-index/manifest.json')}
+  data-base={withBase('/')}
+>
   <form role="search" aria-label="词条搜索">
     <label class="search-label" for="word-search">三秒查词</label>
     <div class="search-row">
@@ -34,11 +39,16 @@ import { withBase } from '../lib/site.js';
     const input = root.querySelector('input[type="search"]');
     const statusEl = root.querySelector('.search-status');
     const listEl = root.querySelector('.search-results');
-    const indexUrl = root.dataset.index;
+    const manifestUrl = root.dataset.manifest;
     const base = root.dataset.base ?? '/';
 
-    let entries = null;
-    let loading = null;
+    /** @type {null | { total: number, shards: any[], full: any }} */
+    let manifest = null;
+    let manifestPromise = null;
+    const shardCache = new Map();
+    let fullEntries = null;
+    let fullPromise = null;
+    let requestId = 0;
 
     const normalize = (value) =>
       String(value ?? '')
@@ -48,42 +58,132 @@ import { withBase } from '../lib/site.js';
         // ローマ字の区切り（空白・ハイフン・アンダースコア・中黒）は同一視する
         .replace(/[\s\-_・]/g, '');
 
-    async function loadIndex() {
-      if (entries) return entries;
-      if (!loading) {
-        loading = fetch(indexUrl)
-          .then((response) => {
-            if (!response.ok) throw new Error(`HTTP ${response.status}`);
-            return response.json();
-          })
+    const withHaystack = (entry) => ({
+      ...entry,
+      haystack: normalize([entry.word, entry.kana, entry.romaji, entry.meaning_zh].join(' ')),
+    });
+
+    async function fetchJson(url) {
+      const response = await fetch(url);
+      if (!response.ok) throw new Error(`HTTP ${response.status}`);
+      return response.json();
+    }
+
+    function shardUrl(file) {
+      return `${base}search-index/${file}`;
+    }
+
+    async function loadManifest() {
+      if (manifest) return manifest;
+      if (!manifestPromise) {
+        manifestPromise = fetchJson(manifestUrl)
           .then((data) => {
-            entries = data.map((entry) => ({
-              ...entry,
-              haystack: normalize(
-                [entry.word, entry.kana, entry.romaji, entry.meaning_zh].join(' ')
-              ),
-            }));
-            return entries;
+            manifest = data;
+            return data;
           })
-          .catch(() => {
-            loading = null;
-            throw new Error('search-index-unavailable');
+          .catch((error) => {
+            manifestPromise = null;
+            throw error;
           });
       }
-      return loading;
+      return manifestPromise;
+    }
+
+    function loadShard(key) {
+      if (!shardCache.has(key)) {
+        const promise = fetchJson(shardUrl(`${key}.json`))
+          .then((entries) => {
+            const mapped = entries.map(withHaystack);
+            shardCache.set(key, mapped);
+            return mapped;
+          })
+          .catch((error) => {
+            shardCache.delete(key);
+            throw error;
+          });
+        shardCache.set(key, promise);
+      }
+      return shardCache.get(key);
+    }
+
+    function loadFull() {
+      if (fullEntries) return Promise.resolve(fullEntries);
+      if (!fullPromise) {
+        fullPromise = loadManifest()
+          .then((data) => fetchJson(shardUrl(data.full.file)))
+          .then((entries) => {
+            fullEntries = entries.map(withHaystack);
+            return fullEntries;
+          })
+          .catch((error) => {
+            fullPromise = null;
+            throw error;
+          });
+      }
+      return fullPromise;
+    }
+
+    function shardForChar(char) {
+      for (const shard of manifest.shards) {
+        if (shard.chars && shard.chars.includes(char)) return shard.key;
+      }
+      return null;
+    }
+
+    function latinShard() {
+      return manifest.shards.find((shard) => shard.latin) ?? null;
+    }
+
+    function shardLabel(key) {
+      return manifest.shards.find((shard) => shard.key === key)?.label ?? key;
+    }
+
+    /**
+     * 入力の先頭文字から、必要なシャードを決める。
+     * - かな → 対応する五十音行シャード
+     * - ラテン → 拉丁シャード（足りなければ全量へフォールバック）
+     * - 漢字・中国語・記号 → 全量
+     */
+    function planFor(tokens) {
+      const keys = new Set();
+      let needsFull = false;
+      let latin = false;
+
+      for (const token of tokens) {
+        const first = Array.from(token)[0];
+        if (!first) continue;
+        if (/^[a-z0-9]/.test(first)) {
+          const shard = latinShard();
+          if (shard) {
+            keys.add(shard.key);
+            latin = true;
+          } else {
+            needsFull = true;
+          }
+          continue;
+        }
+        const key = shardForChar(first);
+        if (key) keys.add(key);
+        else needsFull = true;
+      }
+
+      return { keys: [...keys], needsFull, latin };
     }
 
     function showStatus(message, visible = true) {
+      if (!statusEl) return;
       statusEl.textContent = message;
       statusEl.hidden = !visible;
     }
 
     function clearResults() {
+      if (!listEl) return;
       listEl.replaceChildren();
       listEl.hidden = true;
     }
 
-    function renderResults(matches, query) {
+    function renderResults(matches, query, scopeLabel) {
+      if (!listEl) return;
       listEl.replaceChildren();
       if (matches.length === 0) {
         listEl.hidden = true;
@@ -91,7 +191,7 @@ import { withBase } from '../lib/site.js';
         return;
       }
 
-      showStatus(`找到 ${matches.length} 个词条`);
+      showStatus(`在${scopeLabel}找到 ${matches.length} 个词条`);
       for (const entry of matches) {
         const li = document.createElement('li');
         const link = document.createElement('a');
@@ -118,22 +218,64 @@ import { withBase } from '../lib/site.js';
       listEl.hidden = false;
     }
 
+    function filterEntries(entries, tokens) {
+      return entries.filter((entry) => tokens.every((token) => entry.haystack.includes(token)));
+    }
+
     async function runSearch(rawQuery) {
       const query = rawQuery.trim();
       if (query === '') {
+        requestId += 1;
         clearResults();
         showStatus('', false);
         return;
       }
 
       // 「日文原词 中文」のように空白区切りで絞り込める（AND 検索）
-      const tokens = rawQuery.trim().split(/\s+/).map(normalize).filter(Boolean);
+      const tokens = query.split(/\s+/).map(normalize).filter(Boolean);
+      if (tokens.length === 0) {
+        requestId += 1;
+        clearResults();
+        showStatus('', false);
+        return;
+      }
+
+      const id = ++requestId;
+      showStatus('正在加载搜索索引…');
 
       try {
-        const all = await loadIndex();
-        const matches = all.filter((entry) => tokens.every((token) => entry.haystack.includes(token)));
-        renderResults(matches, query);
+        await loadManifest();
+        if (id !== requestId) return;
+
+        const plan = planFor(tokens);
+        let usedFull = plan.needsFull;
+        let source;
+
+        if (usedFull) {
+          source = await loadFull();
+        } else {
+          const shards = await Promise.all(plan.keys.map((key) => loadShard(key)));
+          source = shards.flat();
+        }
+        if (id !== requestId) return;
+
+        let matches = filterEntries(source, tokens);
+
+        // シャード内で 0 件なら全量で再試行（拉丁・境界ケースの取りこぼし防止）
+        if (matches.length === 0 && !usedFull) {
+          usedFull = true;
+          source = await loadFull();
+          if (id !== requestId) return;
+          matches = filterEntries(source, tokens);
+        }
+
+        if (id !== requestId) return;
+        const scopeLabel = usedFull
+          ? '全量索引中'
+          : `「${plan.keys.map(shardLabel).join('・')}」索引中`;
+        renderResults(matches, query, scopeLabel);
       } catch {
+        if (id !== requestId) return;
         clearResults();
         showStatus('搜索索引加载失败，请刷新页面后重试。');
       }

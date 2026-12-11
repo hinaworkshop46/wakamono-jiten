@@ -1,9 +1,8 @@
 ---
-import Breadcrumbs from '../../components/Breadcrumbs.astro';
-import BaseLayout from '../../layouts/BaseLayout.astro';
-import WordCard from '../../components/WordCard.astro';
+import WordListPage from '../../components/WordListPage.astro';
 import { CATEGORIES } from '../../lib/categories.js';
-import { absoluteUrl } from '../../lib/site.js';
+import { absoluteUrl, withBase } from '../../lib/site.js';
+import { PAGE_SIZE, pagerPath, paginate } from '../../lib/pagination.js';
 import { categoryPath, wordsByCategory } from '../../lib/words.js';
 
 export function getStaticPaths() {
@@ -15,8 +14,18 @@ export function getStaticPaths() {
 
 const { category } = Astro.props;
 const entries = wordsByCategory(category.slug);
-const title = `${category.name}の流行語一覧｜日本流行語ミニ辞典`;
-const description = `${category.nameZh}（${category.name}）分类下的日本流行语词条，共 ${entries.length} 个。附日文原词、假名、罗马字、中文意思与例文。`;
+const pages = paginate(entries);
+const totalPages = pages.length;
+const page = 1;
+const shown = pages[0] ?? [];
+const isEmpty = entries.length === 0;
+const to = shown.length;
+
+const title =
+  totalPages > 1
+    ? `${category.name}の流行語一覧（1/${totalPages}ページ）｜日本流行語ミニ辞典`
+    : `${category.name}の流行語一覧｜日本流行語ミニ辞典`;
+const description = `${category.nameZh}（${category.name}）分类下的日本流行语词条，共 ${entries.length} 个。第 ${page} 页收录第 1〜${to} 个，附日文原词、假名、罗马字、中文意思与例文。`;
 
 const jsonLd = [
   {
@@ -33,34 +42,39 @@ const jsonLd = [
     ],
   },
 ];
+
+const pager =
+  totalPages > 1
+    ? {
+        current: page,
+        total: totalPages,
+        hrefFor: (target) => pagerPath(categoryPath(category.slug), target),
+        ariaLabel: `${category.nameZh} 分页`,
+        summary: `第 ${page} / ${totalPages} 页 · 每页 ${PAGE_SIZE} 条`,
+      }
+    : null;
 ---
 
-<BaseLayout
+<WordListPage
   title={title}
   description={description}
   canonicalPath={categoryPath(category.slug)}
-  current="category"
   jsonLd={jsonLd}
+  current="category"
+  breadcrumbItems={[{ label: '首页', path: '/' }, { label: category.nameZh }]}
+  eyebrow={`${category.emoji} 分类`}
+  heading={category.nameZh}
+  headingSub={totalPages > 1 ? `1 / ${totalPages} 页` : category.name}
+  lead={`${category.vibe}。下面按五十音顺列出这一类词条。`}
+  countText={isEmpty ? '还没有词条' : `共 ${entries.length} 个词条 · 第 ${page}/${totalPages} 页`}
+  entries={shown}
+  pager={pager}
 >
-  <Breadcrumbs
-    items={[{ label: '首页', path: '/' }, { label: category.nameZh }]}
-  />
-
-  <header class="page-header">
-    <p class="page-eyebrow">{category.emoji} 分类</p>
-    <h1>
-      {category.nameZh}
-      <span class="h1-sub" lang="ja">{category.name}</span>
-    </h1>
-    <p class="page-lead">{category.vibe}。下面按五十音顺列出这一类词条。</p>
-    <p class="page-count">共 {entries.length} 个词条</p>
-  </header>
-
-  {entries.length > 0 ? (
-    <ul class="word-grid">
-      {entries.map((word) => <WordCard word={word} />)}
-    </ul>
-  ) : (
+  <Fragment slot="empty">
     <p class="muted small">这个分类还没有词条。</p>
-  )}
-</BaseLayout>
+  </Fragment>
+
+  <p class="source-note">
+    也可以从<a href={withBase('/#categories')}>其他分类</a>或<a href={withBase('/words/')}>全部词条</a>进入。
+  </p>
+</WordListPage>
