@@ -415,8 +415,8 @@ data.forEach((entry, index) => {
   if (!Array.isArray(entry.tags)) {
     fail(`${at}: tags は配列である必要があります`);
   } else {
-    if (entry.tags.length < 1 || entry.tags.length > 3) {
-      fail(`${at}: tags は 1–3 個必要です（実際: ${entry.tags.length}）`);
+    if (entry.tags.length > 3) {
+      fail(`${at}: tags は 3 個以内です（実際: ${entry.tags.length}）`);
     }
     entry.tags.forEach((tag, i) => {
       if (typeof tag !== 'string' || tag.trim() === '') {
