@@ -43005,7 +43005,25 @@
       "SNS",
       "ネット用語"
     ],
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "このツイート、ふぁぼる",
+        "zh": "这条推文点个喜欢。"
+      },
+      {
+        "from": "me",
+        "ja": "ふぁぼる？",
+        "zh": "点喜欢？"
+      },
+      {
+        "from": "other",
+        "ja": "お気に入り",
+        "zh": "收藏。"
+      }
+    ],
+    "risk_level": "安全"
   },
   {
     "slug": "mamatetsu",
@@ -46895,7 +46913,25 @@
       "人間関係"
     ],
     "buzz": "定番",
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "アドガキ、またジェットコースター",
+        "zh": "肾上腺素小鬼又坐过山车。"
+      },
+      {
+        "from": "me",
+        "ja": "アドガキ？",
+        "zh": "肾上腺素小鬼？"
+      },
+      {
+        "from": "other",
+        "ja": "刺激中毒",
+        "zh": "追求刺激。"
+      }
+    ],
+    "risk_level": "安全"
   },
   {
     "slug": "itarianbureinrotto",
@@ -47839,7 +47875,25 @@
       "人間関係"
     ],
     "buzz": "定番",
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "この写真、ジブリ風",
+        "zh": "这照片吉卜力风。"
+      },
+      {
+        "from": "me",
+        "ja": "ジブリ風？",
+        "zh": "吉卜力风？"
+      },
+      {
+        "from": "other",
+        "ja": "AI加工",
+        "zh": "AI 加工。"
+      }
+    ],
+    "risk_level": "安全"
   },
   {
     "slug": "shouwahyakunen",
@@ -47994,7 +48048,25 @@
       "人間関係"
     ],
     "buzz": "定番",
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "体験格差、怖い",
+        "zh": "体验差距好可怕。"
+      },
+      {
+        "from": "me",
+        "ja": "体験格差？",
+        "zh": "体验差距？"
+      },
+      {
+        "from": "other",
+        "ja": "家庭で差が出る",
+        "zh": "家庭差距。"
+      }
+    ],
+    "risk_level": "安全"
   },
   {
     "slug": "deshinuu",
@@ -48731,7 +48803,25 @@
       "感情"
     ],
     "buzz": "定番",
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "ミャクミャク、可愛い",
+        "zh": "脉脉可爱。"
+      },
+      {
+        "from": "me",
+        "ja": "ミャクミャク？",
+        "zh": "脉脉？"
+      },
+      {
+        "from": "other",
+        "ja": "万博のキャラ",
+        "zh": "世博角色。"
+      }
+    ],
+    "risk_level": "安全"
   },
   {
     "slug": "rabubu",
@@ -48785,7 +48875,25 @@
       "感情"
     ],
     "buzz": "定番",
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "ラブブ、欲しい",
+        "zh": "想要 LABUBU。"
+      },
+      {
+        "from": "me",
+        "ja": "ラブブ？",
+        "zh": "LABUBU？"
+      },
+      {
+        "from": "other",
+        "ja": "牙のぬい",
+        "zh": "锯齿牙玩偶。"
+      }
+    ],
+    "risk_level": "安全"
   },
   {
     "slug": "rikabariiuea",
@@ -49384,7 +49492,25 @@
     ],
     "buzz": "ちょい古",
     "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）",
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "回転界隈、撮った",
+        "zh": "拍了旋转圈。"
+      },
+      {
+        "from": "me",
+        "ja": "回転界隈？",
+        "zh": "旋转圈？"
+      },
+      {
+        "from": "other",
+        "ja": "回って全身見せる",
+        "zh": "转圈展示全身。"
+      }
+    ],
+    "risk_level": "安全"
   },
   {
     "slug": "kaonai",
@@ -50056,7 +50182,25 @@
       "人間関係"
     ],
     "buzz": "毎日見る",
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "ジャラ付け、重い",
+        "zh": "挂满饰品好重。"
+      },
+      {
+        "from": "me",
+        "ja": "ジャラ付け？",
+        "zh": "挂满？"
+      },
+      {
+        "from": "other",
+        "ja": "カバンが鈴",
+        "zh": "包像铃铛。"
+      }
+    ],
+    "risk_level": "安全"
   },
   {
     "slug": "shoroujapan",
@@ -50211,7 +50355,25 @@
       "感情"
     ],
     "buzz": "毎日見る",
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "新NISA、始めた",
+        "zh": "开始新 NISA。"
+      },
+      {
+        "from": "me",
+        "ja": "新NISA？",
+        "zh": "新 NISA？"
+      },
+      {
+        "from": "other",
+        "ja": "免税投资",
+        "zh": "免税投资。"
+      }
+    ],
+    "risk_level": "安全"
   },
   {
     "slug": "suimakurippu",
@@ -50314,7 +50476,25 @@
     ],
     "buzz": "ちょい古",
     "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）",
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "選択ゲーム、迷う",
+        "zh": "选择游戏好纠结。"
+      },
+      {
+        "from": "me",
+        "ja": "選択ゲーム？",
+        "zh": "选择游戏？"
+      },
+      {
+        "from": "other",
+        "ja": "二択で答える",
+        "zh": "二选一。"
+      }
+    ],
+    "risk_level": "安全"
   },
   {
     "slug": "sofutorougai",
@@ -50367,7 +50547,25 @@
       "人間関係"
     ],
     "buzz": "定番",
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "dialogue": [
+      {
+        "from": "me",
+        "ja": "ソフト老害って？",
+        "zh": "「软老害」是什么？"
+      },
+      {
+        "from": "other",
+        "ja": "悪気なく若手を邪魔する中堅",
+        "zh": "没恶意却妨碍年轻人。"
+      },
+      {
+        "from": "me",
+        "ja": "それ、私の上司",
+        "zh": "那是我上司。"
+      }
+    ],
+    "risk_level": "安全"
   },
   {
     "slug": "chiimutomodachi",
@@ -50487,7 +50685,25 @@
     ],
     "buzz": "ちょい古",
     "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）",
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "dialogue": [
+      {
+        "from": "me",
+        "ja": "チピチャパって？",
+        "zh": "「叽皮恰帕」？"
+      },
+      {
+        "from": "other",
+        "ja": "猫が首振る音",
+        "zh": "猫摇头的声音。"
+      },
+      {
+        "from": "me",
+        "ja": "猫の音、可愛い",
+        "zh": "可爱。"
+      }
+    ],
+    "risk_level": "安全"
   },
   {
     "slug": "chaan",
@@ -51196,7 +51412,25 @@
       "相づち"
     ],
     "buzz": "定番",
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "dialogue": [
+      {
+        "from": "me",
+        "ja": "8番出口、クリアした？",
+        "zh": "通关《8号出口》了吗？"
+      },
+      {
+        "from": "other",
+        "ja": "まだ異変見つからない",
+        "zh": "还没找到异变。"
+      },
+      {
+        "from": "me",
+        "ja": "頑張れ",
+        "zh": "加油。"
+      }
+    ],
+    "risk_level": "安全"
   },
   {
     "slug": "biyonsekaramamoru",
@@ -51249,7 +51483,25 @@
       "人間関係"
     ],
     "buzz": "死語・懐かし",
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "dialogue": [
+      {
+        "from": "me",
+        "ja": "ビヨンセから守るって？",
+        "zh": "「碧昂丝保护」？"
+      },
+      {
+        "from": "other",
+        "ja": "失敗を守られたことにする",
+        "zh": "把失败说成被保护。"
+      },
+      {
+        "from": "me",
+        "ja": "都合いい",
+        "zh": "真方便。"
+      }
+    ],
+    "risk_level": "安全"
   },
   {
     "slug": "fifutiififutii",
@@ -51939,7 +52191,25 @@
     ],
     "buzz": "ちょい古",
     "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）",
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "dialogue": [
+      {
+        "from": "me",
+        "ja": "ママ界隈って？",
+        "zh": "妈妈圈？"
+      },
+      {
+        "from": "other",
+        "ja": "動物の鳴き声にママ回忆",
+        "zh": "动物叫声配妈妈回忆。"
+      },
+      {
+        "from": "me",
+        "ja": "懐かしい",
+        "zh": "怀念。"
+      }
+    ],
+    "risk_level": "安全"
   },
   {
     "slug": "maruhara",
@@ -53330,7 +53600,20 @@
       "人間関係"
     ],
     "buzz": "死語・懐かし",
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "首振りダンス、踊れる",
+        "zh": "会跳摇头舞。"
+      },
+      {
+        "from": "me",
+        "ja": "首振りダンス？",
+        "zh": "摇头舞？"
+      }
+    ],
+    "risk_level": "安全"
   },
   {
     "slug": "gengoka",
@@ -53384,7 +53667,20 @@
       "感情"
     ],
     "buzz": "定番",
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "その言語化、すごい",
+        "zh": "那个语言化很厉害。"
+      },
+      {
+        "from": "me",
+        "ja": "言語化？",
+        "zh": "语言化？"
+      }
+    ],
+    "risk_level": "安全"
   },
   {
     "slug": "kokusaidenwasagi",
@@ -53505,7 +53801,20 @@
       "人間関係"
     ],
     "buzz": "毎日見る",
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "コミュノ、付いた",
+        "zh": "社区笔记加上了。"
+      },
+      {
+        "from": "me",
+        "ja": "コミュノ？",
+        "zh": "社区笔记？"
+      }
+    ],
+    "risk_level": "安全"
   },
   {
     "slug": "gorui",
@@ -53674,7 +53983,20 @@
     ],
     "buzz": "ちょい古",
     "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）",
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "私人逮捕系、怖い",
+        "zh": "私人逮捕系可怕。"
+      },
+      {
+        "from": "me",
+        "ja": "私人逮捕系？",
+        "zh": "私人逮捕系？"
+      }
+    ],
+    "risk_level": "安全"
   },
   {
     "slug": "shizukanataishoku",
@@ -54167,7 +54489,20 @@
       "相づち"
     ],
     "buzz": "毎日見る",
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "ChatGPT、使ってる",
+        "zh": "在用 ChatGPT。"
+      },
+      {
+        "from": "me",
+        "ja": "ChatGPT？",
+        "zh": "ChatGPT？"
+      }
+    ],
+    "risk_level": "安全"
   },
   {
     "slug": "douinmeiku",
@@ -54389,7 +54724,20 @@
       "人間関係"
     ],
     "buzz": "定番",
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "寝落ちもちもち、しよ",
+        "zh": "来「睡落糯糯」吧。"
+      },
+      {
+        "from": "me",
+        "ja": "寝落ちもちもち？",
+        "zh": "睡落糯糯？"
+      }
+    ],
+    "risk_level": "安全"
   },
   {
     "slug": "nenshuunokabe",
@@ -54667,7 +55015,20 @@
       "相づち"
     ],
     "buzz": "死語・懐かし",
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "ひき肉です",
+        "zh": "我是肉末。"
+      },
+      {
+        "from": "me",
+        "ja": "ひき肉です？",
+        "zh": "肉末？"
+      }
+    ],
+    "risk_level": "安全"
   },
   {
     "slug": "hisukoubun",
@@ -55030,7 +55391,20 @@
       "相づち"
     ],
     "buzz": "毎日見る",
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "このミーム、流行ってる",
+        "zh": "这个梗正流行。"
+      },
+      {
+        "from": "me",
+        "ja": "ミーム？",
+        "zh": "梗？"
+      }
+    ],
+    "risk_level": "安全"
   },
   {
     "slug": "yakuzen",
@@ -55184,7 +55558,20 @@
       "人間関係"
     ],
     "buzz": "定番",
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "リポストした",
+        "zh": "转发了。"
+      },
+      {
+        "from": "me",
+        "ja": "リポスト？",
+        "zh": "转发？"
+      }
+    ],
+    "risk_level": "安全"
   },
   {
     "slug": "wassaa",
@@ -55362,7 +55749,20 @@
       "感情"
     ],
     "buzz": "定番",
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "1位はコメ欄",
+        "zh": "第一名在评论区。"
+      },
+      {
+        "from": "me",
+        "ja": "1位はコメ欄？",
+        "zh": "评论区第一？"
+      }
+    ],
+    "risk_level": "安全"
   },
   {
     "slug": "eeaieshi",
@@ -55415,7 +55815,20 @@
       "人間関係"
     ],
     "buzz": "毎日見る",
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "AI絵師、増えた",
+        "zh": "AI 画师变多了。"
+      },
+      {
+        "from": "me",
+        "ja": "AI絵師？",
+        "zh": "AI 画师？"
+      }
+    ],
+    "risk_level": "安全"
   },
   {
     "slug": "emubiitiiai",
@@ -55469,7 +55882,20 @@
       "感情"
     ],
     "buzz": "毎日見る",
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "MBTI、INFPだった",
+        "zh": "MBTI 是 INFP。"
+      },
+      {
+        "from": "me",
+        "ja": "MBTI？",
+        "zh": "MBTI？"
+      }
+    ],
+    "risk_level": "安全"
   },
   {
     "slug": "kaiwaikyoku",
@@ -55522,7 +55948,20 @@
       "人間関係"
     ],
     "buzz": "毎日見る",
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "界隈曲、好き",
+        "zh": "喜欢圈内曲。"
+      },
+      {
+        "from": "me",
+        "ja": "界隈曲？",
+        "zh": "圈内曲？"
+      }
+    ],
+    "risk_level": "安全"
   },
   {
     "slug": "kaopantsu",
@@ -55817,7 +56256,20 @@
       "人間関係"
     ],
     "buzz": "毎日見る",
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "韓国プリ、撮りたい",
+        "zh": "想拍韩式大头贴。"
+      },
+      {
+        "from": "me",
+        "ja": "韓国プリ？",
+        "zh": "韩式大头贴？"
+      }
+    ],
+    "risk_level": "安全"
   },
   {
     "slug": "kitsunedansu",
@@ -55870,7 +56322,20 @@
       "人間関係"
     ],
     "buzz": "死語・懐かし",
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "きつねダンス、踊れる",
+        "zh": "会跳狐狸舞。"
+      },
+      {
+        "from": "me",
+        "ja": "きつねダンス？",
+        "zh": "狐狸舞？"
+      }
+    ],
+    "risk_level": "安全"
   },
   {
     "slug": "kyapai",
@@ -55974,7 +56439,20 @@
       "相づち"
     ],
     "buzz": "定番",
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "ギャルピース、撮ろ",
+        "zh": "拍辣妹剪刀手。"
+      },
+      {
+        "from": "me",
+        "ja": "ギャルピース？",
+        "zh": "辣妹剪刀手？"
+      }
+    ],
+    "risk_level": "安全"
   },
   {
     "slug": "jiiekkusu",
@@ -56183,7 +56661,20 @@
       "人間関係"
     ],
     "buzz": "毎日見る",
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "スキマバイト、入れた",
+        "zh": "排上了空档打工。"
+      },
+      {
+        "from": "me",
+        "ja": "スキマバイト？",
+        "zh": "空档打工？"
+      }
+    ],
+    "risk_level": "安全"
   },
   {
     "slug": "sutosaba",
@@ -56236,7 +56727,20 @@
       "人間関係"
     ],
     "buzz": "毎日見る",
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "スト鯖、入りたい",
+        "zh": "想进主播服。"
+      },
+      {
+        "from": "me",
+        "ja": "スト鯖？",
+        "zh": "主播服？"
+      }
+    ],
+    "risk_level": "安全"
   },
   {
     "slug": "sumahoshorudaa",
@@ -56644,7 +57148,20 @@
       "感情"
     ],
     "buzz": "定番",
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "この写真、特級呪物",
+        "zh": "这张照片是特级咒物。"
+      },
+      {
+        "from": "me",
+        "ja": "特級呪物？",
+        "zh": "特级咒物？"
+      }
+    ],
+    "risk_level": "安全"
   },
   {
     "slug": "naunau",
@@ -56694,7 +57211,20 @@
     ],
     "buzz": "定番",
     "romaji_kind": "acronym",
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "NauNau、入れた",
+        "zh": "装了 NauNau。"
+      },
+      {
+        "from": "me",
+        "ja": "NauNau？",
+        "zh": "NauNau？"
+      }
+    ],
+    "risk_level": "安全"
   },
   {
     "slug": "neagerasshu",
@@ -56871,7 +57401,20 @@
       "人間関係"
     ],
     "buzz": "定番",
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "暴露系、怖い",
+        "zh": "暴露系可怕。"
+      },
+      {
+        "from": "me",
+        "ja": "暴露系？",
+        "zh": "暴露系？"
+      }
+    ],
+    "risk_level": "安全"
   },
   {
     "slug": "hadakanri",
@@ -57025,7 +57568,20 @@
       "感情"
     ],
     "buzz": "定番",
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "反応集、見てる",
+        "zh": "在看反应合集。"
+      },
+      {
+        "from": "me",
+        "ja": "反応集？",
+        "zh": "反应合集？"
+      }
+    ],
+    "risk_level": "安全"
   },
   {
     "slug": "biiriaru",
@@ -57769,7 +58325,20 @@
       "人間関係"
     ],
     "buzz": "定番",
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "親ガチャ、外れた",
+        "zh": "父母抽卡抽输了。"
+      },
+      {
+        "from": "me",
+        "ja": "親ガチャ？",
+        "zh": "父母抽卡？"
+      }
+    ],
+    "risk_level": "安全"
   },
   {
     "slug": "ongenka",
@@ -57923,7 +58492,20 @@
       "感情"
     ],
     "buzz": "定番",
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "きまず…",
+        "zh": "好尴尬…"
+      },
+      {
+        "from": "me",
+        "ja": "きまず？",
+        "zh": "尴尬？"
+      }
+    ],
+    "risk_level": "安全"
   },
   {
     "slug": "kimazetto",
@@ -57975,7 +58557,20 @@
       "SNS"
     ],
     "buzz": "死語・懐かし",
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "きまZ",
+        "zh": "好尬 Z。"
+      },
+      {
+        "from": "me",
+        "ja": "きまZ？",
+        "zh": "尬 Z？"
+      }
+    ],
+    "risk_level": "安全"
   },
   {
     "slug": "gyarumaindo",
@@ -58253,7 +58848,20 @@
       "人間関係"
     ],
     "buzz": "定番",
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "国ガチャ、日本でよかった",
+        "zh": "国家抽卡，幸好是日本。"
+      },
+      {
+        "from": "me",
+        "ja": "国ガチャ？",
+        "zh": "国家抽卡？"
+      }
+    ],
+    "risk_level": "安全"
   },
   {
     "slug": "kubirehea",
@@ -58355,7 +58963,20 @@
       "人間関係"
     ],
     "buzz": "定番",
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "グリ下、行った",
+        "zh": "去了格力高下。"
+      },
+      {
+        "from": "me",
+        "ja": "グリ下？",
+        "zh": "格力高下？"
+      }
+    ],
+    "risk_level": "安全"
   },
   {
     "slug": "kuroffuru",
@@ -58891,7 +59512,20 @@
       "人間関係"
     ],
     "buzz": "定番",
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "セルフ写真館、撮った",
+        "zh": "在自拍馆拍了。"
+      },
+      {
+        "from": "me",
+        "ja": "セルフ写真館？",
+        "zh": "自拍馆？"
+      }
+    ],
+    "risk_level": "安全"
   },
   {
     "slug": "sobaakyuriasu",
@@ -58996,7 +59630,20 @@
       "人間関係"
     ],
     "buzz": "定番",
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "それってあなたの感想ですよね",
+        "zh": "那只是你的感想吧。"
+      },
+      {
+        "from": "me",
+        "ja": "それってあなたの感想ですよね？",
+        "zh": "那只是你的感想吧？"
+      }
+    ],
+    "risk_level": "安全"
   },
   {
     "slug": "tasekishikou",
@@ -59049,7 +59696,20 @@
       "人間関係"
     ],
     "buzz": "毎日見る",
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "他責思考、やめたい",
+        "zh": "想改掉他责思考。"
+      },
+      {
+        "from": "me",
+        "ja": "他責思考？",
+        "zh": "他责思考？"
+      }
+    ],
+    "risk_level": "安全"
   },
   {
     "slug": "chiikawakoubun",
@@ -59507,7 +60167,20 @@
       "人間関係"
     ],
     "buzz": "定番",
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "配属ガチャ、外れた",
+        "zh": "配属抽卡输了。"
+      },
+      {
+        "from": "me",
+        "ja": "配属ガチャ？",
+        "zh": "配属抽卡？"
+      }
+    ],
+    "risk_level": "安全"
   },
   {
     "slug": "baisokushichou",
@@ -59736,7 +60409,20 @@
       "人間関係"
     ],
     "buzz": "定番",
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "ヒカマニ、見てる",
+        "zh": "在看 HIKAKIN 梗。"
+      },
+      {
+        "from": "me",
+        "ja": "ヒカマニ？",
+        "zh": "HIKAKIN 梗？"
+      }
+    ],
+    "risk_level": "安全"
   },
   {
     "slug": "bijubakuhatsu",
@@ -59789,7 +60475,20 @@
       "人間関係"
     ],
     "buzz": "定番",
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "ビジュ爆発、やばい",
+        "zh": "颜值爆发，太强。"
+      },
+      {
+        "from": "me",
+        "ja": "ビジュ爆発？",
+        "zh": "颜值爆发？"
+      }
+    ],
+    "risk_level": "安全"
   },
   {
     "slug": "hinanshiji",
@@ -66490,7 +67189,20 @@
       "人間関係"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "100均財布界隈、仲間",
+        "zh": "加入百元钱包圈。"
+      },
+      {
+        "from": "me",
+        "ja": "100均財布界隈？",
+        "zh": "百元钱包圈？"
+      }
+    ],
+    "risk_level": "安全"
   },
   {
     "slug": "hyakunanajuuhachimanennokabe",
@@ -66671,7 +67383,20 @@
       "人間関係"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "AIる、便利",
+        "zh": "用 AI 很方便。"
+      },
+      {
+        "from": "me",
+        "ja": "AIる？",
+        "zh": "用 AI？"
+      }
+    ],
+    "risk_level": "安全"
   },
   {
     "slug": "airisuauto",
@@ -66999,7 +67724,20 @@
       "人間関係"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "コリ、何？",
+        "zh": "「コリ」是什么？"
+      },
+      {
+        "from": "me",
+        "ja": "コリ？",
+        "zh": "这个？"
+      }
+    ],
+    "risk_level": "安全"
   },
   {
     "slug": "sasukyuu",
@@ -67052,7 +67790,20 @@
       "人間関係"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "さす九、怖い",
+        "zh": "「不愧是九州」好可怕。"
+      },
+      {
+        "from": "me",
+        "ja": "さす九？",
+        "zh": "不愧是九州？"
+      }
+    ],
+    "risk_level": "安全"
   },
   {
     "slug": "shiiruchou",
@@ -68165,7 +68916,20 @@
       "人間関係"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "フレンドフレーション、つらい",
+        "zh": "朋友通胀，难受。"
+      },
+      {
+        "from": "me",
+        "ja": "フレンドフレーション？",
+        "zh": "朋友通胀？"
+      }
+    ],
+    "risk_level": "安全"
   },
   {
     "slug": "hobi",
@@ -68556,7 +69320,20 @@
       "人間関係"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "ヤル！",
+        "zh": "耶！"
+      },
+      {
+        "from": "me",
+        "ja": "ヤル？",
+        "zh": "耶？"
+      }
+    ],
+    "risk_level": "安全"
   },
   {
     "slug": "yoajon",
@@ -68813,7 +69590,20 @@
       "人間関係"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "残業キャンセル界隈、賛成",
+        "zh": "赞成不加班圈。"
+      },
+      {
+        "from": "me",
+        "ja": "残業キャンセル界隈？",
+        "zh": "不加班圈？"
+      }
+    ],
+    "risk_level": "安全"
   },
   {
     "slug": "jinin",
@@ -69012,7 +69802,20 @@
       "人間関係"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "水光カラコン、欲しい",
+        "zh": "想要水光彩瞳。"
+      },
+      {
+        "from": "me",
+        "ja": "水光カラコン？",
+        "zh": "水光彩瞳？"
+      }
+    ],
+    "risk_level": "安全"
   },
   {
     "slug": "suiminkyanserukaiwai",
@@ -69212,7 +70015,20 @@
       "感情"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "平成リバイバル、来てる",
+        "zh": "平成复古正流行。"
+      },
+      {
+        "from": "me",
+        "ja": "平成リバイバル？",
+        "zh": "平成复古？"
+      }
+    ],
+    "risk_level": "安全"
   },
   {
     "slug": "maaraatan",
@@ -69338,7 +70154,20 @@
       "人間関係"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "名古屋ライド、危ない",
+        "zh": "名古屋骑行好危险。"
+      },
+      {
+        "from": "me",
+        "ja": "名古屋ライド？",
+        "zh": "名古屋骑行？"
+      }
+    ],
+    "risk_level": "安全"
   },
   {
     "slug": "renaikyanserukaiwai",
@@ -69391,7 +70220,20 @@
       "人間関係"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "恋愛キャンセル界隈、です",
+        "zh": "我是不恋爱圈。"
+      },
+      {
+        "from": "me",
+        "ja": "恋愛キャンセル界隈？",
+        "zh": "不恋爱圈？"
+      }
+    ],
+    "risk_level": "安全"
   },
   {
     "slug": "gokigenryoku",
@@ -69590,7 +70432,20 @@
       "人間関係"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "タージ、やばい",
+        "zh": "「塔吉」，厉害。"
+      },
+      {
+        "from": "me",
+        "ja": "タージ？",
+        "zh": "塔吉？"
+      }
+    ],
+    "risk_level": "安全"
   },
   {
     "slug": "tekisutohippu",

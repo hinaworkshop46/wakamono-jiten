@@ -1,0 +1,443 @@
+[
+  {
+    "slug": "jiburikaiwai",
+    "word": "ジブリ界隈",
+    "era": "2020s",
+    "category": "说明性词",
+    "reason": "概念/新闻/商品说明为主，缺少自然对话场景"
+  },
+  {
+    "slug": "dokushinzei",
+    "word": "独身税",
+    "era": "2020s",
+    "category": "说明性词",
+    "reason": "概念/新闻/商品说明为主，缺少自然对话场景"
+  },
+  {
+    "slug": "esuenuesugatatoushisagi",
+    "word": "SNS型投資詐欺",
+    "era": "2020s",
+    "category": "说明性词",
+    "reason": "概念/新闻/商品说明为主，缺少自然对话场景"
+  },
+  {
+    "slug": "jiiekkusu",
+    "word": "GX",
+    "era": "2020s",
+    "category": "说明性词",
+    "reason": "概念/新闻/商品说明为主，缺少自然对话场景"
+  },
+  {
+    "slug": "tekisutohippu",
+    "word": "テキストヒップ",
+    "era": "2020s",
+    "category": "说明性词",
+    "reason": "概念/新闻/商品说明为主，缺少自然对话场景"
+  },
+  {
+    "slug": "makehiroin",
+    "word": "負けヒロイン",
+    "era": "2020s",
+    "category": "标题/榜单",
+    "reason": "只在标题/榜单/角色名里出现，缺少日常对答"
+  },
+  {
+    "slug": "hakakosu",
+    "word": "墓コス",
+    "era": "2020s",
+    "category": "说明性词",
+    "reason": "概念/新闻/商品说明为主，缺少自然对话场景"
+  },
+  {
+    "slug": "yogowarui",
+    "word": "予後悪い",
+    "era": "2020s",
+    "category": "无对话语境",
+    "reason": "语法/拟态/单一概念，硬写会变成解释句"
+  },
+  {
+    "slug": "nanioshitennou",
+    "word": "何を四天王",
+    "era": "2020s",
+    "category": "无对话语境",
+    "reason": "语法/拟态/单一概念，硬写会变成解释句"
+  },
+  {
+    "slug": "beppan",
+    "word": "別班",
+    "era": "2020s",
+    "category": "标题/榜单",
+    "reason": "只在标题/榜单/角色名里出现，缺少日常对答"
+  },
+  {
+    "slug": "marumarugacha",
+    "word": "〇〇ガチャ",
+    "era": "2020s",
+    "category": "标题/榜单",
+    "reason": "只在标题/榜单/角色名里出现，缺少日常对答"
+  },
+  {
+    "slug": "kankeishaboshuu",
+    "word": "関係者募集",
+    "era": "2020s",
+    "category": "标题/榜单",
+    "reason": "只在标题/榜单/角色名里出现，缺少日常对答"
+  },
+  {
+    "slug": "heiseiretoro",
+    "word": "平成レトロ",
+    "era": "2020s",
+    "category": "说明性词",
+    "reason": "概念/新闻/商品说明为主，缺少自然对话场景"
+  },
+  {
+    "slug": "shikakatan",
+    "word": "〜しか勝たん",
+    "era": "2020s",
+    "category": "无对话语境",
+    "reason": "语法/拟态/单一概念，硬写会变成解释句"
+  },
+  {
+    "slug": "chirakasu",
+    "word": "〜散らかす",
+    "era": "2020s",
+    "category": "无对话语境",
+    "reason": "语法/拟态/单一概念，硬写会变成解释句"
+  },
+  {
+    "slug": "atsumori",
+    "word": "あつ森",
+    "era": "2020s",
+    "category": "说明性词",
+    "reason": "概念/新闻/商品说明为主，缺少自然对话场景"
+  },
+  {
+    "slug": "tooyokokizzu",
+    "word": "トー横キッズ",
+    "era": "2020s",
+    "category": "说明性词",
+    "reason": "概念/新闻/商品说明为主，缺少自然对话场景"
+  },
+  {
+    "slug": "naigifu",
+    "word": "ナイギフ",
+    "era": "2020s",
+    "category": "标题/榜单",
+    "reason": "只在标题/榜单/角色名里出现，缺少日常对答"
+  },
+  {
+    "slug": "nanjii",
+    "word": "なんG",
+    "era": "2020s",
+    "category": "标题/榜单",
+    "reason": "只在标题/榜单/角色名里出现，缺少日常对答"
+  },
+  {
+    "slug": "nunkatsu",
+    "word": "ヌン活",
+    "era": "2020s",
+    "category": "说明性词",
+    "reason": "概念/新闻/商品说明为主，缺少自然对话场景"
+  },
+  {
+    "slug": "piengaokadosukoinosuke",
+    "word": "ぴえんヶ丘どすこい之助",
+    "era": "2020s",
+    "category": "标题/榜单",
+    "reason": "只在标题/榜单/角色名里出现，缺少日常对答"
+  },
+  {
+    "slug": "fururimooto",
+    "word": "フルリモート",
+    "era": "2020s",
+    "category": "说明性词",
+    "reason": "概念/新闻/商品说明为主，缺少自然对话场景"
+  },
+  {
+    "slug": "myuuto",
+    "word": "ミュート",
+    "era": "2020s",
+    "category": "无对话语境",
+    "reason": "语法/拟态/单一概念，硬写会变成解释句"
+  },
+  {
+    "slug": "menzumeiku",
+    "word": "メンズメイク",
+    "era": "2020s",
+    "category": "说明性词",
+    "reason": "概念/新闻/商品说明为主，缺少自然对话场景"
+  },
+  {
+    "slug": "yonton",
+    "word": "ヨントン",
+    "era": "2020s",
+    "category": "说明性词",
+    "reason": "概念/新闻/商品说明为主，缺少自然对话场景"
+  },
+  {
+    "slug": "rojihara",
+    "word": "ロジハラ",
+    "era": "2020s",
+    "category": "无对话语境",
+    "reason": "语法/拟态/单一概念，硬写会变成解释句"
+  },
+  {
+    "slug": "waakeeshon",
+    "word": "ワーケーション",
+    "era": "2020s",
+    "category": "说明性词",
+    "reason": "概念/新闻/商品说明为主，缺少自然对话场景"
+  },
+  {
+    "slug": "aiomome",
+    "word": "愛重め",
+    "era": "2020s",
+    "category": "无对话语境",
+    "reason": "语法/拟态/单一概念，硬写会变成解释句"
+  },
+  {
+    "slug": "ongenokarishimasu",
+    "word": "音源お借りします",
+    "era": "2020s",
+    "category": "无对话语境",
+    "reason": "语法/拟态/单一概念，硬写会变成解释句"
+  },
+  {
+    "slug": "gamenkyouyuu",
+    "word": "画面共有",
+    "era": "2020s",
+    "category": "说明性词",
+    "reason": "概念/新闻/商品说明为主，缺少自然对话场景"
+  },
+  {
+    "slug": "kaizoudo",
+    "word": "解像度",
+    "era": "2020s",
+    "category": "无对话语境",
+    "reason": "语法/拟态/单一概念，硬写会变成解释句"
+  },
+  {
+    "slug": "kyorikanbagu",
+    "word": "距離感バグ",
+    "era": "2020s",
+    "category": "无对话语境",
+    "reason": "语法/拟态/单一概念，硬写会变成解释句"
+  },
+  {
+    "slug": "jishukukeisatsu",
+    "word": "自粛警察",
+    "era": "2020s",
+    "category": "说明性词",
+    "reason": "概念/新闻/商品说明为主，缺少自然对话场景"
+  },
+  {
+    "slug": "komado",
+    "word": "小窓",
+    "era": "2020s",
+    "category": "无对话语境",
+    "reason": "语法/拟态/单一概念，硬写会变成解释句"
+  },
+  {
+    "slug": "numaotoko",
+    "word": "沼男",
+    "era": "2020s",
+    "category": "无对话语境",
+    "reason": "语法/拟态/单一概念，硬写会变成解释句"
+  },
+  {
+    "slug": "oshishikakatan",
+    "word": "推ししか勝たん",
+    "era": "2020s",
+    "category": "标题/榜单",
+    "reason": "只在标题/榜单/角色名里出现，缺少日常对答"
+  },
+  {
+    "slug": "seigichuudoku",
+    "word": "正義中毒",
+    "era": "2020s",
+    "category": "说明性词",
+    "reason": "概念/新闻/商品说明为主，缺少自然对话场景"
+  },
+  {
+    "slug": "kirinukishi",
+    "word": "切り抜き師",
+    "era": "2020s",
+    "category": "说明性词",
+    "reason": "概念/新闻/商品说明为主，缺少自然对话场景"
+  },
+  {
+    "slug": "tanningacha",
+    "word": "担任ガチャ",
+    "era": "2020s",
+    "category": "标题/榜单",
+    "reason": "只在标题/榜单/角色名里出现，缺少日常对答"
+  },
+  {
+    "slug": "tanshokujoshi",
+    "word": "淡色女子",
+    "era": "2020s",
+    "category": "说明性词",
+    "reason": "概念/新闻/商品说明为主，缺少自然对话场景"
+  },
+  {
+    "slug": "jiraimeiku",
+    "word": "地雷メイク",
+    "era": "2020s",
+    "category": "说明性词",
+    "reason": "概念/新闻/商品说明为主，缺少自然对话场景"
+  },
+  {
+    "slug": "jiraikei",
+    "word": "地雷系",
+    "era": "2020s",
+    "category": "说明性词",
+    "reason": "概念/新闻/商品说明为主，缺少自然对话场景"
+  },
+  {
+    "slug": "mitsudesu",
+    "word": "密です",
+    "era": "2020s",
+    "category": "标题/榜单",
+    "reason": "只在标题/榜单/角色名里出现，缺少日常对答"
+  },
+  {
+    "slug": "meiwakukeiyuuchuubaa",
+    "word": "迷惑系YouTuber",
+    "era": "2020s",
+    "category": "标题/榜单",
+    "reason": "只在标题/榜单/角色名里出现，缺少日常对答"
+  },
+  {
+    "slug": "arufasedai",
+    "word": "α世代",
+    "era": "2020s",
+    "category": "说明性词",
+    "reason": "概念/新闻/商品说明为主，缺少自然对话场景"
+  },
+  {
+    "slug": "suriidiiohirome",
+    "word": "3Dお披露目",
+    "era": "2010s",
+    "category": "说明性词",
+    "reason": "概念/新闻/商品说明为主，缺少自然对话场景"
+  },
+  {
+    "slug": "epe",
+    "word": "エペ",
+    "era": "2010s",
+    "category": "说明性词",
+    "reason": "概念/新闻/商品说明为主，缺少自然对话场景"
+  },
+  {
+    "slug": "osusumenoru",
+    "word": "おすすめ乗る",
+    "era": "2010s",
+    "category": "说明性词",
+    "reason": "概念/新闻/商品说明为主，缺少自然对话场景"
+  },
+  {
+    "slug": "gawa",
+    "word": "ガワ",
+    "era": "2010s",
+    "category": "说明性词",
+    "reason": "概念/新闻/商品说明为主，缺少自然对话场景"
+  },
+  {
+    "slug": "gangimari",
+    "word": "ガンギマリ",
+    "era": "2010s",
+    "category": "说明性词",
+    "reason": "概念/新闻/商品说明为主，缺少自然对话场景"
+  },
+  {
+    "slug": "kodooji",
+    "word": "こどおじ",
+    "era": "2010s",
+    "category": "说明性词",
+    "reason": "概念/新闻/商品说明为主，缺少自然对话场景"
+  },
+  {
+    "slug": "sakatsu",
+    "word": "サ活",
+    "era": "2010s",
+    "category": "说明性词",
+    "reason": "概念/新闻/商品说明为主，缺少自然对话场景"
+  },
+  {
+    "slug": "sutoriimaa",
+    "word": "ストリーマー",
+    "era": "2010s",
+    "category": "说明性词",
+    "reason": "概念/新闻/商品说明为主，缺少自然对话场景"
+  },
+  {
+    "slug": "serufurabu",
+    "word": "セルフラブ",
+    "era": "2010s",
+    "category": "说明性词",
+    "reason": "概念/新闻/商品说明为主，缺少自然对话场景"
+  },
+  {
+    "slug": "sorokatsu",
+    "word": "ソロ活",
+    "era": "2010s",
+    "category": "说明性词",
+    "reason": "概念/新闻/商品说明为主，缺少自然对话场景"
+  },
+  {
+    "slug": "chiigyuu",
+    "word": "チー牛",
+    "era": "2010s",
+    "category": "说明性词",
+    "reason": "概念/新闻/商品说明为主，缺少自然对话场景"
+  },
+  {
+    "slug": "paasonarukaraa",
+    "word": "パーソナルカラー",
+    "era": "2010s",
+    "category": "说明性词",
+    "reason": "概念/新闻/商品说明为主，缺少自然对话场景"
+  },
+  {
+    "slug": "papa",
+    "word": "パパ",
+    "era": "2010s",
+    "category": "说明性词",
+    "reason": "概念/新闻/商品说明为主，缺少自然对话场景"
+  },
+  {
+    "slug": "machiapu",
+    "word": "マチアプ",
+    "era": "2010s",
+    "category": "说明性词",
+    "reason": "概念/新闻/商品说明为主，缺少自然对话场景"
+  },
+  {
+    "slug": "menshi",
+    "word": "メンシ",
+    "era": "2010s",
+    "category": "说明性词",
+    "reason": "概念/新闻/商品说明为主，缺少自然对话场景"
+  },
+  {
+    "slug": "mengen",
+    "word": "メン限",
+    "era": "2010s",
+    "category": "说明性词",
+    "reason": "概念/新闻/商品说明为主，缺少自然对话场景"
+  },
+  {
+    "slug": "rajiohaishin",
+    "word": "ラジオ配信",
+    "era": "2010s",
+    "category": "说明性词",
+    "reason": "概念/新闻/商品说明为主，缺少自然对话场景"
+  },
+  {
+    "slug": "waakumanjoshi",
+    "word": "ワークマン女子",
+    "era": "2010s",
+    "category": "说明性词",
+    "reason": "概念/新闻/商品说明为主，缺少自然对话场景"
+  }
+]
