@@ -4,7 +4,7 @@
    Zero external requests, local fonts only, single stylesheet.
    Palette:
      bg #FFF9F5 / surface #FFF / main #FF5C7A / butter #FFD166
-     mint #7BD3C5 / text #33292B / muted #8A7B7C / border #F2E4E1
+     mint #7BD3C5 / text #33292B / muted #776769 / border #F2E4E1
    ========================================================================== */
 
 :root {
@@ -23,7 +23,7 @@
   --surface-soft: #fff3ee;
 
   --text: #33292b;
-  --muted: #8a7b7c;
+  --muted: #776769;
   --faint: #a99a9b;
 
   --border: #f2e4e1;
@@ -46,8 +46,8 @@
   --radius-lg: 24px;
   --radius-pill: 999px;
 
-  --shadow: 0 6px 20px rgba(255, 92, 122, 0.08);
-  --shadow-hover: 0 12px 30px rgba(255, 92, 122, 0.14);
+  --shadow: 0 1px 2px rgba(51, 41, 43, 0.05);
+  --shadow-hover: 0 2px 6px rgba(51, 41, 43, 0.08);
 
   --max-width: 760px;
   --wide-width: 1080px;
@@ -652,12 +652,6 @@ main {
   letter-spacing: 0.06em;
 }
 
-.today-badges {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 6px;
-  margin-top: 4px;
-}
 
 .today-meaning {
   font-size: 0.98rem;
@@ -869,65 +863,6 @@ main {
 }
 
 /* --------------------------------------------------------------------------
-   Chips / badges
-   -------------------------------------------------------------------------- */
-
-.cat-chip,
-.tag-chip,
-.era-chip,
-.status-badge {
-  display: inline-flex;
-  align-items: center;
-  gap: 2px;
-  border-radius: var(--radius-pill);
-  line-height: 1.5;
-  white-space: nowrap;
-  text-decoration: none;
-}
-
-.status-badge {
-  font-size: 0.72rem;
-  font-weight: 700;
-  letter-spacing: 0.03em;
-  padding: 3px 10px;
-  color: var(--status-color, var(--coral-ink));
-  background: var(--status-bg, var(--coral-soft));
-  border: 1px solid color-mix(in srgb, var(--status-color, var(--coral)) 18%, transparent);
-}
-
-.cat-chip {
-  font-size: 0.72rem;
-  font-weight: 700;
-  padding: 3px 10px;
-  color: var(--cat-color, var(--coral-ink));
-  background: var(--cat-bg, var(--coral-soft));
-  border: 1px solid color-mix(in srgb, var(--cat-color, var(--coral)) 18%, transparent);
-}
-
-.era-chip {
-  font-size: 0.72rem;
-  font-weight: 600;
-  padding: 3px 10px;
-  color: var(--muted);
-  background: var(--surface-alt);
-  border: 1px solid var(--border);
-}
-
-.tag-chip {
-  font-size: 0.72rem;
-  padding: 3px 10px;
-  color: var(--muted);
-  background: var(--surface);
-  border: 1px solid var(--border);
-}
-
-a.era-chip:hover,
-a.cat-chip:hover {
-  text-decoration: none;
-  filter: brightness(0.96);
-}
-
-/* --------------------------------------------------------------------------
    Heat ranking
    -------------------------------------------------------------------------- */
 
@@ -1067,13 +1002,6 @@ a.cat-chip:hover {
   overflow: hidden;
 }
 
-.hot-badges {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 6px;
-  margin-top: 4px;
-}
 
 /* /hot/ full ranking: larger number blocks */
 .hot-list .hot-link {
@@ -1481,66 +1409,6 @@ a.cat-chip:hover {
   font-weight: 700;
   letter-spacing: 0.03em;
   color: var(--muted);
-}
-
-/* chat bubbles */
-
-.chat-list {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-  display: grid;
-  gap: 20px;
-}
-
-.chat {
-  display: grid;
-  gap: 8px;
-}
-
-.bubble {
-  position: relative;
-  width: fit-content;
-  max-width: 94%;
-  padding: 12px 16px;
-  border-radius: var(--radius);
-}
-
-.bubble p {
-  margin: 0;
-  font-size: 0.95rem;
-  line-height: 1.8;
-  overflow-wrap: anywhere;
-}
-
-.bubble-label {
-  display: inline-flex;
-  align-items: center;
-  margin-bottom: 2px;
-  font-family: var(--font-sans);
-  font-size: 0.66rem;
-  font-weight: 700;
-  letter-spacing: 0.1em;
-  color: var(--muted);
-}
-
-.bubble-ja {
-  justify-self: start;
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-top-left-radius: 6px;
-  box-shadow: var(--shadow);
-}
-
-.bubble-zh {
-  justify-self: end;
-  background: var(--coral-tint);
-  border: 1px solid #ffdbe2;
-  border-top-right-radius: 6px;
-}
-
-.bubble-zh .bubble-label {
-  color: var(--coral-ink);
 }
 
 /* sources */
@@ -2452,4 +2320,648 @@ a.cat-chip:hover {
     grid-template-columns: 1fr;
   }
 
+}
+
+/* --------------------------------------------------------------------------
+   meta-line — 词条信息收成一行灰字；标签不再是彩色胶囊
+   只在这里覆盖：状态圆点 / 年代·分类·词性·标签 / 词头 / 卡片层级
+   -------------------------------------------------------------------------- */
+
+/* 轻噪点纸纹：三层渐变叠在原有暖色光斑上，纯 CSS，无外部请求 */
+body {
+  background-image:
+    radial-gradient(rgba(120, 90, 80, 0.05) 0.5px, transparent 0.6px),
+    radial-gradient(rgba(120, 90, 80, 0.035) 0.5px, transparent 0.6px),
+    radial-gradient(circle at 8% -4%, rgba(255, 209, 102, 0.16), transparent 26rem),
+    radial-gradient(circle at 96% 4%, rgba(123, 211, 197, 0.12), transparent 24rem);
+  background-size: 3px 3px, 7px 7px, auto, auto;
+  background-position: 0 0, 2px 3px, 0 0, 0 0;
+  background-repeat: repeat, repeat, no-repeat, no-repeat;
+}
+
+/* eyebrow：去掉药丸底，改成小号字 + 珊瑚圆点 */
+.hero-eyebrow,
+.page-eyebrow,
+.word-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 0;
+  background: none;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  color: color-mix(in srgb, var(--muted) 70%, var(--text));
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+}
+
+.hero-eyebrow,
+.page-eyebrow {
+  margin: 0 0 10px;
+}
+
+.word-eyebrow {
+  margin: 0;
+}
+
+.word-eyebrow::before {
+  content: "";
+  flex: 0 0 auto;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--coral);
+}
+
+.word-eyebrow a {
+  color: inherit;
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+}
+
+.word-eyebrow a:hover {
+  color: var(--coral-deep);
+  border-bottom-color: currentColor;
+}
+
+.word-eyebrow-sep {
+  color: var(--border-strong);
+}
+
+/* 一行 meta：状态点 + 年代 · 分类 · 词性 · 标签（最多 3 个，余下 +N） */
+.meta-line {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 3px 7px;
+  margin: 0;
+  padding: 0;
+  color: var(--muted);
+  font-size: 0.76rem;
+  line-height: 1.7;
+  font-variant-numeric: tabular-nums;
+}
+
+.meta-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  white-space: nowrap;
+}
+
+.meta-status-dot {
+  flex: 0 0 auto;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--coral);
+  box-shadow: 0 0 0 3px var(--coral-tint);
+}
+
+.meta-status[data-status="定番"] .meta-status-dot {
+  background: #c9bdbb;
+  box-shadow: 0 0 0 3px var(--gray-soft);
+}
+
+.meta-status[data-status="死語"] .meta-status-dot {
+  width: 8px;
+  height: 8px;
+  background: transparent;
+  border: 1.5px solid #b3a6a5;
+  box-shadow: none;
+}
+
+.meta-sep {
+  color: var(--border-strong);
+}
+
+.meta-plain,
+.meta-more {
+  color: var(--muted);
+}
+
+.meta-more {
+  border-bottom: 1px dotted var(--border-strong);
+  cursor: help;
+}
+
+.meta-link {
+  color: var(--muted);
+  text-decoration: underline;
+  text-decoration-color: color-mix(in srgb, var(--muted) 45%, transparent);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.18em;
+}
+
+.meta-link:hover {
+  color: var(--coral-deep);
+  text-decoration-color: currentColor;
+}
+
+/* 词头：去掉渐变大卡片，改成大字号 + 细底线 */
+.word-header {
+  margin-bottom: 8px;
+  padding: 2px 0 20px;
+  background: none;
+  border: 0;
+  border-bottom: 1px solid var(--border);
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.word-header h1 {
+  margin: 8px 0 0;
+  font-size: clamp(2.9rem, 14vw, 5.4rem);
+  line-height: 1.02;
+  letter-spacing: 0.01em;
+}
+
+.word-reading {
+  margin: 8px 0 10px;
+}
+
+.word-definition {
+  margin: 0 0 10px;
+  max-width: 40em;
+}
+
+.word-meta-row {
+  margin-top: 2px;
+}
+
+/* 信息卡：细边框、编号回归纯文字 */
+.word-section--examples {
+  margin-block: 36px;
+}
+
+.info-card {
+  border-color: var(--border);
+}
+
+.info-card .info-index,
+.info-card:nth-child(2) .info-index,
+.info-card:nth-child(3) .info-index {
+  width: auto;
+  height: auto;
+  border-radius: 0;
+  background: none;
+  color: var(--muted);
+  font-size: 0.68rem;
+  letter-spacing: 0.12em;
+}
+
+.info-equivalent {
+  color: var(--text);
+}
+
+/* 词条信息表：不用浅色块，用细分隔线 */
+.meta-strip {
+  gap: 0;
+  margin-top: 18px;
+  border-top: 1px solid var(--border);
+}
+
+.meta-strip > div {
+  padding: 8px 0;
+  background: none;
+  border-radius: 0;
+  border-bottom: 1px solid var(--border);
+}
+
+/* 卡片阴影由下方 :root 之外的 --shadow 变量统一收轻；这里只补 hover 边界 */
+.word-card:hover,
+.hot-grid .hot-link:hover,
+.hot-list .hot-link:hover,
+.today-card:hover,
+.category-card:hover,
+.era-card:hover,
+.kana-entry-card:hover {
+  border-color: color-mix(in srgb, var(--coral) 30%, var(--border));
+}
+
+/* 今日热词：只保留一条细珊瑚边框，去掉蝴蝶结 */
+.today-card {
+  border-color: color-mix(in srgb, var(--coral) 26%, var(--border));
+}
+
+.today-card::after {
+  content: none;
+}
+
+.today-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 0;
+  border-radius: 0;
+  background: none;
+  color: var(--coral-ink);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+}
+
+.today-label::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--coral);
+}
+
+.today-meta {
+  margin-top: 2px;
+}
+
+.word-card-foot {
+  padding-top: 4px;
+}
+
+.word-card-equivalent {
+  color: var(--text);
+  font-weight: 600;
+}
+
+/* 榜单：名次回归大号数字，不再用彩色方块 */
+.hot-meta {
+  margin-top: 2px;
+}
+
+.hot-rank,
+.hot-list .hot-rank {
+  flex: 0 0 auto;
+  display: block;
+  width: auto;
+  min-width: 2ch;
+  height: auto;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  color: #9c8d8e;
+  font-family: var(--font-sans);
+  font-size: 1.7rem;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.1;
+  text-align: right;
+}
+
+.hot-list .hot-rank {
+  min-width: 2.4ch;
+  padding-top: 2px;
+  font-size: 2.5rem;
+  line-height: 1.05;
+}
+
+.hot-grid > li:nth-child(1) .hot-rank,
+.hot-list > li:nth-child(1) .hot-rank {
+  background: none;
+  border-color: transparent;
+  color: var(--coral-deep);
+}
+
+.hot-grid > li:nth-child(2) .hot-rank,
+.hot-grid > li:nth-child(3) .hot-rank,
+.hot-grid > li:nth-child(n + 4) .hot-rank,
+.hot-list > li:nth-child(2) .hot-rank,
+.hot-list > li:nth-child(3) .hot-rank,
+.hot-list > li:nth-child(n + 4) .hot-rank {
+  background: none;
+  border-color: transparent;
+  color: var(--muted);
+}
+
+.hot-grid > li:nth-child(n + 4) .hot-rank,
+.hot-list > li:nth-child(n + 4) .hot-rank {
+  color: #9c8d8e;
+}
+
+/* --------------------------------------------------------------------------
+   examples-ui — LINE / 掲示板 风格例句
+   纯 CSS、无 JS、无外部图片与字体；figure + figcaption 提供示例语义
+   -------------------------------------------------------------------------- */
+
+.example-stack {
+  display: grid;
+  gap: 22px;
+  max-width: 600px;
+  margin-inline: auto;
+}
+
+.example-ui {
+  margin: 0;
+}
+
+.example-caption {
+  display: flex;
+  align-items: baseline;
+  gap: 7px;
+  margin: 0 0 8px;
+  color: #6b5f61;
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+}
+
+.example-index {
+  padding-bottom: 1px;
+  border-bottom: 1px solid var(--border-strong);
+  font-size: 0.68rem;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.06em;
+}
+
+/* --- LINE ---------------------------------------------------------------- */
+
+.line-window {
+  overflow: hidden;
+  color: #2a2520;
+  background: #eef2ee;
+  border: 1px solid #dfe5df;
+  border-radius: 18px;
+  box-shadow: 0 1px 2px rgba(51, 41, 43, 0.06);
+}
+
+.line-statusbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 5px 14px 2px;
+  color: #06231a;
+  background: #06c755;
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  font-variant-numeric: tabular-nums;
+}
+
+.line-signal {
+  display: inline-flex;
+  align-items: flex-end;
+  gap: 2px;
+}
+
+.line-signal i {
+  display: block;
+  width: 2px;
+  background: #06231a;
+  border-radius: 1px;
+  opacity: 0.7;
+}
+
+.line-signal i:nth-child(1) {
+  height: 4px;
+}
+
+.line-signal i:nth-child(2) {
+  height: 6px;
+}
+
+.line-signal i:nth-child(3) {
+  height: 8px;
+}
+
+.line-head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px 10px;
+  color: #06231a;
+  background: #06c755;
+}
+
+.line-back {
+  font-size: 1.1rem;
+  line-height: 1;
+  opacity: 0.85;
+}
+
+.line-avatar {
+  display: inline-grid;
+  place-items: center;
+  flex: 0 0 auto;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  color: #0b5a35;
+  background: #c6f4d8;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.line-avatar--sm {
+  width: 26px;
+  height: 26px;
+  font-size: 0.72rem;
+}
+
+.line-avatar--me {
+  color: #6b4a12;
+  background: #f6e7c9;
+}
+
+.line-contact {
+  font-size: 0.92rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.line-head-dots {
+  margin-left: auto;
+  font-size: 1rem;
+  letter-spacing: 0.12em;
+  opacity: 0.8;
+}
+
+.line-thread {
+  padding: 12px 12px 16px;
+  background: #eef2ee;
+}
+
+.line-day {
+  margin: 0 0 12px;
+  color: #5f6b61;
+  font-size: 0.64rem;
+  text-align: center;
+  letter-spacing: 0.08em;
+}
+
+.line-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.line-row:last-child {
+  margin-bottom: 0;
+}
+
+.line-row--out {
+  justify-content: flex-end;
+}
+
+.line-msg {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+  min-width: 0;
+  max-width: 82%;
+}
+
+.line-msg--out {
+  align-items: flex-end;
+}
+
+.line-bubble {
+  max-width: 100%;
+  margin: 0;
+  padding: 9px 12px;
+  font-size: 0.92rem;
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+}
+
+.line-bubble--in {
+  color: #2a2520;
+  background: #ffffff;
+  border: 1px solid #e0e6e0;
+  border-radius: 14px 14px 14px 4px;
+  box-shadow: 0 1px 1px rgba(51, 41, 43, 0.04);
+}
+
+.line-bubble--out {
+  color: #1d3327;
+  background: #d4f7c4;
+  border: 1px solid #b9e8a6;
+  border-radius: 14px 14px 4px 14px;
+}
+
+.line-stamp {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding-inline: 2px;
+  color: #5f6b61;
+  font-size: 0.6rem;
+  letter-spacing: 0.02em;
+  font-variant-numeric: tabular-nums;
+}
+
+.line-memo {
+  padding: 0 4px;
+  color: #5f5557;
+  border: 1px solid #d7ded7;
+  border-radius: 3px;
+  font-size: 0.58rem;
+  line-height: 1.5;
+}
+
+/* --- 掲示板 -------------------------------------------------------------- */
+
+.forum-window {
+  --forum-mono: "Osaka-Mono", "Hiragino Kaku Gothic ProN", "MS Gothic",
+    "Noto Sans Mono CJK JP", "Courier New", monospace;
+  overflow: hidden;
+  color: #2a2520;
+  background: #f7f1e3;
+  border: 1px solid #e2d7c0;
+  border-radius: 4px;
+  box-shadow: 0 1px 2px rgba(51, 41, 43, 0.05);
+}
+
+.forum-titlebar {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 6px 10px;
+  color: #6b6259;
+  background: #efe6d2;
+  border-bottom: 1px solid #e2d7c0;
+  font-family: var(--forum-mono);
+  font-size: 0.64rem;
+  letter-spacing: 0.06em;
+}
+
+.forum-list {
+  display: block;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.forum-post {
+  padding: 10px 12px 11px;
+}
+
+.forum-post + .forum-post {
+  border-top: 1px solid #e8dcc4;
+}
+
+.forum-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 2px 7px;
+  margin: 0 0 4px;
+  color: #6b6259;
+  font-family: var(--forum-mono);
+  font-size: 0.66rem;
+  line-height: 1.6;
+  letter-spacing: 0.01em;
+  overflow-wrap: anywhere;
+}
+
+.forum-no {
+  color: #4a4038;
+  font-weight: 700;
+}
+
+.forum-date {
+  font-variant-numeric: tabular-nums;
+}
+
+.forum-id {
+  opacity: 0.9;
+}
+
+.forum-body {
+  margin: 0;
+  color: #2a2520;
+  font-family: var(--forum-mono);
+  font-size: 0.9rem;
+  line-height: 1.75;
+  overflow-wrap: anywhere;
+}
+
+.forum-zh {
+  margin: 6px 0 0;
+  color: #6b6259;
+  font-size: 0.76rem;
+  line-height: 1.6;
+}
+
+.forum-post--reply .forum-body {
+  color: #4a4038;
+}
+
+.forum-reaction {
+  font-size: 0.88rem;
+}
+
+@media (min-width: 680px) {
+  .line-msg {
+    max-width: 74%;
+  }
+
+  .line-bubble {
+    font-size: 0.95rem;
+  }
+
+  .forum-body {
+    font-size: 0.94rem;
+  }
 }

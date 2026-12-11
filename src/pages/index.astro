@@ -50,7 +50,7 @@ const jsonLd = [
   jsonLd={jsonLd}
 >
   <section class="hero">
-    <p class="hero-eyebrow">✨ 日本流行语速查</p>
+    <p class="hero-eyebrow">日本流行语速查</p>
     <h1>
       <span class="hero-title-line">看不懂的日本流行语，</span>
       <span class="hero-title-accent">这里都有</span>
@@ -67,23 +67,21 @@ const jsonLd = [
       </div>
       <a class="today-card" href={withBase(wordPath(today.slug))}>
         <span class="today-main">
-          <span class="today-label">📌 今日热词</span>
+          <span class="today-label">今日热词</span>
           <span class="today-word" lang="ja">{today.word}</span>
           <span class="today-reading">
             <span lang="ja">{today.kana}</span>
             <span class="romaji">{today.romaji}</span>
           </span>
-          <span class="today-badges">
-            <span
-              class="status-badge"
-              style={`--status-color:${todayStatus.color};--status-bg:${todayStatus.bg}`}
-              title={todayStatus.description}
-            >{todayStatus.label}</span>
-            <span class="era-chip" title={`初出：${today.first_seen}`}>{today.era}</span>
-            <span
-              class="cat-chip"
-              style={`--cat-color:${todayCategory.color};--cat-bg:${todayCategory.bg}`}
-            >{todayCategory.nameZh}</span>
+          <span class="today-meta meta-line">
+            <span class="meta-status" data-status={todayStatus.slug} title={todayStatus.description}>
+              <span class="meta-status-dot" aria-hidden="true"></span>{todayStatus.label}
+              <span class="visually-hidden">（{todayStatus.description}）</span>
+            </span>
+            <span class="meta-sep" aria-hidden="true">·</span>
+            <span class="meta-plain" title={`初出：${today.first_seen}`}>{today.era}</span>
+            <span class="meta-sep" aria-hidden="true">·</span>
+            <span class="meta-plain">{todayCategory.nameZh}</span>
           </span>
         </span>
         <span class="today-side">

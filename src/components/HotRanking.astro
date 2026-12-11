@@ -40,17 +40,15 @@ const ListTag = ranked ? 'ol' : 'ul';
                   <span class="hot-kana" lang="ja">{word.kana}</span>
                 </span>
                 <span class="hot-meaning">{shortDefinition(word.meaning_zh)}</span>
-                <span class="hot-badges">
-                  <span
-                    class="status-badge"
-                    style={`--status-color:${status.color};--status-bg:${status.bg}`}
-                    title={status.description}
-                  >{status.label}</span>
-                  <span class="era-chip" title={`初出：${word.first_seen}`}>{word.era}</span>
-                  <span
-                    class="cat-chip"
-                    style={`--cat-color:${category.color};--cat-bg:${category.bg}`}
-                  >{category.nameZh}</span>
+                <span class="hot-meta meta-line">
+                  <span class="meta-status" data-status={status.slug} title={status.description}>
+                    <span class="meta-status-dot" aria-hidden="true"></span>{status.label}
+                    <span class="visually-hidden">（{status.description}）</span>
+                  </span>
+                  <span class="meta-sep" aria-hidden="true">·</span>
+                  <span class="meta-plain" title={`初出：${word.first_seen}`}>{word.era}</span>
+                  <span class="meta-sep" aria-hidden="true">·</span>
+                  <span class="meta-plain">{category.nameZh}</span>
                 </span>
               </span>
             </a>
