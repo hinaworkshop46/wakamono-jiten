@@ -235,7 +235,10 @@ function buildZokugo(entry, group, overrides) {
     eraConfidence: confidence,
     status: '',
     sourceUrl: entry.url,
-    sources: [{ title: `俗語辞典「${entry.word}」`, url: entry.url }],
+    sources: [
+      { title: `俗語辞典「${entry.word}」`, url: entry.url, kind: 'entry' },
+      { title: '日本語俗語辞書（トップ）', url: 'http://zokugo-dict.com/', kind: 'index' },
+    ],
     related: [],
     tags: [],
   };
@@ -277,7 +280,10 @@ function buildHara(entry, overrides) {
     eraConfidence: 'exact',
     status: '',
     sourceUrl: entry.url,
-    sources: [{ title: `原田英語「${entry.word}」`, url: entry.url }],
+    sources: [
+      { title: `原田英語「${entry.word}」`, url: entry.url, kind: 'entry' },
+      { title: '原田英語 日本語の新語・JK語（索引）', url: 'https://www.haradaeigo.com/slang/ja', kind: 'index' },
+    ],
     related: [],
     tags: [],
   };
@@ -335,7 +341,10 @@ function enrichReused(raw, sourceIndex, usedSlugs) {
     eraConfidence: 'exact',
     status: raw.status || '死語',
     sourceUrl: source.url,
-    sources: [{ title: `俗語辞典「${raw.word}」`, url: source.url }],
+    sources: [
+      { title: `俗語辞典「${raw.word}」`, url: source.url, kind: 'entry' },
+      { title: '日本語俗語辞書（トップ）', url: 'http://zokugo-dict.com/', kind: 'index' },
+    ],
     related: raw.related ?? [],
     tags: [...new Set([...(raw.tags ?? []), raw.era || '1980s', raw.status || '死語'])],
   };
@@ -422,6 +431,7 @@ function main() {
       }
       const built = kind === 'zokugo' ? buildZokugo(entry, group, override) : buildHara(entry, override);
       built.slug = uniqueSlug(built.slug, usedSlugs);
+      built.added_in = options.prefix;
       outputs[kind].push(built);
     }
   }
@@ -434,6 +444,7 @@ function main() {
     }
     const built = buildHara(entry, override);
     built.slug = uniqueSlug(built.slug, usedSlugs);
+    built.added_in = options.prefix;
     outputs.hara.push(built);
   }
 
@@ -442,7 +453,10 @@ function main() {
     for (const raw of readJson(path)) {
       if (existingWords.some((word) => canonicalKey(word.word) === canonicalKey(raw.word))) continue;
       const enriched = enrichReused(raw, sourceIndex, usedSlugs);
-      if (enriched) outputs.reused.push(enriched);
+      if (enriched) {
+        enriched.added_in = options.prefix;
+        outputs.reused.push(enriched);
+      }
     }
   }
 

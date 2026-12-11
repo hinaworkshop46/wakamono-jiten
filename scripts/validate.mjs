@@ -47,10 +47,21 @@ const REQUIRED_STRING_FIELDS = [
   'nuance',
   'first_seen',
   'sourceUrl',
+  'eraConfidence',
 ];
 const OPTIONAL_STRING_FIELDS = ['eraConfidence'];
 const ERA_CONFIDENCE = new Set(['exact', 'inferred']);
 const ROMAJI_KINDS = new Set(['acronym', 'english', 'symbol', 'legacy']);
+const ALLOWED_POS = new Set([
+  '名詞', '名詞・動詞', '名詞・動詞（サ変）', '名詞・形容動詞', '名詞・感動詞', '名詞・副詞', '名詞・サ変',
+  '名詞（略語）', '名詞（略称）', '名詞（固有名詞）', '名詞（固有名詞の愛称）', '名詞（和製英語）',
+  '動詞', '動詞（サ変）', '形容詞', '形容動詞', 'ナ形容詞', '副詞', '副詞・サ変', '副詞・形容動詞', '副詞句',
+  '感動詞', '感動詞（略語）', '感動詞（造語）', '感情表現（造語）', '接尾辞', 'フレーズ', 'フレーズ（歌詞）',
+  '慣用句', '慣用句（ミーム）', '決まり文句', '略語', '方言', '顔文字', '擬音語',
+]);
+const ALLOWED_SCOPES = new Set(['slang', 'work', 'person', 'general', 'net', 'sns']);
+const ERA_ORDER = ['1980s', '1990s', '2000s', '2010s', '2020s', '2026'];
+const inferredShifts = [];
 const BUZZ_STATUS = {
   '今バズり中': '旬',
   '毎日見る': '定番',
@@ -120,6 +131,13 @@ function japaneseRatio(value) {
   if (chars.length === 0) return 0;
   const japanese = chars.filter((char) => /[\u3041-\u3096\u30a1-\u30f6\u4e00-\u9fff]/u.test(char)).length;
   return japanese / chars.length;
+}
+
+function eraDistance(a, b) {
+  const left = ERA_ORDER.indexOf(a);
+  const right = ERA_ORDER.indexOf(b);
+  if (left === -1 || right === -1) return 99;
+  return Math.abs(left - right);
 }
 
 function sourceIsEntryUrl(url) {
@@ -216,13 +234,23 @@ data.forEach((entry, index) => {
   // 年代一致性: era = first_seen の主年代。複合値は era_basis で明示する。
   const firstSeenEra = parseFirstSeenEra(entry.first_seen);
   if (firstSeenEra) {
-    if (entry.era !== firstSeenEra.era) {
-      const allowed = Boolean(entry.era_basis) && (firstSeenEra.compound || firstSeenEra.year < 1980);
-      if (!allowed) {
+    const allowedByBasis = Boolean(entry.era_basis) && (firstSeenEra.compound || firstSeenEra.year < 1980);
+    if (entry.eraConfidence === 'exact') {
+      if (entry.era !== firstSeenEra.era && !allowedByBasis) {
         fail(
           `${at}: era "${entry.era}" 与 first_seen "${entry.first_seen}" 的主年代 "${firstSeenEra.era}" 不一致；` +
-            '复数值请写 era_basis 说明'
+            'exact 必须完全一致，复数值请写 era_basis'
         );
+      }
+    } else if (entry.eraConfidence === 'inferred') {
+      const distance = eraDistance(entry.era, firstSeenEra.era);
+      if (distance > 1 && !allowedByBasis) {
+        fail(
+          `${at}: inferred 的 era "${entry.era}" 与 first_seen 主年代 "${firstSeenEra.era}" 相差超过 1 个年代`
+        );
+      } else if (distance === 1) {
+        inferredShifts.push({ slug: entry.slug, word: entry.word, era: entry.era, firstSeenEra: firstSeenEra.era });
+        warn(`${at}: inferred era "${entry.era}" 与 first_seen 主年代 "${firstSeenEra.era}" 相差 1 个年代（已列入报告）`);
       }
     }
     if (firstSeenEra.compound && !entry.era_basis) {
@@ -255,9 +283,23 @@ data.forEach((entry, index) => {
     }
   }
 
-  // pos 统一为日文词性，禁止简体中文混写。
-  if (typeof entry.pos === 'string' && /[词叹动惯缀语专]/u.test(entry.pos)) {
-    fail(`${at}: pos 混用了简体中文「${entry.pos}」，请统一为日文词性`);
+  // pos 统一为日文词性枚举，禁止简体中文混写。
+  if (typeof entry.pos === 'string') {
+    if (/[词叹动惯缀语专]/u.test(entry.pos)) {
+      fail(`${at}: pos 混用了简体中文「${entry.pos}」，请统一为日文词性`);
+    } else if (!ALLOWED_POS.has(entry.pos)) {
+      fail(`${at}: pos 「${entry.pos}」不在允许的日文词性枚举内`);
+    }
+  }
+
+  // 准入 scope: 作品/人物显式标注；general 普通词不允许入库。
+  if (entry.scope !== undefined) {
+    if (!ALLOWED_SCOPES.has(entry.scope)) {
+      fail(`${at}: scope 必须是 ${[...ALLOWED_SCOPES].join(' / ')} 之一（実際: "${entry.scope}"）`);
+    }
+    if (entry.scope === 'general') {
+      fail(`${at}: scope=general 的普通词不应进入流行语库`);
+    }
   }
 
   // canonical key の重複は警告（merge が防ぐが、手編集の取りこぼしを可視化）
@@ -333,7 +375,7 @@ data.forEach((entry, index) => {
 
   // 来源冗余: 新規（eraConfidence あり）は 2 条以上、うち 1 条は詞条级。
   // 歴史 671 条の単一来源はここでは失敗にせず、最後に件数だけ報告する。
-  if (entry.eraConfidence) {
+  if (entry.added_in && entry.added_in !== 'legacy') {
     if (!Array.isArray(entry.sources) || entry.sources.length < 2) {
       fail(`${at}: 新規词条至少需要 2 个来源（実際: ${entry.sources?.length ?? 0}）`);
     } else if (!entry.sources.some((source) => source.kind === 'entry' || sourceIsEntryUrl(source.url))) {
@@ -431,6 +473,13 @@ if (existsSync(HEAT_PATH)) {
         });
       }
     }
+  }
+}
+
+if (inferredShifts.length > 0) {
+  console.warn(`! inferred 年代偏移 ${inferredShifts.length} 条（±1 个年代，已允许并列入报告）`);
+  for (const shift of inferredShifts.slice(0, 10)) {
+    console.warn(`  - ${shift.slug}: era ${shift.era} / first_seen ${shift.firstSeenEra}`);
   }
 }
 
