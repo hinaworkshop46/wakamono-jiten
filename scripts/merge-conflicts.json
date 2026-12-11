@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-11T14:34:40.581Z",
+  "generatedAt": "2026-12-11T14:41:01.267Z",
   "batchFiles": [
-    "scripts/batches/wave8-hara.json",
-    "scripts/batches/wave8-zokugo.json"
+    "scripts/batches/wave9-hara.json",
+    "scripts/batches/wave9-zokugo.json"
   ],
   "counts": {
     "added": 250,
