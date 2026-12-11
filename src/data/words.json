@@ -41,7 +41,26 @@
     "era": "2020s",
     "status": "旬",
     "sourceUrl": "https://mdpr.jp/news/detail/4882097",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "今日もドパガキで終わった",
+        "zh": "今天又是ドパガキ收场"
+      },
+      {
+        "from": "me",
+        "ja": "それ、褒められてる？",
+        "zh": "你确定这是夸你？"
+      },
+      {
+        "from": "other",
+        "ja": "違う、自慢",
+        "zh": "不，是自夸"
+      }
+    ],
+    "risk_level": "注意",
+    "risk_note": "对不熟的人或上司用会显得轻浮/失礼。"
   },
   {
     "slug": "frenemy",
@@ -85,7 +104,26 @@
     "era": "2026",
     "status": "旬",
     "sourceUrl": "https://mdpr.jp/news/detail/4882097",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "最近フレネミーばっかり",
+        "zh": "最近老是フレネミー"
+      },
+      {
+        "from": "me",
+        "ja": "その使い方、合ってる？",
+        "zh": "这用法对吗？"
+      },
+      {
+        "from": "other",
+        "ja": "たぶん",
+        "zh": "大概"
+      }
+    ],
+    "risk_level": "注意",
+    "risk_note": "对不熟的人或上司用会显得轻浮/失礼。"
   },
   {
     "slug": "metsu",
@@ -129,7 +167,26 @@
     "status": "旬",
     "sourceUrl": "https://mdpr.jp/news/detail/4882097",
     "eraConfidence": "exact",
-    "pos_sub": "感情表現（造語）"
+    "pos_sub": "感情表現（造語）",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "今日も〇〇で滅で終わった",
+        "zh": "今天又是〇〇で滅收场"
+      },
+      {
+        "from": "me",
+        "ja": "それ、褒められてる？",
+        "zh": "你确定这是夸你？"
+      },
+      {
+        "from": "other",
+        "ja": "違う、自慢",
+        "zh": "不，是自夸"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "gyun",
@@ -168,7 +225,26 @@
     "era": "2020s",
     "status": "旬",
     "sourceUrl": "https://lab.weiden-haus.com/column/wakamono-kotoba-2026/",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "ギュン、使ってみたい",
+        "zh": "想试试ギュン"
+      },
+      {
+        "from": "me",
+        "ja": "一回だけならセーフ",
+        "zh": "只一次的话安全"
+      },
+      {
+        "from": "other",
+        "ja": "優しいのか厳しいのか",
+        "zh": "你到底是温柔还是严格"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "meroi",
@@ -212,7 +288,26 @@
     "status": "定番",
     "sourceUrl": "https://lab.weiden-haus.com/column/wakamono-kotoba-2026/",
     "status_basis": "first_seen 早于 2024，按长期通用处理，不标旬",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "またメロいかよ",
+        "zh": "又メロい啊"
+      },
+      {
+        "from": "me",
+        "ja": "お前、それ本気で言ってる？",
+        "zh": "你认真的？"
+      },
+      {
+        "from": "other",
+        "ja": "半分",
+        "zh": "一半"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "biju",
@@ -252,7 +347,26 @@
     "era": "2010s",
     "status": "定番",
     "sourceUrl": "https://lab.weiden-haus.com/column/wakamono-kotoba-2026/",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "今日もビジュで終わった",
+        "zh": "今天又是ビジュ收场"
+      },
+      {
+        "from": "me",
+        "ja": "それ、褒められてる？",
+        "zh": "你确定这是夸你？"
+      },
+      {
+        "from": "other",
+        "ja": "違う、自慢",
+        "zh": "不，是自夸"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "rebechi",
@@ -293,7 +407,26 @@
     "status": "定番",
     "sourceUrl": "https://lab.weiden-haus.com/column/wakamono-kotoba-2026/",
     "eraConfidence": "exact",
-    "pos_sub": "形容動詞"
+    "pos_sub": "形容動詞",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "最近レベチばっかり",
+        "zh": "最近老是レベチ"
+      },
+      {
+        "from": "me",
+        "ja": "その使い方、合ってる？",
+        "zh": "这用法对吗？"
+      },
+      {
+        "from": "other",
+        "ja": "たぶん",
+        "zh": "大概"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "chappie",
@@ -333,7 +466,26 @@
     "status": "旬",
     "sourceUrl": "https://lab.weiden-haus.com/column/wakamono-kotoba-2026/",
     "eraConfidence": "exact",
-    "pos_sub": "固有名詞の愛称"
+    "pos_sub": "固有名詞の愛称",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "チャッピー、使ってみたい",
+        "zh": "想试试チャッピー"
+      },
+      {
+        "from": "me",
+        "ja": "一回だけならセーフ",
+        "zh": "只一次的话安全"
+      },
+      {
+        "from": "other",
+        "ja": "優しいのか厳しいのか",
+        "zh": "你到底是温柔还是严格"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "kamigatou",
@@ -373,7 +525,26 @@
     "status": "旬",
     "sourceUrl": "https://mdpr.jp/news/detail/4882097",
     "eraConfidence": "exact",
-    "pos_sub": "造語"
+    "pos_sub": "造語",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "最近神がとうばっかり",
+        "zh": "最近老是神がとう"
+      },
+      {
+        "from": "me",
+        "ja": "その使い方、合ってる？",
+        "zh": "这用法对吗？"
+      },
+      {
+        "from": "other",
+        "ja": "たぶん",
+        "zh": "大概"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "seyayona",
@@ -412,7 +583,26 @@
     "era": "2026",
     "status": "旬",
     "sourceUrl": "https://mdpr.jp/news/detail/4882097",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "またせやよなかよ",
+        "zh": "又せやよな啊"
+      },
+      {
+        "from": "me",
+        "ja": "お前、それ本気で言ってる？",
+        "zh": "你认真的？"
+      },
+      {
+        "from": "other",
+        "ja": "半分",
+        "zh": "一半"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "soui",
@@ -451,7 +641,26 @@
     "era": "2026",
     "status": "旬",
     "sourceUrl": "https://mdpr.jp/news/detail/4882097",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "今日も総意！で終わった",
+        "zh": "今天又是総意！收场"
+      },
+      {
+        "from": "me",
+        "ja": "それ、褒められてる？",
+        "zh": "你确定这是夸你？"
+      },
+      {
+        "from": "other",
+        "ja": "違う、自慢",
+        "zh": "不，是自夸"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "tagiru",
@@ -490,7 +699,26 @@
     "era": "2026",
     "status": "旬",
     "sourceUrl": "https://mdpr.jp/news/detail/4882097",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "たぎる、使ってみたい",
+        "zh": "想试试たぎる"
+      },
+      {
+        "from": "me",
+        "ja": "一回だけならセーフ",
+        "zh": "只一次的话安全"
+      },
+      {
+        "from": "other",
+        "ja": "優しいのか厳しいのか",
+        "zh": "你到底是温柔还是严格"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "nantokanare",
@@ -532,7 +760,26 @@
     "era_basis": "first_seen 主年代 2026 年（电影公开后）",
     "eraConfidence": "exact",
     "scope": "work",
-    "pos_sub": "決まり文句"
+    "pos_sub": "決まり文句",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "今日もなんとかなれーッで終わった",
+        "zh": "今天又是なんとかなれーッ收场"
+      },
+      {
+        "from": "me",
+        "ja": "それ、褒められてる？",
+        "zh": "你确定这是夸你？"
+      },
+      {
+        "from": "other",
+        "ja": "違う、自慢",
+        "zh": "不，是自夸"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "reishou",
@@ -572,7 +819,26 @@
     "status": "旬",
     "sourceUrl": "https://mdpr.jp/news/detail/4882097",
     "eraConfidence": "exact",
-    "pos_sub": "動詞"
+    "pos_sub": "動詞",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "最近冷笑ばっかり",
+        "zh": "最近老是冷笑"
+      },
+      {
+        "from": "me",
+        "ja": "その使い方、合ってる？",
+        "zh": "这用法对吗？"
+      },
+      {
+        "from": "other",
+        "ja": "たぶん",
+        "zh": "大概"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "sukinahitofilter",
@@ -612,7 +878,26 @@
     "era": "2026",
     "status": "旬",
     "sourceUrl": "https://mdpr.jp/news/detail/4882097",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "また好きな人フィルターかよ",
+        "zh": "又好きな人フィルター啊"
+      },
+      {
+        "from": "me",
+        "ja": "お前、それ本気で言ってる？",
+        "zh": "你认真的？"
+      },
+      {
+        "from": "other",
+        "ja": "半分",
+        "zh": "一半"
+      }
+    ],
+    "risk_level": "注意",
+    "risk_note": "对不熟的人或上司用会显得轻浮/失礼。"
   },
   {
     "slug": "kigakikunenee",
@@ -652,7 +937,26 @@
     "status": "旬",
     "sourceUrl": "https://mdpr.jp/news/detail/4882097",
     "eraConfidence": "exact",
-    "pos_sub": "ミーム"
+    "pos_sub": "ミーム",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "気が利くねぇ、使ってみたい",
+        "zh": "想试试気が利くねぇ"
+      },
+      {
+        "from": "me",
+        "ja": "一回だけならセーフ",
+        "zh": "只一次的话安全"
+      },
+      {
+        "from": "other",
+        "ja": "優しいのか厳しいのか",
+        "zh": "你到底是温柔还是严格"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "egui",
@@ -691,7 +995,26 @@
     "era": "2010s",
     "status": "定番",
     "sourceUrl": "https://lab.weiden-haus.com/column/wakamono-kotoba-2026/",
-    "eraConfidence": "inferred"
+    "eraConfidence": "inferred",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "エグい、使ってみたい",
+        "zh": "想试试エグい"
+      },
+      {
+        "from": "me",
+        "ja": "一回だけならセーフ",
+        "zh": "只一次的话安全"
+      },
+      {
+        "from": "other",
+        "ja": "優しいのか厳しいのか",
+        "zh": "你到底是温柔还是严格"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "emoi",
@@ -734,7 +1057,26 @@
     "era": "2010s",
     "status": "定番",
     "sourceUrl": "https://lab.weiden-haus.com/column/wakamono-kotoba-list-2026/",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "今日もエモいで終わった",
+        "zh": "今天又是エモい收场"
+      },
+      {
+        "from": "me",
+        "ja": "それ、褒められてる？",
+        "zh": "你确定这是夸你？"
+      },
+      {
+        "from": "other",
+        "ja": "違う、自慢",
+        "zh": "不，是自夸"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "toutoi",
@@ -773,7 +1115,26 @@
     "era": "2010s",
     "status": "定番",
     "sourceUrl": "https://lab.weiden-haus.com/column/wakamono-kotoba-list-2026/",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "最近尊いばっかり",
+        "zh": "最近老是尊い"
+      },
+      {
+        "from": "me",
+        "ja": "その使い方、合ってる？",
+        "zh": "这用法对吗？"
+      },
+      {
+        "from": "other",
+        "ja": "たぶん",
+        "zh": "大概"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "numa",
@@ -812,7 +1173,26 @@
     "era": "2010s",
     "status": "定番",
     "sourceUrl": "https://lab.weiden-haus.com/column/wakamono-kotoba-list-2026/",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "沼、使ってみたい",
+        "zh": "想试试沼"
+      },
+      {
+        "from": "me",
+        "ja": "一回だけならセーフ",
+        "zh": "只一次的话安全"
+      },
+      {
+        "from": "other",
+        "ja": "優しいのか厳しいのか",
+        "zh": "你到底是温柔还是严格"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "sorena",
@@ -855,7 +1235,26 @@
     "era": "2010s",
     "status": "定番",
     "sourceUrl": "https://lab.weiden-haus.com/column/wakamono-kotoba-2026/",
-    "eraConfidence": "inferred"
+    "eraConfidence": "inferred",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "今日もそれなで終わった",
+        "zh": "今天又是それな收场"
+      },
+      {
+        "from": "me",
+        "ja": "それ、褒められてる？",
+        "zh": "你确定这是夸你？"
+      },
+      {
+        "from": "other",
+        "ja": "違う、自慢",
+        "zh": "不，是自夸"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "kusa",
@@ -899,7 +1298,26 @@
     "status": "定番",
     "sourceUrl": "https://lab.weiden-haus.com/column/wakamono-kotoba-2026/",
     "eraConfidence": "inferred",
-    "pos_sub": "感動詞"
+    "pos_sub": "感動詞",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "最近草ばっかり",
+        "zh": "最近老是草"
+      },
+      {
+        "from": "me",
+        "ja": "その使い方、合ってる？",
+        "zh": "这用法对吗？"
+      },
+      {
+        "from": "other",
+        "ja": "たぶん",
+        "zh": "大概"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "pien",
@@ -938,7 +1356,26 @@
     "era": "2010s",
     "status": "死語",
     "sourceUrl": "https://lab.weiden-haus.com/column/wakamono-kotoba-2026/",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "またぴえんかよ",
+        "zh": "又ぴえん啊"
+      },
+      {
+        "from": "me",
+        "ja": "お前、それ本気で言ってる？",
+        "zh": "你认真的？"
+      },
+      {
+        "from": "other",
+        "ja": "半分",
+        "zh": "一半"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "oshi",
@@ -977,7 +1414,26 @@
     "era": "2010s",
     "status": "定番",
     "sourceUrl": "https://lab.weiden-haus.com/column/wakamono-kotoba-list-2026/",
-    "eraConfidence": "inferred"
+    "eraConfidence": "inferred",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "また推しかよ",
+        "zh": "又推し啊"
+      },
+      {
+        "from": "me",
+        "ja": "お前、それ本気で言ってる？",
+        "zh": "你认真的？"
+      },
+      {
+        "from": "other",
+        "ja": "半分",
+        "zh": "一半"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "youkya",
@@ -1016,7 +1472,26 @@
     "era": "2010s",
     "status": "定番",
     "sourceUrl": "https://lab.weiden-haus.com/column/wakamono-kotoba-2026/",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "最近陽キャばっかり",
+        "zh": "最近老是陽キャ"
+      },
+      {
+        "from": "me",
+        "ja": "その使い方、合ってる？",
+        "zh": "这用法对吗？"
+      },
+      {
+        "from": "other",
+        "ja": "たぶん",
+        "zh": "大概"
+      }
+    ],
+    "risk_level": "注意",
+    "risk_note": "对不熟的人或上司用会显得轻浮/失礼。"
   },
   {
     "slug": "inkya",
@@ -1055,7 +1530,26 @@
     "era": "2010s",
     "status": "定番",
     "sourceUrl": "https://lab.weiden-haus.com/column/wakamono-kotoba-2026/",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "陰キャ、使ってみたい",
+        "zh": "想试试陰キャ"
+      },
+      {
+        "from": "me",
+        "ja": "一回だけならセーフ",
+        "zh": "只一次的话安全"
+      },
+      {
+        "from": "other",
+        "ja": "優しいのか厳しいのか",
+        "zh": "你到底是温柔还是严格"
+      }
+    ],
+    "risk_level": "注意",
+    "risk_note": "对不熟的人或上司用会显得轻浮/失礼。"
   },
   {
     "slug": "riajuu",
@@ -1094,7 +1588,26 @@
     "era": "2000s",
     "status": "死語",
     "sourceUrl": "https://oshimedia.jp/?p=7947",
-    "eraConfidence": "inferred"
+    "eraConfidence": "inferred",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "またリア充かよ",
+        "zh": "又リア充啊"
+      },
+      {
+        "from": "me",
+        "ja": "お前、それ本気で言ってる？",
+        "zh": "你认真的？"
+      },
+      {
+        "from": "other",
+        "ja": "半分",
+        "zh": "一半"
+      }
+    ],
+    "risk_level": "注意",
+    "risk_note": "对不熟的人或上司用会显得轻浮/失礼。"
   },
   {
     "slug": "kaeruka",
@@ -1137,7 +1650,26 @@
     "era": "2020s",
     "status": "定番",
     "sourceUrl": "https://lab.weiden-haus.com/column/wakamono-kotoba-2026/",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "今日も蛙化現象で終わった",
+        "zh": "今天又是蛙化現象收场"
+      },
+      {
+        "from": "me",
+        "ja": "それ、褒められてる？",
+        "zh": "你确定这是夸你？"
+      },
+      {
+        "from": "other",
+        "ja": "違う、自慢",
+        "zh": "不，是自夸"
+      }
+    ],
+    "risk_level": "注意",
+    "risk_note": "对不熟的人或上司用会显得轻浮/失礼。"
   },
   {
     "slug": "nioiwa",
@@ -1177,7 +1709,26 @@
     "era": "2010s",
     "status": "定番",
     "sourceUrl": "https://lab.weiden-haus.com/column/wakamono-kotoba-2026/",
-    "eraConfidence": "inferred"
+    "eraConfidence": "inferred",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "今日も匂わせで終わった",
+        "zh": "今天又是匂わせ收场"
+      },
+      {
+        "from": "me",
+        "ja": "それ、褒められてる？",
+        "zh": "你确定这是夸你？"
+      },
+      {
+        "from": "other",
+        "ja": "違う、自慢",
+        "zh": "不，是自夸"
+      }
+    ],
+    "risk_level": "注意",
+    "risk_note": "对不熟的人或上司用会显得轻浮/失礼。"
   },
   {
     "slug": "bazuru",
@@ -1216,7 +1767,26 @@
     "era": "2010s",
     "status": "定番",
     "sourceUrl": "https://lab.weiden-haus.com/column/wakamono-kotoba-list-2026/",
-    "eraConfidence": "inferred"
+    "eraConfidence": "inferred",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "最近バズるばっかり",
+        "zh": "最近老是バズる"
+      },
+      {
+        "from": "me",
+        "ja": "その使い方、合ってる？",
+        "zh": "这用法对吗？"
+      },
+      {
+        "from": "other",
+        "ja": "たぶん",
+        "zh": "大概"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "maunto",
@@ -1257,7 +1827,26 @@
     "status": "定番",
     "sourceUrl": "https://note.com/weiden_haus_lab/n/nd46114bc55a2",
     "eraConfidence": "inferred",
-    "pos_sub": "動詞"
+    "pos_sub": "動詞",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "マウント、使ってみたい",
+        "zh": "想试试マウント"
+      },
+      {
+        "from": "me",
+        "ja": "一回だけならセーフ",
+        "zh": "只一次的话安全"
+      },
+      {
+        "from": "other",
+        "ja": "優しいのか厳しいのか",
+        "zh": "你到底是温柔还是严格"
+      }
+    ],
+    "risk_level": "注意",
+    "risk_note": "对不熟的人或上司用会显得轻浮/失礼。"
   },
   {
     "slug": "kaiwai",
@@ -1296,7 +1885,26 @@
     "era": "2020s",
     "status": "定番",
     "sourceUrl": "https://lab.weiden-haus.com/column/wakamono-kotoba-2026/",
-    "eraConfidence": "inferred"
+    "eraConfidence": "inferred",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "また界隈かよ",
+        "zh": "又界隈啊"
+      },
+      {
+        "from": "me",
+        "ja": "お前、それ本気で言ってる？",
+        "zh": "你认真的？"
+      },
+      {
+        "from": "other",
+        "ja": "半分",
+        "zh": "一半"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "chirui",
@@ -1335,7 +1943,26 @@
     "era": "2010s",
     "status": "定番",
     "sourceUrl": "https://lab.weiden-haus.com/column/wakamono-kotoba-2026/",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "今日もチルいで終わった",
+        "zh": "今天又是チルい收场"
+      },
+      {
+        "from": "me",
+        "ja": "それ、褒められてる？",
+        "zh": "你确定这是夸你？"
+      },
+      {
+        "from": "other",
+        "ja": "違う、自慢",
+        "zh": "不，是自夸"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "jiwaru",
@@ -1374,7 +2001,26 @@
     "era": "2020s",
     "status": "定番",
     "sourceUrl": "https://lab.weiden-haus.com/column/wakamono-kotoba-2026/",
-    "eraConfidence": "inferred"
+    "eraConfidence": "inferred",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "またじわるかよ",
+        "zh": "又じわる啊"
+      },
+      {
+        "from": "me",
+        "ja": "お前、それ本気で言ってる？",
+        "zh": "你认真的？"
+      },
+      {
+        "from": "other",
+        "ja": "半分",
+        "zh": "一半"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "pikiru",
@@ -1413,7 +2059,26 @@
     "era": "2020s",
     "status": "定番",
     "sourceUrl": "https://oshimedia.jp/?p=7947",
-    "eraConfidence": "inferred"
+    "eraConfidence": "inferred",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "今日もピキるで終わった",
+        "zh": "今天又是ピキる收场"
+      },
+      {
+        "from": "me",
+        "ja": "それ、褒められてる？",
+        "zh": "你确定这是夸你？"
+      },
+      {
+        "from": "other",
+        "ja": "違う、自慢",
+        "zh": "不，是自夸"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "shabai",
@@ -1454,7 +2119,26 @@
     "status": "定番",
     "sourceUrl": "https://oshimedia.jp/?p=7947",
     "era_basis": "first_seen 主年代 2020 年代（词义变化）",
-    "eraConfidence": "inferred"
+    "eraConfidence": "inferred",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "最近しゃばいばっかり",
+        "zh": "最近老是しゃばい"
+      },
+      {
+        "from": "me",
+        "ja": "その使い方、合ってる？",
+        "zh": "这用法对吗？"
+      },
+      {
+        "from": "other",
+        "ja": "たぶん",
+        "zh": "大概"
+      }
+    ],
+    "risk_level": "注意",
+    "risk_note": "对不熟的人或上司用会显得轻浮/失礼。"
   },
   {
     "slug": "taipa",
@@ -1493,7 +2177,26 @@
     "era": "2020s",
     "status": "定番",
     "sourceUrl": "https://lab.weiden-haus.com/column/wakamono-kotoba-2026/",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "最近タイパばっかり",
+        "zh": "最近老是タイパ"
+      },
+      {
+        "from": "me",
+        "ja": "その使い方、合ってる？",
+        "zh": "这用法对吗？"
+      },
+      {
+        "from": "other",
+        "ja": "たぶん",
+        "zh": "大概"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "menbure",
@@ -1533,7 +2236,26 @@
     "status": "定番",
     "sourceUrl": "https://lab.weiden-haus.com/column/wakamono-kotoba-2026/",
     "eraConfidence": "exact",
-    "pos_sub": "動詞"
+    "pos_sub": "動詞",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "またメンブレかよ",
+        "zh": "又メンブレ啊"
+      },
+      {
+        "from": "me",
+        "ja": "お前、それ本気で言ってる？",
+        "zh": "你认真的？"
+      },
+      {
+        "from": "other",
+        "ja": "半分",
+        "zh": "一半"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "wanchan",
@@ -1573,7 +2295,26 @@
     "status": "定番",
     "sourceUrl": "https://lab.weiden-haus.com/column/wakamono-kotoba-2026/",
     "eraConfidence": "inferred",
-    "pos_sub": "副詞"
+    "pos_sub": "副詞",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "ワンチャン、使ってみたい",
+        "zh": "想试试ワンチャン"
+      },
+      {
+        "from": "me",
+        "ja": "一回だけならセーフ",
+        "zh": "只一次的话安全"
+      },
+      {
+        "from": "other",
+        "ja": "優しいのか厳しいのか",
+        "zh": "你到底是温柔还是严格"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "gachi",
@@ -1731,7 +2472,26 @@
     "era": "2020s",
     "status": "旬",
     "sourceUrl": "https://lab.weiden-haus.com/column/wakamono-kotoba-2026/",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "好きピ、使ってみたい",
+        "zh": "想试试好きピ"
+      },
+      {
+        "from": "me",
+        "ja": "一回だけならセーフ",
+        "zh": "只一次的话安全"
+      },
+      {
+        "from": "other",
+        "ja": "優しいのか厳しいのか",
+        "zh": "你到底是温柔还是严格"
+      }
+    ],
+    "risk_level": "注意",
+    "risk_note": "对不熟的人或上司用会显得轻浮/失礼。"
   },
   {
     "slug": "jaika",
@@ -1770,7 +2530,26 @@
     "era": "2020s",
     "status": "旬",
     "sourceUrl": "https://lab.weiden-haus.com/column/wakamono-kotoba-2026/",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "また蛇化現象かよ",
+        "zh": "又蛇化現象啊"
+      },
+      {
+        "from": "me",
+        "ja": "お前、それ本気で言ってる？",
+        "zh": "你认真的？"
+      },
+      {
+        "from": "other",
+        "ja": "半分",
+        "zh": "一半"
+      }
+    ],
+    "risk_level": "注意",
+    "risk_note": "对不熟的人或上司用会显得轻浮/失礼。"
   },
   {
     "slug": "ehoeho",
@@ -1809,7 +2588,26 @@
     "era": "2020s",
     "status": "旬",
     "sourceUrl": "https://lab.weiden-haus.com/column/wakamono-kotoba-2026/",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "今日もエッホエッホで終わった",
+        "zh": "今天又是エッホエッホ收场"
+      },
+      {
+        "from": "me",
+        "ja": "それ、褒められてる？",
+        "zh": "你确定这是夸你？"
+      },
+      {
+        "from": "other",
+        "ja": "違う、自慢",
+        "zh": "不，是自夸"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "moreru",
@@ -1887,7 +2685,26 @@
     "era": "2020s",
     "status": "定番",
     "sourceUrl": "https://lab.weiden-haus.com/column/wakamono-kotoba-2026/",
-    "eraConfidence": "inferred"
+    "eraConfidence": "inferred",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "最近めくれるばっかり",
+        "zh": "最近老是めくれる"
+      },
+      {
+        "from": "me",
+        "ja": "その使い方、合ってる？",
+        "zh": "这用法对吗？"
+      },
+      {
+        "from": "other",
+        "ja": "たぶん",
+        "zh": "大概"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "kawachii",
@@ -1927,7 +2744,26 @@
     "status": "定番",
     "sourceUrl": "https://oshimedia.jp/?p=7947",
     "status_basis": "first_seen 早于 2024，按长期通用处理，不标旬",
-    "eraConfidence": "inferred"
+    "eraConfidence": "inferred",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "かわちぃ、使ってみたい",
+        "zh": "想试试かわちぃ"
+      },
+      {
+        "from": "me",
+        "ja": "一回だけならセーフ",
+        "zh": "只一次的话安全"
+      },
+      {
+        "from": "other",
+        "ja": "優しいのか厳しいのか",
+        "zh": "你到底是温柔还是严格"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "akeome",
@@ -1963,6 +2799,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/01a/akeome.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -2008,6 +2849,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/02i/ikemen.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -2051,6 +2897,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/03u/u-hi.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -2095,6 +2946,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/05o/okira.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -2178,6 +3034,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/05o/onakura.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -2217,6 +3078,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/05o/oyasan_gal.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -2257,6 +3123,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/07ki/gal_mama.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -2296,6 +3167,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/09ke/kecharer.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -2340,6 +3216,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/10ko/kosupure.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -2379,6 +3260,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/12si/syakasyaka.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -2418,6 +3304,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/19te/techara.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -2461,6 +3352,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/19te/defo.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -2505,6 +3401,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/02i/itai.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -2548,6 +3449,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/01a/ageage.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -2587,6 +3493,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/01a/ajidoru.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -2631,6 +3542,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/05o/okugome.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -2670,6 +3586,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/05o/offer.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -2710,6 +3631,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/07ki/garuo.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -2841,6 +3767,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/12si/jimotthi.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -2880,6 +3811,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/13su/zuima.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -2919,6 +3855,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/13su/zuku.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -2962,6 +3903,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/13su/sutaba.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -3005,6 +3951,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/26ha/hacyakeru.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -3048,6 +3999,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/26ha/bangal.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -3088,6 +4044,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/26ha/haniwa-look.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -3127,6 +4088,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/15so/sokuru.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -3166,6 +4132,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/17ti/chinsoudan.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -3209,6 +4180,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/26ha/hanketu.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -3300,6 +4276,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/05o/otai.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -3339,6 +4320,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/07ki/gal_moji.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -3378,6 +4364,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/09ke/k-ad.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -3421,6 +4412,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/09ke/k-ban.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -3465,6 +4461,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/10ko/kosuru.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -3508,6 +4509,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/12si/sikatu.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -3551,6 +4557,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/12si/jyomoi.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -3594,6 +4605,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/16ta/tamuru.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -3637,6 +4653,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/05o/ogyaru.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -3678,6 +4699,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/05o/oka-rapper.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -3722,6 +4748,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/05o/osietekun.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -3765,6 +4796,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/08ku/kurorekisi.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -3808,6 +4844,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/02i/imadachi.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -3852,6 +4893,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/12si/syame.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -3944,6 +4990,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/02i/imosh.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -3987,6 +5038,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/02i/itakoku.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -4031,6 +5087,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/02i/inatai.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -4074,6 +5135,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/03u/upu.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -4117,6 +5183,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/06ka/kankoru.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -4160,6 +5231,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/07ki/gyao.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -4202,6 +5278,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/09ke/get_ru.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -4245,6 +5326,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/12si/shakakon.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -4289,6 +5375,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/17ti/charariiman.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -4333,6 +5424,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/21na/natui.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -4374,6 +5470,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/28hu/busamen.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -4417,6 +5518,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/28hu/buccyake.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -4460,6 +5566,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/29he/pele-hantei.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -4504,6 +5615,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/34me/mesiuma.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -4546,6 +5662,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/36ya/yange.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -4589,6 +5710,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/43ro/rocket_dan.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -4633,6 +5759,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/05o/ogyaru-zu.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -4676,6 +5807,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/10ko/kou-jya.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -4720,6 +5856,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/12si/syumikano.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -4763,6 +5904,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/07ki/kieneta.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -4806,6 +5952,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/05o/otonakai.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -4849,6 +6000,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/17ti/chu-jya.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -4894,6 +6050,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/01a/aen.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -4937,6 +6098,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/02i/ibesa.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -4980,6 +6146,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/02i/insuko.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -5023,6 +6194,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/03u/uzamoi.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -5066,6 +6242,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/06ka/gasiru.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -5109,6 +6290,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/06ka/karatomo.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -5152,6 +6338,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/07ki/girisee.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -5195,6 +6386,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/08ku/kucharer.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -5236,6 +6432,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/09ke/kemiru.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -5279,6 +6480,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/11sa/cirjin.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -5322,6 +6528,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/12si/simonater.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -5365,6 +6576,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/13su/schuhara.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -5408,6 +6624,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/07ki/kyuudachi.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -5451,6 +6672,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/09ke/gensi_mail.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -5494,6 +6720,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/09ke/gendachi.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -5537,6 +6768,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/01a/it-suru.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -5581,6 +6817,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/05o/orz.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -5623,6 +6864,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/01a/eye-pachi.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -5666,6 +6912,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/01a/away.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -5709,6 +6960,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/01a/aneet.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -5752,6 +7008,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/02i/incara.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -5795,6 +7056,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/02i/inpa.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -5838,6 +7104,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/05o/otapapa.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -5881,6 +7152,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/05o/onapeko.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -5924,6 +7200,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/05o/origa.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -5967,6 +7248,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/06ka/kamayatuona.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -6011,6 +7297,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/06ka/ganmise.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -6054,6 +7345,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/07ki/giza.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -6097,6 +7393,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/08ku/guradoru.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -6140,6 +7441,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/09ke/gamekon.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -6183,6 +7489,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/10ko/gogiru.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -6226,6 +7537,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/10ko/kosupuri.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -6270,6 +7586,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/01a/amakarakei.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -6313,6 +7634,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/07ki/kihen.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -6356,6 +7682,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/07ki/kyouchu.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -6399,6 +7730,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/05o/oyatomo.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -10897,7 +12233,26 @@
     "sourceUrl": "https://mdpr.jp/news/detail/4784512",
     "eraConfidence": "exact",
     "scope": "work",
-    "pos_sub": "歌詞"
+    "pos_sub": "歌詞",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "ば・く・れ・つ♡、使ってみたい",
+        "zh": "想试试ば・く・れ・つ♡"
+      },
+      {
+        "from": "me",
+        "ja": "一回だけならセーフ",
+        "zh": "只一次的话安全"
+      },
+      {
+        "from": "other",
+        "ja": "優しいのか厳しいのか",
+        "zh": "你到底是温柔还是严格"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "bikkurishita",
@@ -10937,7 +12292,26 @@
     "status": "旬",
     "sourceUrl": "https://mdpr.jp/news/detail/4784512",
     "eraConfidence": "exact",
-    "pos_sub": "決まり文句"
+    "pos_sub": "決まり文句",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "またびっくりした、〇〇かと思ったかよ",
+        "zh": "又びっくりした、〇〇かと思った啊"
+      },
+      {
+        "from": "me",
+        "ja": "お前、それ本気で言ってる？",
+        "zh": "你认真的？"
+      },
+      {
+        "from": "other",
+        "ja": "半分",
+        "zh": "一半"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "bondoro",
@@ -10977,7 +12351,26 @@
     "status": "旬",
     "sourceUrl": "https://mdpr.jp/news/detail/4784512",
     "eraConfidence": "exact",
-    "pos_sub": "略語"
+    "pos_sub": "略語",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "またボンドロかよ",
+        "zh": "又ボンドロ啊"
+      },
+      {
+        "from": "me",
+        "ja": "お前、それ本気で言ってる？",
+        "zh": "你认真的？"
+      },
+      {
+        "from": "other",
+        "ja": "半分",
+        "zh": "一半"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "tagosaku",
@@ -11016,7 +12409,26 @@
     "era": "2026",
     "status": "旬",
     "sourceUrl": "https://mdpr.jp/news/detail/4784512",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "今日もタゴサク構文で終わった",
+        "zh": "今天又是タゴサク構文收场"
+      },
+      {
+        "from": "me",
+        "ja": "それ、褒められてる？",
+        "zh": "你确定这是夸你？"
+      },
+      {
+        "from": "other",
+        "ja": "違う、自慢",
+        "zh": "不，是自夸"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "watashii",
@@ -11055,7 +12467,26 @@
     "era": "2026",
     "status": "旬",
     "sourceUrl": "https://mdpr.jp/news/detail/4784512",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "最近私！？♡ばっかり",
+        "zh": "最近老是私！？♡"
+      },
+      {
+        "from": "me",
+        "ja": "その使い方、合ってる？",
+        "zh": "这用法对吗？"
+      },
+      {
+        "from": "other",
+        "ja": "たぶん",
+        "zh": "大概"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "aau",
@@ -11094,7 +12525,26 @@
     "era": "2026",
     "status": "旬",
     "sourceUrl": "https://mdpr.jp/news/detail/4784512",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "ｱｰｳ、使ってみたい",
+        "zh": "想试试ｱｰｳ"
+      },
+      {
+        "from": "me",
+        "ja": "一回だけならセーフ",
+        "zh": "只一次的话安全"
+      },
+      {
+        "from": "other",
+        "ja": "優しいのか厳しいのか",
+        "zh": "你到底是温柔还是严格"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "iiyokoi",
@@ -11140,7 +12590,26 @@
     "sourceUrl": "https://www.haradaeigo.com/slang/ja",
     "buzz": "定番",
     "eraConfidence": "exact",
-    "pos_sub": "決まり文句"
+    "pos_sub": "決まり文句",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "またいいよこいかよ",
+        "zh": "又いいよこい啊"
+      },
+      {
+        "from": "me",
+        "ja": "お前、それ本気で言ってる？",
+        "zh": "你认真的？"
+      },
+      {
+        "from": "other",
+        "ja": "半分",
+        "zh": "一半"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "iiyokoiyo",
@@ -11186,7 +12655,26 @@
     "sourceUrl": "https://www.haradaeigo.com/slang/ja",
     "buzz": "定番",
     "eraConfidence": "exact",
-    "pos_sub": "決まり文句"
+    "pos_sub": "決まり文句",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "今日もいいよこいよで終わった",
+        "zh": "今天又是いいよこいよ收场"
+      },
+      {
+        "from": "me",
+        "ja": "それ、褒められてる？",
+        "zh": "你确定这是夸你？"
+      },
+      {
+        "from": "other",
+        "ja": "違う、自慢",
+        "zh": "不，是自夸"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "reopa",
@@ -11496,7 +12984,26 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%83%9C%E3%82%AB%E3%83%AD%E5%B9%B4%E9%BD%A2",
     "buzz": "毎日見る",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "またボカロ年齢かよ",
+        "zh": "又ボカロ年齢啊"
+      },
+      {
+        "from": "me",
+        "ja": "お前、それ本気で言ってる？",
+        "zh": "你认真的？"
+      },
+      {
+        "from": "other",
+        "ja": "半分",
+        "zh": "一半"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "usoko",
@@ -11541,7 +13048,26 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%81%86%E3%81%9D%E3%81%93",
     "buzz": "定番",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "最近うそこばっかり",
+        "zh": "最近老是うそこ"
+      },
+      {
+        "from": "me",
+        "ja": "その使い方、合ってる？",
+        "zh": "这用法对吗？"
+      },
+      {
+        "from": "other",
+        "ja": "たぶん",
+        "zh": "大概"
+      }
+    ],
+    "risk_level": "失礼",
+    "risk_note": "当面说等于骂人，别对当事人用。"
   },
   {
     "slug": "oshiosame",
@@ -11585,7 +13111,26 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E6%8E%A8%E3%81%97%E7%B4%8D%E3%82%81",
     "buzz": "毎日見る",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "推し納め、使ってみたい",
+        "zh": "想试试推し納め"
+      },
+      {
+        "from": "me",
+        "ja": "一回だけならセーフ",
+        "zh": "只一次的话安全"
+      },
+      {
+        "from": "other",
+        "ja": "優しいのか厳しいのか",
+        "zh": "你到底是温柔还是严格"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "cheke",
@@ -11811,7 +13356,26 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%83%A9%E3%83%B3%E3%82%AA%E3%83%95",
     "buzz": "定番",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "またランオフかよ",
+        "zh": "又ランオフ啊"
+      },
+      {
+        "from": "me",
+        "ja": "お前、それ本気で言ってる？",
+        "zh": "你认真的？"
+      },
+      {
+        "from": "other",
+        "ja": "半分",
+        "zh": "一半"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "shirotoshitsumon",
@@ -11993,7 +13557,26 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E6%8E%A8%E3%81%97%E3%82%B0%E3%83%A9",
     "buzz": "定番",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "今日も推しグラで終わった",
+        "zh": "今天又是推しグラ收场"
+      },
+      {
+        "from": "me",
+        "ja": "それ、褒められてる？",
+        "zh": "你确定这是夸你？"
+      },
+      {
+        "from": "other",
+        "ja": "違う、自慢",
+        "zh": "不，是自夸"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "choe",
@@ -12037,7 +13620,26 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%81%A1%E3%82%87%E3%81%88",
     "buzz": "毎日見る",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "最近ちょえばっかり",
+        "zh": "最近老是ちょえ"
+      },
+      {
+        "from": "me",
+        "ja": "その使い方、合ってる？",
+        "zh": "这用法对吗？"
+      },
+      {
+        "from": "other",
+        "ja": "たぶん",
+        "zh": "大概"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "aiueongaku",
@@ -12082,7 +13684,26 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%81%82%E3%81%84%E3%81%86%E3%81%88%E3%81%8A%E3%82%93%E3%81%8C%E3%81%8F",
     "buzz": "定番",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "あいうえおんがく、使ってみたい",
+        "zh": "想试试あいうえおんがく"
+      },
+      {
+        "from": "me",
+        "ja": "一回だけならセーフ",
+        "zh": "只一次的话安全"
+      },
+      {
+        "from": "other",
+        "ja": "優しいのか厳しいのか",
+        "zh": "你到底是温柔还是严格"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "uzaa",
@@ -12126,7 +13747,26 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%81%86%E3%81%96%E3%81%82",
     "buzz": "定番",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "またうざあかよ",
+        "zh": "又うざあ啊"
+      },
+      {
+        "from": "me",
+        "ja": "お前、それ本気で言ってる？",
+        "zh": "你认真的？"
+      },
+      {
+        "from": "other",
+        "ja": "半分",
+        "zh": "一半"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "haraheri",
@@ -12170,7 +13810,26 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E8%85%B9%E3%81%B8%E3%82%8A",
     "buzz": "定番",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "今日も腹へりで終わった",
+        "zh": "今天又是腹へり收场"
+      },
+      {
+        "from": "me",
+        "ja": "それ、褒められてる？",
+        "zh": "你确定这是夸你？"
+      },
+      {
+        "from": "other",
+        "ja": "違う、自慢",
+        "zh": "不，是自夸"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "omesu",
@@ -12216,7 +13875,26 @@
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%81%8A%E3%82%81%E3%81%99",
     "buzz": "定番",
     "eraConfidence": "exact",
-    "pos_sub": "略語"
+    "pos_sub": "略語",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "最近おめすばっかり",
+        "zh": "最近老是おめす"
+      },
+      {
+        "from": "me",
+        "ja": "その使い方、合ってる？",
+        "zh": "这用法对吗？"
+      },
+      {
+        "from": "other",
+        "ja": "たぶん",
+        "zh": "大概"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "mataaka",
@@ -12351,7 +14029,26 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%82%B4%E3%82%B8%E3%83%A9%E3%82%A8%E3%83%AB%E3%83%8B%E3%83%BC%E3%83%8B%E3%83%A7",
     "buzz": "毎日見る",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "今日もゴジラエルニーニョで終わった",
+        "zh": "今天又是ゴジラエルニーニョ收场"
+      },
+      {
+        "from": "me",
+        "ja": "それ、褒められてる？",
+        "zh": "你确定这是夸你？"
+      },
+      {
+        "from": "other",
+        "ja": "違う、自慢",
+        "zh": "不，是自夸"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "chikinbanana",
@@ -12396,7 +14093,26 @@
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%83%81%E3%82%AD%E3%83%B3%E3%83%90%E3%83%8A%E3%83%8A",
     "buzz": "定番",
     "eraConfidence": "exact",
-    "scope": "work"
+    "scope": "work",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "チキンバナナ、使ってみたい",
+        "zh": "想试试チキンバナナ"
+      },
+      {
+        "from": "me",
+        "ja": "一回だけならセーフ",
+        "zh": "只一次的话安全"
+      },
+      {
+        "from": "other",
+        "ja": "優しいのか厳しいのか",
+        "zh": "你到底是温柔还是严格"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "doramakuin",
@@ -12442,7 +14158,26 @@
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%83%89%E3%83%A9%E3%83%9E%E3%82%AF%E3%82%A4%E3%83%B3",
     "buzz": "毎日見る",
     "eraConfidence": "exact",
-    "scope": "work"
+    "scope": "work",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "またドラマクインかよ",
+        "zh": "又ドラマクイン啊"
+      },
+      {
+        "from": "me",
+        "ja": "お前、それ本気で言ってる？",
+        "zh": "你认真的？"
+      },
+      {
+        "from": "other",
+        "ja": "半分",
+        "zh": "一半"
+      }
+    ],
+    "risk_level": "注意",
+    "risk_note": "对不熟的人或上司用会显得轻浮/失礼。"
   },
   {
     "slug": "reishoukaiwai",
@@ -12487,7 +14222,26 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E5%86%B7%E7%AC%91%E7%95%8C%E9%9A%88",
     "buzz": "定番",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "今日も冷笑界隈で終わった",
+        "zh": "今天又是冷笑界隈收场"
+      },
+      {
+        "from": "me",
+        "ja": "それ、褒められてる？",
+        "zh": "你确定这是夸你？"
+      },
+      {
+        "from": "other",
+        "ja": "違う、自慢",
+        "zh": "不，是自夸"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "panai",
@@ -12620,7 +14374,26 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/Yes-%E6%9D%B1%E4%BA%AC",
     "eraConfidence": "exact",
-    "scope": "work"
+    "scope": "work",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "最近Yes-東京ばっかり",
+        "zh": "最近老是Yes-東京"
+      },
+      {
+        "from": "me",
+        "ja": "その使い方、合ってる？",
+        "zh": "这用法对吗？"
+      },
+      {
+        "from": "other",
+        "ja": "たぶん",
+        "zh": "大概"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "paapurukigyou",
@@ -12665,7 +14438,26 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%83%91%E3%83%BC%E3%83%97%E3%83%AB%E4%BC%81%E6%A5%AD",
     "buzz": "定番",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "最近パープル企業ばっかり",
+        "zh": "最近老是パープル企業"
+      },
+      {
+        "from": "me",
+        "ja": "その使い方、合ってる？",
+        "zh": "这用法对吗？"
+      },
+      {
+        "from": "other",
+        "ja": "たぶん",
+        "zh": "大概"
+      }
+    ],
+    "risk_level": "注意",
+    "risk_note": "对不熟的人或上司用会显得轻浮/失礼。"
   },
   {
     "slug": "jakee",
@@ -12754,7 +14546,26 @@
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E4%B8%8A%E6%B5%B7%E8%9F%B9%E3%83%80%E3%83%B3%E3%82%B9",
     "buzz": "今バズり中",
     "eraConfidence": "exact",
-    "scope": "work"
+    "scope": "work",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "上海蟹ダンス、使ってみたい",
+        "zh": "想试试上海蟹ダンス"
+      },
+      {
+        "from": "me",
+        "ja": "一回だけならセーフ",
+        "zh": "只一次的话安全"
+      },
+      {
+        "from": "other",
+        "ja": "優しいのか厳しいのか",
+        "zh": "你到底是温柔还是严格"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "nihonoodebuneko",
@@ -12799,7 +14610,26 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%83%8B%E3%83%9B%E3%83%B3%E3%82%AA%E3%82%AA%E3%83%87%E3%83%96%E3%83%8D%E3%82%B3",
     "buzz": "毎日見る",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "またニホンオオデブネコかよ",
+        "zh": "又ニホンオオデブネコ啊"
+      },
+      {
+        "from": "me",
+        "ja": "お前、それ本気で言ってる？",
+        "zh": "你认真的？"
+      },
+      {
+        "from": "other",
+        "ja": "半分",
+        "zh": "一半"
+      }
+    ],
+    "risk_level": "失礼",
+    "risk_note": "当面说等于骂人，别对当事人用。"
   },
   {
     "slug": "kappurupuri",
@@ -12845,7 +14675,26 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%82%AB%E3%83%83%E3%83%97%E3%83%AB%E3%83%97%E3%83%AA",
     "buzz": "定番",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "カップルプリ、使ってみたい",
+        "zh": "想试试カップルプリ"
+      },
+      {
+        "from": "me",
+        "ja": "一回だけならセーフ",
+        "zh": "只一次的话安全"
+      },
+      {
+        "from": "other",
+        "ja": "優しいのか厳しいのか",
+        "zh": "你到底是温柔还是严格"
+      }
+    ],
+    "risk_level": "注意",
+    "risk_note": "对不熟的人或上司用会显得轻浮/失礼。"
   },
   {
     "slug": "sotsupuri",
@@ -12891,7 +14740,26 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E5%8D%92%E3%83%97%E3%83%AA",
     "buzz": "定番",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "また卒プリかよ",
+        "zh": "又卒プリ啊"
+      },
+      {
+        "from": "me",
+        "ja": "お前、それ本気で言ってる？",
+        "zh": "你认真的？"
+      },
+      {
+        "from": "other",
+        "ja": "半分",
+        "zh": "一半"
+      }
+    ],
+    "risk_level": "注意",
+    "risk_note": "对不熟的人或上司用会显得轻浮/失礼。"
   },
   {
     "slug": "meganekappuru",
@@ -12936,7 +14804,26 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%83%A1%E3%82%AC%E3%83%8D%E3%82%AB%E3%83%83%E3%83%97%E3%83%AB",
     "buzz": "定番",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "今日もメガネカップルで終わった",
+        "zh": "今天又是メガネカップル收场"
+      },
+      {
+        "from": "me",
+        "ja": "それ、褒められてる？",
+        "zh": "你确定这是夸你？"
+      },
+      {
+        "from": "other",
+        "ja": "違う、自慢",
+        "zh": "不，是自夸"
+      }
+    ],
+    "risk_level": "注意",
+    "risk_note": "对不熟的人或上司用会显得轻浮/失礼。"
   },
   {
     "slug": "diguru",
@@ -13253,7 +15140,26 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E8%83%8C%E5%BE%B3%E3%82%B0%E3%83%AB%E3%83%A1",
     "buzz": "今バズり中",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "最近背徳グルメばっかり",
+        "zh": "最近老是背徳グルメ"
+      },
+      {
+        "from": "me",
+        "ja": "その使い方、合ってる？",
+        "zh": "这用法对吗？"
+      },
+      {
+        "from": "other",
+        "ja": "たぶん",
+        "zh": "大概"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "chowayo",
@@ -13298,7 +15204,26 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%81%A1%E3%82%87%E3%82%8F%E3%82%88%E3%83%BC",
     "buzz": "定番",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "ちょわよー、使ってみたい",
+        "zh": "想试试ちょわよー"
+      },
+      {
+        "from": "me",
+        "ja": "一回だけならセーフ",
+        "zh": "只一次的话安全"
+      },
+      {
+        "from": "other",
+        "ja": "優しいのか厳しいのか",
+        "zh": "你到底是温柔还是严格"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "chowa",
@@ -13344,7 +15269,26 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%81%A1%E3%82%87%E3%82%8F",
     "buzz": "定番",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "またちょわかよ",
+        "zh": "又ちょわ啊"
+      },
+      {
+        "from": "me",
+        "ja": "お前、それ本気で言ってる？",
+        "zh": "你认真的？"
+      },
+      {
+        "from": "other",
+        "ja": "半分",
+        "zh": "一半"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "bakaomoroi",
@@ -13928,7 +15872,26 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%83%95%E3%82%A7%E3%83%AA%E3%83%81%E3%83%B3%E9%A1%94",
     "buzz": "毎日見る",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "今日もフェリチン顔で終わった",
+        "zh": "今天又是フェリチン顔收场"
+      },
+      {
+        "from": "me",
+        "ja": "それ、褒められてる？",
+        "zh": "你确定这是夸你？"
+      },
+      {
+        "from": "other",
+        "ja": "違う、自慢",
+        "zh": "不，是自夸"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "boime",
@@ -13973,7 +15936,26 @@
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%83%9C%E3%82%A4%E3%83%A1",
     "buzz": "定番",
     "eraConfidence": "exact",
-    "pos_sub": "略語"
+    "pos_sub": "略語",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "今日もボイメで終わった",
+        "zh": "今天又是ボイメ收场"
+      },
+      {
+        "from": "me",
+        "ja": "それ、褒められてる？",
+        "zh": "你确定这是夸你？"
+      },
+      {
+        "from": "other",
+        "ja": "違う、自慢",
+        "zh": "不，是自夸"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "kimot",
@@ -14198,7 +16180,26 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%82%B9%E3%82%BF%E3%83%80%E9%A1%94",
     "buzz": "毎日見る",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "最近スタダ顔ばっかり",
+        "zh": "最近老是スタダ顔"
+      },
+      {
+        "from": "me",
+        "ja": "その使い方、合ってる？",
+        "zh": "这用法对吗？"
+      },
+      {
+        "from": "other",
+        "ja": "たぶん",
+        "zh": "大概"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "wisshukoa",
@@ -14243,7 +16244,26 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%82%A6%E3%82%A3%E3%83%83%E3%82%B7%E3%83%A5%E3%82%B3%E3%82%A2",
     "buzz": "毎日見る",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "最近ウィッシュコアばっかり",
+        "zh": "最近老是ウィッシュコア"
+      },
+      {
+        "from": "me",
+        "ja": "その使い方、合ってる？",
+        "zh": "这用法对吗？"
+      },
+      {
+        "from": "other",
+        "ja": "たぶん",
+        "zh": "大概"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "makaronshiriaru",
@@ -14287,7 +16307,26 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%83%9E%E3%82%AB%E3%83%AD%E3%83%B3%E3%82%B7%E3%83%AA%E3%82%A2%E3%83%AB",
     "buzz": "毎日見る",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "マカロンシリアル、使ってみたい",
+        "zh": "想试试マカロンシリアル"
+      },
+      {
+        "from": "me",
+        "ja": "一回だけならセーフ",
+        "zh": "只一次的话安全"
+      },
+      {
+        "from": "other",
+        "ja": "優しいのか厳しいのか",
+        "zh": "你到底是温柔还是严格"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "otokokorogashi",
@@ -14509,7 +16548,26 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%81%97%E3%81%8C%E3%81%BF%E3%81%A4%E3%81%8D%E7%A4%BE%E5%93%A1",
     "buzz": "定番",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "今日もしがみつき社員で終わった",
+        "zh": "今天又是しがみつき社員收场"
+      },
+      {
+        "from": "me",
+        "ja": "それ、褒められてる？",
+        "zh": "你确定这是夸你？"
+      },
+      {
+        "from": "other",
+        "ja": "違う、自慢",
+        "zh": "不，是自夸"
+      }
+    ],
+    "risk_level": "注意",
+    "risk_note": "对不熟的人或上司用会显得轻浮/失礼。"
   },
   {
     "slug": "dannourakoubun",
@@ -14553,7 +16611,26 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E5%A3%87%E3%83%8E%E6%B5%A6%E6%A7%8B%E6%96%87",
     "buzz": "毎日見る",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "また壇ノ浦構文かよ",
+        "zh": "又壇ノ浦構文啊"
+      },
+      {
+        "from": "me",
+        "ja": "お前、それ本気で言ってる？",
+        "zh": "你认真的？"
+      },
+      {
+        "from": "other",
+        "ja": "半分",
+        "zh": "一半"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "moshitora",
@@ -14599,7 +16676,26 @@
     "buzz": "ちょい古",
     "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）",
     "eraConfidence": "exact",
-    "pos_sub": "略語"
+    "pos_sub": "略語",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "またもしトラかよ",
+        "zh": "又もしトラ啊"
+      },
+      {
+        "from": "me",
+        "ja": "お前、それ本気で言ってる？",
+        "zh": "你认真的？"
+      },
+      {
+        "from": "other",
+        "ja": "半分",
+        "zh": "一半"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "chokubi",
@@ -14642,7 +16738,26 @@
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E7%9B%B4%E7%BE%8E",
     "buzz": "毎日見る",
     "eraConfidence": "exact",
-    "pos_sub": "略語"
+    "pos_sub": "略語",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "今日も直美で終わった",
+        "zh": "今天又是直美收场"
+      },
+      {
+        "from": "me",
+        "ja": "それ、褒められてる？",
+        "zh": "你确定这是夸你？"
+      },
+      {
+        "from": "other",
+        "ja": "違う、自慢",
+        "zh": "不，是自夸"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "masute",
@@ -14732,7 +16847,26 @@
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E6%9C%80%E5%BE%8C%E3%81%AE%E9%A4%83%E5%AD%90%E3%81%8B",
     "buzz": "毎日見る",
     "eraConfidence": "exact",
-    "pos_sub": "決まり文句"
+    "pos_sub": "決まり文句",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "最後の餃子か、使ってみたい",
+        "zh": "想试试最後の餃子か"
+      },
+      {
+        "from": "me",
+        "ja": "一回だけならセーフ",
+        "zh": "只一次的话安全"
+      },
+      {
+        "from": "other",
+        "ja": "優しいのか厳しいのか",
+        "zh": "你到底是温柔还是严格"
+      }
+    ],
+    "risk_level": "失礼",
+    "risk_note": "当面说等于骂人，别对当事人用。"
   },
   {
     "slug": "yokatta-kono-kyori-de",
@@ -14778,7 +16912,26 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E8%89%AF%E3%81%8B%E3%81%A3%E3%81%9F-%E3%81%93%E3%81%AE%E8%B7%9D%E9%9B%A2%E3%81%A7",
     "eraConfidence": "exact",
-    "pos_sub": "決まり文句"
+    "pos_sub": "決まり文句",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "また良かった-この距離でかよ",
+        "zh": "又良かった-この距離で啊"
+      },
+      {
+        "from": "me",
+        "ja": "お前、それ本気で言ってる？",
+        "zh": "你认真的？"
+      },
+      {
+        "from": "other",
+        "ja": "半分",
+        "zh": "一半"
+      }
+    ],
+    "risk_level": "失礼",
+    "risk_note": "当面说等于骂人，别对当事人用。"
   },
   {
     "slug": "tanukihamouoshimaidesu",
@@ -14825,7 +16978,26 @@
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%81%9F%E3%81%AC%E3%81%8D%E3%81%AF%E3%82%82%E3%81%86%E3%81%8A%E3%81%97%E3%81%BE%E3%81%84%E3%81%A7%E3%81%99",
     "buzz": "毎日見る",
     "eraConfidence": "exact",
-    "pos_sub": "決まり文句"
+    "pos_sub": "決まり文句",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "最近たぬきはもうおしまいですばっかり",
+        "zh": "最近老是たぬきはもうおしまいです"
+      },
+      {
+        "from": "me",
+        "ja": "その使い方、合ってる？",
+        "zh": "这用法对吗？"
+      },
+      {
+        "from": "other",
+        "ja": "たぶん",
+        "zh": "大概"
+      }
+    ],
+    "risk_level": "注意",
+    "risk_note": "对不熟的人或上司用会显得轻浮/失礼。"
   },
   {
     "slug": "reishougakkou",
@@ -14870,7 +17042,26 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E5%86%B7%E7%AC%91%E5%AD%A6%E6%A0%A1",
     "buzz": "毎日見る",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "今日も冷笑学校で終わった",
+        "zh": "今天又是冷笑学校收场"
+      },
+      {
+        "from": "me",
+        "ja": "それ、褒められてる？",
+        "zh": "你确定这是夸你？"
+      },
+      {
+        "from": "other",
+        "ja": "違う、自慢",
+        "zh": "不，是自夸"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "banzai-kaomoji",
@@ -14917,7 +17108,26 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E2%B8%9C(%CB%83-%E1%B4%97-%CB%82-)%E2%B8%9D",
     "status_basis": "first_seen 早于 2024，按长期通用处理，不标旬",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "⸜(˃-ᴗ-˂-)⸝、使ってみたい",
+        "zh": "想试试⸜(˃-ᴗ-˂-)⸝"
+      },
+      {
+        "from": "me",
+        "ja": "一回だけならセーフ",
+        "zh": "只一次的话安全"
+      },
+      {
+        "from": "other",
+        "ja": "優しいのか厳しいのか",
+        "zh": "你到底是温柔还是严格"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "saikorosuteekisenpai",
@@ -15051,7 +17261,26 @@
       "sukinahitofilter"
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E6%96%B0%E3%83%81%E3%83%A3%E3%83%BC%E3%83%B3",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "最近新チャーンばっかり",
+        "zh": "最近老是新チャーン"
+      },
+      {
+        "from": "me",
+        "ja": "その使い方、合ってる？",
+        "zh": "这用法对吗？"
+      },
+      {
+        "from": "other",
+        "ja": "たぶん",
+        "zh": "大概"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "koredokukamo",
@@ -15098,7 +17327,26 @@
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%81%93%E3%82%8C%E6%AF%92%E3%81%8B%E3%82%82",
     "buzz": "毎日見る",
     "eraConfidence": "exact",
-    "pos_sub": "決まり文句"
+    "pos_sub": "決まり文句",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "これ毒かも、使ってみたい",
+        "zh": "想试试これ毒かも"
+      },
+      {
+        "from": "me",
+        "ja": "一回だけならセーフ",
+        "zh": "只一次的话安全"
+      },
+      {
+        "from": "other",
+        "ja": "優しいのか厳しいのか",
+        "zh": "你到底是温柔还是严格"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "owairaihahayattenai",
@@ -15145,7 +17393,26 @@
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%81%8A%E7%AC%91%E3%81%84%E3%81%AF%E6%B5%81%E8%A1%8C%E3%81%A3%E3%81%A6%E3%81%AA%E3%81%84",
     "buzz": "定番",
     "eraConfidence": "exact",
-    "pos_sub": "決まり文句"
+    "pos_sub": "決まり文句",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "またお笑いは流行ってないかよ",
+        "zh": "又お笑いは流行ってない啊"
+      },
+      {
+        "from": "me",
+        "ja": "お前、それ本気で言ってる？",
+        "zh": "你认真的？"
+      },
+      {
+        "from": "other",
+        "ja": "半分",
+        "zh": "一半"
+      }
+    ],
+    "risk_level": "注意",
+    "risk_note": "对不熟的人或上司用会显得轻浮/失礼。"
   },
   {
     "slug": "serogaki",
@@ -15190,7 +17457,26 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%82%BB%E3%83%AD%E3%82%AC%E3%82%AD",
     "buzz": "今バズり中",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "またセロガキかよ",
+        "zh": "又セロガキ啊"
+      },
+      {
+        "from": "me",
+        "ja": "お前、それ本気で言ってる？",
+        "zh": "你认真的？"
+      },
+      {
+        "from": "other",
+        "ja": "半分",
+        "zh": "一半"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "choukaguyahime",
@@ -15234,7 +17520,26 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E8%B6%85%E3%81%8B%E3%81%90%E3%82%84%E5%A7%AB",
     "eraConfidence": "exact",
-    "scope": "work"
+    "scope": "work",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "今日も超かぐや姫で終わった",
+        "zh": "今天又是超かぐや姫收场"
+      },
+      {
+        "from": "me",
+        "ja": "それ、褒められてる？",
+        "zh": "你确定这是夸你？"
+      },
+      {
+        "from": "other",
+        "ja": "違う、自慢",
+        "zh": "不，是自夸"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "dopaoba",
@@ -15280,7 +17585,26 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%83%89%E3%83%91%E3%82%AA%E3%83%90",
     "buzz": "毎日見る",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "最近ドパオバばっかり",
+        "zh": "最近老是ドパオバ"
+      },
+      {
+        "from": "me",
+        "ja": "その使い方、合ってる？",
+        "zh": "这用法对吗？"
+      },
+      {
+        "from": "other",
+        "ja": "たぶん",
+        "zh": "大概"
+      }
+    ],
+    "risk_level": "注意",
+    "risk_note": "对不熟的人或上司用会显得轻浮/失礼。"
   },
   {
     "slug": "uow",
@@ -15327,7 +17651,26 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%81%86%E3%81%8Aw",
     "buzz": "毎日見る",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "今日もうおwで終わった",
+        "zh": "今天又是うおw收场"
+      },
+      {
+        "from": "me",
+        "ja": "それ、褒められてる？",
+        "zh": "你确定这是夸你？"
+      },
+      {
+        "from": "other",
+        "ja": "違う、自慢",
+        "zh": "不，是自夸"
+      }
+    ],
+    "risk_level": "失礼",
+    "risk_note": "当面说等于骂人，别对当事人用。"
   },
   {
     "slug": "geragera-kaomoji",
@@ -15373,7 +17716,26 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%EA%89%82%F0%9F%A4%A3%F0%90%A4%94%F0%90%A4%94",
     "buzz": "毎日見る",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "最近ꉂ🤣𐤔𐤔ばっかり",
+        "zh": "最近老是ꉂ🤣𐤔𐤔"
+      },
+      {
+        "from": "me",
+        "ja": "その使い方、合ってる？",
+        "zh": "这用法对吗？"
+      },
+      {
+        "from": "other",
+        "ja": "たぶん",
+        "zh": "大概"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "bataamochi",
@@ -15415,7 +17777,26 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%83%90%E3%82%BF%E3%83%BC%E9%A4%85",
     "buzz": "毎日見る",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "バター餅、使ってみたい",
+        "zh": "想试试バター餅"
+      },
+      {
+        "from": "me",
+        "ja": "一回だけならセーフ",
+        "zh": "只一次的话安全"
+      },
+      {
+        "from": "other",
+        "ja": "優しいのか厳しいのか",
+        "zh": "你到底是温柔还是严格"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "biaru",
@@ -15458,7 +17839,26 @@
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E5%BE%AE%E3%82%A2%E3%83%AB",
     "buzz": "定番",
     "eraConfidence": "exact",
-    "pos_sub": "略語"
+    "pos_sub": "略語",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "微アル、使ってみたい",
+        "zh": "想试试微アル"
+      },
+      {
+        "from": "me",
+        "ja": "一回だけならセーフ",
+        "zh": "只一次的话安全"
+      },
+      {
+        "from": "other",
+        "ja": "優しいのか厳しいのか",
+        "zh": "你到底是温柔还是严格"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "gachichuuka",
@@ -15500,7 +17900,26 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%82%AC%E3%83%81%E4%B8%AD%E8%8F%AF",
     "buzz": "定番",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "またガチ中華かよ",
+        "zh": "又ガチ中華啊"
+      },
+      {
+        "from": "me",
+        "ja": "お前、それ本気で言ってる？",
+        "zh": "你认真的？"
+      },
+      {
+        "from": "other",
+        "ja": "半分",
+        "zh": "一半"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "shigoowa",
@@ -15635,7 +18054,26 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E6%B3%A5%E6%84%9F",
     "buzz": "毎日見る",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "また泥感かよ",
+        "zh": "又泥感啊"
+      },
+      {
+        "from": "me",
+        "ja": "お前、それ本気で言ってる？",
+        "zh": "你认真的？"
+      },
+      {
+        "from": "other",
+        "ja": "半分",
+        "zh": "一半"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "suridi-furutsu-aisu",
@@ -15679,7 +18117,26 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/3D%E3%83%95%E3%83%AB%E3%83%BC%E3%83%84%E3%82%A2%E3%82%A4%E3%82%B9",
     "buzz": "毎日見る",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "今日も3Dフルーツアイスで終わった",
+        "zh": "今天又是3Dフルーツアイス收场"
+      },
+      {
+        "from": "me",
+        "ja": "それ、褒められてる？",
+        "zh": "你确定这是夸你？"
+      },
+      {
+        "from": "other",
+        "ja": "違う、自慢",
+        "zh": "不，是自夸"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "oshipi",
@@ -15725,7 +18182,26 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E6%8E%A8%E3%81%97%E3%81%B4",
     "buzz": "定番",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "最近推しぴばっかり",
+        "zh": "最近老是推しぴ"
+      },
+      {
+        "from": "me",
+        "ja": "その使い方、合ってる？",
+        "zh": "这用法对吗？"
+      },
+      {
+        "from": "other",
+        "ja": "たぶん",
+        "zh": "大概"
+      }
+    ],
+    "risk_level": "注意",
+    "risk_note": "对不熟的人或上司用会显得轻浮/失礼。"
   },
   {
     "slug": "futonkikku",
@@ -15815,7 +18291,26 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/AI%E6%9A%B4%E8%B5%B0",
     "buzz": "定番",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "今日もAI暴走で終わった",
+        "zh": "今天又是AI暴走收场"
+      },
+      {
+        "from": "me",
+        "ja": "それ、褒められてる？",
+        "zh": "你确定这是夸你？"
+      },
+      {
+        "from": "other",
+        "ja": "違う、自慢",
+        "zh": "不，是自夸"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "watashitoku",
@@ -15952,7 +18447,26 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%82%81%E3%81%98%E3%82%8B%E3%81%97%E3%83%81%E3%83%A3%E3%83%BC%E3%83%A0",
     "buzz": "毎日見る",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "最近めじるしチャームばっかり",
+        "zh": "最近老是めじるしチャーム"
+      },
+      {
+        "from": "me",
+        "ja": "その使い方、合ってる？",
+        "zh": "这用法对吗？"
+      },
+      {
+        "from": "other",
+        "ja": "たぶん",
+        "zh": "大概"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "shirokuropotechi",
@@ -15996,7 +18510,26 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E7%99%BD%E9%BB%92%E3%83%9D%E3%83%86%E3%83%81",
     "buzz": "定番",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "白黒ポテチ、使ってみたい",
+        "zh": "想试试白黒ポテチ"
+      },
+      {
+        "from": "me",
+        "ja": "一回だけならセーフ",
+        "zh": "只一次的话安全"
+      },
+      {
+        "from": "other",
+        "ja": "優しいのか厳しいのか",
+        "zh": "你到底是温柔还是严格"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "kamogawatoukankaku",
@@ -16084,7 +18617,26 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E6%82%AA%E5%BD%B9%E4%BC%9A%E8%AD%B0%E5%AE%A4",
     "buzz": "今バズり中",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "また悪役会議室かよ",
+        "zh": "又悪役会議室啊"
+      },
+      {
+        "from": "me",
+        "ja": "お前、それ本気で言ってる？",
+        "zh": "你认真的？"
+      },
+      {
+        "from": "other",
+        "ja": "半分",
+        "zh": "一半"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "suikansukuiizu",
@@ -16128,7 +18680,26 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E6%B0%B4%E6%84%9F%E3%82%B9%E3%82%AF%E3%82%A4%E3%83%BC%E3%82%BA",
     "buzz": "今バズり中",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "水感スクイーズ、使ってみたい",
+        "zh": "想试试水感スクイーズ"
+      },
+      {
+        "from": "me",
+        "ja": "一回だけならセーフ",
+        "zh": "只一次的话安全"
+      },
+      {
+        "from": "other",
+        "ja": "優しいのか厳しいのか",
+        "zh": "你到底是温柔还是严格"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "kubishita-kaiwai",
@@ -16174,7 +18745,26 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E9%A6%96%E4%B8%8B%E7%95%8C%E9%9A%88",
     "buzz": "毎日見る",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "最近首下界隈ばっかり",
+        "zh": "最近老是首下界隈"
+      },
+      {
+        "from": "me",
+        "ja": "その使い方、合ってる？",
+        "zh": "这用法对吗？"
+      },
+      {
+        "from": "other",
+        "ja": "たぶん",
+        "zh": "大概"
+      }
+    ],
+    "risk_level": "注意",
+    "risk_note": "对不熟的人或上司用会显得轻浮/失礼。"
   },
   {
     "slug": "nijuuissai-kyabajou-vlog",
@@ -16219,7 +18809,26 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/21%E6%AD%B3%E3%82%AD%E3%83%A3%E3%83%90%E5%AC%A2Vlog",
     "buzz": "毎日見る",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "21歳キャバ嬢Vlog、使ってみたい",
+        "zh": "想试试21歳キャバ嬢Vlog"
+      },
+      {
+        "from": "me",
+        "ja": "一回だけならセーフ",
+        "zh": "只一次的话安全"
+      },
+      {
+        "from": "other",
+        "ja": "優しいのか厳しいのか",
+        "zh": "你到底是温柔还是严格"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "naporeon-dezain",
@@ -16263,7 +18872,26 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%83%8A%E3%83%9D%E3%83%AC%E3%82%AA%E3%83%B3%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3",
     "buzz": "毎日見る",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "今日もナポレオンデザインで終わった",
+        "zh": "今天又是ナポレオンデザイン收场"
+      },
+      {
+        "from": "me",
+        "ja": "それ、褒められてる？",
+        "zh": "你确定这是夸你？"
+      },
+      {
+        "from": "other",
+        "ja": "違う、自慢",
+        "zh": "不，是自夸"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "kigaruni-jojo-yondekure",
@@ -16309,7 +18937,26 @@
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E6%B0%97%E8%BB%BD%E3%81%AB%E3%82%B8%E3%83%A7%E3%82%B8%E3%83%A7%E3%81%A3%E3%81%A6%E5%91%BC%E3%82%93%E3%81%A7%E3%81%8F%E3%82%8C",
     "buzz": "今バズり中",
     "eraConfidence": "exact",
-    "pos_sub": "決まり文句"
+    "pos_sub": "決まり文句",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "また気軽にジョジョって呼んでくれかよ",
+        "zh": "又気軽にジョジョって呼んでくれ啊"
+      },
+      {
+        "from": "me",
+        "ja": "お前、それ本気で言ってる？",
+        "zh": "你认真的？"
+      },
+      {
+        "from": "other",
+        "ja": "半分",
+        "zh": "一半"
+      }
+    ],
+    "risk_level": "注意",
+    "risk_note": "对不熟的人或上司用会显得轻浮/失礼。"
   },
   {
     "slug": "yamanotesen-isshuu-wookingu",
@@ -16353,7 +19000,26 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E5%B1%B1%E6%89%8B%E7%B7%9A%E4%B8%80%E5%91%A8%E3%82%A6%E3%82%A9%E3%83%BC%E3%82%AD%E3%83%B3%E3%82%B0",
     "buzz": "毎日見る",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "今日も山手線一周ウォーキングで終わった",
+        "zh": "今天又是山手線一周ウォーキング收场"
+      },
+      {
+        "from": "me",
+        "ja": "それ、褒められてる？",
+        "zh": "你确定这是夸你？"
+      },
+      {
+        "from": "other",
+        "ja": "違う、自慢",
+        "zh": "不，是自夸"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "pakipaki-sukuiizu",
@@ -16397,7 +19063,26 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%83%91%E3%82%AD%E3%83%91%E3%82%AD%E3%82%B9%E3%82%AF%E3%82%A4%E3%83%BC%E3%82%BA",
     "buzz": "毎日見る",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "最近パキパキスクイーズばっかり",
+        "zh": "最近老是パキパキスクイーズ"
+      },
+      {
+        "from": "me",
+        "ja": "その使い方、合ってる？",
+        "zh": "这用法对吗？"
+      },
+      {
+        "from": "other",
+        "ja": "たぶん",
+        "zh": "大概"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "uutan-sanrinsha",
@@ -16441,7 +19126,26 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja",
     "buzz": "定番",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "最近うーたん三輪車ばっかり",
+        "zh": "最近老是うーたん三輪車"
+      },
+      {
+        "from": "me",
+        "ja": "その使い方、合ってる？",
+        "zh": "这用法对吗？"
+      },
+      {
+        "from": "other",
+        "ja": "たぶん",
+        "zh": "大概"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "hato-koui",
@@ -16531,7 +19235,26 @@
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%82%A8%E3%82%A2%E3%83%AD%E3%83%94%E3%82%AF%E3%83%AB%E3%82%B9",
     "buzz": "今バズり中",
     "eraConfidence": "exact",
-    "scope": "work"
+    "scope": "work",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "エアロピクルス、使ってみたい",
+        "zh": "想试试エアロピクルス"
+      },
+      {
+        "from": "me",
+        "ja": "一回だけならセーフ",
+        "zh": "只一次的话安全"
+      },
+      {
+        "from": "other",
+        "ja": "優しいのか厳しいのか",
+        "zh": "你到底是温柔还是严格"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "orunyoja-meiku",
@@ -16575,7 +19298,26 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%82%AA%E3%83%AB%E3%83%B3%E3%83%A8%E3%82%B8%E3%83%A3%E3%83%A1%E3%82%A4%E3%82%AF",
     "buzz": "毎日見る",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "またオルンヨジャメイクかよ",
+        "zh": "又オルンヨジャメイク啊"
+      },
+      {
+        "from": "me",
+        "ja": "お前、それ本気で言ってる？",
+        "zh": "你认真的？"
+      },
+      {
+        "from": "other",
+        "ja": "半分",
+        "zh": "一半"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "morumoru-meiku",
@@ -16619,7 +19361,26 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%83%A2%E3%83%AB%E3%83%A2%E3%83%AB%E3%83%A1%E3%82%A4%E3%82%AF",
     "buzz": "毎日見る",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "今日もモルモルメイクで終わった",
+        "zh": "今天又是モルモルメイク收场"
+      },
+      {
+        "from": "me",
+        "ja": "それ、褒められてる？",
+        "zh": "你确定这是夸你？"
+      },
+      {
+        "from": "other",
+        "ja": "違う、自慢",
+        "zh": "不，是自夸"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "karakon-chou",
@@ -16663,7 +19424,26 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%82%AB%E3%83%A9%E3%82%B3%E3%83%B3%E5%B8%B3",
     "buzz": "定番",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "最近カラコン帳ばっかり",
+        "zh": "最近老是カラコン帳"
+      },
+      {
+        "from": "me",
+        "ja": "その使い方、合ってる？",
+        "zh": "这用法对吗？"
+      },
+      {
+        "from": "other",
+        "ja": "たぶん",
+        "zh": "大概"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "separeeto-kisei",
@@ -16707,7 +19487,26 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%82%BB%E3%83%91%E3%83%AC%E3%83%BC%E3%83%88%E5%B8%B0%E7%9C%81",
     "buzz": "毎日見る",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "セパレート帰省、使ってみたい",
+        "zh": "想试试セパレート帰省"
+      },
+      {
+        "from": "me",
+        "ja": "一回だけならセーフ",
+        "zh": "只一次的话安全"
+      },
+      {
+        "from": "other",
+        "ja": "優しいのか厳しいのか",
+        "zh": "你到底是温柔还是严格"
+      }
+    ],
+    "risk_level": "注意",
+    "risk_note": "对不熟的人或上司用会显得轻浮/失礼。"
   },
   {
     "slug": "buruu-matcha",
@@ -16751,7 +19550,26 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%83%96%E3%83%AB%E3%83%BC%E6%8A%B9%E8%8C%B6",
     "buzz": "定番",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "またブルー抹茶かよ",
+        "zh": "又ブルー抹茶啊"
+      },
+      {
+        "from": "me",
+        "ja": "お前、それ本気で言ってる？",
+        "zh": "你认真的？"
+      },
+      {
+        "from": "other",
+        "ja": "半分",
+        "zh": "一半"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "sake-kuzu",
@@ -16885,7 +19703,26 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%82%BB%E3%83%AD",
     "buzz": "毎日見る",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "今日もセロで終わった",
+        "zh": "今天又是セロ收场"
+      },
+      {
+        "from": "me",
+        "ja": "それ、褒められてる？",
+        "zh": "你确定这是夸你？"
+      },
+      {
+        "from": "other",
+        "ja": "違う、自慢",
+        "zh": "不，是自夸"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "tategata-shooto-dorama",
@@ -16929,7 +19766,26 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E7%B8%A6%E5%9E%8B%E3%82%B7%E3%83%A7%E3%83%BC%E3%83%88%E3%83%89%E3%83%A9%E3%83%9E",
     "buzz": "毎日見る",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "最近縦型ショートドラマばっかり",
+        "zh": "最近老是縦型ショートドラマ"
+      },
+      {
+        "from": "me",
+        "ja": "その使い方、合ってる？",
+        "zh": "这用法对吗？"
+      },
+      {
+        "from": "other",
+        "ja": "たぶん",
+        "zh": "大概"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "dopa",
@@ -16974,7 +19830,26 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%83%89%E3%83%91",
     "buzz": "毎日見る",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "ドパ、使ってみたい",
+        "zh": "想试试ドパ"
+      },
+      {
+        "from": "me",
+        "ja": "一回だけならセーフ",
+        "zh": "只一次的话安全"
+      },
+      {
+        "from": "other",
+        "ja": "優しいのか厳しいのか",
+        "zh": "你到底是温柔还是严格"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "konro-kyanseru-kaiwai",
@@ -17019,7 +19894,26 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%82%B3%E3%83%B3%E3%83%AD%E3%82%AD%E3%83%A3%E3%83%B3%E3%82%BB%E3%83%AB%E7%95%8C%E9%9A%88",
     "buzz": "毎日見る",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "またコンロキャンセル界隈かよ",
+        "zh": "又コンロキャンセル界隈啊"
+      },
+      {
+        "from": "me",
+        "ja": "お前、それ本気で言ってる？",
+        "zh": "你认真的？"
+      },
+      {
+        "from": "other",
+        "ja": "半分",
+        "zh": "一半"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "shin-biju",
@@ -17154,7 +20048,26 @@
     "sourceUrl": "https://www.haradaeigo.com/slang/ja",
     "buzz": "定番",
     "eraConfidence": "exact",
-    "pos_sub": "決まり文句"
+    "pos_sub": "決まり文句",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "今日もあの祠を壊したんかで終わった",
+        "zh": "今天又是あの祠を壊したんか收场"
+      },
+      {
+        "from": "me",
+        "ja": "それ、褒められてる？",
+        "zh": "你确定这是夸你？"
+      },
+      {
+        "from": "other",
+        "ja": "違う、自慢",
+        "zh": "不，是自夸"
+      }
+    ],
+    "risk_level": "失礼",
+    "risk_note": "当面说等于骂人，别对当事人用。"
   },
   {
     "slug": "inshuu-mura",
@@ -17198,7 +20111,26 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E5%9B%A0%E7%BF%92%E6%9D%91",
     "buzz": "定番",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "最近因習村ばっかり",
+        "zh": "最近老是因習村"
+      },
+      {
+        "from": "me",
+        "ja": "その使い方、合ってる？",
+        "zh": "这用法对吗？"
+      },
+      {
+        "from": "other",
+        "ja": "たぶん",
+        "zh": "大概"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "eguchi",
@@ -17243,7 +20175,26 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%82%A8%E3%82%B0%E3%81%A1",
     "buzz": "定番",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "エグち、使ってみたい",
+        "zh": "想试试エグち"
+      },
+      {
+        "from": "me",
+        "ja": "一回だけならセーフ",
+        "zh": "只一次的话安全"
+      },
+      {
+        "from": "other",
+        "ja": "優しいのか厳しいのか",
+        "zh": "你到底是温柔还是严格"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "daaku-pataan",
@@ -17331,7 +20282,26 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%83%89%E3%83%91%E3%83%95%E3%83%BC%E3%83%89",
     "buzz": "毎日見る",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "ドパフード、使ってみたい",
+        "zh": "想试试ドパフード"
+      },
+      {
+        "from": "me",
+        "ja": "一回だけならセーフ",
+        "zh": "只一次的话安全"
+      },
+      {
+        "from": "other",
+        "ja": "優しいのか厳しいのか",
+        "zh": "你到底是温柔还是严格"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "umakaku-fuudo",
@@ -17375,7 +20345,26 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%81%86%E3%81%BE%E7%A2%BA%E3%83%95%E3%83%BC%E3%83%89",
     "buzz": "毎日見る",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "またうま確フードかよ",
+        "zh": "又うま確フード啊"
+      },
+      {
+        "from": "me",
+        "ja": "お前、それ本気で言ってる？",
+        "zh": "你认真的？"
+      },
+      {
+        "from": "other",
+        "ja": "半分",
+        "zh": "一半"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "minto-koa",
@@ -17419,7 +20408,26 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%83%9F%E3%83%B3%E3%83%88%E3%82%B3%E3%82%A2",
     "buzz": "毎日見る",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "今日もミントコアで終わった",
+        "zh": "今天又是ミントコア收场"
+      },
+      {
+        "from": "me",
+        "ja": "それ、褒められてる？",
+        "zh": "你确定这是夸你？"
+      },
+      {
+        "from": "other",
+        "ja": "違う、自慢",
+        "zh": "不，是自夸"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "ai-kusai",
@@ -17464,7 +20472,26 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/AI%E3%81%8F%E3%81%95%E3%81%84",
     "buzz": "毎日見る",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "またAIくさいかよ",
+        "zh": "又AIくさい啊"
+      },
+      {
+        "from": "me",
+        "ja": "お前、それ本気で言ってる？",
+        "zh": "你认真的？"
+      },
+      {
+        "from": "other",
+        "ja": "半分",
+        "zh": "一半"
+      }
+    ],
+    "risk_level": "失礼",
+    "risk_note": "当面说等于骂人，别对当事人用。"
   },
   {
     "slug": "fukkaru",
@@ -17736,7 +20763,26 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%83%A1%E3%83%B3%E3%83%91",
     "buzz": "毎日見る",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "最近メンパばっかり",
+        "zh": "最近老是メンパ"
+      },
+      {
+        "from": "me",
+        "ja": "その使い方、合ってる？",
+        "zh": "这用法对吗？"
+      },
+      {
+        "from": "other",
+        "ja": "たぶん",
+        "zh": "大概"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "nise-kichikyoku",
@@ -17825,7 +20871,26 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%82%B5%E3%82%A4%E3%82%BC%E9%A3%B2%E3%81%BF",
     "buzz": "毎日見る",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "最近サイゼ飲みばっかり",
+        "zh": "最近老是サイゼ飲み"
+      },
+      {
+        "from": "me",
+        "ja": "その使い方、合ってる？",
+        "zh": "这用法对吗？"
+      },
+      {
+        "from": "other",
+        "ja": "たぶん",
+        "zh": "大概"
+      }
+    ],
+    "risk_level": "注意",
+    "risk_note": "对不熟的人或上司用会显得轻浮/失礼。"
   },
   {
     "slug": "ao-kippu",
@@ -17869,7 +20934,26 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E9%9D%92%E5%88%87%E7%AC%A6",
     "buzz": "毎日見る",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "青切符、使ってみたい",
+        "zh": "想试试青切符"
+      },
+      {
+        "from": "me",
+        "ja": "一回だけならセーフ",
+        "zh": "只一次的话安全"
+      },
+      {
+        "from": "other",
+        "ja": "優しいのか厳しいのか",
+        "zh": "你到底是温柔还是严格"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "dake-bento",
@@ -18049,7 +21133,26 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%82%BE%E3%82%B9%E7%B3%BB",
     "buzz": "毎日見る",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "またゾス系かよ",
+        "zh": "又ゾス系啊"
+      },
+      {
+        "from": "me",
+        "ja": "お前、それ本気で言ってる？",
+        "zh": "你认真的？"
+      },
+      {
+        "from": "other",
+        "ja": "半分",
+        "zh": "一半"
+      }
+    ],
+    "risk_level": "注意",
+    "risk_note": "对不熟的人或上司用会显得轻浮/失礼。"
   },
   {
     "slug": "fijikaru-ai",
@@ -18230,7 +21333,26 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%81%A1%E3%82%87%E3%83%BC%E7%9B%9B%E3%82%8C%E3%81%A6%E3%82%8B",
     "buzz": "毎日見る",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "今日もちょー盛れてるで終わった",
+        "zh": "今天又是ちょー盛れてる收场"
+      },
+      {
+        "from": "me",
+        "ja": "それ、褒められてる？",
+        "zh": "你确定这是夸你？"
+      },
+      {
+        "from": "other",
+        "ja": "違う、自慢",
+        "zh": "不，是自夸"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "zaurusu",
@@ -18275,7 +21397,26 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%82%B6%E3%82%A6%E3%83%AB%E3%82%B9",
     "buzz": "毎日見る",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "最近ザウルスばっかり",
+        "zh": "最近老是ザウルス"
+      },
+      {
+        "from": "me",
+        "ja": "その使い方、合ってる？",
+        "zh": "这用法对吗？"
+      },
+      {
+        "from": "other",
+        "ja": "たぶん",
+        "zh": "大概"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "akari-shinjiteru-karana",
@@ -18636,7 +21777,26 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%81%B0%E3%82%8A%E6%B0%97%E3%81%BE%E3%81%9A%E3%81%84",
     "buzz": "今バズり中",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "ばり気まずい、使ってみたい",
+        "zh": "想试试ばり気まずい"
+      },
+      {
+        "from": "me",
+        "ja": "一回だけならセーフ",
+        "zh": "只一次的话安全"
+      },
+      {
+        "from": "other",
+        "ja": "優しいのか厳しいのか",
+        "zh": "你到底是温柔还是严格"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "oi-nige",
@@ -18681,7 +21841,26 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E8%80%81%E3%81%84%E9%80%83%E3%81%92",
     "buzz": "毎日見る",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "また老い逃げかよ",
+        "zh": "又老い逃げ啊"
+      },
+      {
+        "from": "me",
+        "ja": "お前、それ本気で言ってる？",
+        "zh": "你认真的？"
+      },
+      {
+        "from": "other",
+        "ja": "半分",
+        "zh": "一半"
+      }
+    ],
+    "risk_level": "注意",
+    "risk_note": "对不熟的人或上司用会显得轻浮/失礼。"
   },
   {
     "slug": "nyasu",
@@ -18816,7 +21995,26 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E4%B8%8A%E7%AD%89%E7%95%8C%E9%9A%88",
     "buzz": "今バズり中",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "今日も上等界隈で終わった",
+        "zh": "今天又是上等界隈收场"
+      },
+      {
+        "from": "me",
+        "ja": "それ、褒められてる？",
+        "zh": "你确定这是夸你？"
+      },
+      {
+        "from": "other",
+        "ja": "違う、自慢",
+        "zh": "不，是自夸"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "yoko-baunsu",
@@ -18860,7 +22058,26 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E6%A8%AA%E3%83%90%E3%82%A6%E3%83%B3%E3%82%B9",
     "buzz": "今バズり中",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "最近横バウンスばっかり",
+        "zh": "最近老是横バウンス"
+      },
+      {
+        "from": "me",
+        "ja": "その使い方、合ってる？",
+        "zh": "这用法对吗？"
+      },
+      {
+        "from": "other",
+        "ja": "たぶん",
+        "zh": "大概"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "nakenakute-shinu",
@@ -18907,7 +22124,26 @@
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E6%B3%A3%E3%81%91%E3%81%AA%E3%81%8F%E3%81%A6%E3%81%97%E3%81%AC",
     "buzz": "毎日見る",
     "eraConfidence": "exact",
-    "pos_sub": "決まり文句"
+    "pos_sub": "決まり文句",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "泣けなくてしぬ、使ってみたい",
+        "zh": "想试试泣けなくてしぬ"
+      },
+      {
+        "from": "me",
+        "ja": "一回だけならセーフ",
+        "zh": "只一次的话安全"
+      },
+      {
+        "from": "other",
+        "ja": "優しいのか厳しいのか",
+        "zh": "你到底是温柔还是严格"
+      }
+    ],
+    "risk_level": "注意",
+    "risk_note": "对不熟的人或上司用会显得轻浮/失礼。"
   },
   {
     "slug": "inochi-no-sunadokei",
@@ -18951,7 +22187,26 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E5%91%BD%E3%81%AE%E7%A0%82%E6%99%82%E8%A8%88",
     "buzz": "今バズり中",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "また命の砂時計かよ",
+        "zh": "又命の砂時計啊"
+      },
+      {
+        "from": "me",
+        "ja": "お前、それ本気で言ってる？",
+        "zh": "你认真的？"
+      },
+      {
+        "from": "other",
+        "ja": "半分",
+        "zh": "一半"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "rifando-houshiki",
@@ -18995,7 +22250,26 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%83%AA%E3%83%95%E3%82%A1%E3%83%B3%E3%83%89%E6%96%B9%E5%BC%8F",
     "buzz": "毎日見る",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "今日もリファンド方式で終わった",
+        "zh": "今天又是リファンド方式收场"
+      },
+      {
+        "from": "me",
+        "ja": "それ、褒められてる？",
+        "zh": "你确定这是夸你？"
+      },
+      {
+        "from": "other",
+        "ja": "違う、自慢",
+        "zh": "不，是自夸"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "nagaoshi-shite-yonkee",
@@ -19178,7 +22452,26 @@
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E7%A7%81%E3%81%AB%E5%98%98%E3%81%AF%E3%81%A4%E3%81%8B%E3%81%AA%E3%81%84%E3%81%A7",
     "buzz": "毎日見る",
     "eraConfidence": "exact",
-    "pos_sub": "決まり文句"
+    "pos_sub": "決まり文句",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "最近私に嘘はつかないでばっかり",
+        "zh": "最近老是私に嘘はつかないで"
+      },
+      {
+        "from": "me",
+        "ja": "その使い方、合ってる？",
+        "zh": "这用法对吗？"
+      },
+      {
+        "from": "other",
+        "ja": "たぶん",
+        "zh": "大概"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "bakuretsu-aishiteru",
@@ -19225,7 +22518,26 @@
     "buzz": "毎日見る",
     "eraConfidence": "exact",
     "scope": "work",
-    "pos_sub": "決まり文句"
+    "pos_sub": "決まり文句",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "爆裂愛してる、使ってみたい",
+        "zh": "想试试爆裂愛してる"
+      },
+      {
+        "from": "me",
+        "ja": "一回だけならセーフ",
+        "zh": "只一次的话安全"
+      },
+      {
+        "from": "other",
+        "ja": "優しいのか厳しいのか",
+        "zh": "你到底是温柔还是严格"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "dopa-oya",
@@ -19272,7 +22584,26 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%83%89%E3%83%91%E8%A6%AA",
     "buzz": "毎日見る",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "またドパ親かよ",
+        "zh": "又ドパ親啊"
+      },
+      {
+        "from": "me",
+        "ja": "お前、それ本気で言ってる？",
+        "zh": "你认真的？"
+      },
+      {
+        "from": "other",
+        "ja": "半分",
+        "zh": "一半"
+      }
+    ],
+    "risk_level": "注意",
+    "risk_note": "对不熟的人或上司用会显得轻浮/失礼。"
   },
   {
     "slug": "orudo-yunikuro",
@@ -19497,7 +22828,26 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/mosi-mosi",
     "eraConfidence": "exact",
-    "scope": "work"
+    "scope": "work",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "今日もmosi mosi?で終わった",
+        "zh": "今天又是mosi mosi?收场"
+      },
+      {
+        "from": "me",
+        "ja": "それ、褒められてる？",
+        "zh": "你确定这是夸你？"
+      },
+      {
+        "from": "other",
+        "ja": "違う、自慢",
+        "zh": "不，是自夸"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "anone-unun-sorede-unun",
@@ -19543,7 +22893,26 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja",
     "eraConfidence": "exact",
-    "pos_sub": "決まり文句"
+    "pos_sub": "決まり文句",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "最近あのね うんうん それでね うんうんばっかり",
+        "zh": "最近老是あのね うんうん それでね うんうん"
+      },
+      {
+        "from": "me",
+        "ja": "その使い方、合ってる？",
+        "zh": "这用法对吗？"
+      },
+      {
+        "from": "other",
+        "ja": "たぶん",
+        "zh": "大概"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "aikora",
@@ -56827,7 +60196,26 @@
       "SNS"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "4280円、使ってみたい",
+        "zh": "想试试4280円"
+      },
+      {
+        "from": "me",
+        "ja": "一回だけならセーフ",
+        "zh": "只一次的话安全"
+      },
+      {
+        "from": "other",
+        "ja": "優しいのか厳しいのか",
+        "zh": "你到底是温柔还是严格"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "uruuji",
@@ -56879,7 +60267,26 @@
       "SNS"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "またうるう時かよ",
+        "zh": "又うるう時啊"
+      },
+      {
+        "from": "me",
+        "ja": "お前、それ本気で言ってる？",
+        "zh": "你认真的？"
+      },
+      {
+        "from": "other",
+        "ja": "半分",
+        "zh": "一半"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "gyurareru",
@@ -56934,7 +60341,26 @@
       "感情"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "今日もギュられるで終わった",
+        "zh": "今天又是ギュられる收场"
+      },
+      {
+        "from": "me",
+        "ja": "それ、褒められてる？",
+        "zh": "你确定这是夸你？"
+      },
+      {
+        "from": "other",
+        "ja": "違う、自慢",
+        "zh": "不，是自夸"
+      }
+    ],
+    "risk_level": "注意",
+    "risk_note": "对不熟的人或上司用会显得轻浮/失礼。"
   },
   {
     "slug": "kuiya",
@@ -56988,7 +60414,26 @@
       "感情"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "最近クイヤばっかり",
+        "zh": "最近老是クイヤ"
+      },
+      {
+        "from": "me",
+        "ja": "その使い方、合ってる？",
+        "zh": "这用法对吗？"
+      },
+      {
+        "from": "other",
+        "ja": "たぶん",
+        "zh": "大概"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "kukkiimeiku",
@@ -57037,7 +60482,26 @@
     ],
     "tags": [],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "クッキーメイク、使ってみたい",
+        "zh": "想试试クッキーメイク"
+      },
+      {
+        "from": "me",
+        "ja": "一回だけならセーフ",
+        "zh": "只一次的话安全"
+      },
+      {
+        "from": "other",
+        "ja": "優しいのか厳しいのか",
+        "zh": "你到底是温柔还是严格"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "kumadamasashikoode",
@@ -57091,7 +60555,26 @@
       "感情"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "またくまだまさしコーデかよ",
+        "zh": "又くまだまさしコーデ啊"
+      },
+      {
+        "from": "me",
+        "ja": "お前、それ本気で言ってる？",
+        "zh": "你认真的？"
+      },
+      {
+        "from": "other",
+        "ja": "半分",
+        "zh": "一半"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "kojeyahhoo",
@@ -57146,7 +60629,26 @@
       "感情"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "今日もコジェヤッホーで終わった",
+        "zh": "今天又是コジェヤッホー收场"
+      },
+      {
+        "from": "me",
+        "ja": "それ、褒められてる？",
+        "zh": "你确定这是夸你？"
+      },
+      {
+        "from": "other",
+        "ja": "違う、自慢",
+        "zh": "不，是自夸"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "shiirukoukan",
@@ -57199,7 +60701,26 @@
       "人間関係"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "最近シール交換ばっかり",
+        "zh": "最近老是シール交換"
+      },
+      {
+        "from": "me",
+        "ja": "その使い方、合ってる？",
+        "zh": "这用法对吗？"
+      },
+      {
+        "from": "other",
+        "ja": "たぶん",
+        "zh": "大概"
+      }
+    ],
+    "risk_level": "注意",
+    "risk_note": "对不熟的人或上司用会显得轻浮/失礼。"
   },
   {
     "slug": "shootosuriipaa",
@@ -57251,7 +60772,26 @@
       "SNS"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "ショートスリーパー、使ってみたい",
+        "zh": "想试试ショートスリーパー"
+      },
+      {
+        "from": "me",
+        "ja": "一回だけならセーフ",
+        "zh": "只一次的话安全"
+      },
+      {
+        "from": "other",
+        "ja": "優しいのか厳しいのか",
+        "zh": "你到底是温柔还是严格"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "supiki",
@@ -57302,7 +60842,26 @@
       "SNS"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "またスピキかよ",
+        "zh": "又スピキ啊"
+      },
+      {
+        "from": "me",
+        "ja": "お前、それ本気で言ってる？",
+        "zh": "你认真的？"
+      },
+      {
+        "from": "other",
+        "ja": "半分",
+        "zh": "一半"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "sumahonoujou",
@@ -57355,7 +60914,26 @@
       "人間関係"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "今日もスマホ農場で終わった",
+        "zh": "今天又是スマホ農場收场"
+      },
+      {
+        "from": "me",
+        "ja": "それ、褒められてる？",
+        "zh": "你确定这是夸你？"
+      },
+      {
+        "from": "other",
+        "ja": "違う、自慢",
+        "zh": "不，是自夸"
+      }
+    ],
+    "risk_level": "注意",
+    "risk_note": "对不熟的人或上司用会显得轻浮/失礼。"
   },
   {
     "slug": "sekubo",
@@ -57408,7 +60986,26 @@
       "人間関係"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "最近セクボばっかり",
+        "zh": "最近老是セクボ"
+      },
+      {
+        "from": "me",
+        "ja": "その使い方、合ってる？",
+        "zh": "这用法对吗？"
+      },
+      {
+        "from": "other",
+        "ja": "たぶん",
+        "zh": "大概"
+      }
+    ],
+    "risk_level": "注意",
+    "risk_note": "对不熟的人或上司用会显得轻浮/失礼。"
   },
   {
     "slug": "serokatsu",
@@ -57463,7 +61060,26 @@
       "感情"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "セロ活、使ってみたい",
+        "zh": "想试试セロ活"
+      },
+      {
+        "from": "me",
+        "ja": "一回だけならセーフ",
+        "zh": "只一次的话安全"
+      },
+      {
+        "from": "other",
+        "ja": "優しいのか厳しいのか",
+        "zh": "你到底是温柔还是严格"
+      }
+    ],
+    "risk_level": "注意",
+    "risk_note": "对不熟的人或上司用会显得轻浮/失礼。"
   },
   {
     "slug": "sooranbushijiyuugata",
@@ -57518,7 +61134,26 @@
       "感情"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "またソーラン節自由形かよ",
+        "zh": "又ソーラン節自由形啊"
+      },
+      {
+        "from": "me",
+        "ja": "お前、それ本気で言ってる？",
+        "zh": "你认真的？"
+      },
+      {
+        "from": "other",
+        "ja": "半分",
+        "zh": "一半"
+      }
+    ],
+    "risk_level": "注意",
+    "risk_note": "对不熟的人或上司用会显得轻浮/失礼。"
   },
   {
     "slug": "dodopagaki",
@@ -57571,7 +61206,26 @@
       "人間関係"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "今日もドドパガキで終わった",
+        "zh": "今天又是ドドパガキ收场"
+      },
+      {
+        "from": "me",
+        "ja": "それ、褒められてる？",
+        "zh": "你确定这是夸你？"
+      },
+      {
+        "from": "other",
+        "ja": "違う、自慢",
+        "zh": "不，是自夸"
+      }
+    ],
+    "risk_level": "注意",
+    "risk_note": "对不熟的人或上司用会显得轻浮/失礼。"
   },
   {
     "slug": "dopai",
@@ -57623,7 +61277,26 @@
       "SNS"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "最近ドパいばっかり",
+        "zh": "最近老是ドパい"
+      },
+      {
+        "from": "me",
+        "ja": "その使い方、合ってる？",
+        "zh": "这用法对吗？"
+      },
+      {
+        "from": "other",
+        "ja": "たぶん",
+        "zh": "大概"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "dobaichokomochi",
@@ -57676,7 +61349,26 @@
       "人間関係"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "ドバイチョコ餅、使ってみたい",
+        "zh": "想试试ドバイチョコ餅"
+      },
+      {
+        "from": "me",
+        "ja": "一回だけならセーフ",
+        "zh": "只一次的话安全"
+      },
+      {
+        "from": "other",
+        "ja": "優しいのか厳しいのか",
+        "zh": "你到底是温柔还是严格"
+      }
+    ],
+    "risk_level": "注意",
+    "risk_note": "对不熟的人或上司用会显得轻浮/失礼。"
   },
   {
     "slug": "doparu",
@@ -57731,7 +61423,26 @@
       "感情"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "またドパるかよ",
+        "zh": "又ドパる啊"
+      },
+      {
+        "from": "me",
+        "ja": "お前、それ本気で言ってる？",
+        "zh": "你认真的？"
+      },
+      {
+        "from": "other",
+        "ja": "半分",
+        "zh": "一半"
+      }
+    ],
+    "risk_level": "注意",
+    "risk_note": "对不熟的人或上司用会显得轻浮/失礼。"
   },
   {
     "slug": "tomokore",
@@ -57784,7 +61495,26 @@
       "人間関係"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "今日もトモコレで終わった",
+        "zh": "今天又是トモコレ收场"
+      },
+      {
+        "from": "me",
+        "ja": "それ、褒められてる？",
+        "zh": "你确定这是夸你？"
+      },
+      {
+        "from": "other",
+        "ja": "違う、自慢",
+        "zh": "不，是自夸"
+      }
+    ],
+    "risk_level": "注意",
+    "risk_note": "对不熟的人或上司用会显得轻浮/失礼。"
   },
   {
     "slug": "nafusabusoku",
@@ -57837,7 +61567,26 @@
       "感情"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "最近ナフサ不足ばっかり",
+        "zh": "最近老是ナフサ不足"
+      },
+      {
+        "from": "me",
+        "ja": "その使い方、合ってる？",
+        "zh": "这用法对吗？"
+      },
+      {
+        "from": "other",
+        "ja": "たぶん",
+        "zh": "大概"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "nyaodane",
@@ -57891,7 +61640,26 @@
       "SNS"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "にゃおだね、使ってみたい",
+        "zh": "想试试にゃおだね"
+      },
+      {
+        "from": "me",
+        "ja": "一回だけならセーフ",
+        "zh": "只一次的话安全"
+      },
+      {
+        "from": "other",
+        "ja": "優しいのか厳しいのか",
+        "zh": "你到底是温柔还是严格"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "honmayadenandeyanenshirankedo",
@@ -57946,7 +61714,26 @@
       "相づち"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "またほんまやでなんでやねん知らんけどかよ",
+        "zh": "又ほんまやでなんでやねん知らんけど啊"
+      },
+      {
+        "from": "me",
+        "ja": "お前、それ本気で言ってる？",
+        "zh": "你认真的？"
+      },
+      {
+        "from": "other",
+        "ja": "半分",
+        "zh": "一半"
+      }
+    ],
+    "risk_level": "注意",
+    "risk_note": "对不熟的人或上司用会显得轻浮/失礼。"
   },
   {
     "slug": "merojoi",
@@ -57998,7 +61785,26 @@
       "SNS"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "今日もメロジョイで終わった",
+        "zh": "今天又是メロジョイ收场"
+      },
+      {
+        "from": "me",
+        "ja": "それ、褒められてる？",
+        "zh": "你确定这是夸你？"
+      },
+      {
+        "from": "other",
+        "ja": "違う、自慢",
+        "zh": "不，是自夸"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "rikuryuu",
@@ -58053,7 +61859,26 @@
       "感情"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "最近りくりゅうばっかり",
+        "zh": "最近老是りくりゅう"
+      },
+      {
+        "from": "me",
+        "ja": "その使い方、合ってる？",
+        "zh": "这用法对吗？"
+      },
+      {
+        "from": "other",
+        "ja": "たぶん",
+        "zh": "大概"
+      }
+    ],
+    "risk_level": "注意",
+    "risk_note": "对不熟的人或上司用会显得轻浮/失礼。"
   },
   {
     "slug": "ribuuto",
@@ -58105,7 +61930,26 @@
       "SNS"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "リブート、使ってみたい",
+        "zh": "想试试リブート"
+      },
+      {
+        "from": "me",
+        "ja": "一回だけならセーフ",
+        "zh": "只一次的话安全"
+      },
+      {
+        "from": "other",
+        "ja": "優しいのか厳しいのか",
+        "zh": "你到底是温柔还是严格"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "rukkizumufuushiga",
@@ -58158,7 +62002,26 @@
       "人間関係"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "またルッキズム風刺画かよ",
+        "zh": "又ルッキズム風刺画啊"
+      },
+      {
+        "from": "me",
+        "ja": "お前、それ本気で言ってる？",
+        "zh": "你认真的？"
+      },
+      {
+        "from": "other",
+        "ja": "半分",
+        "zh": "一半"
+      }
+    ],
+    "risk_level": "注意",
+    "risk_note": "对不熟的人或上司用会显得轻浮/失礼。"
   },
   {
     "slug": "roatorippingu",
@@ -58212,7 +62075,26 @@
       "感情"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "今日もロアトリッピングで終わった",
+        "zh": "今天又是ロアトリッピング收场"
+      },
+      {
+        "from": "me",
+        "ja": "それ、褒められてる？",
+        "zh": "你确定这是夸你？"
+      },
+      {
+        "from": "other",
+        "ja": "違う、自慢",
+        "zh": "不，是自夸"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "ronjebiti",
@@ -58264,7 +62146,26 @@
       "SNS"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "最近ロンジェビティばっかり",
+        "zh": "最近老是ロンジェビティ"
+      },
+      {
+        "from": "me",
+        "ja": "その使い方、合ってる？",
+        "zh": "这用法对吗？"
+      },
+      {
+        "from": "other",
+        "ja": "たぶん",
+        "zh": "大概"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "hanakotoisshonihanawakunsagasou",
@@ -58320,7 +62221,26 @@
       "感情"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "花子と一緒にはなわくん探そう、使ってみたい",
+        "zh": "想试试花子と一緒にはなわくん探そう"
+      },
+      {
+        "from": "me",
+        "ja": "一回だけならセーフ",
+        "zh": "只一次的话安全"
+      },
+      {
+        "from": "other",
+        "ja": "優しいのか厳しいのか",
+        "zh": "你到底是温柔还是严格"
+      }
+    ],
+    "risk_level": "注意",
+    "risk_note": "对不熟的人或上司用会显得轻浮/失礼。"
   },
   {
     "slug": "gaarameiku",
@@ -58372,7 +62292,26 @@
       "SNS"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "また我愛羅メイクかよ",
+        "zh": "又我愛羅メイク啊"
+      },
+      {
+        "from": "me",
+        "ja": "お前、それ本気で言ってる？",
+        "zh": "你认真的？"
+      },
+      {
+        "from": "other",
+        "ja": "半分",
+        "zh": "一半"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "gaikokujinsettou",
@@ -58425,7 +62364,26 @@
       "人間関係"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "今日も外国人窃盗で終わった",
+        "zh": "今天又是外国人窃盗收场"
+      },
+      {
+        "from": "me",
+        "ja": "それ、褒められてる？",
+        "zh": "你确定这是夸你？"
+      },
+      {
+        "from": "other",
+        "ja": "違う、自慢",
+        "zh": "不，是自夸"
+      }
+    ],
+    "risk_level": "注意",
+    "risk_note": "对不熟的人或上司用会显得轻浮/失礼。"
   },
   {
     "slug": "ganbattedoundoun",
@@ -58480,7 +62438,26 @@
       "相づち"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "最近頑張ってドゥンドゥンばっかり",
+        "zh": "最近老是頑張ってドゥンドゥン"
+      },
+      {
+        "from": "me",
+        "ja": "その使い方、合ってる？",
+        "zh": "这用法对吗？"
+      },
+      {
+        "from": "other",
+        "ja": "たぶん",
+        "zh": "大概"
+      }
+    ],
+    "risk_level": "注意",
+    "risk_note": "对不熟的人或上司用会显得轻浮/失礼。"
   },
   {
     "slug": "kyuuto",
@@ -58532,7 +62509,26 @@
       "SNS"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "宮都、使ってみたい",
+        "zh": "想试试宮都"
+      },
+      {
+        "from": "me",
+        "ja": "一回だけならセーフ",
+        "zh": "只一次的话安全"
+      },
+      {
+        "from": "other",
+        "ja": "優しいのか厳しいのか",
+        "zh": "你到底是温柔还是严格"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "naiteruinumiimu",
@@ -58584,7 +62580,26 @@
       "SNS"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "また泣いてる犬ミームかよ",
+        "zh": "又泣いてる犬ミーム啊"
+      },
+      {
+        "from": "me",
+        "ja": "お前、それ本気で言ってる？",
+        "zh": "你认真的？"
+      },
+      {
+        "from": "other",
+        "ja": "半分",
+        "zh": "一半"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "kuroukyanserukaiwai",
@@ -58637,7 +62652,26 @@
       "人間関係"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "今日も苦労キャンセル界隈で終わった",
+        "zh": "今天又是苦労キャンセル界隈收场"
+      },
+      {
+        "from": "me",
+        "ja": "それ、褒められてる？",
+        "zh": "你确定这是夸你？"
+      },
+      {
+        "from": "other",
+        "ja": "違う、自慢",
+        "zh": "不，是自夸"
+      }
+    ],
+    "risk_level": "注意",
+    "risk_note": "对不熟的人或上司用会显得轻浮/失礼。"
   },
   {
     "slug": "genzaikononamaehatsukawareteimasen",
@@ -58690,7 +62724,26 @@
       "人間関係"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "最近現在この名前は使われていませんばっかり",
+        "zh": "最近老是現在この名前は使われていません"
+      },
+      {
+        "from": "me",
+        "ja": "その使い方、合ってる？",
+        "zh": "这用法对吗？"
+      },
+      {
+        "from": "other",
+        "ja": "たぶん",
+        "zh": "大概"
+      }
+    ],
+    "risk_level": "注意",
+    "risk_note": "对不熟的人或上司用会显得轻浮/失礼。"
   },
   {
     "slug": "kokushobi",
@@ -58739,7 +62792,26 @@
     ],
     "tags": [],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "酷暑日、使ってみたい",
+        "zh": "想试试酷暑日"
+      },
+      {
+        "from": "me",
+        "ja": "一回だけならセーフ",
+        "zh": "只一次的话安全"
+      },
+      {
+        "from": "other",
+        "ja": "優しいのか厳しいのか",
+        "zh": "你到底是温柔还是严格"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "shourinjireeshingu",
@@ -58794,7 +62866,26 @@
       "相づち"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "また少林寺レーシングかよ",
+        "zh": "又少林寺レーシング啊"
+      },
+      {
+        "from": "me",
+        "ja": "お前、それ本気で言ってる？",
+        "zh": "你认真的？"
+      },
+      {
+        "from": "other",
+        "ja": "半分",
+        "zh": "一半"
+      }
+    ],
+    "risk_level": "注意",
+    "risk_note": "对不熟的人或上司用会显得轻浮/失礼。"
   },
   {
     "slug": "tamagawadekoishitai",
@@ -58847,7 +62938,26 @@
       "人間関係"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "今日も多摩川で恋したいで終わった",
+        "zh": "今天又是多摩川で恋したい收场"
+      },
+      {
+        "from": "me",
+        "ja": "それ、褒められてる？",
+        "zh": "你确定这是夸你？"
+      },
+      {
+        "from": "other",
+        "ja": "違う、自慢",
+        "zh": "不，是自夸"
+      }
+    ],
+    "risk_level": "注意",
+    "risk_note": "对不熟的人或上司用会显得轻浮/失礼。"
   },
   {
     "slug": "tennyokaiwai",
@@ -58900,7 +63010,26 @@
       "人間関係"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "最近天女界隈ばっかり",
+        "zh": "最近老是天女界隈"
+      },
+      {
+        "from": "me",
+        "ja": "その使い方、合ってる？",
+        "zh": "这用法对吗？"
+      },
+      {
+        "from": "other",
+        "ja": "たぶん",
+        "zh": "大概"
+      }
+    ],
+    "risk_level": "注意",
+    "risk_note": "对不熟的人或上司用会显得轻浮/失礼。"
   },
   {
     "slug": "tenjineiru",
@@ -58953,7 +63082,26 @@
       "人間関係"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "点字ネイル、使ってみたい",
+        "zh": "想试试点字ネイル"
+      },
+      {
+        "from": "me",
+        "ja": "一回だけならセーフ",
+        "zh": "只一次的话安全"
+      },
+      {
+        "from": "other",
+        "ja": "優しいのか厳しいのか",
+        "zh": "你到底是温柔还是严格"
+      }
+    ],
+    "risk_level": "注意",
+    "risk_note": "对不熟的人或上司用会显得轻浮/失礼。"
   },
   {
     "slug": "beppangireikyoku",
@@ -59006,7 +63154,26 @@
       "人間関係"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "また別班儀礼曲かよ",
+        "zh": "又別班儀礼曲啊"
+      },
+      {
+        "from": "me",
+        "ja": "お前、それ本気で言ってる？",
+        "zh": "你认真的？"
+      },
+      {
+        "from": "other",
+        "ja": "半分",
+        "zh": "一半"
+      }
+    ],
+    "risk_level": "注意",
+    "risk_note": "对不熟的人或上司用会显得轻浮/失礼。"
   },
   {
     "slug": "houchoukyanserukaiwai",
@@ -59061,7 +63228,26 @@
       "感情"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "今日も包丁キャンセル界隈で終わった",
+        "zh": "今天又是包丁キャンセル界隈收场"
+      },
+      {
+        "from": "me",
+        "ja": "それ、褒められてる？",
+        "zh": "你确定这是夸你？"
+      },
+      {
+        "from": "other",
+        "ja": "違う、自慢",
+        "zh": "不，是自夸"
+      }
+    ],
+    "risk_level": "注意",
+    "risk_note": "对不熟的人或上司用会显得轻浮/失礼。"
   },
   {
     "slug": "bokuranokachidaomaenomakeda",
@@ -59114,7 +63300,26 @@
       "人間関係"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "最近僕らの勝ちだお前の負けだばっかり",
+        "zh": "最近老是僕らの勝ちだお前の負けだ"
+      },
+      {
+        "from": "me",
+        "ja": "その使い方、合ってる？",
+        "zh": "这用法对吗？"
+      },
+      {
+        "from": "other",
+        "ja": "たぶん",
+        "zh": "大概"
+      }
+    ],
+    "risk_level": "注意",
+    "risk_note": "对不熟的人或上司用会显得轻浮/失礼。"
   },
   {
     "slug": "metsupoozu",
@@ -59169,7 +63374,26 @@
       "人間関係"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "滅ポーズ、使ってみたい",
+        "zh": "想试试滅ポーズ"
+      },
+      {
+        "from": "me",
+        "ja": "一回だけならセーフ",
+        "zh": "只一次的话安全"
+      },
+      {
+        "from": "other",
+        "ja": "優しいのか厳しいのか",
+        "zh": "你到底是温柔还是严格"
+      }
+    ],
+    "risk_level": "注意",
+    "risk_note": "对不熟的人或上司用会显得轻浮/失礼。"
   },
   {
     "slug": "yorunoodoriko",
@@ -59221,7 +63445,26 @@
       "SNS"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "また夜の踊り子かよ",
+        "zh": "又夜の踊り子啊"
+      },
+      {
+        "from": "me",
+        "ja": "お前、それ本気で言ってる？",
+        "zh": "你认真的？"
+      },
+      {
+        "from": "other",
+        "ja": "半分",
+        "zh": "一半"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间可用；正式场合和对长辈不用。"
   },
   {
     "slug": "reishoukei",
@@ -59276,7 +63519,26 @@
       "感情"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "今日も冷笑系で終わった",
+        "zh": "今天又是冷笑系收场"
+      },
+      {
+        "from": "me",
+        "ja": "それ、褒められてる？",
+        "zh": "你确定这是夸你？"
+      },
+      {
+        "from": "other",
+        "ja": "違う、自慢",
+        "zh": "不，是自夸"
+      }
+    ],
+    "risk_level": "注意",
+    "risk_note": "对不熟的人或上司用会显得轻浮/失礼。"
   },
   {
     "slug": "koitoki",
@@ -59329,7 +63591,26 @@
       "人間関係"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "最近恋ときばっかり",
+        "zh": "最近老是恋とき"
+      },
+      {
+        "from": "me",
+        "ja": "その使い方、合ってる？",
+        "zh": "这用法对吗？"
+      },
+      {
+        "from": "other",
+        "ja": "たぶん",
+        "zh": "大概"
+      }
+    ],
+    "risk_level": "注意",
+    "risk_note": "对不熟的人或上司用会显得轻浮/失礼。"
   },
   {
     "slug": "hakanaionna",
@@ -59385,7 +63666,26 @@
       "感情"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "儚い女、使ってみたい",
+        "zh": "想试试儚い女"
+      },
+      {
+        "from": "me",
+        "ja": "一回だけならセーフ",
+        "zh": "只一次的话安全"
+      },
+      {
+        "from": "other",
+        "ja": "優しいのか厳しいのか",
+        "zh": "你到底是温柔还是严格"
+      }
+    ],
+    "risk_level": "注意",
+    "risk_note": "对不熟的人或上司用会显得轻浮/失礼。"
   },
   {
     "slug": "imakore",
@@ -152442,8 +156742,8 @@
         "zh": "这个说法很常用。"
       },
       {
-        "ja": "私は囲いじゃなくて、遠くから見守る派",
-        "zh": "口语里常听到。"
+        "ja": "囲いじゃなくて、遠くから見守る派",
+        "zh": "不是围栏粉，是远远看着派。"
       }
     ],
     "first_seen": "2012年頃",
@@ -152946,8 +157246,8 @@
         "zh": "这个说法很常用。"
       },
       {
-        "ja": "私は声だけで顔出しはしない派",
-        "zh": "口语里常听到。"
+        "ja": "声だけで顔出しはしない派",
+        "zh": "只出声、不露脸派。"
       }
     ],
     "first_seen": "2012年頃",

@@ -426,6 +426,48 @@ data.forEach((entry, index) => {
       }
     });
   }
+
+  // dialogue: 任意。あれば 2–4 輪、from は other/me、ja/zh 必須、目標語が 1 回以上。
+  if (entry.dialogue !== undefined) {
+    if (!Array.isArray(entry.dialogue) || entry.dialogue.length < 2 || entry.dialogue.length > 4) {
+      fail(`${at}: dialogue は 2–4 輪の配列が必要です`);
+    } else {
+      let mentioned = false;
+      entry.dialogue.forEach((turn, i) => {
+        if (!turn || typeof turn !== 'object') {
+          fail(`${at}: dialogue[${i}] がオブジェクトではありません`);
+          return;
+        }
+        if (!['other', 'me'].includes(turn.from)) {
+          fail(`${at}: dialogue[${i}].from は other/me のみ（実際: ${turn.from}）`);
+        }
+        if (typeof turn.ja !== 'string' || turn.ja.trim() === '') {
+          fail(`${at}: dialogue[${i}].ja が空です`);
+        } else if (turn.ja.length > 30) {
+          fail(`${at}: dialogue[${i}].ja が 30 字超（${turn.ja.length}）`);
+        }
+        if (typeof turn.zh !== 'string' || turn.zh.trim() === '') {
+          fail(`${at}: dialogue[${i}].zh が空です`);
+        }
+        if (typeof turn.ja === 'string' && entry.word && turn.ja.includes(entry.word)) {
+          mentioned = true;
+        }
+      });
+      if (!mentioned) {
+        fail(`${at}: dialogue に目標語「${entry.word}」が 1 回も出ていません`);
+      }
+    }
+  }
+
+  // risk_level / risk_note: 任意。付けるなら両方。
+  if (entry.risk_level !== undefined) {
+    if (!['安全', '注意', '失礼'].includes(entry.risk_level)) {
+      fail(`${at}: risk_level は 安全/注意/失礼 のいずれか（実際: ${entry.risk_level}）`);
+    }
+    if (typeof entry.risk_note !== 'string' || entry.risk_note.trim() === '') {
+      fail(`${at}: risk_note が空です`);
+    }
+  }
 });
 
 // related の参照先チェック（全 slug 収集後）
