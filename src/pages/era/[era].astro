@@ -2,7 +2,7 @@
 import WordListPage from '../../components/WordListPage.astro';
 import EraTimeline from '../../components/EraTimeline.astro';
 import FilterIndex from '../../components/FilterIndex.astro';
-import { absoluteUrl, BUILD_DATE, withBase } from '../../lib/site.js';
+import { absoluteUrl, BUILD_DATE } from '../../lib/site.js';
 import { ERAS, eraPath } from '../../lib/eras.js';
 import { PAGE_SIZE, pagerPath, paginate } from '../../lib/pagination.js';
 import { wordsByEra } from '../../lib/words.js';
@@ -80,11 +80,6 @@ const pager =
     </div>
   </Fragment>
 
-  {era.slug === '2026' && (
-    <p class="source-note">
-      <a href={withBase('/2026/')}>2026 年度页 →</a>
-    </p>
-  )}
 
   <p class="page-updated">最后更新：{BUILD_DATE}</p>
 </WordListPage>

@@ -8,10 +8,11 @@ import { eraCounts, wordPath, wordsByEra } from '../lib/words.js';
 const { variant = 'full', current = null, limit = 3 } = Astro.props;
 
 const counts = eraCounts();
+const timelineEras = ERAS.filter((era) => era.slug !== '2026');
 const picks =
   variant === 'full'
     ? new Map(
-        ERAS.map((era) => [
+        timelineEras.map((era) => [
           era.slug,
           wordsByEra(era.slug).slice(0, limit),
         ])
@@ -22,14 +23,13 @@ const picks =
 {variant === 'compact' ? (
   <nav class="era-mini" aria-label="年代">
     <ol class="era-mini-list">
-      {ERAS.map((era) => {
+      {timelineEras.map((era) => {
         const isCurrent = era.slug === current;
-        const isOngoing = era.slug === '2026';
         return (
           <li
             class:list={[
               'era-mini-item',
-              { 'is-current': isCurrent, 'is-ongoing': isOngoing },
+              { 'is-current': isCurrent },
             ]}
           >
             <a href={withBase(eraPath(era.slug))}>
@@ -44,17 +44,13 @@ const picks =
 ) : (
   <nav class="era-timeline" aria-label="年代时间轴">
     <ol class="era-timeline-list">
-      {ERAS.map((era) => {
-        const isOngoing = era.slug === '2026';
+      {timelineEras.map((era) => {
         const eraWords = picks.get(era.slug) ?? [];
         return (
           <li
             class:list={[
               'era-stop',
-              {
-                'is-current': era.slug === current,
-                'is-ongoing': isOngoing,
-              },
+              { 'is-current': era.slug === current },
             ]}
           >
             <span class="era-stop-dot" aria-hidden="true"></span>
@@ -63,7 +59,6 @@ const picks =
                 <span class="era-stop-label">{era.label}</span>
               </a>{' '}
               <span class="era-stop-count">{counts[era.slug]} 词</span>
-              {isOngoing && <>{' '}<span class="era-stop-now">正在发生</span></>}
             </div>
             {eraWords.length > 0 && (
               <ul class="era-stop-words" aria-label={`${era.name}代表词`}>
