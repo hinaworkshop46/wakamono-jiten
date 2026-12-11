@@ -38,7 +38,7 @@ const title = `「${word.word}」の意味は？中文意思・用法・例文 |
 
 const breadcrumbItems = [
   { label: '首页', path: '/' },
-  { label: category.name, path: categoryPath(category.slug) },
+  { label: category.nameZh, path: categoryPath(category.slug) },
   { label: word.word },
 ];
 
@@ -90,10 +90,16 @@ const jsonLd = [
     <Breadcrumbs items={breadcrumbItems} />
 
     <header class="word-header">
-      <h1>
-        <span lang="ja">{word.word}</span>
-        <span class="word-kana" lang="ja">{word.kana}</span>
-      </h1>
+      <p class="word-eyebrow">
+        日本流行语 ·
+        <a href={withBase(categoryPath(category.slug))}>{category.nameZh}</a>
+      </p>
+      <h1 lang="ja">{word.word}</h1>
+      <p class="word-reading">
+        <span lang="ja">{word.kana}</span>
+        <span class="dot" aria-hidden="true">·</span>
+        <span class="romaji">{word.romaji}</span>
+      </p>
       <p class="word-definition">{shortDefinition(word.meaning_zh)}</p>
       <div class="word-meta-row">
         <span
@@ -110,8 +116,7 @@ const jsonLd = [
           class="cat-chip"
           href={withBase(categoryPath(category.slug))}
           style={`--cat-color:${category.color};--cat-bg:${category.bg}`}
-          lang="ja"
-        >{category.name}</a>
+        >{category.nameZh}</a>
         <span class="tag-chip">{word.pos}</span>
         {word.tags
           .filter((tag) => !isEra(tag) && !isStatus(tag))
@@ -119,57 +124,72 @@ const jsonLd = [
       </div>
     </header>
 
-    <section class="word-section" aria-labelledby="reading-title">
-      <h2 id="reading-title">读音与词性</h2>
-      <dl class="reading-grid">
-        <dt>假名</dt>
-        <dd lang="ja">{word.kana}</dd>
-        <dt>罗马字</dt>
-        <dd><span lang="ja">{word.romaji}</span></dd>
+    <div class="info-grid">
+      <section class="info-card" aria-labelledby="meaning-title">
+        <h2 id="meaning-title">
+          <span class="info-index" aria-hidden="true">01</span>
+          什么意思
+        </h2>
+        <p class="info-main">{word.meaning_zh}</p>
+        <p class="info-note" lang="ja">日文释义：{word.meaning_ja}</p>
+      </section>
+
+      <section class="info-card" aria-labelledby="equivalent-title">
+        <h2 id="equivalent-title">
+          <span class="info-index" aria-hidden="true">02</span>
+          中文网感说法
+        </h2>
+        <p class="info-main info-equivalent">{word.zh_equivalent}</p>
+        <p class="info-note">近似对照，语气和使用场合不一定完全一样。</p>
+      </section>
+
+      <section class="info-card" aria-labelledby="nuance-title">
+        <h2 id="nuance-title">
+          <span class="info-index" aria-hidden="true">03</span>
+          什么时候用
+        </h2>
+        <p class="info-main">{word.nuance}</p>
+      </section>
+    </div>
+
+    <dl class="meta-strip" aria-label="词条信息">
+      <div>
         <dt>词性</dt>
         <dd>{word.pos}</dd>
+      </div>
+      <div>
         <dt>分类</dt>
-        <dd lang="ja">{category.name}</dd>
+        <dd><a href={withBase(categoryPath(category.slug))}>{category.nameZh}</a></dd>
+      </div>
+      <div>
         <dt>年代</dt>
         <dd>
           <a href={withBase(eraPath(word.era))}>{era.name}</a>
           <span class="small muted">（{word.first_seen}）</span>
         </dd>
-        <dt>五十音行</dt>
-        <dd>
-          <a href={withBase(kanaPath(word.kanaRow))} lang="ja">{kanaRow.label}</a>
-        </dd>
-      </dl>
-    </section>
-
-    <section class="word-section" aria-labelledby="meaning-title">
-      <h2 id="meaning-title">中文意思</h2>
-      <div class="meaning-zh">
-        <p>{word.meaning_zh}</p>
       </div>
-      <p class="small muted">
-        <span lang="ja">日文释义：{word.meaning_ja}</span>
-      </p>
-    </section>
-
-    <section class="word-section" aria-labelledby="equivalent-title">
-      <h2 id="equivalent-title">中文网络语对照</h2>
-      <p class="equivalent-box">{word.zh_equivalent}</p>
-      <p class="source-note">中文网络语只是近似对照，语气和使用场合并不完全等同。</p>
-    </section>
-
-    <section class="word-section" aria-labelledby="nuance-title">
-      <h2 id="nuance-title">语感 / 使用注意</h2>
-      <p class="nuance-text">{word.nuance}</p>
-    </section>
+      <div>
+        <dt>五十音行</dt>
+        <dd><a href={withBase(kanaPath(word.kanaRow))} lang="ja">{kanaRow.label}</a></dd>
+      </div>
+    </dl>
 
     <section class="word-section" aria-labelledby="examples-title">
-      <h2 id="examples-title">例文</h2>
-      <ol class="example-list">
+      <div class="section-head">
+        <h2 id="examples-title">例文</h2>
+        <span class="section-kicker">对话里这样说</span>
+      </div>
+      <ol class="chat-list">
         {word.examples.map((example) => (
-          <li class="example">
-            <p class="example-ja" lang="ja">{example.ja}</p>
-            <p class="example-zh">{example.zh}</p>
+          <li class="chat">
+            <div class="bubble bubble-ja">
+              <span class="bubble-label" lang="ja">日文</span>
+              <p lang="ja">{example.ja}</p>
+            </div>
+            <div class="bubble bubble-zh">
+              <span class="bubble-label">中文</span>
+              <p>{example.zh}</p>
+            </div>
           </li>
         ))}
       </ol>
@@ -177,7 +197,7 @@ const jsonLd = [
 
     <section class="word-section" aria-labelledby="sources-title">
       <h2 id="sources-title">初出与出处</h2>
-      <p><strong>初出：</strong>{word.first_seen}</p>
+      <p class="source-first"><strong>初出：</strong>{word.first_seen}</p>
       <ol class="source-list">
         {word.sources.map((source) => (
           <li>
@@ -189,16 +209,18 @@ const jsonLd = [
           </li>
         ))}
       </ol>
-      <p class="source-note">出处链接指向原始报道或资料，另开窗口打开；释义与语感为本站整理，请以原文为准。</p>
+      <p class="source-note">
+        出处链接指向原始报道或资料，另开窗口打开；释义与语感为本站整理，请以原文为准。
+      </p>
     </section>
 
     <section class="word-section" aria-labelledby="related-title">
       <h2 id="related-title">相关词</h2>
       {related.length > 0 ? (
-        <ul class="related-word-grid">
+        <ul class="related-pills">
           {related.map((item) => (
             <li>
-              <a href={withBase(wordPath(item.slug))}>
+              <a class="related-pill" href={withBase(wordPath(item.slug))}>
                 <span lang="ja">{item.word}</span>
                 <span class="related-kana" lang="ja">{item.kana}</span>
               </a>
@@ -212,10 +234,10 @@ const jsonLd = [
       {sameCategory.length > 0 && (
         <>
           <h3 class="subsection-title">同分类词条</h3>
-          <ul class="related-word-grid">
+          <ul class="related-pills">
             {sameCategory.map((item) => (
               <li>
-                <a href={withBase(wordPath(item.slug))}>
+                <a class="related-pill" href={withBase(wordPath(item.slug))}>
                   <span lang="ja">{item.word}</span>
                   <span class="related-kana" lang="ja">{item.kana}</span>
                 </a>

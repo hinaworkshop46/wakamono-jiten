@@ -1,5 +1,6 @@
 /**
  * 語の現在の位置づけ（status）。ページ URL は持たない（バッジ表示のみ）。
+ * 色は brief のステータス徽标仕様：旬=珊瑚粉底 / 定番=薄荷底 / 死語=灰底。
  */
 export const STATUSES = [
   {
@@ -7,24 +8,24 @@ export const STATUSES = [
     label: '旬',
     name: '旬',
     description: '现在还在用',
-    color: '#b23a2f',
-    bg: '#f8ece9',
+    color: '#d93b5b',
+    bg: '#ffe1e7',
   },
   {
     slug: '定番',
     label: '定番',
     name: '定番',
     description: '长期稳定使用',
-    color: '#1d4ed8',
-    bg: '#dbeafe',
+    color: '#1f8a79',
+    bg: '#d8f4ed',
   },
   {
     slug: '死語',
     label: '死語',
     name: '死語',
     description: '已经过时',
-    color: '#57534e',
-    bg: '#e7e5e4',
+    color: '#6f6567',
+    bg: '#efeae8',
   },
 ];
 

@@ -30,4 +30,4 @@ export const BUILD_DATE = new Date().toISOString().slice(0, 10);
 export const SITE_NAME = '日本流行語ミニ辞典';
 export const SITE_NAME_ZH = '日本流行语小辞典';
 export const SITE_TAGLINE =
-  '为中文读者编写的日本流行语辞典——每个词都有日文原词、读音、中文意思、中文网络语对照、真实语感和出处。';
+  '刷日推、追生肉、逛原宿——看到不懂的词，三秒查到意思、用法和出处。';

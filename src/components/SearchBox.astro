@@ -4,7 +4,7 @@ import { withBase } from '../lib/site.js';
 
 <div class="search" data-search data-index={withBase('/search-index.json')} data-base={withBase('/')}>
   <form role="search" aria-label="词条搜索">
-    <label class="search-label" for="word-search">搜索词条</label>
+    <label class="search-label" for="word-search">三秒查词</label>
     <div class="search-row">
       <input
         id="word-search"
@@ -17,12 +17,12 @@ import { withBase } from '../lib/site.js';
       />
       <button type="submit">搜索</button>
     </div>
-    <p class="search-hint">支持日文原词、假名、罗马字和中文意思；搜索在浏览器本地完成。</p>
+    <p class="search-hint">日文原词、假名、罗马字、中文意思都能搜；在浏览器本地完成，不上传查询。</p>
   </form>
   <p class="search-status" role="status" aria-live="polite" hidden></p>
   <ul class="search-results" hidden></ul>
   <noscript>
-    <p class="search-empty">搜索需要启用 JavaScript。也可以直接浏览下方的分类和全部词条。</p>
+    <p class="search-empty">搜索需要启用 JavaScript。也可以直接浏览页面下方的词条入口。</p>
   </noscript>
 </div>
 
@@ -60,7 +60,7 @@ import { withBase } from '../lib/site.js';
             entries = data.map((entry) => ({
               ...entry,
               haystack: normalize(
-                [entry.word, entry.kana, entry.romaji, entry.meaning_zh, entry.zh_equivalent].join(' ')
+                [entry.word, entry.kana, entry.romaji, entry.meaning_zh].join(' ')
               ),
             }));
             return entries;
@@ -109,9 +109,7 @@ import { withBase } from '../lib/site.js';
 
         const meaning = document.createElement('span');
         meaning.className = 'search-result-meaning';
-        meaning.textContent = entry.zh_equivalent
-          ? `${entry.zh_equivalent} — ${entry.meaning_zh}`
-          : entry.meaning_zh;
+        meaning.textContent = entry.meaning_zh;
 
         link.append(word, kana, meaning);
         li.append(link);

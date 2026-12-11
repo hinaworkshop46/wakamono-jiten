@@ -1,10 +1,9 @@
 ---
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import SearchBox from '../../components/SearchBox.astro';
 import { absoluteUrl, withBase } from '../../lib/site.js';
 import { KANA_ROWS, kanaPath } from '../../lib/kana.js';
-import { eraPath } from '../../lib/eras.js';
-import { getStatus } from '../../lib/status.js';
 import { words, wordsByKanaRow } from '../../lib/words.js';
 
 const groups = KANA_ROWS.map((row) => ({
@@ -26,7 +25,7 @@ const jsonLd = [
 
 <BaseLayout
   title="全部词条｜日本流行語ミニ辞典"
-  description={`日本流行语辞典的全部 ${words.length} 个词条，按五十音行分组，附假名、中文网络语对照、年代与语感。`}
+  description={`日本流行语辞典的全部 ${words.length} 个词条入口，按五十音行分组；点进去看该行词条，附假名、中文网络语对照、年代与语感。`}
   canonicalPath="/words/"
   current="words"
   jsonLd={jsonLd}
@@ -34,54 +33,42 @@ const jsonLd = [
   <Breadcrumbs items={[{ label: '首页', path: '/' }, { label: '全部词条' }]} />
 
   <header class="page-header">
+    <p class="page-eyebrow">📚 全量索引</p>
     <h1>全部词条</h1>
-    <p class="page-lead">按五十音行分组，组内按假名排序。点词条名查看释义、例文与出处。</p>
+    <p class="page-lead">
+      共 {words.length} 个词条，按五十音行分组。先选一行，再点具体词条看释义、例文和出处；也可以直接搜。
+    </p>
     <p class="page-count">共 {words.length} 词</p>
   </header>
 
-  <nav class="index-anchors" aria-label="五十音行导航">
-    {groups.map((group) => (
-      <a href={`#row-${group.row.slug}`}>
-        {group.row.label}
-        <span class="anchor-count">{group.entries.length}</span>
-      </a>
-    ))}
-  </nav>
+  <SearchBox />
 
-  {groups.map((group) => (
-    <section
-      class="index-group"
-      id={`row-${group.row.slug}`}
-      aria-labelledby={`row-${group.row.slug}-title`}
-    >
-      <div class="section-head">
-        <h2 id={`row-${group.row.slug}-title`} lang="ja">{group.row.label}</h2>
-        <a class="section-link" href={withBase(kanaPath(group.row.slug))}>
-          {group.row.label}单独页 →
-        </a>
-      </div>
-      <ul class="index-list">
-        {group.entries.map((word) => {
-          const status = getStatus(word.status);
-          return (
-            <li class="index-row">
-              <a class="index-main" href={withBase(`/words/${word.slug}/`)}>
-                <span class="index-word" lang="ja">{word.word}</span>
-                <span class="index-kana" lang="ja">{word.kana}</span>
-                <span class="index-zh">{word.zh_equivalent}</span>
-              </a>
-              <span class="index-meta">
-                <span
-                  class="status-badge"
-                  style={`--status-color:${status.color};--status-bg:${status.bg}`}
-                  title={status.description}
-                >{status.label}</span>
-                <a class="era-chip" href={withBase(eraPath(word.era))}>{word.era}</a>
-              </span>
-            </li>
-          );
-        })}
-      </ul>
-    </section>
-  ))}
+  <section class="section kana-index-section" aria-labelledby="kana-index-title">
+    <div class="section-head">
+      <h2 id="kana-index-title">按五十音行进入</h2>
+      <span class="section-kicker">{groups.length} 行</span>
+    </div>
+    <ul class="kana-index-grid">
+      {groups.map((group) => (
+        <li>
+          <a class="kana-entry-card" href={withBase(kanaPath(group.row.slug))}>
+            <span class="kana-entry-head">
+              <span class="kana-entry-label" lang="ja">{group.row.label}</span>
+              <span class="kana-entry-count">{group.entries.length} 词</span>
+            </span>
+            <span class="kana-entry-samples">
+              {group.entries.slice(0, 3).map((word) => (
+                <span class="kana-sample" lang="ja">{word.word}</span>
+              ))}
+            </span>
+            <span class="kana-entry-arrow">查看这一行 →</span>
+          </a>
+        </li>
+      ))}
+    </ul>
+  </section>
+
+  <p class="source-note">
+    想按分类或年代找？也可以从<a href={withBase('/#categories')}>分类</a>、<a href={withBase('/era/')}>年代</a>或<a href={withBase('/hot/')}>热度榜</a>进入。
+  </p>
 </BaseLayout>
