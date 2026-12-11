@@ -67,6 +67,7 @@ const pager =
   title={title}
   description={description}
   canonicalPath={kanaPath(row.slug)}
+  current=""
   robots={robots}
   jsonLd={jsonLd}
   breadcrumbItems={[
@@ -91,7 +92,6 @@ const pager =
       <a
         class:list={['era-nav-link', { current: item.slug === row.slug }]}
         href={withBase(kanaPath(item.slug))}
-        aria-current={item.slug === row.slug ? 'page' : undefined}
       >{item.label}</a>
     ))}
   </nav>

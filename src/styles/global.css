@@ -2263,6 +2263,10 @@ main {
     flex: 0 0 auto;
   }
 
+  .brand-zh {
+    font-size: 0.8rem;
+  }
+
   .site-nav {
     flex-wrap: nowrap;
     overflow-x: auto;

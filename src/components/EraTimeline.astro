@@ -32,10 +32,7 @@ const picks =
               { 'is-current': isCurrent, 'is-ongoing': isOngoing },
             ]}
           >
-            <a
-              href={withBase(eraPath(era.slug))}
-              aria-current={isCurrent ? 'page' : undefined}
-            >
+            <a href={withBase(eraPath(era.slug))}>
               <span class="era-mini-dot" aria-hidden="true"></span>
               <span class="era-mini-label">{era.label}</span>
             </a>
