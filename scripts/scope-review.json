@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-11T14:41:17.147Z",
+  "generatedAt": "2026-12-11T14:50:08.417Z",
   "criteria": "slang=若者/俗語/ネット/SNS/JK/年度流行語/ミーム；work/person=作品/人物并标 scope；general=普通词/惯用句/社会用语，不收",
-  "total": 2728,
-  "currentTotal": 2701,
+  "total": 2740,
+  "currentTotal": 2713,
   "counts": {
-    "slang": 2683,
+    "slang": 2695,
     "work": 14,
     "person": 4,
     "general": 27
@@ -1198,6 +1198,17 @@
       ],
       "verdict": "slang",
       "basis": "buzz=n/a / status=旬 / first_seen=2026 / pos=フレーズ / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "アンパン",
+      "slug": "anpan-w10",
+      "currentCategories": [
+        "sns"
+      ],
+      "verdict": "slang",
+      "basis": "kind=若者言葉 / era=意味により異なる / source=zokugo-dict.com",
       "recommendation": "keep",
       "present": true
     },
@@ -2621,6 +2632,17 @@
       "slug": "binbaa",
       "currentCategories": [
         "emotion"
+      ],
+      "verdict": "slang",
+      "basis": "kind=若者言葉・和製英語 / era=1990年 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "ビンバー",
+      "slug": "binbaa-w10",
+      "currentCategories": [
+        "sns"
       ],
       "verdict": "slang",
       "basis": "kind=若者言葉・和製英語 / era=1990年 / source=zokugo-dict.com",
@@ -8127,6 +8149,17 @@
       "present": true
     },
     {
+      "word": "ギャル",
+      "slug": "gyaru-w10",
+      "currentCategories": [
+        "sns"
+      ],
+      "verdict": "slang",
+      "basis": "kind=若者言葉、カタカナ英語、コギャル語・ギャル関連 / era=1979年 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "ギャルマインド",
       "slug": "gyarumaindo",
       "currentCategories": [
@@ -9819,8 +9852,7 @@
       "word": "イケツラ",
       "slug": "iketura",
       "currentCategories": [
-        "relation",
-        "emotion"
+        "sns"
       ],
       "verdict": "slang",
       "basis": "kind=若者言葉、コギャル語・ギャル関連 / era=2002年 / source=zokugo-dict.com",
@@ -10833,6 +10865,17 @@
       "present": true
     },
     {
+      "word": "事実婚",
+      "slug": "jijitsukon-w10",
+      "currentCategories": [
+        "sns"
+      ],
+      "verdict": "slang",
+      "basis": "kind=－ / era=1992年 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "自過剰・自過嬢",
       "slug": "jikajou",
       "currentCategories": [
@@ -11708,6 +11751,17 @@
       ],
       "verdict": "slang",
       "basis": "buzz=定番 / status=定番 / first_seen=2025年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "開婚",
+      "slug": "kaikon-w10",
+      "currentCategories": [
+        "sns"
+      ],
+      "verdict": "slang",
+      "basis": "kind=－ / era=1990年 / source=zokugo-dict.com",
       "recommendation": "keep",
       "present": true
     },
@@ -20412,6 +20466,17 @@
       "present": true
     },
     {
+      "word": "オーラ",
+      "slug": "oora-w10",
+      "currentCategories": [
+        "sns"
+      ],
+      "verdict": "slang",
+      "basis": "kind=カタカナ英語 / era=昭和時代末～ / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "オール",
       "slug": "ooru",
       "currentCategories": [
@@ -23267,6 +23332,17 @@
       "present": true
     },
     {
+      "word": "路チュウ",
+      "slug": "rochuu-w10",
+      "currentCategories": [
+        "sns"
+      ],
+      "verdict": "slang",
+      "basis": "kind=略語、若者言葉 / era=1998年 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "ロデ男",
       "slug": "rodeo",
       "currentCategories": [
@@ -25040,6 +25116,17 @@
       ],
       "verdict": "slang",
       "basis": "kind=－ / era=1998年 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "試婚",
+      "slug": "shikon-w10",
+      "currentCategories": [
+        "sns"
+      ],
+      "verdict": "slang",
+      "basis": "kind=－ / era=1999年 / source=zokugo-dict.com",
       "recommendation": "keep",
       "present": true
     },
@@ -27476,6 +27563,17 @@
       "present": true
     },
     {
+      "word": "タケダする",
+      "slug": "takedasuru-w10",
+      "currentCategories": [
+        "sns"
+      ],
+      "verdict": "slang",
+      "basis": "kind=若者言葉 / era=昭和時代 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "竹の子族",
       "slug": "takenokozoku",
       "currentCategories": [
@@ -28522,6 +28620,17 @@
       "present": true
     },
     {
+      "word": "ツッパリ",
+      "slug": "tsuppari-w10",
+      "currentCategories": [
+        "sns"
+      ],
+      "verdict": "slang",
+      "basis": "kind=若者言葉、不良・ヤクザ用語 / era=1979年 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "つらみ",
       "slug": "tsurami",
       "currentCategories": [
@@ -29367,6 +29476,17 @@
       "present": true
     },
     {
+      "word": "ワンコ",
+      "slug": "wanko-w10",
+      "currentCategories": [
+        "sns"
+      ],
+      "verdict": "slang",
+      "basis": "kind=略語 / era=1999年 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "ワンコン",
       "slug": "wankon",
       "currentCategories": [
@@ -29421,6 +29541,17 @@
       ],
       "verdict": "slang",
       "basis": "buzz=n/a / status=定番 / first_seen=2014年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "ワンレン",
+      "slug": "wanren-w10",
+      "currentCategories": [
+        "sns"
+      ],
+      "verdict": "slang",
+      "basis": "kind=美容・ファッション用語、略語 / era=昭和時代 / source=zokugo-dict.com",
       "recommendation": "keep",
       "present": true
     },

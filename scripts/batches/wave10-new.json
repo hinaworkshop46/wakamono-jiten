@@ -1,0 +1,594 @@
+[
+  {
+    "slug": "kaikon-w10",
+    "word": "開婚",
+    "kana": "かいこん",
+    "romaji": "kaikon",
+    "pos": "名詞",
+    "categories": [
+      "sns"
+    ],
+    "meaning_zh": "指女性降低条件、妥协后结婚，是1990年代出现的说法。",
+    "meaning_ja": "「開婚」は条件を妥協して結婚することを指す俗語。",
+    "zh_equivalent": "妥协结婚",
+    "nuance": "1990年代の俗語。現在は死語気味で、当時を知る人が懐かしむように使う。",
+    "examples": [
+      {
+        "ja": "条件を妥協して開婚したらしい。",
+        "zh": "听说她降低条件妥协结婚了。"
+      },
+      {
+        "ja": "開婚も一つの選択だよね。",
+        "zh": "妥协结婚也是一种选择。"
+      }
+    ],
+    "first_seen": "1990年頃",
+    "era": "1990s",
+    "eraConfidence": "exact",
+    "status": "定番",
+    "sourceUrl": "http://zokugo-dict.com/06ka/kaikon.htm",
+    "sources": [
+      {
+        "title": "俗語辞典「開婚」",
+        "url": "http://zokugo-dict.com/06ka/kaikon.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
+      }
+    ],
+    "related": [],
+    "tags": [],
+    "added_in": "wave10",
+    "scope": "slang"
+  },
+  {
+    "slug": "jijitsukon-w10",
+    "word": "事実婚",
+    "kana": "じじつこん",
+    "romaji": "jijitsukon",
+    "pos": "名詞",
+    "categories": [
+      "sns"
+    ],
+    "meaning_zh": "指没有提交婚姻登记、但事实上处于婚姻状态的关系。",
+    "meaning_ja": "婚姻届は出していないが、事実上婚姻状態にある関係。",
+    "zh_equivalent": "事实婚姻",
+    "nuance": "1990年代の俗語。現在は死語気味で、当時を知る人が懐かしむように使う。",
+    "examples": [
+      {
+        "ja": "二人は事実婚で一緒に住んでる。",
+        "zh": "两人事实婚姻住在一起。"
+      },
+      {
+        "ja": "事実婚だと保険の手続きが面倒。",
+        "zh": "事实婚姻保险手续很麻烦。"
+      }
+    ],
+    "first_seen": "1992年頃",
+    "era": "1990s",
+    "eraConfidence": "exact",
+    "status": "定番",
+    "sourceUrl": "http://zokugo-dict.com/12si/jijitukon.htm",
+    "sources": [
+      {
+        "title": "俗語辞典「事実婚」",
+        "url": "http://zokugo-dict.com/12si/jijitukon.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
+      }
+    ],
+    "related": [],
+    "tags": [],
+    "added_in": "wave10",
+    "scope": "slang"
+  },
+  {
+    "slug": "shikon-w10",
+    "word": "試婚",
+    "kana": "しこん",
+    "romaji": "shikon",
+    "pos": "名詞",
+    "categories": [
+      "sns"
+    ],
+    "meaning_zh": "指试婚、婚前同居，1990年代末的说法。",
+    "meaning_ja": "同棲を指す俗語。",
+    "zh_equivalent": "试婚",
+    "nuance": "1990年代の俗語。現在は死語気味で、当時を知る人が懐かしむように使う。",
+    "examples": [
+      {
+        "ja": "試婚してから結婚を決めた。",
+        "zh": "试婚后才决定结婚。"
+      },
+      {
+        "ja": "試婚は慎重でいいと思う。",
+        "zh": "试婚挺慎重的。"
+      }
+    ],
+    "first_seen": "1999年頃",
+    "era": "1990s",
+    "eraConfidence": "exact",
+    "status": "定番",
+    "sourceUrl": "http://zokugo-dict.com/12si/sikon.htm",
+    "sources": [
+      {
+        "title": "俗語辞典「試婚」",
+        "url": "http://zokugo-dict.com/12si/sikon.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
+      }
+    ],
+    "related": [],
+    "tags": [],
+    "added_in": "wave10",
+    "scope": "slang"
+  },
+  {
+    "slug": "binbaa-w10",
+    "word": "ビンバー",
+    "kana": "びんばー",
+    "romaji": "binbaa",
+    "pos": "名詞",
+    "categories": [
+      "sns"
+    ],
+    "meaning_zh": "指强调自己贫穷、像穷鬼一样的说法，1990年出现。",
+    "meaning_ja": "貧乏を強調した言葉。",
+    "zh_equivalent": "穷鬼",
+    "nuance": "1990年代の俗語。現在は死語気味で、当時を知る人が懐かしむように使う。",
+    "examples": [
+      {
+        "ja": "今月はビンバー確定。",
+        "zh": "这个月确定穷鬼。"
+      },
+      {
+        "ja": "ビンバーでも推しは諦めない。",
+        "zh": "再穷也不放弃推。"
+      }
+    ],
+    "first_seen": "1990年頃",
+    "era": "1990s",
+    "eraConfidence": "exact",
+    "status": "定番",
+    "sourceUrl": "http://zokugo-dict.com/27hi/binber.htm",
+    "sources": [
+      {
+        "title": "俗語辞典「ビンバー」",
+        "url": "http://zokugo-dict.com/27hi/binber.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
+      }
+    ],
+    "related": [],
+    "tags": [],
+    "added_in": "wave10",
+    "scope": "slang"
+  },
+  {
+    "slug": "rochuu-w10",
+    "word": "路チュウ",
+    "kana": "ろちゅう",
+    "romaji": "rochuu",
+    "pos": "名詞",
+    "categories": [
+      "sns"
+    ],
+    "meaning_zh": "指在路上接吻，1998年出现的说法，现在已较少用。",
+    "meaning_ja": "路上でキスをすること。",
+    "zh_equivalent": "街头接吻",
+    "nuance": "1990年代の俗語。現在は死語気味で、当時を知る人が懐かしむように使う。",
+    "examples": [
+      {
+        "ja": "駅前で路チュウは恥ずかしい。",
+        "zh": "在车站前街头接吻很羞耻。"
+      },
+      {
+        "ja": "路チュウは若者だけの特権？",
+        "zh": "街头接吻是年轻人特权？"
+      }
+    ],
+    "first_seen": "1998年頃",
+    "era": "1990s",
+    "eraConfidence": "exact",
+    "status": "定番",
+    "sourceUrl": "http://zokugo-dict.com/43ro/rochu-1.htm",
+    "sources": [
+      {
+        "title": "俗語辞典「路チュウ」",
+        "url": "http://zokugo-dict.com/43ro/rochu-1.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
+      }
+    ],
+    "related": [],
+    "tags": [],
+    "added_in": "wave10",
+    "scope": "slang"
+  },
+  {
+    "slug": "wanko-w10",
+    "word": "ワンコ",
+    "kana": "わんこ",
+    "romaji": "wanko",
+    "pos": "名詞",
+    "categories": [
+      "sns"
+    ],
+    "meaning_zh": "指狗，1999年流行的可爱叫法，也用于宠物。",
+    "meaning_ja": "犬を指す俗語。",
+    "zh_equivalent": "狗狗",
+    "nuance": "1990年代の俗語。現在は死語気味で、当時を知る人が懐かしむように使う。",
+    "examples": [
+      {
+        "ja": "ワンコが庭で走ってる。",
+        "zh": "狗狗在院子里跑。"
+      },
+      {
+        "ja": "ワンコの散歩に行ってくる。",
+        "zh": "去遛狗。"
+      }
+    ],
+    "first_seen": "1999年頃",
+    "era": "1990s",
+    "eraConfidence": "exact",
+    "status": "定番",
+    "sourceUrl": "http://zokugo-dict.com/44wa/wanko.htm",
+    "sources": [
+      {
+        "title": "俗語辞典「ワンコ」",
+        "url": "http://zokugo-dict.com/44wa/wanko.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
+      }
+    ],
+    "related": [],
+    "tags": [],
+    "added_in": "wave10",
+    "scope": "slang"
+  },
+  {
+    "slug": "oora-w10",
+    "word": "オーラ",
+    "kana": "おーら",
+    "romaji": "oora",
+    "pos": "名詞",
+    "categories": [
+      "sns"
+    ],
+    "meaning_zh": "指人或物散发出的、吸引人的独特气场；1990年代后半才广泛渗透。",
+    "meaning_ja": "人や物が発する人を惹きつける独特の雰囲気。",
+    "zh_equivalent": "气场",
+    "nuance": "1990年代の俗語。現在は死語気味で、当時を知る人が懐かしむように使う。",
+    "examples": [
+      {
+        "ja": "あの人、オーラがすごい。",
+        "zh": "那个人气场很强。"
+      },
+      {
+        "ja": "推しのオーラにやられた。",
+        "zh": "被推的气场击中了。"
+      }
+    ],
+    "first_seen": "1990年代（推定）",
+    "era": "1990s",
+    "eraConfidence": "inferred",
+    "era_basis": "「一般に広く浸透したのは1990年代後半に入ってからである」 http://zokugo-dict.com/05o/aura.htm",
+    "status": "定番",
+    "sourceUrl": "http://zokugo-dict.com/05o/aura.htm",
+    "sources": [
+      {
+        "title": "俗語辞典「オーラ」",
+        "url": "http://zokugo-dict.com/05o/aura.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
+      }
+    ],
+    "related": [],
+    "tags": [],
+    "added_in": "wave10",
+    "scope": "slang"
+  },
+  {
+    "slug": "takedasuru-w10",
+    "word": "タケダする",
+    "kana": "たけだする",
+    "romaji": "takedasuru",
+    "pos": "動詞",
+    "categories": [
+      "sns"
+    ],
+    "meaning_zh": "指通宵、熬夜，1990年代中顷已被「コムロする」取代。",
+    "meaning_ja": "徹夜すること。",
+    "zh_equivalent": "通宵",
+    "nuance": "1990年代の俗語。現在は死語気味で、当時を知る人が懐かしむように使う。",
+    "examples": [
+      {
+        "ja": "レポートでタケダする。",
+        "zh": "为报告通宵。"
+      },
+      {
+        "ja": "タケダするのは若い頃だけ。",
+        "zh": "通宵只限年轻时候。"
+      }
+    ],
+    "first_seen": "1990年代（推定）",
+    "era": "1990s",
+    "eraConfidence": "inferred",
+    "era_basis": "「1990年代中頃には同義語『コムロする』と入れ替わるように死語となっている」 http://zokugo-dict.com/16ta/takedasuru.htm",
+    "status": "定番",
+    "sourceUrl": "http://zokugo-dict.com/16ta/takedasuru.htm",
+    "sources": [
+      {
+        "title": "俗語辞典「タケダする」",
+        "url": "http://zokugo-dict.com/16ta/takedasuru.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
+      }
+    ],
+    "related": [],
+    "tags": [],
+    "added_in": "wave10",
+    "scope": "slang"
+  },
+  {
+    "slug": "wanren-w10",
+    "word": "ワンレン",
+    "kana": "わんれん",
+    "romaji": "wanren",
+    "pos": "名詞",
+    "categories": [
+      "sns"
+    ],
+    "meaning_zh": "「ワンレングスカット」的缩写，指一边齐的长发发型，1980年代到1990年代初流行。",
+    "meaning_ja": "ワンレングス（カット）の略。",
+    "zh_equivalent": "齐长发",
+    "nuance": "1990年代の俗語。現在は死語気味で、当時を知る人が懐かしむように使う。",
+    "examples": [
+      {
+        "ja": "ワンレンにしようか迷う。",
+        "zh": "在犹豫要不要剪齐长发。"
+      },
+      {
+        "ja": "ワンレンは昭和のイメージ。",
+        "zh": "齐长发是昭和印象。"
+      }
+    ],
+    "first_seen": "1990年代（推定）",
+    "era": "1990s",
+    "eraConfidence": "inferred",
+    "era_basis": "「ワンレンが流行したのは1980年代から1990年代初頭にかけて」 http://zokugo-dict.com/44wa/oneren.htm",
+    "status": "定番",
+    "sourceUrl": "http://zokugo-dict.com/44wa/oneren.htm",
+    "sources": [
+      {
+        "title": "俗語辞典「ワンレン」",
+        "url": "http://zokugo-dict.com/44wa/oneren.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
+      }
+    ],
+    "related": [],
+    "tags": [],
+    "added_in": "wave10",
+    "scope": "slang"
+  },
+  {
+    "slug": "anpan-w10",
+    "word": "アンパン",
+    "kana": "あんぱん",
+    "romaji": "anpan",
+    "pos": "名詞",
+    "categories": [
+      "sns"
+    ],
+    "meaning_zh": "指吸胶/稀释剂游玩及其本身，1990年代末在学生中扩散的隐语。",
+    "meaning_ja": "シンナー遊び及びシンナー自体を指す隠語。",
+    "zh_equivalent": "吸胶（隐语）",
+    "nuance": "1990年代の俗語。現在は死語気味で、当時を知る人が懐かしむように使う。",
+    "examples": [
+      {
+        "ja": "アンパンは危険だから絶対ダメ。",
+        "zh": "吸胶很危险，绝对不行。"
+      },
+      {
+        "ja": "アンパンの話は聞きたくない。",
+        "zh": "不想听吸胶的事。"
+      }
+    ],
+    "first_seen": "1990年代（推定）",
+    "era": "1990s",
+    "eraConfidence": "inferred",
+    "era_basis": "「1990年代末から学生を中心に若者の間で普及した」 http://zokugo-dict.com/01a/anpan.htm",
+    "status": "定番",
+    "sourceUrl": "http://zokugo-dict.com/01a/anpan.htm",
+    "sources": [
+      {
+        "title": "俗語辞典「アンパン」",
+        "url": "http://zokugo-dict.com/01a/anpan.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
+      }
+    ],
+    "related": [],
+    "tags": [],
+    "added_in": "wave10",
+    "scope": "slang"
+  },
+  {
+    "slug": "iketura-w10",
+    "word": "イケツラ",
+    "kana": "いけつら",
+    "romaji": "iketura",
+    "pos": "名詞",
+    "categories": [
+      "sns"
+    ],
+    "meaning_zh": "指帅哥，把「イケメン」的「面」换成「ツラ」，1990年代末辣妹开始用。",
+    "meaning_ja": "かっこいい男性。",
+    "zh_equivalent": "帅哥",
+    "nuance": "1990年代の俗語。現在は死語気味で、当時を知る人が懐かしむように使う。",
+    "examples": [
+      {
+        "ja": "あの先輩、イケツラすぎる。",
+        "zh": "那个前辈太帅了。"
+      },
+      {
+        "ja": "イケツラより性格でしょ。",
+        "zh": "比起帅哥还是性格吧。"
+      }
+    ],
+    "first_seen": "1990年代（推定）",
+    "era": "1990s",
+    "eraConfidence": "inferred",
+    "era_basis": "「1990年代末頃からギャル・コギャルが使い始め言葉」 http://zokugo-dict.com/02i/iketura.htm",
+    "status": "定番",
+    "sourceUrl": "http://zokugo-dict.com/02i/iketura.htm",
+    "sources": [
+      {
+        "title": "俗語辞典「イケツラ」",
+        "url": "http://zokugo-dict.com/02i/iketura.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
+      }
+    ],
+    "related": [],
+    "tags": [],
+    "added_in": "wave10",
+    "scope": "slang"
+  },
+  {
+    "slug": "gyaru-w10",
+    "word": "ギャル",
+    "kana": "ぎゃる",
+    "romaji": "gyaru",
+    "pos": "名詞",
+    "categories": [
+      "sns"
+    ],
+    "meaning_zh": "指年轻、有活力、爱打扮的女性；1990年代一度成死语，1997 年因「コギャル」再流行。",
+    "meaning_ja": "若くて元気のいい女性。",
+    "zh_equivalent": "辣妹",
+    "nuance": "1990年代の俗語。現在は死語気味で、当時を知る人が懐かしむように使う。",
+    "examples": [
+      {
+        "ja": "あのギャル集団、楽しそう。",
+        "zh": "那群辣妹看起来很开心。"
+      },
+      {
+        "ja": "ギャル文化がまた来てる。",
+        "zh": "辣妹文化又回来了。"
+      }
+    ],
+    "first_seen": "1990年代（推定）",
+    "era": "1990s",
+    "eraConfidence": "inferred",
+    "era_basis": "「1990年代に入りギャルは一旦死語扱いされるものの、1997年に『コギャル』など…流行」 http://zokugo-dict.com/07ki/gal.htm",
+    "status": "定番",
+    "sourceUrl": "http://zokugo-dict.com/07ki/gal.htm",
+    "sources": [
+      {
+        "title": "俗語辞典「ギャル」",
+        "url": "http://zokugo-dict.com/07ki/gal.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
+      }
+    ],
+    "related": [],
+    "tags": [],
+    "added_in": "wave10",
+    "scope": "slang"
+  },
+  {
+    "slug": "tsuppari-w10",
+    "word": "ツッパリ",
+    "kana": "つっぱり",
+    "romaji": "tsuppari",
+    "pos": "名詞",
+    "categories": [
+      "sns"
+    ],
+    "meaning_zh": "指年轻人逞强、虚张声势，也指不良少年；1990年代被「ヤンキー」取代。",
+    "meaning_ja": "若者が虚勢を張ること。",
+    "zh_equivalent": "逞强/不良",
+    "nuance": "1990年代の俗語。現在は死語気味で、当時を知る人が懐かしむように使う。",
+    "examples": [
+      {
+        "ja": "ツッパリはもう古い。",
+        "zh": "逞强已经过时了。"
+      },
+      {
+        "ja": "昔のツッパリは怖かった。",
+        "zh": "以前的不良很可怕。"
+      }
+    ],
+    "first_seen": "1990年代（推定）",
+    "era": "1990s",
+    "eraConfidence": "inferred",
+    "era_basis": "「1980年代末から1990年代にはヤンキーという言葉がそれに取って代わった」 http://zokugo-dict.com/18tu/tuppari.htm",
+    "status": "定番",
+    "sourceUrl": "http://zokugo-dict.com/18tu/tuppari.htm",
+    "sources": [
+      {
+        "title": "俗語辞典「ツッパリ」",
+        "url": "http://zokugo-dict.com/18tu/tuppari.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
+      }
+    ],
+    "related": [],
+    "tags": [],
+    "added_in": "wave10",
+    "scope": "slang"
+  }
+]
