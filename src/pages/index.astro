@@ -3,6 +3,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import SearchBox from '../components/SearchBox.astro';
 import WordCard from '../components/WordCard.astro';
 import { CATEGORIES } from '../lib/categories.js';
+import { ERAS, eraPath } from '../lib/eras.js';
 import {
   absoluteUrl,
   SITE_NAME,
@@ -13,13 +14,14 @@ import {
 import {
   categoryCounts,
   categoryPath,
-  primaryCategory,
+  eraCounts,
+  latestWords,
   words,
-  words2026,
 } from '../lib/words.js';
 
 const counts = categoryCounts();
-const newWords = words2026();
+const eras = eraCounts();
+const latest = latestWords(12);
 
 const jsonLd = [
   {
@@ -54,7 +56,7 @@ const jsonLd = [
   <section class="section" id="categories" aria-labelledby="categories-title">
     <div class="section-head">
       <h2 id="categories-title">分类</h2>
-      <a class="section-link" href={withBase('/2026/')}>2026 新词 →</a>
+      <a class="section-link" href={withBase('/words/')}>全部词条 →</a>
     </div>
     <ul class="category-grid">
       {CATEGORIES.map((category) => (
@@ -73,63 +75,59 @@ const jsonLd = [
     </ul>
   </section>
 
-  <section class="section" id="new-2026" aria-labelledby="new-title">
+  <section class="section" id="eras" aria-labelledby="eras-title">
     <div class="section-head">
-      <h2 id="new-title">2026 新词</h2>
-      <a class="section-link" href={withBase('/2026/')}>查看年度页 →</a>
+      <h2 id="eras-title">按年代</h2>
+      <a class="section-link" href={withBase('/2026/')}>2026 年度页 →</a>
     </div>
-    {newWords.length > 0 ? (
+    <ul class="era-grid">
+      {ERAS.map((era) => (
+        <li>
+          <a
+            class="era-card"
+            href={withBase(eraPath(era.slug))}
+            style={`--cat-color:${era.color};--cat-bg:${era.bg}`}
+          >
+            <span class="era-label">{era.label}</span>
+            <span class="era-name">{era.name}</span>
+            <span class="era-count">{eras[era.slug]} 个词条</span>
+            <span class="era-feature">{era.feature}</span>
+          </a>
+        </li>
+      ))}
+    </ul>
+  </section>
+
+  <section class="section" id="latest" aria-labelledby="latest-title">
+    <div class="section-head">
+      <h2 id="latest-title">最新收录</h2>
+      <a class="section-link" href={withBase('/words/')}>全部词条 →</a>
+    </div>
+    <p class="section-note">按初出年代从新到旧，同一年代内按五十音顺，取 12 条。</p>
+    {latest.length > 0 ? (
       <ul class="word-grid">
-        {newWords.map((word) => <WordCard word={word} />)}
+        {latest.map((word) => <WordCard word={word} />)}
       </ul>
     ) : (
-      <p class="muted small">2026 新词正在整理中，稍后补充。</p>
+      <p class="muted small">词条正在整理中，稍后补充。</p>
     )}
   </section>
 
-  <section class="section" id="all-words" aria-labelledby="all-title">
+  <section class="section" id="stats" aria-labelledby="stats-title">
     <div class="section-head">
-      <h2 id="all-title">全部词条</h2>
-      <span class="small muted">共 {words.length} 条</span>
+      <h2 id="stats-title">统计</h2>
     </div>
-    <div class="table-wrap">
-      <table class="word-table">
-        <caption>按五十音顺排列。点词条名查看读音、中文意思、语感与出处。</caption>
-        <thead>
-          <tr>
-            <th scope="col">词条</th>
-            <th scope="col">读音</th>
-            <th scope="col">词性</th>
-            <th scope="col">分类</th>
-            <th scope="col">中文网络语对照</th>
-            <th scope="col">初出</th>
-          </tr>
-        </thead>
-        <tbody>
-          {words.map((word) => {
-            const category = primaryCategory(word);
-            return (
-              <tr>
-                <td class="cell-word">
-                  <a href={withBase(`/words/${word.slug}/`)} lang="ja">{word.word}</a>
-                </td>
-                <td class="cell-kana" lang="ja">{word.kana}</td>
-                <td>{word.pos}</td>
-                <td>
-                  <a
-                    class="cat-chip"
-                    href={withBase(categoryPath(category.slug))}
-                    style={`--cat-color:${category.color};--cat-bg:${category.bg}`}
-                    lang="ja"
-                  >{category.name}</a>
-                </td>
-                <td class="cell-meaning">{word.zh_equivalent}</td>
-                <td>{word.first_seen}</td>
-              </tr>
-            );
-          })}
-        </tbody>
-      </table>
-    </div>
+    <dl class="stats-grid">
+      <div>
+        <dt>总词条</dt>
+        <dd>{words.length}</dd>
+      </div>
+      {ERAS.map((era) => (
+        <div>
+          <dt>{era.name}</dt>
+          <dd>{eras[era.slug]}</dd>
+        </div>
+      ))}
+    </dl>
   </section>
 </BaseLayout>

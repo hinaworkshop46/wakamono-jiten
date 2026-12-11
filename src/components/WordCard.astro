@@ -1,9 +1,10 @@
 ---
 import { withBase } from '../lib/site.js';
-import { primaryCategory, wordPath } from '../lib/words.js';
+import { primaryCategory, primaryStatus, wordPath } from '../lib/words.js';
 
 const { word } = Astro.props;
 const category = primaryCategory(word);
+const status = primaryStatus(word);
 ---
 
 <li>
@@ -20,7 +21,12 @@ const category = primaryCategory(word);
     <span class="word-card-meaning">{word.meaning_zh}</span>
     <span class="word-card-foot">
       <span class="cat-chip">{category.name}</span>
-      <span class="tag-chip">{word.pos}</span>
+      <span
+        class="status-badge"
+        style={`--status-color:${status.color};--status-bg:${status.bg}`}
+        title={status.description}
+      >{status.label}</span>
+      <span class="era-chip" title={`初出：${word.first_seen}`}>{word.era}</span>
     </span>
   </a>
 </li>

@@ -2,11 +2,15 @@
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { absoluteUrl, BUILD_DATE, withBase } from '../../lib/site.js';
+import { eraPath } from '../../lib/eras.js';
+import { kanaPath } from '../../lib/kana.js';
 import {
   categoryPath,
-  getWord,
   metaDescription,
   primaryCategory,
+  primaryEra,
+  primaryKanaRow,
+  primaryStatus,
   relatedWords,
   sameCategoryWords,
   shortDefinition,
@@ -23,6 +27,9 @@ export function getStaticPaths() {
 
 const { word } = Astro.props;
 const category = primaryCategory(word);
+const era = primaryEra(word);
+const kanaRow = primaryKanaRow(word);
+const status = primaryStatus(word);
 const related = relatedWords(word);
 const sameCategory = sameCategoryWords(word, 6);
 const canonicalPath = wordPath(word.slug);
@@ -88,6 +95,16 @@ const jsonLd = [
       </h1>
       <p class="word-definition">{shortDefinition(word.meaning_zh)}</p>
       <div class="word-meta-row">
+        <span
+          class="status-badge"
+          style={`--status-color:${status.color};--status-bg:${status.bg}`}
+          title={`现在的位置：${status.description}`}
+        >{status.label}</span>
+        <a
+          class="era-chip"
+          href={withBase(eraPath(word.era))}
+          title={`初出：${word.first_seen}`}
+        >{word.era}</a>
         <a
           class="cat-chip"
           href={withBase(categoryPath(category.slug))}
@@ -95,7 +112,9 @@ const jsonLd = [
           lang="ja"
         >{category.name}</a>
         <span class="tag-chip">{word.pos}</span>
-        {word.tags.map((tag) => <span class="tag-chip">{tag}</span>)}
+        {word.tags
+          .filter((tag) => !['2026', '定番', '死語'].includes(tag))
+          .map((tag) => <span class="tag-chip">{tag}</span>)}
       </div>
     </header>
 
@@ -110,6 +129,15 @@ const jsonLd = [
         <dd>{word.pos}</dd>
         <dt>分类</dt>
         <dd lang="ja">{category.name}</dd>
+        <dt>年代</dt>
+        <dd>
+          <a href={withBase(eraPath(word.era))}>{era.name}</a>
+          <span class="small muted">（{word.first_seen}）</span>
+        </dd>
+        <dt>五十音行</dt>
+        <dd>
+          <a href={withBase(kanaPath(word.kanaRow))} lang="ja">{kanaRow.label}</a>
+        </dd>
       </dl>
     </section>
 

@@ -3,9 +3,11 @@ import Breadcrumbs from '../components/Breadcrumbs.astro';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import WordCard from '../components/WordCard.astro';
 import { absoluteUrl, BUILD_DATE, withBase } from '../lib/site.js';
-import { words, words2026 } from '../lib/words.js';
+import { eraPath, getEra } from '../lib/eras.js';
+import { words, wordsByEra } from '../lib/words.js';
 
-const newWords = words2026();
+const newWords = wordsByEra('2026');
+const era2026 = getEra('2026');
 const awardUrl = 'https://mdpr.jp/news/detail/4882097';
 const awardWords = newWords.filter((word) =>
   word.sources.some((source) => source.url.includes('mdpr.jp'))
@@ -35,7 +37,7 @@ const jsonLd = [
   <header class="page-header">
     <h1>2026 年的新词与流行语</h1>
     <p class="page-lead">
-      这一页收录 2026 年出现或进入公众视野的日本年轻人用语，按五十音顺排列。
+      这一页收录初出年代为 2026 的日本年轻人用语，按五十音顺排列。
     </p>
     <p class="page-count">共 {newWords.length} 个词条</p>
   </header>
@@ -51,7 +53,7 @@ const jsonLd = [
   <section class="award-box" aria-labelledby="award-title">
     <h2 id="award-title">关于「モデルプレス流行語大賞2026」</h2>
     <p>
-      「モデルプレス流行語大賞2026」是模特出版社（モデルプレス）公开的年度流行语榜单。本页「2026 新词」分组收录标签中含 2026 的词条；每个词的出处以词条页「初出与出处」为准，其中标注该榜单的词条可以直接在榜单原文中核对。
+      「モデルプレス流行語大賞2026」是模特出版社（モデルプレス）公开的年度流行语榜单。本页收录初出年代为 2026 的词条；每个词的出处以词条页「初出与出处」为准，其中标注该榜单的词条可以直接在榜单原文中核对。
     </p>
     {awardWords.length > 0 && (
       <p>
@@ -68,7 +70,8 @@ const jsonLd = [
       <a href={awardUrl} target="_blank" rel="nofollow noopener">モデルプレス流行語大賞2026<span class="visually-hidden">（在新窗口打开）</span></a>。
     </p>
     <p class="source-note">
-      本站不是该奖项的官方站点；榜单内容与评选标准请以原文为准。全站共 {words.length} 个词条。
+      本站不是该奖项的官方站点；榜单内容与评选标准请以原文为准。全站共 {words.length} 个词条，2026 年代的完整列表见
+      <a href={withBase(eraPath(era2026.slug))}>{era2026.name}页</a>。
     </p>
   </section>
 

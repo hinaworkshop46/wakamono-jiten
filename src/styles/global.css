@@ -1052,6 +1052,265 @@ main {
 }
 
 /* --------------------------------------------------------------------------
+   Status / era badges
+   -------------------------------------------------------------------------- */
+
+.status-badge {
+  display: inline-block;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  line-height: 1.5;
+  padding: 0.05rem 0.5rem;
+  border-radius: 999px;
+  color: var(--status-color, var(--accent));
+  background: var(--status-bg, var(--accent-soft));
+  border: 1px solid color-mix(in srgb, var(--status-color, var(--accent)) 24%, transparent);
+}
+
+.era-chip {
+  display: inline-block;
+  font-size: 0.68rem;
+  font-weight: 600;
+  line-height: 1.5;
+  padding: 0.05rem 0.45rem;
+  border-radius: 999px;
+  color: var(--muted);
+  background: var(--surface-alt);
+  border: 1px solid var(--border-strong);
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+a.era-chip:hover {
+  color: var(--accent);
+  border-color: var(--accent);
+}
+
+/* --------------------------------------------------------------------------
+   Era cards / stats
+   -------------------------------------------------------------------------- */
+
+.section-note {
+  margin: -0.35rem 0 0.9rem;
+  font-size: 0.8rem;
+  color: var(--faint);
+}
+
+.era-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 0.75rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.era-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: 0.9rem 1rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-top: 4px solid var(--cat-color, var(--accent));
+  border-radius: var(--radius);
+  text-decoration: none;
+  color: var(--text);
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.era-card:hover {
+  border-color: var(--border-strong);
+  border-top-color: var(--cat-color, var(--accent));
+  box-shadow: 0 2px 10px rgba(28, 25, 23, 0.06);
+  color: var(--text);
+}
+
+.era-label {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--cat-color, var(--accent));
+}
+
+.era-name {
+  font-weight: 700;
+  font-size: 1rem;
+}
+
+.era-count {
+  font-size: 0.78rem;
+  color: var(--faint);
+}
+
+.era-feature {
+  margin-top: 0.35rem;
+  font-size: 0.8rem;
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(105px, 1fr));
+  gap: 0.5rem;
+  margin: 0;
+  padding: 0;
+}
+
+.stats-grid > div {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 0.7rem 0.8rem;
+}
+
+.stats-grid dt {
+  font-size: 0.72rem;
+  color: var(--faint);
+  letter-spacing: 0.03em;
+}
+
+.stats-grid dd {
+  margin: 0.1rem 0 0;
+  font-size: 1.25rem;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+/* --------------------------------------------------------------------------
+   All-words index
+   -------------------------------------------------------------------------- */
+
+.index-anchors {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin: 0 0 1.5rem;
+}
+
+.index-anchors a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  padding: 0.15rem 0.65rem;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--muted);
+  text-decoration: none;
+  font-size: 0.82rem;
+  line-height: 1.7;
+}
+
+.index-anchors a:hover {
+  border-color: var(--border-strong);
+  color: var(--accent);
+}
+
+.anchor-count {
+  font-size: 0.68rem;
+  color: var(--faint);
+}
+
+.index-group {
+  margin-block: 1.75rem;
+  scroll-margin-top: 1rem;
+}
+
+.index-group .section-head {
+  margin-bottom: 0.4rem;
+}
+
+.index-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-top: 1px solid var(--border);
+}
+
+.index-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.3rem 0.6rem;
+  padding: 0.15rem 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.index-row:hover {
+  background: var(--surface-alt);
+}
+
+.index-main {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.2rem 0.6rem;
+  flex: 1 1 16rem;
+  padding: 0.45rem 0.15rem;
+  color: var(--text);
+  text-decoration: none;
+}
+
+.index-word {
+  font-weight: 700;
+  font-size: 1rem;
+}
+
+.index-kana {
+  color: var(--faint);
+  font-size: 0.78rem;
+}
+
+.index-zh {
+  color: var(--muted);
+  font-size: 0.82rem;
+}
+
+.index-meta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  padding-right: 0.15rem;
+}
+
+/* --------------------------------------------------------------------------
+   Era / kana row nav
+   -------------------------------------------------------------------------- */
+
+.era-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-top: 2rem;
+}
+
+.era-nav-link {
+  padding: 0.15rem 0.7rem;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--muted);
+  text-decoration: none;
+  font-size: 0.82rem;
+  line-height: 1.7;
+}
+
+.era-nav-link:hover {
+  border-color: var(--border-strong);
+  color: var(--accent);
+}
+
+.era-nav-link.current {
+  border-color: var(--accent);
+  color: var(--accent);
+  font-weight: 600;
+  background: var(--accent-soft);
+}
+
+/* --------------------------------------------------------------------------
    Responsive
    -------------------------------------------------------------------------- */
 
@@ -1073,11 +1332,40 @@ main {
   }
 }
 
-@media (max-width: 480px) {
+@media (max-width: 640px) {
   .site-header .container {
-    align-items: flex-start;
+    flex-wrap: nowrap;
+    align-items: center;
+    gap: 0.5rem;
   }
 
+  .brand {
+    flex: 0 0 auto;
+  }
+
+  .brand-zh {
+    display: none;
+  }
+
+  .site-nav {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    white-space: nowrap;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+    padding-bottom: 2px;
+  }
+
+  .site-nav::-webkit-scrollbar {
+    display: none;
+  }
+
+  .site-nav a {
+    flex: 0 0 auto;
+  }
+}
+
+@media (max-width: 480px) {
   .site-nav {
     font-size: 0.85rem;
     gap: 0.25rem 0.85rem;

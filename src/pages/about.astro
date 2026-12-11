@@ -1,7 +1,7 @@
 ---
 import Breadcrumbs from '../components/Breadcrumbs.astro';
 import BaseLayout from '../layouts/BaseLayout.astro';
-import { absoluteUrl, BUILD_DATE, SITE_NAME } from '../lib/site.js';
+import { absoluteUrl, BUILD_DATE, SITE_NAME, withBase } from '../lib/site.js';
 import { words } from '../lib/words.js';
 
 const jsonLd = [
@@ -40,6 +40,9 @@ const jsonLd = [
     <p>
       每个词条都包含日文原词、假名读音、罗马字、词性、中文意思、中文网络语对照、语感与使用注意、例文、初出时间和出处链接。
     </p>
+    <p>
+      词条页顶部有两个徽标：初出年代（1990s / 2000s / 2010s / 2020s / 2026）和现在的使用状态（旬 / 定番 / 死語）。
+    </p>
 
     <h2>词条怎么读</h2>
     <dl>
@@ -49,12 +52,19 @@ const jsonLd = [
       <dd>意思相近的中文网络语，只是近似对照，语气和使用场合并不完全等同。</dd>
       <dt>语感 / 使用注意</dt>
       <dd>对谁用、什么场合用、会不会冒犯、是否已经过时。</dd>
+      <dt>年代</dt>
+      <dd>词条初出的年代档：1990s、2000s、2010s、2020s、2026。用于年代页和首页「最新收录」排序。</dd>
+      <dt>旬 / 定番 / 死語</dt>
+      <dd>「旬」表示现在还在用，「定番」表示长期稳定，「死語」表示已经过时。这是编写时点的判断，会随时间变化。</dd>
       <dt>初出与出处</dt>
       <dd>词条最早出现的时间，以及可查的原始报道或资料。出处链接另开窗口，并标注 nofollow。</dd>
     </dl>
 
-    <h2>分类</h2>
-    <p>全站固定 4 个分类：感情・評価、あいづち・返し、SNS・ネット、関係・属性。另有「2026」「定番」等标签，用于年度页和首页分组。</p>
+    <h2>分类与浏览方式</h2>
+    <p>
+      全站固定 4 个分类：感情・評価、あいづち・返し、SNS・ネット、関係・属性。除此之外还有初出年代（1990s–2026）和 status（旬 / 定番 / 死語）两个维度。全部词条可按五十音行在
+      <a href={withBase('/words/')}>全部词条页</a> 浏览，也可以从分类页、年代页和五十音行页进入。
+    </p>
 
     <h2>数据与局限</h2>
     <ul>
@@ -70,7 +80,7 @@ const jsonLd = [
 
     <h2>更新方式</h2>
     <p>
-      词条数据统一维护在一个 JSON 文件里，构建前会校验 slug 唯一性、必填字段、例文、出处链接和相关词引用。校验通过才会生成页面和 sitemap。
+      词条数据统一维护在一个 JSON 文件里，构建前会校验 slug 唯一性、必填字段、例文、出处链接、相关词引用，以及年代（era）和使用状态（status）是否属于固定枚举。校验通过才会生成页面和 sitemap。
     </p>
   </div>
 

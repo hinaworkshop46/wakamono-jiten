@@ -6,6 +6,8 @@
 import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { dirname, resolve } from 'node:path';
+import { ERAS } from '../src/lib/eras.js';
+import { STATUSES } from '../src/lib/status.js';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const DATA_PATH = resolve(__dirname, '../src/data/words.json');
@@ -35,6 +37,9 @@ const ALLOWED_CATEGORIES = new Set([
   ...Object.keys(CATEGORY_NAMES),
   ...Object.values(CATEGORY_NAMES),
 ]);
+
+const ALLOWED_ERAS = new Set(ERAS.map((era) => era.slug));
+const ALLOWED_STATUSES = new Set(STATUSES.map((status) => status.slug));
 
 const errors = [];
 const fail = (msg) => errors.push(msg);
@@ -70,6 +75,23 @@ if (data.length === 0) {
 
 const slugs = new Set();
 
+// 旧 schema（era/status なし）は暫定導出でビルドできる。1 件でも指定があれば全件必須。
+const eraEntries = data.filter((entry) => entry && entry.era !== undefined).length;
+const statusEntries = data.filter((entry) => entry && entry.status !== undefined).length;
+const strictEra = eraEntries > 0;
+const strictStatus = statusEntries > 0;
+
+if (!strictEra) {
+  console.warn(
+    '! era が未指定の旧 schema です。暫定導出でビルドしますが、正式データでは era を全件指定してください。'
+  );
+}
+if (!strictStatus) {
+  console.warn(
+    '! status が未指定の旧 schema です。暫定導出でビルドしますが、正式データでは status を全件指定してください。'
+  );
+}
+
 data.forEach((entry, index) => {
   const at = `[${index}] ${entry?.slug ?? '(slug なし)'}`;
   if (entry === null || typeof entry !== 'object' || Array.isArray(entry)) {
@@ -95,6 +117,18 @@ data.forEach((entry, index) => {
 
   if (entry.romaji !== undefined && (typeof entry.romaji !== 'string' || !/^[a-z0-9 -]+$/.test(entry.romaji))) {
     fail(`${at}: romaji は小文字英数字・空白・ハイフンのみ使用できます（実際: "${entry.romaji}"）`);
+  }
+
+  // era / status: 新 schema では全件必須・固定列挙
+  if (strictEra && (typeof entry.era !== 'string' || !ALLOWED_ERAS.has(entry.era))) {
+    fail(
+      `${at}: era は ${[...ALLOWED_ERAS].join(' / ')} のいずれか（実際: "${entry.era}"）`
+    );
+  }
+  if (strictStatus && (typeof entry.status !== 'string' || !ALLOWED_STATUSES.has(entry.status))) {
+    fail(
+      `${at}: status は ${[...ALLOWED_STATUSES].join(' / ')} のいずれか（実際: "${entry.status}"）`
+    );
   }
 
   // categories: 1 件以上、固定 4 分類のみ
@@ -203,3 +237,20 @@ console.log(
     .map(([slug, count]) => `${slug}:${count}`)
     .join(', ')}`
 );
+
+if (strictEra && strictStatus) {
+  const eraCount = new Map();
+  const statusCount = new Map();
+  for (const entry of data) {
+    eraCount.set(entry.era, (eraCount.get(entry.era) ?? 0) + 1);
+    statusCount.set(entry.status, (statusCount.get(entry.status) ?? 0) + 1);
+  }
+  console.log(
+    `  年代 ${[...eraCount.entries()].map(([slug, count]) => `${slug}:${count}`).join(', ')}`
+  );
+  console.log(
+    `  status ${[...statusCount.entries()].map(([slug, count]) => `${slug}:${count}`).join(', ')}`
+  );
+} else {
+  console.log('  （旧 schema のため era/status は暫定値でビルド）');
+}
