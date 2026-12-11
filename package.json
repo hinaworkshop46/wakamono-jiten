@@ -1,0 +1,17 @@
+{
+  "name": "wakamono-jiten",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev",
+    "prebuild": "node scripts/validate-words.mjs",
+    "build": "astro build",
+    "preview": "astro preview",
+    "validate": "node scripts/validate-words.mjs"
+  },
+  "dependencies": {
+    "astro": "^5.1.1",
+    "@astrojs/sitemap": "^3.2.1"
+  }
+}

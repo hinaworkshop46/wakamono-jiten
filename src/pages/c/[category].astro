@@ -1,0 +1,62 @@
+---
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import WordCard from '../../components/WordCard.astro';
+import { CATEGORIES } from '../../lib/categories.js';
+import { absoluteUrl } from '../../lib/site.js';
+import { categoryPath, wordsByCategory } from '../../lib/words.js';
+
+export function getStaticPaths() {
+  return CATEGORIES.map((category) => ({
+    params: { category: category.slug },
+    props: { category },
+  }));
+}
+
+const { category } = Astro.props;
+const entries = wordsByCategory(category.slug);
+const title = `${category.name}の流行語一覧｜日本流行語ミニ辞典`;
+const description = `${category.name} 分类下的日本流行语词条，共 ${entries.length} 个。附日文原词、假名、罗马字、中文意思与例文。`;
+
+const jsonLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: '首页', item: absoluteUrl('/') },
+      {
+        '@type': 'ListItem',
+        position: 2,
+        name: category.name,
+        item: absoluteUrl(categoryPath(category.slug)),
+      },
+    ],
+  },
+];
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  canonicalPath={categoryPath(category.slug)}
+  current="category"
+  jsonLd={jsonLd}
+>
+  <Breadcrumbs
+    items={[{ label: '首页', path: '/' }, { label: category.name }]}
+  />
+
+  <header class="page-header">
+    <h1 lang="ja">{category.name}</h1>
+    <p class="page-lead">{category.description}下面按五十音顺列出这一类词条。</p>
+    <p class="page-count">共 {entries.length} 个词条</p>
+  </header>
+
+  {entries.length > 0 ? (
+    <ul class="word-grid">
+      {entries.map((word) => <WordCard word={word} />)}
+    </ul>
+  ) : (
+    <p class="muted small">这个分类还没有词条。</p>
+  )}
+</BaseLayout>

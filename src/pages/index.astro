@@ -1,0 +1,133 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import SearchBox from '../components/SearchBox.astro';
+import WordCard from '../components/WordCard.astro';
+import { CATEGORIES } from '../lib/categories.js';
+import { ERAS, eraPath } from '../lib/eras.js';
+import {
+  absoluteUrl,
+  SITE_NAME,
+  SITE_NAME_ZH,
+  SITE_TAGLINE,
+  withBase,
+} from '../lib/site.js';
+import {
+  categoryCounts,
+  categoryPath,
+  eraCounts,
+  latestWords,
+  words,
+} from '../lib/words.js';
+
+const counts = categoryCounts();
+const eras = eraCounts();
+const latest = latestWords(12);
+
+const jsonLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'WebSite',
+    name: SITE_NAME,
+    alternateName: SITE_NAME_ZH,
+    description: SITE_TAGLINE,
+    url: absoluteUrl('/'),
+    inLanguage: ['zh-CN', 'ja'],
+  },
+];
+---
+
+<BaseLayout
+  title={`${SITE_NAME}｜为中文读者编写的日本流行语辞典`}
+  description={SITE_TAGLINE}
+  canonicalPath="/"
+  current="home"
+  jsonLd={jsonLd}
+>
+  <section class="hero">
+    <h1 lang="ja">{SITE_NAME}</h1>
+    <p class="hero-zh">{SITE_NAME_ZH}</p>
+    <p class="tagline">{SITE_TAGLINE}</p>
+    <SearchBox />
+    <p class="intro">
+      日本年轻人每年都在造新词，中文资料大多只有「年度榜单」一篇长文。这里把每个词拆成独立词条，方便查、方便搜，也标明它出自哪里、现在还算不算「旬」。
+    </p>
+  </section>
+
+  <section class="section" id="categories" aria-labelledby="categories-title">
+    <div class="section-head">
+      <h2 id="categories-title">分类</h2>
+      <a class="section-link" href={withBase('/words/')}>全部词条 →</a>
+    </div>
+    <ul class="category-grid">
+      {CATEGORIES.map((category) => (
+        <li>
+          <a
+            class="category-card"
+            href={withBase(categoryPath(category.slug))}
+            style={`--cat-color:${category.color};--cat-bg:${category.bg}`}
+          >
+            <span class="category-name" lang="ja">{category.name}</span>
+            <span class="category-count">{counts[category.slug]} 个词条</span>
+            <span class="category-desc">{category.description}</span>
+          </a>
+        </li>
+      ))}
+    </ul>
+  </section>
+
+  <section class="section" id="eras" aria-labelledby="eras-title">
+    <div class="section-head">
+      <h2 id="eras-title">按年代</h2>
+      <a class="section-link" href={withBase('/2026/')}>2026 年度页 →</a>
+    </div>
+    <ul class="era-grid">
+      {ERAS.map((era) => (
+        <li>
+          <a
+            class="era-card"
+            href={withBase(eraPath(era.slug))}
+            style={`--cat-color:${era.color};--cat-bg:${era.bg}`}
+          >
+            <span class="era-label">{era.label}</span>
+            <span class="era-name">{era.name}</span>
+            <span class="era-count">{eras[era.slug]} 个词条</span>
+            <span class="era-feature">{era.feature}</span>
+          </a>
+        </li>
+      ))}
+    </ul>
+  </section>
+
+  <section class="section" id="latest" aria-labelledby="latest-title">
+    <div class="section-head">
+      <h2 id="latest-title">最新收录</h2>
+      <a class="section-link" href={withBase('/words/')}>全部词条 →</a>
+    </div>
+    <p class="section-note">先列 2026 新词，再按初出年代从新到旧，同一年代内按五十音顺，取 12 条。全量词条见「全部词条」。</p>
+    {latest.length > 0 ? (
+      <ul class="word-grid">
+        {latest.map((word) => <WordCard word={word} />)}
+      </ul>
+    ) : (
+      <p class="muted small">词条正在整理中，稍后补充。</p>
+    )}
+  </section>
+
+  <section class="section" id="stats" aria-labelledby="stats-title">
+    <div class="section-head">
+      <h2 id="stats-title">统计</h2>
+    </div>
+    <dl class="stats-grid">
+      <div>
+        <dt>总词条</dt>
+        <dd>{words.length}</dd>
+      </div>
+      {ERAS.map((era) => (
+        <div>
+          <dt>{era.name}</dt>
+          <dd>{eras[era.slug]}</dd>
+        </div>
+      ))}
+    </dl>
+  </section>
+</BaseLayout>

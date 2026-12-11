@@ -1,0 +1,256 @@
+#!/usr/bin/env node
+/**
+ * src/data/words.json のスキーマ検証。
+ * 失敗したら非ゼロで終了し、ビルドを止める。
+ */
+import { readFileSync } from 'node:fs';
+import { fileURLToPath } from 'node:url';
+import { dirname, resolve } from 'node:path';
+import { ERAS } from '../src/lib/eras.js';
+import { STATUSES } from '../src/lib/status.js';
+
+const __dirname = dirname(fileURLToPath(import.meta.url));
+const DATA_PATH = resolve(__dirname, '../src/data/words.json');
+
+const SLUG_RE = /^[a-z0-9-]+$/;
+const REQUIRED_STRING_FIELDS = [
+  'slug',
+  'word',
+  'kana',
+  'romaji',
+  'pos',
+  'meaning_zh',
+  'meaning_ja',
+  'zh_equivalent',
+  'nuance',
+  'first_seen',
+];
+
+// slug → 中文表記。データ側は slug / 表示名のどちらでも受け付ける。
+const CATEGORY_NAMES = {
+  emotion: '感情・評価',
+  aizuchi: 'あいづち・返し',
+  sns: 'SNS・ネット',
+  relation: '関係・属性',
+};
+const ALLOWED_CATEGORIES = new Set([
+  ...Object.keys(CATEGORY_NAMES),
+  ...Object.values(CATEGORY_NAMES),
+]);
+
+const ALLOWED_ERAS = new Set(ERAS.map((era) => era.slug));
+const ALLOWED_STATUSES = new Set(STATUSES.map((status) => status.slug));
+
+const errors = [];
+const fail = (msg) => errors.push(msg);
+
+function readData() {
+  let text;
+  try {
+    text = readFileSync(DATA_PATH, 'utf8');
+  } catch (err) {
+    console.error(`× データファイルを読めません: ${DATA_PATH}`);
+    console.error(`  ${err.message}`);
+    process.exit(1);
+  }
+  try {
+    return JSON.parse(text);
+  } catch (err) {
+    console.error('× src/data/words.json が JSON として不正です');
+    console.error(`  ${err.message}`);
+    process.exit(1);
+  }
+}
+
+const data = readData();
+
+if (!Array.isArray(data)) {
+  console.error('× src/data/words.json のルートは配列である必要があります');
+  process.exit(1);
+}
+if (data.length === 0) {
+  console.error('× 語彙データが 0 件です');
+  process.exit(1);
+}
+
+const slugs = new Set();
+
+// 旧 schema（era/status なし）は暫定導出でビルドできる。1 件でも指定があれば全件必須。
+const eraEntries = data.filter((entry) => entry && entry.era !== undefined).length;
+const statusEntries = data.filter((entry) => entry && entry.status !== undefined).length;
+const strictEra = eraEntries > 0;
+const strictStatus = statusEntries > 0;
+
+if (!strictEra) {
+  console.warn(
+    '! era が未指定の旧 schema です。暫定導出でビルドしますが、正式データでは era を全件指定してください。'
+  );
+}
+if (!strictStatus) {
+  console.warn(
+    '! status が未指定の旧 schema です。暫定導出でビルドしますが、正式データでは status を全件指定してください。'
+  );
+}
+
+data.forEach((entry, index) => {
+  const at = `[${index}] ${entry?.slug ?? '(slug なし)'}`;
+  if (entry === null || typeof entry !== 'object' || Array.isArray(entry)) {
+    fail(`${at}: 各要素はオブジェクトである必要があります`);
+    return;
+  }
+
+  for (const field of REQUIRED_STRING_FIELDS) {
+    if (typeof entry[field] !== 'string' || entry[field].trim() === '') {
+      fail(`${at}: 必須フィールド "${field}" が空か存在しません`);
+    }
+  }
+
+  if (typeof entry.slug === 'string') {
+    if (!SLUG_RE.test(entry.slug)) {
+      fail(`${at}: slug は [a-z0-9-] のみ使用できます（実際: "${entry.slug}"）`);
+    }
+    if (slugs.has(entry.slug)) {
+      fail(`${at}: slug が重複しています`);
+    }
+    slugs.add(entry.slug);
+  }
+
+  if (entry.romaji !== undefined && (typeof entry.romaji !== 'string' || !/^[a-z0-9 _-]+$/.test(entry.romaji))) {
+    fail(`${at}: romaji は小文字英数字・空白・ハイフン・アンダースコアのみ使用できます（実際: "${entry.romaji}"）`);
+  }
+
+  // era / status: 新 schema では全件必須・固定列挙
+  if (strictEra && (typeof entry.era !== 'string' || !ALLOWED_ERAS.has(entry.era))) {
+    fail(
+      `${at}: era は ${[...ALLOWED_ERAS].join(' / ')} のいずれか（実際: "${entry.era}"）`
+    );
+  }
+  if (strictStatus && (typeof entry.status !== 'string' || !ALLOWED_STATUSES.has(entry.status))) {
+    fail(
+      `${at}: status は ${[...ALLOWED_STATUSES].join(' / ')} のいずれか（実際: "${entry.status}"）`
+    );
+  }
+
+  // categories: 1 件以上、固定 4 分類のみ
+  if (!Array.isArray(entry.categories) || entry.categories.length === 0) {
+    fail(`${at}: categories は 1 件以上の配列である必要があります`);
+  } else {
+    for (const category of entry.categories) {
+      if (typeof category !== 'string' || !ALLOWED_CATEGORIES.has(category)) {
+        fail(
+          `${at}: categories に不正な値 "${category}"。使用可能: ${[...ALLOWED_CATEGORIES].join(' / ')}`
+        );
+      }
+    }
+  }
+
+  // examples: 1 組以上、ja / zh 非空
+  if (!Array.isArray(entry.examples) || entry.examples.length === 0) {
+    fail(`${at}: examples は 1 組以上必要です`);
+  } else {
+    entry.examples.forEach((example, i) => {
+      if (example === null || typeof example !== 'object' || Array.isArray(example)) {
+        fail(`${at}: examples[${i}] はオブジェクトである必要があります`);
+        return;
+      }
+      for (const key of ['ja', 'zh']) {
+        if (typeof example[key] !== 'string' || example[key].trim() === '') {
+          fail(`${at}: examples[${i}].${key} が空です`);
+        }
+      }
+    });
+  }
+
+  // sources: 1 件以上、http(s) URL
+  if (!Array.isArray(entry.sources) || entry.sources.length === 0) {
+    fail(`${at}: sources は 1 件以上必要です`);
+  } else {
+    entry.sources.forEach((source, i) => {
+      if (source === null || typeof source !== 'object' || Array.isArray(source)) {
+        fail(`${at}: sources[${i}] はオブジェクトである必要があります`);
+        return;
+      }
+      if (typeof source.title !== 'string' || source.title.trim() === '') {
+        fail(`${at}: sources[${i}].title が空です`);
+      }
+      if (typeof source.url !== 'string' || !/^https?:\/\/\S+$/i.test(source.url)) {
+        fail(`${at}: sources[${i}].url は http(s) URL である必要があります（実際: "${source.url}"）`);
+      }
+    });
+  }
+
+  // related: 配列（空でも可）。実在 slug を後段で照合。
+  if (!Array.isArray(entry.related)) {
+    fail(`${at}: related は配列である必要があります`);
+  } else {
+    entry.related.forEach((slug, i) => {
+      if (typeof slug !== 'string' || slug.trim() === '') {
+        fail(`${at}: related[${i}] が空です`);
+      }
+    });
+  }
+
+  // tags: 自由だが配列の文字列
+  if (!Array.isArray(entry.tags)) {
+    fail(`${at}: tags は配列である必要があります`);
+  } else {
+    entry.tags.forEach((tag, i) => {
+      if (typeof tag !== 'string' || tag.trim() === '') {
+        fail(`${at}: tags[${i}] が空です`);
+      }
+    });
+  }
+});
+
+// related の参照先チェック（全 slug 収集後）
+data.forEach((entry, index) => {
+  if (!entry || !Array.isArray(entry.related)) return;
+  const at = `[${index}] ${entry.slug ?? '(slug なし)'}`;
+  for (const related of entry.related) {
+    if (typeof related !== 'string') continue;
+    if (related === entry.slug) {
+      fail(`${at}: related に自分自身が含まれています`);
+    } else if (!slugs.has(related)) {
+      fail(`${at}: related "${related}" は存在しない slug です`);
+    }
+  }
+});
+
+if (errors.length > 0) {
+  console.error(`× words.json の検証に失敗しました（${errors.length} 件）`);
+  for (const error of errors) console.error(`  - ${error}`);
+  process.exit(1);
+}
+
+const categoryCount = new Map();
+for (const entry of data) {
+  for (const category of entry.categories) {
+    const key = Object.keys(CATEGORY_NAMES).find(
+      (slug) => slug === category || CATEGORY_NAMES[slug] === category
+    );
+    if (key) categoryCount.set(key, (categoryCount.get(key) ?? 0) + 1);
+  }
+}
+
+console.log(
+  `✓ words.json OK: ${data.length} 語 / 分類 ${[...categoryCount.entries()]
+    .map(([slug, count]) => `${slug}:${count}`)
+    .join(', ')}`
+);
+
+if (strictEra && strictStatus) {
+  const eraCount = new Map();
+  const statusCount = new Map();
+  for (const entry of data) {
+    eraCount.set(entry.era, (eraCount.get(entry.era) ?? 0) + 1);
+    statusCount.set(entry.status, (statusCount.get(entry.status) ?? 0) + 1);
+  }
+  console.log(
+    `  年代 ${[...eraCount.entries()].map(([slug, count]) => `${slug}:${count}`).join(', ')}`
+  );
+  console.log(
+    `  status ${[...statusCount.entries()].map(([slug, count]) => `${slug}:${count}`).join(', ')}`
+  );
+} else {
+  console.log('  （旧 schema のため era/status は暫定値でビルド）');
+}

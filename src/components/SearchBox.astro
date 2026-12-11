@@ -1,0 +1,153 @@
+---
+import { withBase } from '../lib/site.js';
+---
+
+<div class="search" data-search data-index={withBase('/search-index.json')} data-base={withBase('/')}>
+  <form role="search" aria-label="词条搜索">
+    <label class="search-label" for="word-search">搜索词条</label>
+    <div class="search-row">
+      <input
+        id="word-search"
+        name="q"
+        type="search"
+        placeholder="日文原词 / 假名 / 罗马字 / 中文"
+        autocomplete="off"
+        spellcheck="false"
+        enterkeyhint="search"
+      />
+      <button type="submit">搜索</button>
+    </div>
+    <p class="search-hint">支持日文原词、假名、罗马字和中文意思；搜索在浏览器本地完成。</p>
+  </form>
+  <p class="search-status" role="status" aria-live="polite" hidden></p>
+  <ul class="search-results" hidden></ul>
+  <noscript>
+    <p class="search-empty">搜索需要启用 JavaScript。也可以直接浏览下方的分类和全部词条。</p>
+  </noscript>
+</div>
+
+<script>
+  const root = document.querySelector('[data-search]');
+
+  if (root instanceof HTMLElement) {
+    const form = root.querySelector('form');
+    const input = root.querySelector('input[type="search"]');
+    const statusEl = root.querySelector('.search-status');
+    const listEl = root.querySelector('.search-results');
+    const indexUrl = root.dataset.index;
+    const base = root.dataset.base ?? '/';
+
+    let entries = null;
+    let loading = null;
+
+    const normalize = (value) =>
+      String(value ?? '')
+        .normalize('NFKC')
+        .toLowerCase()
+        .replace(/[\u30a1-\u30f6]/g, (ch) => String.fromCharCode(ch.charCodeAt(0) - 0x60))
+        // ローマ字の区切り（空白・ハイフン・アンダースコア・中黒）は同一視する
+        .replace(/[\s\-_・]/g, '');
+
+    async function loadIndex() {
+      if (entries) return entries;
+      if (!loading) {
+        loading = fetch(indexUrl)
+          .then((response) => {
+            if (!response.ok) throw new Error(`HTTP ${response.status}`);
+            return response.json();
+          })
+          .then((data) => {
+            entries = data.map((entry) => ({
+              ...entry,
+              haystack: normalize(
+                [entry.word, entry.kana, entry.romaji, entry.meaning_zh, entry.zh_equivalent].join(' ')
+              ),
+            }));
+            return entries;
+          })
+          .catch(() => {
+            loading = null;
+            throw new Error('search-index-unavailable');
+          });
+      }
+      return loading;
+    }
+
+    function showStatus(message, visible = true) {
+      statusEl.textContent = message;
+      statusEl.hidden = !visible;
+    }
+
+    function clearResults() {
+      listEl.replaceChildren();
+      listEl.hidden = true;
+    }
+
+    function renderResults(matches, query) {
+      listEl.replaceChildren();
+      if (matches.length === 0) {
+        listEl.hidden = true;
+        showStatus(`没有找到与「${query}」匹配的词条。试试日文原词、假名、罗马字或中文意思。`);
+        return;
+      }
+
+      showStatus(`找到 ${matches.length} 个词条`);
+      for (const entry of matches) {
+        const li = document.createElement('li');
+        const link = document.createElement('a');
+        link.href = `${base}words/${entry.slug}/`;
+
+        const word = document.createElement('span');
+        word.className = 'search-result-word';
+        word.lang = 'ja';
+        word.textContent = entry.word;
+
+        const kana = document.createElement('span');
+        kana.className = 'search-result-kana';
+        kana.lang = 'ja';
+        kana.textContent = entry.kana;
+
+        const meaning = document.createElement('span');
+        meaning.className = 'search-result-meaning';
+        meaning.textContent = entry.zh_equivalent
+          ? `${entry.zh_equivalent} — ${entry.meaning_zh}`
+          : entry.meaning_zh;
+
+        link.append(word, kana, meaning);
+        li.append(link);
+        listEl.append(li);
+      }
+      listEl.hidden = false;
+    }
+
+    async function runSearch(rawQuery) {
+      const query = rawQuery.trim();
+      if (query === '') {
+        clearResults();
+        showStatus('', false);
+        return;
+      }
+
+      // 「日文原词 中文」のように空白区切りで絞り込める（AND 検索）
+      const tokens = rawQuery.trim().split(/\s+/).map(normalize).filter(Boolean);
+
+      try {
+        const all = await loadIndex();
+        const matches = all.filter((entry) => tokens.every((token) => entry.haystack.includes(token)));
+        renderResults(matches, query);
+      } catch {
+        clearResults();
+        showStatus('搜索索引加载失败，请刷新页面后重试。');
+      }
+    }
+
+    form?.addEventListener('submit', (event) => {
+      event.preventDefault();
+      runSearch(input?.value ?? '');
+    });
+
+    input?.addEventListener('input', () => {
+      runSearch(input.value);
+    });
+  }
+</script>

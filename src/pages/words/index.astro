@@ -1,0 +1,87 @@
+---
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { absoluteUrl, withBase } from '../../lib/site.js';
+import { KANA_ROWS, kanaPath } from '../../lib/kana.js';
+import { eraPath } from '../../lib/eras.js';
+import { getStatus } from '../../lib/status.js';
+import { words, wordsByKanaRow } from '../../lib/words.js';
+
+const groups = KANA_ROWS.map((row) => ({
+  row,
+  entries: wordsByKanaRow(row.slug),
+})).filter((group) => group.entries.length > 0);
+
+const jsonLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: '首页', item: absoluteUrl('/') },
+      { '@type': 'ListItem', position: 2, name: '全部词条', item: absoluteUrl('/words/') },
+    ],
+  },
+];
+---
+
+<BaseLayout
+  title="全部词条｜日本流行語ミニ辞典"
+  description={`日本流行语辞典的全部 ${words.length} 个词条，按五十音行分组，附假名、中文网络语对照、年代与语感。`}
+  canonicalPath="/words/"
+  current="words"
+  jsonLd={jsonLd}
+>
+  <Breadcrumbs items={[{ label: '首页', path: '/' }, { label: '全部词条' }]} />
+
+  <header class="page-header">
+    <h1>全部词条</h1>
+    <p class="page-lead">按五十音行分组，组内按假名排序。点词条名查看释义、例文与出处。</p>
+    <p class="page-count">共 {words.length} 词</p>
+  </header>
+
+  <nav class="index-anchors" aria-label="五十音行导航">
+    {groups.map((group) => (
+      <a href={`#row-${group.row.slug}`}>
+        {group.row.label}
+        <span class="anchor-count">{group.entries.length}</span>
+      </a>
+    ))}
+  </nav>
+
+  {groups.map((group) => (
+    <section
+      class="index-group"
+      id={`row-${group.row.slug}`}
+      aria-labelledby={`row-${group.row.slug}-title`}
+    >
+      <div class="section-head">
+        <h2 id={`row-${group.row.slug}-title`} lang="ja">{group.row.label}</h2>
+        <a class="section-link" href={withBase(kanaPath(group.row.slug))}>
+          {group.row.label}单独页 →
+        </a>
+      </div>
+      <ul class="index-list">
+        {group.entries.map((word) => {
+          const status = getStatus(word.status);
+          return (
+            <li class="index-row">
+              <a class="index-main" href={withBase(`/words/${word.slug}/`)}>
+                <span class="index-word" lang="ja">{word.word}</span>
+                <span class="index-kana" lang="ja">{word.kana}</span>
+                <span class="index-zh">{word.zh_equivalent}</span>
+              </a>
+              <span class="index-meta">
+                <span
+                  class="status-badge"
+                  style={`--status-color:${status.color};--status-bg:${status.bg}`}
+                  title={status.description}
+                >{status.label}</span>
+                <a class="era-chip" href={withBase(eraPath(word.era))}>{word.era}</a>
+              </span>
+            </li>
+          );
+        })}
+      </ul>
+    </section>
+  ))}
+</BaseLayout>
