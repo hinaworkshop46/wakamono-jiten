@@ -239,7 +239,7 @@ ASTRO_TELEMETRY_DISABLED=1 npm run build
 
 ```sh
 ls dist/era/1980s/index.html dist/era/1990s/index.html
-grep -o '2,451' dist/index.html | head
+grep -o '2,701' dist/index.html | head
 ```
 
 > 不要改 `src/pages/words/index.astro` 的分页/搜索索引结构（另一个 worker 的分支）。
