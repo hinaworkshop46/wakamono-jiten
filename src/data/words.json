@@ -2079,7 +2079,24 @@
     "sourceUrl": "https://oshimedia.jp/?p=7947",
     "era_basis": "first_seen 主年代 2020 年代（词义变化）",
     "eraConfidence": "inferred",
-    "risk_level": "注意"
+    "risk_level": "注意",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "その服、しゃばい",
+        "zh": "那衣服好土。"
+      },
+      {
+        "from": "me",
+        "ja": "しゃばいって？",
+        "zh": "「土」？"
+      },
+      {
+        "from": "other",
+        "ja": "ダサいの方言",
+        "zh": "「土」的方言。"
+      }
+    ]
   },
   {
     "slug": "taipa",
@@ -13121,7 +13138,25 @@
       "ngo"
     ],
     "sourceUrl": "http://zokugo-dict.com/18tu/turatan.htm",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "つらたん…",
+        "zh": "「苦呀」…"
+      },
+      {
+        "from": "me",
+        "ja": "つらたん？",
+        "zh": "苦呀？"
+      },
+      {
+        "from": "other",
+        "ja": "つらいの可愛い版",
+        "zh": "累的可爱版。"
+      }
+    ],
+    "risk_level": "安全"
   },
   {
     "slug": "katazun",
@@ -14632,7 +14667,25 @@
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E7%B4%A0%E4%BA%BA%E8%B3%AA%E5%95%8F%E3%81%A7%E6%81%90%E7%B8%AE%E3%81%A7%E3%81%99%E3%81%8C",
     "buzz": "定番",
     "eraConfidence": "exact",
-    "pos_sub": "決まり文句"
+    "pos_sub": "決まり文句",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "素人質問で恐縮ですが",
+        "zh": "外行提问不好意思。"
+      },
+      {
+        "from": "me",
+        "ja": "素人質問？",
+        "zh": "外行提问？"
+      },
+      {
+        "from": "other",
+        "ja": "学会の前置き",
+        "zh": "学会开场。"
+      }
+    ],
+    "risk_level": "安全"
   },
   {
     "slug": "satoutaiou",
@@ -14783,7 +14836,24 @@
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E6%8E%A8%E3%81%97%E3%82%B0%E3%83%A9",
     "buzz": "定番",
     "eraConfidence": "exact",
-    "risk_level": "安全"
+    "risk_level": "安全",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "推しグラ、保存した",
+        "zh": "保存了推的图。"
+      },
+      {
+        "from": "me",
+        "ja": "推しグラ？",
+        "zh": "推图？"
+      },
+      {
+        "from": "other",
+        "ja": "グラビア風",
+        "zh": "写真风。"
+      }
+    ]
   },
   {
     "slug": "choe",
@@ -14884,7 +14954,24 @@
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%81%82%E3%81%84%E3%81%86%E3%81%88%E3%81%8A%E3%82%93%E3%81%8C%E3%81%8F",
     "buzz": "定番",
     "eraConfidence": "exact",
-    "risk_level": "安全"
+    "risk_level": "安全",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "あいうえおんがく、歌える",
+        "zh": "会唱《五十音音乐》。"
+      },
+      {
+        "from": "me",
+        "ja": "それ、歌？",
+        "zh": "那是歌？"
+      },
+      {
+        "from": "other",
+        "ja": "文字遊び",
+        "zh": "文字游戏。"
+      }
+    ]
   },
   {
     "slug": "uzaa",
@@ -15796,7 +15883,24 @@
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%82%AB%E3%83%83%E3%83%97%E3%83%AB%E3%83%97%E3%83%AA",
     "buzz": "定番",
     "eraConfidence": "exact",
-    "risk_level": "注意"
+    "risk_level": "注意",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "カップルプリ、撮った",
+        "zh": "拍了情侣大头贴。"
+      },
+      {
+        "from": "me",
+        "ja": "カップルプリ？",
+        "zh": "情侣大头贴？"
+      },
+      {
+        "from": "other",
+        "ja": "ポーズ固定",
+        "zh": "姿势固定。"
+      }
+    ]
   },
   {
     "slug": "sotsupuri",
@@ -15848,7 +15952,24 @@
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E5%8D%92%E3%83%97%E3%83%AA",
     "buzz": "定番",
     "eraConfidence": "exact",
-    "risk_level": "注意"
+    "risk_level": "注意",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "卒プリ、見返してる",
+        "zh": "在看毕业大头贴。"
+      },
+      {
+        "from": "me",
+        "ja": "卒プリ？",
+        "zh": "毕业大头贴？"
+      },
+      {
+        "from": "other",
+        "ja": "卒業記念",
+        "zh": "毕业纪念。"
+      }
+    ]
   },
   {
     "slug": "meganekappuru",
@@ -15999,7 +16120,25 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%83%A1%E3%82%AC%E3%83%8D%E5%A5%B3%E5%AD%90",
     "buzz": "定番",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "me",
+        "ja": "メガネ女子って？",
+        "zh": "眼镜女是什么？"
+      },
+      {
+        "from": "other",
+        "ja": "眼鏡をファッションにする女性",
+        "zh": "把眼镜当时尚的女性。"
+      },
+      {
+        "from": "me",
+        "ja": "似合う人だけ",
+        "zh": "只适合一些人。"
+      }
+    ],
+    "risk_level": "安全"
   },
   {
     "slug": "meganedanshi",
@@ -16050,7 +16189,25 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%83%A1%E3%82%AC%E3%83%8D%E7%94%B7%E5%AD%90",
     "buzz": "毎日見る",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "me",
+        "ja": "メガネ男子って？",
+        "zh": "眼镜男是什么？"
+      },
+      {
+        "from": "other",
+        "ja": "眼鏡の男性",
+        "zh": "戴眼镜的男性。"
+      },
+      {
+        "from": "me",
+        "ja": "知的に見える",
+        "zh": "显知性。"
+      }
+    ],
+    "risk_level": "安全"
   },
   {
     "slug": "mokeitetsu",
@@ -16152,7 +16309,25 @@
     "buzz": "ちょい古",
     "status_basis": "原田英語バズ度=ちょい古；人工复核为定番（仍被引用，不判死语）",
     "eraConfidence": "exact",
-    "pos_sub": "決まり文句"
+    "pos_sub": "決まり文句",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "そんな装備で大丈夫か？",
+        "zh": "就这装备没问题吗？"
+      },
+      {
+        "from": "me",
+        "ja": "大丈夫じゃない",
+        "zh": "没问题才怪。"
+      },
+      {
+        "from": "other",
+        "ja": "ですよね",
+        "zh": "是吧。"
+      }
+    ],
+    "risk_level": "安全"
   },
   {
     "slug": "pokkigemu",
@@ -16316,7 +16491,24 @@
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%81%A1%E3%82%87%E3%82%8F%E3%82%88%E3%83%BC",
     "buzz": "定番",
     "eraConfidence": "exact",
-    "risk_level": "安全"
+    "risk_level": "安全",
+    "dialogue": [
+      {
+        "from": "me",
+        "ja": "ちょわよーって？",
+        "zh": "「ちょわよー」？"
+      },
+      {
+        "from": "other",
+        "ja": "意味のない挨拶",
+        "zh": "没意义的招呼。"
+      },
+      {
+        "from": "me",
+        "ja": "ノリ",
+        "zh": "纯气氛。"
+      }
+    ]
   },
   {
     "slug": "chowa",
@@ -17198,7 +17390,25 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%81%93%E3%82%8F%E3%81%A3",
     "buzz": "定番",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "こわっ",
+        "zh": "好可怕。"
+      },
+      {
+        "from": "me",
+        "ja": "何が？",
+        "zh": "什么？"
+      },
+      {
+        "from": "other",
+        "ja": "今の音",
+        "zh": "刚才的声音。"
+      }
+    ],
+    "risk_level": "安全"
   },
   {
     "slug": "kowa",
@@ -17248,7 +17458,25 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%81%93%E3%82%8F",
     "buzz": "定番",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "me",
+        "ja": "こわ",
+        "zh": "怕。"
+      },
+      {
+        "from": "other",
+        "ja": "こわ？",
+        "zh": "怕？"
+      },
+      {
+        "from": "me",
+        "ja": "短縮",
+        "zh": "缩写。"
+      }
+    ],
+    "risk_level": "安全"
   },
   {
     "slug": "kimo",
@@ -17414,7 +17642,24 @@
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%82%A6%E3%82%A3%E3%83%83%E3%82%B7%E3%83%A5%E3%82%B3%E3%82%A2",
     "buzz": "毎日見る",
     "eraConfidence": "exact",
-    "risk_level": "安全"
+    "risk_level": "安全",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "ウィッシュコア、可愛い",
+        "zh": "愿望核可爱。"
+      },
+      {
+        "from": "me",
+        "ja": "ウィッシュコア？",
+        "zh": "愿望核？"
+      },
+      {
+        "from": "other",
+        "ja": "星と願いの世界観",
+        "zh": "星星和愿望。"
+      }
+    ]
   },
   {
     "slug": "makaronshiriaru",
@@ -17514,7 +17759,25 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E7%94%B7%E8%BB%A2%E3%81%8C%E3%81%97",
     "buzz": "定番",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "男転がし、怖い",
+        "zh": "玩弄男人，可怕。"
+      },
+      {
+        "from": "me",
+        "ja": "男転がし？",
+        "zh": "玩弄男人？"
+      },
+      {
+        "from": "other",
+        "ja": "利用する女",
+        "zh": "利用男人的女人。"
+      }
+    ],
+    "risk_level": "安全"
   },
   {
     "slug": "majikami",
@@ -18121,7 +18384,24 @@
     "buzz": "毎日見る",
     "eraConfidence": "exact",
     "pos_sub": "決まり文句",
-    "risk_level": "注意"
+    "risk_level": "注意",
+    "dialogue": [
+      {
+        "from": "me",
+        "ja": "たぬきはもうおしまいです？",
+        "zh": "「狸猫已经不行了」？"
+      },
+      {
+        "from": "other",
+        "ja": "もう無理の可愛い版",
+        "zh": "「不行了」的可爱版。"
+      },
+      {
+        "from": "me",
+        "ja": "狸猫？",
+        "zh": "狸猫？"
+      }
+    ]
   },
   {
     "slug": "reishougakkou",
@@ -18537,7 +18817,24 @@
     "buzz": "定番",
     "eraConfidence": "exact",
     "pos_sub": "決まり文句",
-    "risk_level": "注意"
+    "risk_level": "注意",
+    "dialogue": [
+      {
+        "from": "me",
+        "ja": "お笑いは流行ってない？",
+        "zh": "搞笑没流行？"
+      },
+      {
+        "from": "other",
+        "ja": "身内だけ",
+        "zh": "只在圈内。"
+      },
+      {
+        "from": "me",
+        "ja": "自嘲",
+        "zh": "自嘲。"
+      }
+    ]
   },
   {
     "slug": "serogaki",
@@ -18855,7 +19152,24 @@
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%EA%89%82%F0%9F%A4%A3%F0%90%A4%94%F0%90%A4%94",
     "buzz": "毎日見る",
     "eraConfidence": "exact",
-    "risk_level": "安全"
+    "risk_level": "安全",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "ꉂ🤣𐤔𐤔",
+        "zh": "ꉂ🤣𐤔𐤔"
+      },
+      {
+        "from": "me",
+        "ja": "顔文字？",
+        "zh": "颜文字？"
+      },
+      {
+        "from": "other",
+        "ja": "笑い転げ",
+        "zh": "笑到打滚。"
+      }
+    ]
   },
   {
     "slug": "bataamochi",
@@ -19069,7 +19383,20 @@
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%81%97%E3%81%94%E3%81%8A%E3%82%8F",
     "buzz": "定番",
     "eraConfidence": "exact",
-    "pos_sub": "略語"
+    "pos_sub": "略語",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "しごおわ",
+        "zh": "下班了。"
+      },
+      {
+        "from": "me",
+        "ja": "しごおわ？",
+        "zh": "下班？"
+      }
+    ],
+    "risk_level": "安全"
   },
   {
     "slug": "okippa",
@@ -19287,7 +19614,19 @@
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E6%8E%A8%E3%81%97%E3%81%B4",
     "buzz": "定番",
     "eraConfidence": "exact",
-    "risk_level": "注意"
+    "risk_level": "注意",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "推しぴ、最高",
+        "zh": "推推最高。"
+      },
+      {
+        "from": "me",
+        "ja": "推しぴ？",
+        "zh": "推推？"
+      }
+    ]
   },
   {
     "slug": "futonkikku",
@@ -19338,7 +19677,25 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E5%B8%83%E5%9B%A3%E3%82%AD%E3%83%83%E3%82%AF",
     "buzz": "定番",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "布団キックした",
+        "zh": "踢被子了。"
+      },
+      {
+        "from": "me",
+        "ja": "布団キック？",
+        "zh": "踢被子？"
+      },
+      {
+        "from": "other",
+        "ja": "恥ずかしい思い出",
+        "zh": "羞耻回忆。"
+      }
+    ],
+    "risk_level": "安全"
   },
   {
     "slug": "aibousou",
@@ -21126,7 +21483,24 @@
     "buzz": "定番",
     "eraConfidence": "exact",
     "pos_sub": "決まり文句",
-    "risk_level": "失礼"
+    "risk_level": "失礼",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "あの祠を壊したんか",
+        "zh": "拆了那个祠吗。"
+      },
+      {
+        "from": "me",
+        "ja": "呪い？",
+        "zh": "诅咒？"
+      },
+      {
+        "from": "other",
+        "ja": "ホラー定番",
+        "zh": "恐怖片定番。"
+      }
+    ]
   },
   {
     "slug": "inshuu-mura",
@@ -21528,7 +21902,24 @@
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/AI%E3%81%8F%E3%81%95%E3%81%84",
     "buzz": "毎日見る",
     "eraConfidence": "exact",
-    "risk_level": "失礼"
+    "risk_level": "失礼",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "この文章、AIくさい",
+        "zh": "这文章一股 AI 味。"
+      },
+      {
+        "from": "me",
+        "ja": "AIくさい？",
+        "zh": "AI 味？"
+      },
+      {
+        "from": "other",
+        "ja": "生成っぽい",
+        "zh": "像生成的。"
+      }
+    ]
   },
   {
     "slug": "fukkaru",
@@ -21731,7 +22122,25 @@
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%82%A2%E3%83%A1%E3%83%AA%E3%82%AB%E8%AA%9E",
     "buzz": "ちょい古",
     "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "アメリカ語、わからん",
+        "zh": "不懂美国话。"
+      },
+      {
+        "from": "me",
+        "ja": "アメリカ語？",
+        "zh": "美国话？"
+      },
+      {
+        "from": "other",
+        "ja": "英語のとぼけ",
+        "zh": "装傻说英语。"
+      }
+    ],
+    "risk_level": "安全"
   },
   {
     "slug": "gibu",
@@ -22128,7 +22537,25 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%81%8A%E7%A0%82%E7%B3%96",
     "buzz": "毎日見る",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "お砂糖、いる？",
+        "zh": "要「砂糖」吗？"
+      },
+      {
+        "from": "me",
+        "ja": "お砂糖？",
+        "zh": "砂糖？"
+      },
+      {
+        "from": "other",
+        "ja": "メタバースの恋人",
+        "zh": "元宇宙恋人。"
+      }
+    ],
+    "risk_level": "安全"
   },
   {
     "slug": "hokaima",
@@ -22179,7 +22606,25 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%81%BB%E3%81%8B%E3%81%84%E3%81%BE",
     "buzz": "定番",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "ほかいま",
+        "zh": "洗完回来了。"
+      },
+      {
+        "from": "me",
+        "ja": "ほかいま？",
+        "zh": "洗完？"
+      },
+      {
+        "from": "other",
+        "ja": "ほかほかただいま",
+        "zh": "热乎乎我回来了。"
+      }
+    ],
+    "risk_level": "安全"
   },
   {
     "slug": "zosu-kei",
@@ -22761,7 +23206,20 @@
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%82%88%E3%81%84%E3%81%A1%E3%82%87%E3%81%BE%E3%82%8B",
     "buzz": "ちょい古",
     "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "よいちょまる",
+        "zh": "嗨起来。"
+      },
+      {
+        "from": "me",
+        "ja": "よいちょまる？",
+        "zh": "嗨？"
+      }
+    ],
+    "risk_level": "安全"
   },
   {
     "slug": "miane",
@@ -23144,7 +23602,25 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E5%AE%B6%E6%97%8F%E3%81%98%E3%81%BE%E3%81%84",
     "buzz": "毎日見る",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "家族じまい、した",
+        "zh": "做了「家庭收尾」。"
+      },
+      {
+        "from": "me",
+        "ja": "家族じまい？",
+        "zh": "家庭收尾？"
+      },
+      {
+        "from": "other",
+        "ja": "関係を終わらせる",
+        "zh": "结束关系。"
+      }
+    ],
+    "risk_level": "安全"
   },
   {
     "slug": "joutou-kaiwai",
@@ -23572,7 +24048,25 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E7%BE%A9%E5%8B%99%E6%95%99%E8%82%B2%E3%81%AE%E6%95%97%E5%8C%97",
     "buzz": "定番",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "義務教育の敗北",
+        "zh": "义务教育的败北。"
+      },
+      {
+        "from": "me",
+        "ja": "そんなに？",
+        "zh": "有那么严重？"
+      },
+      {
+        "from": "other",
+        "ja": "常識知らず",
+        "zh": "不懂常识。"
+      }
+    ],
+    "risk_level": "安全"
   },
   {
     "slug": "otsu-ari",
@@ -23623,7 +24117,25 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%81%8A%E3%81%A4%E3%81%82%E3%82%8A",
     "buzz": "定番",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "me",
+        "ja": "おつありって？",
+        "zh": "「谢辛苦」？"
+      },
+      {
+        "from": "other",
+        "ja": "お疲れさまへの返し",
+        "zh": "对辛苦的回应。"
+      },
+      {
+        "from": "me",
+        "ja": "便利",
+        "zh": "方便。"
+      }
+    ],
+    "risk_level": "安全"
   },
   {
     "slug": "watashi-ni-uso-wa-tsukanaide",
@@ -23983,7 +24495,25 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E4%BD%95%E3%82%8F%E3%82%8D%E3%81%A6%E3%82%93%E3%81%AD%E3%82%93",
     "buzz": "定番",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "何わろてんねん",
+        "zh": "你笑什么。"
+      },
+      {
+        "from": "me",
+        "ja": "何わろてんねん？",
+        "zh": "你笑什么？"
+      },
+      {
+        "from": "other",
+        "ja": "関西のツッコミ",
+        "zh": "关西吐槽。"
+      }
+    ],
+    "risk_level": "安全"
   },
   {
     "slug": "kyaha",
@@ -46541,7 +47071,20 @@
       "感情"
     ],
     "buzz": "定番",
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "えぐしゅぎ",
+        "zh": "太狠了。"
+      },
+      {
+        "from": "me",
+        "ja": "えぐしゅぎ？",
+        "zh": "太狠？"
+      }
+    ],
+    "risk_level": "安全"
   },
   {
     "slug": "oiragaikushikaneena",
@@ -47225,7 +47768,25 @@
       "感情"
     ],
     "buzz": "定番",
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "実力の暴力、怖い",
+        "zh": "实力的暴力，可怕。"
+      },
+      {
+        "from": "me",
+        "ja": "実力の暴力？",
+        "zh": "实力的暴力？"
+      },
+      {
+        "from": "other",
+        "ja": "強すぎて笑う",
+        "zh": "强到只能笑。"
+      }
+    ],
+    "risk_level": "安全"
   },
   {
     "slug": "jiburifuu",
@@ -48928,7 +49489,25 @@
       "人間関係"
     ],
     "buzz": "定番",
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "危機感持った方がいい",
+        "zh": "你该有点危机感。"
+      },
+      {
+        "from": "me",
+        "ja": "それ、説教？",
+        "zh": "那是说教？"
+      },
+      {
+        "from": "other",
+        "ja": "心配",
+        "zh": "担心。"
+      }
+    ],
+    "risk_level": "安全"
   },
   {
     "slug": "kikuchifuumakoubun",
@@ -49055,7 +49634,25 @@
       "相づち"
     ],
     "buzz": "定番",
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "dialogue": [
+      {
+        "from": "me",
+        "ja": "厳しいって？",
+        "zh": "「太狠了」？"
+      },
+      {
+        "from": "other",
+        "ja": "相手の状況へのツッコミ",
+        "zh": "对对方处境的吐槽。"
+      },
+      {
+        "from": "me",
+        "ja": "それ、励まし？",
+        "zh": "那是鼓励？"
+      }
+    ],
+    "risk_level": "安全"
   },
   {
     "slug": "kyodaijishinchuui",
@@ -49823,7 +50420,20 @@
       "人間関係"
     ],
     "buzz": "死語・懐かし",
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "チーム友達、最高",
+        "zh": "Team 朋友最棒。"
+      },
+      {
+        "from": "me",
+        "ja": "チーム友達？",
+        "zh": "Team 朋友？"
+      }
+    ],
+    "risk_level": "安全"
   },
   {
     "slug": "chipichapa",
@@ -50418,7 +51028,20 @@
     ],
     "buzz": "ちょい古",
     "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）",
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "猫ミーム、見てる",
+        "zh": "在看猫梗。"
+      },
+      {
+        "from": "me",
+        "ja": "猫ミーム？",
+        "zh": "猫梗？"
+      }
+    ],
+    "risk_level": "安全"
   },
   {
     "slug": "necchuushoutokubetsukeikaiaraato",
@@ -51104,7 +51727,20 @@
       "相づち"
     ],
     "buzz": "定番",
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "ホワイト案件、怪しい",
+        "zh": "白色案件很可疑。"
+      },
+      {
+        "from": "me",
+        "ja": "ホワイト案件？",
+        "zh": "白色案件？"
+      }
+    ],
+    "risk_level": "安全"
   },
   {
     "slug": "honmanii",
@@ -51934,7 +52570,20 @@
     ],
     "buzz": "ちょい古",
     "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）",
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "頂き女子、怖い",
+        "zh": "「领受女子」可怕。"
+      },
+      {
+        "from": "me",
+        "ja": "頂き女子？",
+        "zh": "领受女子？"
+      }
+    ],
+    "risk_level": "安全"
   },
   {
     "slug": "inpukasegi",
@@ -52189,7 +52838,20 @@
       "人間関係"
     ],
     "buzz": "定番",
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "売掛、残ってる",
+        "zh": "赊账还在。"
+      },
+      {
+        "from": "me",
+        "ja": "売掛？",
+        "zh": "赊账？"
+      }
+    ],
+    "risk_level": "安全"
   },
   {
     "slug": "eeaikakou",
@@ -52347,7 +53009,20 @@
       "感情"
     ],
     "buzz": "定番",
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "横転した",
+        "zh": "笑到翻。"
+      },
+      {
+        "from": "me",
+        "ja": "横転？",
+        "zh": "翻倒？"
+      }
+    ],
+    "risk_level": "安全"
   },
   {
     "slug": "oorudokondeji",
@@ -52932,7 +53607,20 @@
       "人間関係"
     ],
     "buzz": "定番",
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "あの人、しごでき",
+        "zh": "那人工作能力强。"
+      },
+      {
+        "from": "me",
+        "ja": "しごでき？",
+        "zh": "工作能力强？"
+      }
+    ],
+    "risk_level": "安全"
   },
   {
     "slug": "shijintaihokei",
@@ -53039,7 +53727,20 @@
       "人間関係"
     ],
     "buzz": "毎日見る",
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "静かな退職、してる",
+        "zh": "在「安静辞职」。"
+      },
+      {
+        "from": "me",
+        "ja": "静かな退職？",
+        "zh": "安静辞职？"
+      }
+    ],
+    "risk_level": "安全"
   },
   {
     "slug": "sushitero",
@@ -53093,7 +53794,20 @@
     ],
     "buzz": "ちょい古",
     "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）",
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "寿司テロ、許せない",
+        "zh": "寿司恐怖行为不可原谅。"
+      },
+      {
+        "from": "me",
+        "ja": "寿司テロ？",
+        "zh": "寿司恐怖行为？"
+      }
+    ],
+    "risk_level": "安全"
   },
   {
     "slug": "sutogura",
@@ -54081,7 +54795,20 @@
       "感情"
     ],
     "buzz": "定番",
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "フキハラ、つらい",
+        "zh": "不悦骚扰，难受。"
+      },
+      {
+        "from": "me",
+        "ja": "フキハラ？",
+        "zh": "不悦骚扰？"
+      }
+    ],
+    "risk_level": "安全"
   },
   {
     "slug": "purui",
@@ -55024,7 +55751,20 @@
       "感情"
     ],
     "buzz": "定番",
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "この服、かわちい",
+        "zh": "这衣服好可爱。"
+      },
+      {
+        "from": "me",
+        "ja": "かわちい？",
+        "zh": "好可爱？"
+      }
+    ],
+    "risk_level": "安全"
   },
   {
     "slug": "kankokupuri",
@@ -64185,7 +64925,7 @@
       },
       {
         "from": "me",
-        "ja": "それ、歌？",
+        "ja": "それ、曲？",
         "zh": "那是歌？"
       },
       {
@@ -70659,7 +71399,19 @@
       "相づち"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "3密、避けて",
+        "zh": "避开三密。"
+      },
+      {
+        "from": "me",
+        "ja": "3密って？",
+        "zh": "三密是什么？"
+      }
+    ]
   },
   {
     "slug": "azatojoshi",
@@ -70816,7 +71568,20 @@
       "人間関係"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "アマビエ、描いた",
+        "zh": "画了阿玛比埃。"
+      },
+      {
+        "from": "me",
+        "ja": "アマビエ？",
+        "zh": "疫情妖怪。"
+      }
+    ],
+    "risk_level": "安全"
   },
   {
     "slug": "iyaringukaraa",
@@ -70968,7 +71733,20 @@
       "SNS"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "おうちカフェ、した",
+        "zh": "做了家庭咖啡。"
+      },
+      {
+        "from": "me",
+        "ja": "おうちカフェ？",
+        "zh": "在家摆拍咖啡。"
+      }
+    ],
+    "risk_level": "安全"
   },
   {
     "slug": "ouchijikan",
@@ -71215,7 +71993,20 @@
       "感情"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "オンデマ、楽",
+        "zh": "录播课轻松。"
+      },
+      {
+        "from": "me",
+        "ja": "オンデマ？",
+        "zh": "点播课。"
+      }
+    ],
+    "risk_level": "安全"
   },
   {
     "slug": "kameraofu",
@@ -71318,7 +72109,20 @@
       "人間関係"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "きゅんです",
+        "zh": "心动了。"
+      },
+      {
+        "from": "me",
+        "ja": "きゅんです？",
+        "zh": "キュン的礼貌版。"
+      }
+    ],
+    "risk_level": "安全"
   },
   {
     "slug": "gojiai",
@@ -71648,7 +72452,20 @@
       "相づち"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "ソーシャルディスタンス、取って",
+        "zh": "保持社交距离。"
+      },
+      {
+        "from": "me",
+        "ja": "それ、 distancing？",
+        "zh": "社交距离。"
+      }
+    ],
+    "risk_level": "安全"
   },
   {
     "slug": "sorokyan",
@@ -71857,7 +72674,20 @@
       "人間関係"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "てぇてぇ",
+        "zh": "太尊了。"
+      },
+      {
+        "from": "me",
+        "ja": "てぇてぇ？",
+        "zh": "尊い的崩坏。"
+      }
+    ],
+    "risk_level": "安全"
   },
   {
     "slug": "terewaaku",
@@ -71962,7 +72792,20 @@
       "感情"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "ドゥームスクローリング、やめたい",
+        "zh": "想戒掉末日刷屏。"
+      },
+      {
+        "from": "me",
+        "ja": "ドゥームスクローリング？",
+        "zh": "越看越不安还停不下。"
+      }
+    ],
+    "risk_level": "安全"
   },
   {
     "slug": "tooyoko",
@@ -72015,7 +72858,20 @@
       "人間関係"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "トー横、行った",
+        "zh": "去了东横。"
+      },
+      {
+        "from": "me",
+        "ja": "トー横？",
+        "zh": "歌舞伎町那条巷。"
+      }
+    ],
+    "risk_level": "安全"
   },
   {
     "slug": "tooyokokizzu",
@@ -72279,7 +73135,20 @@
       "人間関係"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "ぬい、連れてった",
+        "zh": "带了玩偶。"
+      },
+      {
+        "from": "me",
+        "ja": "ぬい？",
+        "zh": "毛绒玩偶。"
+      }
+    ],
+    "risk_level": "安全"
   },
   {
     "slug": "nuidori",
@@ -74376,7 +75245,20 @@
       "人間関係"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "鬼滅、観た",
+        "zh": "看了鬼灭。"
+      },
+      {
+        "from": "me",
+        "ja": "鬼滅？",
+        "zh": "鬼灭之刃。"
+      }
+    ],
+    "risk_level": "安全"
   },
   {
     "slug": "kyuufukin",
@@ -74429,7 +75311,20 @@
       "相づち"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "給付金、入った",
+        "zh": "补助到账了。"
+      },
+      {
+        "from": "me",
+        "ja": "給付金？",
+        "zh": "政府补助。"
+      }
+    ],
+    "risk_level": "安全"
   },
   {
     "slug": "kyorikanbagu",
@@ -153651,7 +154546,25 @@
       "相づち"
     ],
     "added_in": "wave10b",
-    "scope": "slang"
+    "scope": "slang",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "ネタツイ、バズった",
+        "zh": "搞笑推火了。"
+      },
+      {
+        "from": "me",
+        "ja": "笑った？",
+        "zh": "好笑吗？"
+      },
+      {
+        "from": "other",
+        "ja": "自分で",
+        "zh": "我自己。"
+      }
+    ],
+    "risk_level": "安全"
   },
   {
     "slug": "nomado",
@@ -161398,7 +162311,25 @@
       "感情",
       "相づち"
     ],
-    "added_in": "wave13b"
+    "added_in": "wave13b",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "高評価、押した",
+        "zh": "点了赞。"
+      },
+      {
+        "from": "me",
+        "ja": "動画見た？",
+        "zh": "看了视频？"
+      },
+      {
+        "from": "other",
+        "ja": "まだ",
+        "zh": "还没。"
+      }
+    ],
+    "risk_level": "安全"
   },
   {
     "slug": "saienefukakin",
