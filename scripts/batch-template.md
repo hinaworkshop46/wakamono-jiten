@@ -55,6 +55,8 @@ node scripts/select-candidates.mjs --source hara --limit 250 --out /tmp/cand-har
      overrides 的 nuance 里写清楚）
    - **`era` 只写首次流行年代**；后来回热写 `nuance`/`tags`，不要改 `era`。`first_seen` 是
      复合值（如「1980年代頃（1990年代半ばに普及）」）时，加 `era_basis` 说明取哪个年代。
+   - `eraConfidence` 全库必填：有年份→`exact`，只有「〜年代」→`inferred`；`inferred` 允许
+     与 first_seen 主年代差 1 个年代，report 会列出。
 5. **语感可写**：带歧视、性、暴力、政治敏感的条目可以收，但 `nuance` 必须写清风险；
    拿不准就跳过。站点宁可少一条，不要多一条错一条。
 
@@ -124,8 +126,11 @@ word<TAB>meaning_zh<TAB>zh_equivalent<TAB>status<TAB>categories<TAB>nuance<TAB>e
   不要编具体人名/新闻/品牌。字段仍是 `{ja, zh}`，不要加 scene/speaker。
 - 同一 `word` 在 TSV 里只能出现一次。带 `・` 的变体（`ブタる・豚る`）写短形式即可，
   builder 会按变体匹配。
-- **来源**：新词条至少 2 个来源，其中至少 1 个是词条级页面（不是榜单/列表页）。builder 会给
-  `sources[].kind` 标 `entry` / `index`，不要把榜单页当唯一来源。
+- **来源**：新词条至少 2 个来源，其中至少 1 个是词条级页面（不是榜单/列表页）。builder 现在
+  自动加 1 条索引来源并标 `sources[].kind = entry/index`；不要把榜单页当唯一来源。
+- **added_in**：builder 按 `--prefix` 自动写（如 `wave4`），validator 用它区分新规/历史来源要求。
+- **scope**：作品名/角色名标 `scope: "work"`，艺人/选手标 `scope: "person"`；普通名词/动词不收
+  （`scope: "general"` 会被 validate 拒绝）。
 - **罗马字**：默认由 kana 生成；纯缩写/英文/符号才写 `romaji_kind`，不要手填英文名
   （`darvish` 应为 `darubisshu`，`twidol` 应为 `tsuidoru`）。
 

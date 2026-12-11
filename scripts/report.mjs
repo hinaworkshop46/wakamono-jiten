@@ -17,6 +17,7 @@ import { canonicalKey } from './normalize.mjs';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const DATA_PATH = resolve(__dirname, '../src/data/words.json');
+const CORPUS = process.env.WAKAMONO_CORPUS || '/Users/licht/orca/projects/wakamono-corpus';
 
 function parseArgs(argv) {
   const options = { json: false, baseline: null, data: DATA_PATH };
@@ -104,6 +105,42 @@ function parseFirstSeenEra(text) {
   return { year, era, compound: all.length > 1 || /[（(]/.test(value) };
 }
 
+function estimateAdmission(words) {
+  const zokugoPath = resolve(CORPUS, 'raw/zokugo/all-words.json');
+  const haraPath = resolve(CORPUS, 'raw/haradaeigo/hara-list.json');
+  if (!existsSync(zokugoPath) || !existsSync(haraPath)) return null;
+  const current = new Set(words.map((word) => canonicalKey(word.word)));
+  const zokugo = readJson(zokugoPath);
+  const hara = readJson(haraPath);
+  const isKana = (value) => /^[\u3041-\u3096\u30a1-\u30f6ーｰ・･\s]+$/u.test(String(value ?? ''));
+
+  let zokugoModern = 0;
+  for (const entry of zokugo) {
+    const key = canonicalKey(entry.word);
+    if (!key || current.has(key)) continue;
+    const def = String(entry.def ?? '').trim();
+    if (def.length < 3) continue;
+    const reading = String(entry.reading ?? '').trim();
+    if (!reading && !isKana(entry.word)) continue;
+    const year = Number((String(entry.era ?? '').match(/((?:19|20)\d{2})/) ?? [])[1] ?? 0);
+    const oldEra = /昭和|平成/u.test(String(entry.era ?? ''));
+    if ((year && year >= 1980) || oldEra) zokugoModern += 1;
+  }
+
+  let haraRemaining = 0;
+  for (const entry of hara) {
+    const key = canonicalKey(entry.word);
+    if (key && !current.has(key)) haraRemaining += 1;
+  }
+
+  return {
+    zokugoModern,
+    haraRemaining,
+    filteredTotal: zokugoModern + haraRemaining,
+    note: 'hara 需要先补抓词页正文（目前 wave1+wave2 共 490 页）；此为按现有词表+读音/释义可读性的粗估',
+  };
+}
+
 function main() {
   let options;
   try {
@@ -131,8 +168,8 @@ function main() {
   const confidenceCounts = countBy(words, (word) => word.eraConfidence ?? '(未設定)');
 
   const singleSource = words.filter((word) => (word.sources ?? []).length < 2);
-  const singleSourceNew = singleSource.filter((word) => word.eraConfidence);
-  const singleSourceOld = singleSource.filter((word) => !word.eraConfidence);
+  const singleSourceNew = singleSource.filter((word) => word.added_in && word.added_in !== 'legacy');
+  const singleSourceOld = singleSource.filter((word) => !word.added_in || word.added_in === 'legacy');
   const longExamples = words.flatMap((word) =>
     (word.examples ?? []).filter((example) => Array.from(String(example.ja ?? '')).length > 30)
   );
@@ -147,22 +184,39 @@ function main() {
     const parsed = parseFirstSeenEra(word.first_seen);
     return parsed && parsed.year < 2024 && word.status === '旬' && !word.status_basis;
   });
+  const inferredShifts = words
+    .filter((word) => {
+      const parsed = parseFirstSeenEra(word.first_seen);
+      return word.eraConfidence === 'inferred' && parsed && parsed.era !== word.era;
+    })
+    .map((word) => ({
+      slug: word.slug,
+      word: word.word,
+      era: word.era,
+      firstSeenEra: parseFirstSeenEra(word.first_seen).era,
+    }));
+  const scopeCounts = countBy(words.filter((word) => word.scope), (word) => word.scope);
+  const admission = estimateAdmission(words);
   const quality = {
     singleSource: {
       total: singleSource.length,
       new: singleSourceNew.length,
       historical: singleSourceOld.length,
     },
-    newWithTwoSources: words.filter((word) => word.eraConfidence && (word.sources ?? []).length >= 2).length,
+    newWithTwoSources: words.filter((word) => word.added_in && word.added_in !== 'legacy' && (word.sources ?? []).length >= 2).length,
     newWithEntryLevelSource: words.filter(
       (word) =>
-        word.eraConfidence &&
+        word.added_in &&
+        word.added_in !== 'legacy' &&
         (word.sources ?? []).some((source) => source.kind === 'entry' || /zokugo-dict\.com\/.+\/|haradaeigo\.com\/.+\/slang\/ja\/.+/.test(source.url ?? ''))
     ).length,
     longExamples: longExamples.length,
     mixedPos: mixedPos.length,
     eraMismatch: eraMismatch.length,
     pre2024Hot: pre2024Hot.length,
+    inferredShifts,
+    scope: Object.fromEntries(sortedCounts(scopeCounts)),
+    admission,
   };
 
   const missing = new Map();
@@ -267,6 +321,20 @@ function main() {
   console.log(`  新规两条来源: ${quality.newWithTwoSources} / 新规词条级来源: ${quality.newWithEntryLevelSource}`);
   console.log(`  例句 >30 字: ${quality.longExamples} / pos 混用简体: ${quality.mixedPos}`);
   console.log(`  era 矛盾: ${quality.eraMismatch} / first_seen 早于 2024 却标旬: ${quality.pre2024Hot}`);
+  if (inferredShifts.length > 0) {
+    console.log(`  inferred 年代偏移: ${inferredShifts.length}`);
+    for (const shift of inferredShifts.slice(0, 10)) {
+      console.log(`    - ${shift.slug}: era ${shift.era} / first_seen ${shift.firstSeenEra}`);
+    }
+  }
+  if (Object.keys(quality.scope).length > 0) {
+    console.log(`  scope: ${Object.entries(quality.scope).map(([key, count]) => `${key}:${count}`).join(', ')}`);
+  }
+  if (admission) {
+    console.log(
+      `  可收池粗估: zokugo 现代 ${admission.zokugoModern} + 原田剩余 ${admission.haraRemaining} = ${admission.filteredTotal}（需按准入规则再过滤）`
+    );
+  }
   if (duplicates.length > 0) {
     console.log(`canonical key 重複: ${duplicates.length} 組`);
     for (const [a, b, key] of duplicates.slice(0, 10)) console.log(`  ${a} <-> ${b} (${key})`);

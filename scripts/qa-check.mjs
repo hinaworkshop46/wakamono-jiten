@@ -138,7 +138,7 @@ function main() {
       }
     }
     if (!entry.sourceUrl || !/^https?:\/\//.test(entry.sourceUrl)) reasons.push('sourceUrl 不正');
-    if (entry.eraConfidence && (entry.sources?.length ?? 0) < 2) reasons.push('新規词条来源不足 2 条');
+    if (entry.added_in && entry.added_in !== 'legacy' && (entry.sources?.length ?? 0) < 2) reasons.push('新規词条来源不足 2 条');
     if (/[词叹动惯缀语专]/u.test(String(entry.pos ?? ''))) reasons.push('pos 混用简体');
 
     const signal = supportSignal(entry.meaning_ja, entry.meaning_zh);
