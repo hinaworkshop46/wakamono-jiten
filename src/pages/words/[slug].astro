@@ -7,6 +7,7 @@ import { absoluteUrl, BUILD_DATE, withBase } from '../../lib/site.js';
 import { eraPath, isEra } from '../../lib/eras.js';
 import { kanaPath } from '../../lib/kana.js';
 import { isStatus } from '../../lib/status.js';
+import { wordNeighbors } from '../../lib/neighbors.js';
 import {
   categoryPath,
   metaDescription,
@@ -15,7 +16,6 @@ import {
   primaryKanaRow,
   primaryStatus,
   relatedWords,
-  sameCategoryWords,
   shortDefinition,
   wordPath,
   words,
@@ -34,7 +34,7 @@ const era = primaryEra(word);
 const kanaRow = primaryKanaRow(word);
 const status = primaryStatus(word);
 const related = relatedWords(word);
-const sameCategory = sameCategoryWords(word, 6);
+const neighbors = wordNeighbors(word);
 const canonicalPath = wordPath(word.slug);
 const title = `「${word.word}」の意味は？中文意思・用法・例文 | 流行語ミニ辞典`;
 
@@ -246,11 +246,19 @@ const jsonLd = [
         <p class="muted small">暂无关联词条。</p>
       )}
 
-      {sameCategory.length > 0 && (
-        <>
-          <h3 class="subsection-title">同分类词条</h3>
+    </section>
+
+    <section class="word-section" aria-labelledby="neighbors-title">
+      <h2 id="neighbors-title">顺藤摸瓜</h2>
+      <p class="section-note">
+        下面按固定规则选邻词：同类别、同年代各 3 条，五十音前后各 1 条，方便一路翻下去。
+      </p>
+
+      {neighbors.category.length > 0 && (
+        <div class="neighbor-group">
+          <h3 class="subsection-title">同类别 3 条</h3>
           <ul class="related-pills">
-            {sameCategory.map((item) => (
+            {neighbors.category.map((item) => (
               <li>
                 <a class="related-pill" href={withBase(wordPath(item.slug))}>
                   <span lang="ja">{item.word}</span>
@@ -259,8 +267,48 @@ const jsonLd = [
               </li>
             ))}
           </ul>
-        </>
+        </div>
       )}
+
+      {neighbors.era.length > 0 && (
+        <div class="neighbor-group">
+          <h3 class="subsection-title">同年代 3 条</h3>
+          <ul class="related-pills">
+            {neighbors.era.map((item) => (
+              <li>
+                <a class="related-pill" href={withBase(wordPath(item.slug))}>
+                  <span lang="ja">{item.word}</span>
+                  <span class="related-kana" lang="ja">{item.kana}</span>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      )}
+
+      <div class="neighbor-group">
+        <h3 class="subsection-title">五十音前后</h3>
+        <div class="kana-neighbors">
+          {neighbors.previous ? (
+            <a class="kana-neighbor" href={withBase(wordPath(neighbors.previous.slug))} rel="prev">
+              <span class="kana-neighbor-label">← 前一个</span>
+              <span class="kana-neighbor-word" lang="ja">{neighbors.previous.word}</span>
+              <span class="kana-neighbor-kana" lang="ja">{neighbors.previous.kana}</span>
+            </a>
+          ) : (
+            <span class="kana-neighbor is-empty">已经是第一个词</span>
+          )}
+          {neighbors.next ? (
+            <a class="kana-neighbor" href={withBase(wordPath(neighbors.next.slug))} rel="next">
+              <span class="kana-neighbor-label">下一个 →</span>
+              <span class="kana-neighbor-word" lang="ja">{neighbors.next.word}</span>
+              <span class="kana-neighbor-kana" lang="ja">{neighbors.next.kana}</span>
+            </a>
+          ) : (
+            <span class="kana-neighbor is-empty">已经是最后一个词</span>
+          )}
+        </div>
+      </div>
     </section>
 
     <p class="page-updated">最后更新：{BUILD_DATE}</p>

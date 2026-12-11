@@ -5,8 +5,10 @@ import WordCard from '../components/WordCard.astro';
 import { absoluteUrl, BUILD_DATE, withBase } from '../lib/site.js';
 import { eraPath, getEra } from '../lib/eras.js';
 import { words, wordsByEra } from '../lib/words.js';
+import { PAGE_SIZE } from '../lib/pagination.js';
 
 const newWords = wordsByEra('2026');
+const shownWords = newWords.slice(0, PAGE_SIZE);
 const era2026 = getEra('2026');
 const awardUrl = 'https://mdpr.jp/news/detail/4882097';
 const awardWords = newWords.filter((word) =>
@@ -44,9 +46,17 @@ const jsonLd = [
   </header>
 
   {newWords.length > 0 ? (
-    <ul class="word-grid">
-      {newWords.map((word) => <WordCard word={word} />)}
-    </ul>
+    <>
+      <ul class="word-grid">
+        {shownWords.map((word) => <WordCard word={word} />)}
+      </ul>
+      {newWords.length > shownWords.length && (
+        <p class="source-note">
+          本页只列前 {PAGE_SIZE} 个（共 {newWords.length} 个），完整列表按页浏览：
+          <a href={withBase(eraPath('2026'))}>2026 年词条全表 →</a>
+        </p>
+      )}
+    </>
   ) : (
     <p class="muted small">2026 新词正在整理中，稍后补充。</p>
   )}

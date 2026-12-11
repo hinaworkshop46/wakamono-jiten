@@ -1,9 +1,8 @@
 ---
-import Breadcrumbs from '../../components/Breadcrumbs.astro';
-import BaseLayout from '../../layouts/BaseLayout.astro';
-import WordCard from '../../components/WordCard.astro';
+import WordListPage from '../../components/WordListPage.astro';
 import { absoluteUrl, BUILD_DATE, withBase } from '../../lib/site.js';
 import { KANA_ROWS, kanaPath } from '../../lib/kana.js';
+import { PAGE_SIZE, pagerPath, paginate } from '../../lib/pagination.js';
 import { wordsByKanaRow } from '../../lib/words.js';
 
 export function getStaticPaths() {
@@ -15,8 +14,25 @@ export function getStaticPaths() {
 
 const { row } = Astro.props;
 const entries = wordsByKanaRow(row.slug);
-const title = `${row.label}の流行語一覧｜日本流行語ミニ辞典`;
-const description = `以${row.label}开头的日本流行语词条，共 ${entries.length} 个。附日文原词、假名、罗马字、中文意思与例文。`;
+const pages = paginate(entries);
+const totalPages = pages.length;
+const page = 1;
+const isEmpty = entries.length === 0;
+const shown = pages[0] ?? [];
+const from = entries.length === 0 ? 0 : 1;
+const to = shown.length;
+
+const title = isEmpty
+  ? `${row.label}の流行語一覧（収録中）｜日本流行語ミニ辞典`
+  : totalPages > 1
+    ? `${row.label}の流行語一覧（1/${totalPages}ページ）｜日本流行語ミニ辞典`
+    : `${row.label}の流行語一覧｜日本流行語ミニ辞典`;
+
+const description = isEmpty
+  ? `${row.label}开头的日本流行语正在收录中。可以先浏览其他五十音行，或从全部词条进入。`
+  : `以${row.label}开头的日本流行语词条，共 ${entries.length} 个。第 ${page} 页收录第 ${from}〜${to} 个，附日文原词、假名、罗马字、中文意思与例文。`;
+
+const robots = isEmpty ? 'noindex, follow' : 'index, follow';
 
 const jsonLd = [
   {
@@ -34,37 +50,41 @@ const jsonLd = [
     ],
   },
 ];
+
+const pager =
+  totalPages > 1
+    ? {
+        current: page,
+        total: totalPages,
+        hrefFor: (target) => pagerPath(kanaPath(row.slug), target),
+        ariaLabel: `${row.label} 分页`,
+        summary: `第 ${page} / ${totalPages} 页 · 每页 ${PAGE_SIZE} 条`,
+      }
+    : null;
 ---
 
-<BaseLayout
+<WordListPage
   title={title}
   description={description}
   canonicalPath={kanaPath(row.slug)}
-  current="words"
+  robots={robots}
   jsonLd={jsonLd}
+  breadcrumbItems={[
+    { label: '首页', path: '/' },
+    { label: '全部词条', path: '/words/' },
+    { label: row.label },
+  ]}
+  eyebrow="🔤 五十音行"
+  heading={row.label}
+  headingSub={totalPages > 1 ? `1 / ${totalPages} 页` : ''}
+  lead={isEmpty ? '这一行还没有收词。' : `假名以「${row.label}」开头的日本流行语词条，按五十音顺排列。`}
+  countText={isEmpty ? '正在收录中' : `共 ${entries.length} 个词条 · 第 ${page}/${totalPages} 页`}
+  entries={shown}
+  pager={pager}
 >
-  <Breadcrumbs
-    items={[
-      { label: '首页', path: '/' },
-      { label: '全部词条', path: '/words/' },
-      { label: row.label },
-    ]}
-  />
-
-  <header class="page-header">
-    <p class="page-eyebrow">🔤 五十音行</p>
-    <h1 lang="ja">{row.label}</h1>
-    <p class="page-lead">假名以「{row.label}」开头的日本流行语词条。</p>
-    <p class="page-count">共 {entries.length} 个词条</p>
-  </header>
-
-  {entries.length > 0 ? (
-    <ul class="word-grid">
-      {entries.map((word) => <WordCard word={word} />)}
-    </ul>
-  ) : (
+  <Fragment slot="empty">
     <p class="muted small">这一行还没有收词。</p>
-  )}
+  </Fragment>
 
   <nav class="era-nav" aria-label="五十音行">
     {KANA_ROWS.map((item) => (
@@ -77,4 +97,4 @@ const jsonLd = [
   </nav>
 
   <p class="page-updated">最后更新：{BUILD_DATE}</p>
-</BaseLayout>
+</WordListPage>

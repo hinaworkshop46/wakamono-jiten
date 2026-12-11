@@ -1,0 +1,125 @@
+---
+import Breadcrumbs from '../../../components/Breadcrumbs.astro';
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import SearchBox from '../../../components/SearchBox.astro';
+import WordCard from '../../../components/WordCard.astro';
+import KanaRowIndex from '../../../components/KanaRowIndex.astro';
+import Pagination from '../../../components/Pagination.astro';
+import { absoluteUrl, withBase } from '../../../lib/site.js';
+import { kanaPath } from '../../../lib/kana.js';
+import { PAGE_SIZE } from '../../../lib/pagination.js';
+import { words } from '../../../lib/words.js';
+import {
+  groupPageEntries,
+  groupRangeLabel,
+  wordPageMeta,
+  wordPagePath,
+  wordPages,
+  wordPageTotal,
+  wordRows,
+} from '../../../lib/word-pages.js';
+
+export function getStaticPaths() {
+  return wordPages.slice(1).map((entries, index) => {
+    const page = index + 2;
+    return { params: { page: String(page) }, props: { page } };
+  });
+}
+
+const { page } = Astro.props;
+const entries = wordPages[page - 1] ?? [];
+const groups = groupPageEntries(entries, page);
+const rangeLabel = groupRangeLabel(groups);
+const meta = wordPageMeta(page);
+const rowInfo = new Map(wordRows.map((group) => [group.row.slug, group]));
+const rangeText = meta.from === meta.to ? `第 ${meta.from}` : `第 ${meta.from}〜${meta.to}`;
+
+const canonicalPath = wordPagePath(page);
+const title = `全部词条 第 ${page} 页（${rangeLabel}）｜日本流行語ミニ辞典`;
+const description = `日本流行语辞典全部 ${meta.total} 个词条的第 ${page}/${wordPageTotal} 页，按五十音行分组。本页收录${rangeLabel}的 ${entries.length} 个词条（全库${rangeText}），附假名、中文对照、年代与语感。`;
+
+const jsonLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: '首页', item: absoluteUrl('/') },
+      { '@type': 'ListItem', position: 2, name: '全部词条', item: absoluteUrl('/words/') },
+      { '@type': 'ListItem', position: 3, name: `第 ${page} 页`, item: absoluteUrl(canonicalPath) },
+    ],
+  },
+];
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  canonicalPath={canonicalPath}
+  current="words"
+  jsonLd={jsonLd}
+>
+  <Breadcrumbs
+    items={[
+      { label: '首页', path: '/' },
+      { label: '全部词条', path: '/words/' },
+      { label: `第 ${page} 页` },
+    ]}
+  />
+
+  <header class="page-header">
+    <p class="page-eyebrow">📚 全量索引 · 第 {page} 页</p>
+    <h1>全部词条<span class="h1-sub">第 {page} / {wordPageTotal} 页</span></h1>
+    <p class="page-lead">
+      按五十音顺排列，每页 {PAGE_SIZE} 条。本页是{rangeLabel}区间（全库{rangeText}），共 {entries.length} 个词条。
+    </p>
+    <p class="page-count">
+      共 {meta.total} 词 · 第 {page}/{wordPageTotal} 页 · 本页 {entries.length} 条
+    </p>
+  </header>
+
+  <SearchBox />
+
+  <KanaRowIndex rows={wordRows} compact />
+
+  <section class="word-list" aria-labelledby="word-list-title">
+    <div class="section-head">
+      <h2 id="word-list-title">词条列表</h2>
+      <span class="section-kicker">{rangeLabel} · {rangeText} / {meta.total}</span>
+    </div>
+
+    {groups.map((group) => (
+      <section
+        class="kana-section"
+        id={`kana-${group.row.slug}`}
+        aria-labelledby={`kana-${group.row.slug}-title`}
+      >
+        <div class="kana-section-head">
+          <h3 class="kana-section-title" id={`kana-${group.row.slug}-title`}>
+            <span lang="ja">{group.row.label}</span>
+            {group.continued && <span class="kana-section-cont">（续）</span>}
+          </h3>
+          <a class="kana-section-link" href={withBase(kanaPath(group.row.slug))}>
+            该行全部 {(rowInfo.get(group.row.slug)?.entries.length ?? group.entries.length)} 词 →
+          </a>
+        </div>
+        <ul class="word-grid">
+          {group.entries.map((word) => <WordCard word={word} />)}
+        </ul>
+      </section>
+    ))}
+  </section>
+
+  <Pagination
+    current={page}
+    total={wordPageTotal}
+    hrefFor={wordPagePath}
+    ariaLabel="全部词条分页"
+    summary={`第 ${page} / ${wordPageTotal} 页 · 每页 ${PAGE_SIZE} 条`}
+  />
+
+  <KanaRowIndex rows={wordRows} />
+
+  <p class="source-note">
+    想按分类或年代找？也可以从<a href={withBase('/#categories')}>分类</a>、<a href={withBase('/era/')}>年代</a>或<a href={withBase('/hot/')}>热度榜</a>进入。
+  </p>
+</BaseLayout>

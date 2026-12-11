@@ -1,0 +1,78 @@
+---
+import WordListPage from '../../../../components/WordListPage.astro';
+import { CATEGORIES } from '../../../../lib/categories.js';
+import { absoluteUrl, withBase } from '../../../../lib/site.js';
+import { PAGE_SIZE, pagerPath, paginate } from '../../../../lib/pagination.js';
+import { categoryPath, wordsByCategory } from '../../../../lib/words.js';
+
+export function getStaticPaths() {
+  return CATEGORIES.flatMap((category) => {
+    const pages = paginate(wordsByCategory(category.slug));
+    return pages.slice(1).map((entries, index) => ({
+      params: { category: category.slug, page: String(index + 2) },
+      props: { category, page: index + 2 },
+    }));
+  });
+}
+
+const { category, page } = Astro.props;
+const entries = wordsByCategory(category.slug);
+const pages = paginate(entries);
+const totalPages = pages.length;
+const shown = pages[page - 1] ?? [];
+const from = (page - 1) * PAGE_SIZE + 1;
+const to = Math.min(page * PAGE_SIZE, entries.length);
+const canonicalPath = pagerPath(categoryPath(category.slug), page);
+
+const title = `${category.name}の流行語一覧（${page}/${totalPages}ページ）｜日本流行語ミニ辞典`;
+const description = `${category.nameZh}（${category.name}）分类下的日本流行语词条，共 ${entries.length} 个。第 ${page} 页收录第 ${from}〜${to} 个，附日文原词、假名、罗马字、中文意思与例文。`;
+
+const jsonLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: '首页', item: absoluteUrl('/') },
+      {
+        '@type': 'ListItem',
+        position: 2,
+        name: category.name,
+        item: absoluteUrl(categoryPath(category.slug)),
+      },
+      { '@type': 'ListItem', position: 3, name: `第 ${page} 页`, item: absoluteUrl(canonicalPath) },
+    ],
+  },
+];
+
+const pager = {
+  current: page,
+  total: totalPages,
+  hrefFor: (target) => pagerPath(categoryPath(category.slug), target),
+  ariaLabel: `${category.nameZh} 分页`,
+  summary: `第 ${page} / ${totalPages} 页 · 每页 ${PAGE_SIZE} 条`,
+};
+---
+
+<WordListPage
+  title={title}
+  description={description}
+  canonicalPath={canonicalPath}
+  jsonLd={jsonLd}
+  current="category"
+  breadcrumbItems={[
+    { label: '首页', path: '/' },
+    { label: category.nameZh, path: categoryPath(category.slug) },
+    { label: `第 ${page} 页` },
+  ]}
+  eyebrow={`${category.emoji} 分类`}
+  heading={category.nameZh}
+  headingSub={`${page} / ${totalPages} 页`}
+  lead={`${category.vibe}。本页是${category.nameZh}的第 ${from}〜${to} 个词条。`}
+  countText={`共 ${entries.length} 个词条 · 第 ${page}/${totalPages} 页`}
+  entries={shown}
+  pager={pager}
+>
+  <p class="source-note">
+    也可以从<a href={withBase('/#categories')}>其他分类</a>或<a href={withBase('/words/')}>全部词条</a>进入。
+  </p>
+</WordListPage>
