@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-11T14:23:07.221Z",
-  "totalWords": 1951,
-  "totalEdges": 5853,
+  "generatedAt": "2026-12-11T14:29:40.268Z",
+  "totalWords": 2201,
+  "totalEdges": 6603,
   "maxIndegree": 8,
   "maxTarget": "hisukoubun",
   "topTargets": [
@@ -74,24 +74,24 @@
       "count": 7
     },
     {
-      "slug": "deshinuu",
-      "count": 7
-    },
-    {
       "slug": "ekechen",
       "count": 7
     },
     {
       "slug": "firumukakou",
       "count": 7
+    },
+    {
+      "slug": "fotona",
+      "count": 7
     }
   ],
   "byWordCount": {
-    "3": 1951
+    "3": 2201
   },
   "pickedKind": {
-    "semantic": 1768,
-    "era": 4082,
+    "semantic": 1818,
+    "era": 4782,
     "category": 3,
     "any": 0
   },

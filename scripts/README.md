@@ -26,6 +26,7 @@ scripts/
   wave4-report.md         wave4 250 条统计/抽样/可收池报告
   wave5-report.md         wave5 250 条统计/可收池报告
   wave6-report.md         wave6 250 条统计/可收池报告
+  wave7-report.md         wave7 250 条统计/年代对比/可收池报告
   report.mjs              总数/年代/状态/来源/缺字段/重复统计
   lib/romaji.mjs          かな → ローマ字、slug
   batches/
@@ -44,6 +45,10 @@ scripts/
     wave6-selection.json  第六波 250 条原田候选（输入快照）
     wave6-overrides.tsv   第六波中文解释/例文（人工撰写）
     wave6-hara.json       250 条原田英语新词条
+    wave7-selection.json  第七波 250 条（hara 103 + zokugo 147）
+    wave7-overrides.tsv   第七波中文解释/例文（人工撰写）
+    wave7-hara.json       103 条原田新词条
+    wave7-zokugo.json     147 条 zokugo 2000s 新词条
   validate-words.mjs      旧路径兼容 wrapper（内部 import validate.mjs）
   batch-template.md       「新增 200 条」的操作手册
   merge-conflicts.json    最近一次 merge 的冲突记录（自动生成）
@@ -210,7 +215,7 @@ npm run scope-review
 - work/person：`scope=work/person / …`
 - general：写清一般词/惯用句/社会用语的依据
 
-当前 1,951 条：slang 1,933 / work 14 / person 4；已删 27 条 general（见 `removed`）。
+当前 2,201 条：slang 2,183 / work 14 / person 4；已删 27 条 general（见 `removed`）。
 `むかつく` 按协调者指示保留为 slang。
 
 ## 6.6 tags / related 维护
@@ -237,7 +242,7 @@ node scripts/report.mjs --baseline /Users/licht/orca/projects/wakamono-corpus/sn
 `meaning_zh` 长度 min/median/max；带 `--baseline` 时给出新增数与 exact/inferred 拆分。
 质量段还会输出：单一来源（历史/新规）、新规两条来源、era 矛盾、inferred 年代偏移、
 例句 >30、pos 混用、scope 分布、scope-review 的 general/removed，以及从语料粗估的「可收池」
-（zokugo 现代 + 原田剩余），并减去已删 general 给出「过滤后可收」粗估（当前 3,206）。
+（zokugo 现代 + 原田剩余），并减去已删 general 给出「过滤后可收」粗估（当前 2,944）。
 
 ## 典型一轮（新增 200 条）
 
