@@ -5,10 +5,15 @@
   "type": "module",
   "scripts": {
     "dev": "astro dev",
-    "prebuild": "node scripts/validate-words.mjs",
+    "prebuild": "node scripts/validate.mjs",
     "build": "astro build",
     "preview": "astro preview",
-    "validate": "node scripts/validate-words.mjs"
+    "validate": "node scripts/validate.mjs",
+    "report": "node scripts/report.mjs",
+    "normalize": "node scripts/normalize.mjs",
+    "merge": "node scripts/merge.mjs",
+    "qa": "node scripts/qa-check.mjs",
+    "build:wave3": "node scripts/batches/build-wave3.mjs"
   },
   "dependencies": {
     "astro": "^5.1.1"

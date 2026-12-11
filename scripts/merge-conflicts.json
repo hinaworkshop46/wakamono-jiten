@@ -1,0 +1,15 @@
+{
+  "generatedAt": "2026-12-11T13:06:48.672Z",
+  "batchFiles": [
+    "scripts/batches/wave3-zokugo.json",
+    "scripts/batches/wave3-hara.json",
+    "scripts/batches/wave3-reused.json"
+  ],
+  "counts": {
+    "added": 0,
+    "updated": 0,
+    "skipped": 552,
+    "conflicts": 0
+  },
+  "conflicts": []
+}
