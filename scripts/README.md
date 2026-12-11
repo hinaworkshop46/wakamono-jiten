@@ -16,15 +16,20 @@ scripts/
   merge.mjs               批次 → src/data/words.json（去重、冲突记录）
   validate.mjs            构建前校验（新规则都在这里）
   qa-check.mjs            结构 QA + 10% 抜き取りレビュー出力
+  scope-review.mjs        全库准入判定（slang/work/person/general，basis 引用 kind/era/buzz）
+  scope-review.json       准入判定结果（27 条 general 已删除）
   report.mjs              总数/年代/状态/来源/缺字段/重复统计
   lib/romaji.mjs          かな → ローマ字、slug
   batches/
-    wave3-selection.json  第三波 493 条候选（输入快照）
+    wave3-selection.json  第三波 472 条候选（输入快照）
     wave3-overrides.tsv   第三波中文解释/短缩语/例文（人工撰写）
     build-wave3.mjs       用 selection + overrides 生成下面的 batch
-    wave3-zokugo.json     253 条 zokugo 新词条
+    wave3-zokugo.json     242 条 zokugo 新词条
     wave3-hara.json       230 条原田英语新词条
     wave3-reused.json     59 条第二波已生成、但尚未合并的 1980s 词条
+    wave4-selection.json  第四波 250 条原田候选（输入快照）
+    wave4-overrides.tsv   第四波中文解释/例文（人工撰写）
+    wave4-hara.json       250 条原田英语新词条
   validate-words.mjs      旧路径兼容 wrapper（内部 import validate.mjs）
   batch-template.md       「新增 200 条」的操作手册
   merge-conflicts.json    最近一次 merge 的冲突记录（自动生成）
@@ -175,6 +180,25 @@ node scripts/qa-check.mjs scripts/batches/*.json --verdicts scripts/qa-verdicts.
 `JA / ZH` 对照，照着读一遍；不通过的手工改 overrides TSV 后重跑。第三波的抽样结果见
 `.github/PULL_REQUEST_TEMPLATE` 或 PR 描述。
 
+## 6.5 scope-review.mjs — 全库准入判定
+
+```sh
+npm run scope-review
+```
+
+按「只收若者言葉/ネット用語/SNS語/JK語/年度流行語；作品/人物可收但标 scope」的规则，给全库每条
+词一个 verdict（`slang / work / person / general`）、`basis`、`recommendation`，输出
+`scripts/scope-review.json`。
+
+`basis` 必须引用具体字段：
+- zokugo：`kind=… / era=… / source=zokugo-dict.com`
+- 原田英语：`buzz=… / first_seen=… / pos=… / source=haradaeigo.com`
+- work/person：`scope=work/person / …`
+- general：写清一般词/惯用句/社会用语的依据
+
+当前 1,451 条：slang 1,433 / work 14 / person 4；已删 27 条 general（见 `removed`）。
+`むかつく` 按协调者指示保留为 slang。
+
 ## 7. report.mjs — 统计
 
 ```sh
@@ -187,7 +211,7 @@ node scripts/report.mjs --baseline /Users/licht/orca/projects/wakamono-corpus/sn
 `meaning_zh` 长度 min/median/max；带 `--baseline` 时给出新增数与 exact/inferred 拆分。
 质量段还会输出：单一来源（历史/新规）、新规两条来源、era 矛盾、inferred 年代偏移、
 例句 >30、pos 混用、scope 分布、scope-review 的 general/removed，以及从语料粗估的「可收池」
-（zokugo 现代 + 原田剩余），并减去已删 general 给出「过滤后可收」粗估。
+（zokugo 现代 + 原田剩余），并减去已删 general 给出「过滤后可收」粗估（当前 3,707）。
 
 ## 典型一轮（新增 200 条）
 

@@ -1637,18 +1637,6 @@
       "url": "http://zokugo-dict.com/28hu/buchiru.htm"
     },
     {
-      "word": "ポイ捨て",
-      "kana": "ぽいすて",
-      "romaji": "poisute",
-      "slug": "poisute",
-      "kind": "略語",
-      "eraRaw": "2002年（昭和時代）　　　",
-      "year": 2002,
-      "inferEra": null,
-      "def": "「ポイと捨てる」の略。",
-      "url": "http://zokugo-dict.com/30ho/poisute.htm"
-    },
-    {
       "word": "レイヤー",
       "kana": "れいやー",
       "romaji": "reiyaa",
@@ -1659,18 +1647,6 @@
       "inferEra": null,
       "def": "コスプレをする人、コスプレを趣味とする人。",
       "url": "http://zokugo-dict.com/42re/layer.htm"
-    },
-    {
-      "word": "ギザ十",
-      "kana": "ぎざじゅう",
-      "romaji": "gizajuu",
-      "slug": "gizajuu",
-      "kind": "－",
-      "eraRaw": "2003年（昭和時代～）　　　",
-      "year": 2003,
-      "inferEra": null,
-      "def": "周囲に溝の入った十円玉",
-      "url": "http://zokugo-dict.com/07ki/gizajyu.htm"
     },
     {
       "word": "正直ベース",
@@ -2529,30 +2505,6 @@
       "url": "http://zokugo-dict.com/01a/aasha.htm"
     },
     {
-      "word": "アコギ",
-      "kana": "あこぎ",
-      "romaji": "akogi",
-      "slug": "akogi",
-      "kind": "略語",
-      "eraRaw": "昭和時代～　　　",
-      "year": null,
-      "inferEra": "1980s",
-      "def": "アコースティックギターの略。",
-      "url": "http://zokugo-dict.com/01a/acogi.htm"
-    },
-    {
-      "word": "アジト",
-      "kana": "あじと",
-      "romaji": "ajito",
-      "slug": "ajito",
-      "kind": "略語",
-      "eraRaw": "不明（昭和時代～？）　　　",
-      "year": null,
-      "inferEra": "1980s",
-      "def": "隠れ家・隠れ場所",
-      "url": "http://zokugo-dict.com/01a/agito.htm"
-    },
-    {
       "word": "アニソン",
       "kana": "あにそん",
       "romaji": "anison",
@@ -2589,18 +2541,6 @@
       "url": "http://zokugo-dict.com/02i/ikasu.htm"
     },
     {
-      "word": "一発屋",
-      "kana": "いっぱつや",
-      "romaji": "ippatsuya",
-      "slug": "ippatsuya",
-      "kind": "－",
-      "eraRaw": "昭和時代～　　　",
-      "year": null,
-      "inferEra": "1980s",
-      "def": "1作品だけヒットし、その後ヒット作品のない歌手や芸人、作家",
-      "url": "http://zokugo-dict.com/02i/ippatuya.htm"
-    },
-    {
       "word": "一般ピープル",
       "kana": "いっぱんぴーぷる",
       "romaji": "ippanpiipuru",
@@ -2623,30 +2563,6 @@
       "inferEra": "2000s",
       "def": "現在恋愛関係にある恋人",
       "url": "http://zokugo-dict.com/02i/imakare.htm"
-    },
-    {
-      "word": "インカレ",
-      "kana": "いんかれ",
-      "romaji": "inkare",
-      "slug": "inkare",
-      "kind": "略語・和製英語",
-      "eraRaw": "昭和時代～　　　",
-      "year": null,
-      "inferEra": "1980s",
-      "def": "同じ大学内だけでなく、他の大学と交えること・交流すること。",
-      "url": "http://zokugo-dict.com/02i/incolle.htm"
-    },
-    {
-      "word": "うぐいす嬢",
-      "kana": "うぐいすじょう",
-      "romaji": "uguisujou",
-      "slug": "uguisujou",
-      "kind": "比喩語",
-      "eraRaw": "昭和時代～　　　",
-      "year": null,
-      "inferEra": "1980s",
-      "def": "球場、選挙カーなどでアナウンスする女性。",
-      "url": "http://zokugo-dict.com/03u/uguisu_jyou.htm"
     },
     {
       "word": "うける",
@@ -2721,18 +2637,6 @@
       "url": "http://zokugo-dict.com/04e/enren.htm"
     },
     {
-      "word": "オーラ",
-      "kana": "おーら",
-      "romaji": "oora",
-      "slug": "oora",
-      "kind": "カタカナ英語",
-      "eraRaw": "昭和時代末～　　　",
-      "year": null,
-      "inferEra": "1980s",
-      "def": "人や物が発する人を惹きつける独特の雰囲気",
-      "url": "http://zokugo-dict.com/05o/aura.htm"
-    },
-    {
       "word": "置き勉",
       "kana": "おきべん",
       "romaji": "okiben",
@@ -2743,18 +2647,6 @@
       "inferEra": "1980s",
       "def": "教科書などを家へ持ち帰らないこと。",
       "url": "http://zokugo-dict.com/05o/okiben.htm"
-    },
-    {
-      "word": "お邪魔虫",
-      "kana": "おじゃまむし",
-      "romaji": "ojamamushi",
-      "slug": "ojamamushi",
-      "kind": "－",
-      "eraRaw": "昭和時代～　　　",
-      "year": null,
-      "inferEra": "1980s",
-      "def": "存在が邪魔な人",
-      "url": "http://zokugo-dict.com/05o/ojyamamusi.htm"
     },
     {
       "word": "おセンチ",
@@ -2937,19 +2829,6 @@
       "url": "http://zokugo-dict.com/01a/aapaa.htm"
     },
     {
-      "word": "赤チン",
-      "kana": "あかちん",
-      "romaji": "akachin",
-      "slug": "akachin",
-      "kind": "略語",
-      "eraRaw": "昭和時代～　　　",
-      "year": null,
-      "inferEra": "1980s",
-      "def": "外傷部用の消毒液",
-      "expl": "",
-      "url": "http://zokugo-dict.com/01a/akachin.htm"
-    },
-    {
       "word": "赤電車",
       "kana": "あかでんしゃ",
       "romaji": "akadensha",
@@ -3020,18 +2899,6 @@
       "inferEra": "2000s",
       "def": "他人の事務所で雇われている弁護士",
       "url": "http://zokugo-dict.com/02i/isoben.htm"
-    },
-    {
-      "word": "犬食い",
-      "kana": "いぬぐい",
-      "romaji": "inugui",
-      "slug": "inugui",
-      "kind": "－",
-      "eraRaw": "昭和時代～　　　",
-      "year": null,
-      "inferEra": "1980s",
-      "def": "前屈になって食器に顔を近づけ、かきこむように食べること。",
-      "url": "http://zokugo-dict.com/02i/inugui.htm"
     },
     {
       "word": "おたんこなす",

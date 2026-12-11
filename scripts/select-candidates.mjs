@@ -144,10 +144,10 @@ function zokugo(options, existing) {
 }
 
 function hara(options, existing) {
-  const pages = [
-    ...readJson(resolve(CORPUS, 'raw/haradaeigo/hara-words-wave1.json')),
-    ...readJson(resolve(CORPUS, 'raw/haradaeigo/hara-words-wave2.json')),
-  ];
+  const pageFiles = ['hara-words-wave1.json', 'hara-words-wave2.json', 'hara-words-wave3.json']
+    .map((name) => resolve(CORPUS, 'raw/haradaeigo', name))
+    .filter((path) => existsSync(path));
+  const pages = pageFiles.flatMap((path) => readJson(path));
   const seen = new Set();
   const rows = [];
   for (const page of pages) {
