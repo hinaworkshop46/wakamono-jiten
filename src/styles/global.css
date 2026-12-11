@@ -1705,12 +1705,6 @@ main {
   border-color: var(--text);
 }
 
-.era-stop.is-ongoing .era-stop-dot {
-  background: var(--coral);
-  border-color: var(--coral);
-  box-shadow: 0 0 0 3px var(--coral-tint);
-}
-
 .era-stop-head {
   display: flex;
   align-items: baseline;
@@ -1743,23 +1737,6 @@ main {
   font-size: 0.76rem;
   color: var(--muted);
   font-variant-numeric: tabular-nums;
-}
-
-.era-stop-now {
-  display: inline-flex;
-  align-items: center;
-  gap: 5px;
-  font-size: 0.72rem;
-  font-weight: 600;
-  color: var(--coral-ink);
-}
-
-.era-stop-now::before {
-  content: "";
-  width: 5px;
-  height: 5px;
-  border-radius: 50%;
-  background: var(--coral);
 }
 
 .era-stop-words {
@@ -1859,15 +1836,6 @@ main {
 .era-mini-item.is-current .era-mini-dot {
   background: var(--text);
   border-color: var(--text);
-}
-
-.era-mini-item.is-ongoing .era-mini-dot {
-  background: var(--coral);
-  border-color: var(--coral);
-}
-
-.era-mini-item.is-current.is-ongoing .era-mini-dot {
-  box-shadow: 0 0 0 3px var(--coral-tint);
 }
 
 .era-mini-label {
