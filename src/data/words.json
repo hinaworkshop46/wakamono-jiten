@@ -1084,9 +1084,9 @@
       }
     ],
     "related": [
+      "chobora",
       "ehara",
-      "gendachi",
-      "imadachi"
+      "gendachi"
     ],
     "tags": [
       "人間関係"
@@ -1967,8 +1967,8 @@
     ],
     "related": [
       "okugome",
-      "chensou",
-      "gachimuchi"
+      "gachimuchi",
+      "orz"
     ],
     "sourceUrl": "http://zokugo-dict.com/01a/akeome.htm",
     "eraConfidence": "exact"
@@ -2295,8 +2295,8 @@
     ],
     "related": [
       "nonpara",
-      "oyajigari",
-      "parasaito"
+      "parasaito",
+      "riajuu"
     ],
     "sourceUrl": "http://zokugo-dict.com/09ke/kecharer.htm",
     "eraConfidence": "exact"
@@ -2339,8 +2339,8 @@
     ],
     "related": [
       "wisshukoa",
-      "syakasyaka",
-      "itasha"
+      "itasha",
+      "amakarakei"
     ],
     "sourceUrl": "http://zokugo-dict.com/10ko/kosupure.htm",
     "eraConfidence": "exact"
@@ -2416,9 +2416,9 @@
       }
     ],
     "related": [
-      "syumikano",
-      "tennenboke",
-      "ac"
+      "makeinu",
+      "pawahara",
+      "rokodoru"
     ],
     "sourceUrl": "http://zokugo-dict.com/19te/techara.htm",
     "eraConfidence": "exact"
@@ -3117,7 +3117,7 @@
     "related": [
       "kameru",
       "tamuru",
-      "riajuu"
+      "santei"
     ],
     "sourceUrl": "http://zokugo-dict.com/15so/sokuru.htm",
     "eraConfidence": "exact"
@@ -3211,8 +3211,7 @@
     "romaji": "iketsura",
     "pos": "名詞",
     "categories": [
-      "relation",
-      "emotion"
+      "sns"
     ],
     "meaning_zh": "由「イケてる」和「ツラ（脸）」拼成，指长得帅、看起来很受欢迎的脸。1990 年代末由辣妹、コギャル 开始使用，可能是把「イケメン」的「メン＝面」换成「ツラ」的派生说法，来源不明。",
     "meaning_ja": "かっこいい顔、モテそうな顔つき。",
@@ -3233,14 +3232,20 @@
     ],
     "sources": [
       {
-        "title": "日本語俗語辞書",
-        "url": "http://zokugo-dict.com/02i/iketura.htm"
+        "title": "俗語辞典「イケツラ」",
+        "url": "http://zokugo-dict.com/02i/iketura.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
       "niiso",
-      "dasse",
-      "kyapiru"
+      "kyapiru",
+      "haniwajoutai"
     ],
     "sourceUrl": "http://zokugo-dict.com/02i/iketura.htm",
     "eraConfidence": "inferred"
@@ -3322,9 +3327,9 @@
       }
     ],
     "related": [
-      "amakarakei",
       "ganmise",
-      "karepuri"
+      "amakarakei",
+      "chensou"
     ],
     "sourceUrl": "http://zokugo-dict.com/07ki/gal_moji.htm",
     "eraConfidence": "exact"
@@ -3361,9 +3366,9 @@
       }
     ],
     "related": [
-      "peaga",
-      "pinpuri",
-      "pinsha"
+      "pinsha",
+      "rabuado",
+      "renaiga"
     ],
     "sourceUrl": "http://zokugo-dict.com/09ke/k-ad.htm",
     "eraConfidence": "exact"
@@ -3491,9 +3496,9 @@
       }
     ],
     "related": [
+      "k-ban",
       "mamagyaru",
-      "nagosaa",
-      "ogyaru"
+      "nagosaa"
     ],
     "sourceUrl": "http://zokugo-dict.com/12si/sikatu.htm",
     "eraConfidence": "exact"
@@ -3578,8 +3583,8 @@
     ],
     "related": [
       "gogiru",
-      "santei",
-      "sekachuu"
+      "parasaito",
+      "riajuu"
     ],
     "sourceUrl": "http://zokugo-dict.com/16ta/tamuru.htm",
     "eraConfidence": "exact"
@@ -3661,9 +3666,9 @@
       }
     ],
     "related": [
-      "torendidorama",
       "totsuru",
-      "tsunderera"
+      "tsunderera",
+      "tsuntere"
     ],
     "sourceUrl": "http://zokugo-dict.com/05o/oka-rapper.htm",
     "eraConfidence": "exact"
@@ -4223,9 +4228,9 @@
       }
     ],
     "related": [
-      "riajuu",
       "santei",
-      "sekachuu"
+      "sekachuu",
+      "sky"
     ],
     "sourceUrl": "http://zokugo-dict.com/12si/shakakon.htm",
     "eraConfidence": "exact",
@@ -4267,9 +4272,9 @@
       }
     ],
     "related": [
-      "oyajigari",
-      "parasaito",
-      "riajuu"
+      "okira",
+      "oreoretooku",
+      "oyajigari"
     ],
     "sourceUrl": "http://zokugo-dict.com/17ti/charariiman.htm",
     "eraConfidence": "exact"
@@ -4395,7 +4400,7 @@
       }
     ],
     "related": [
-      "eiemu",
+      "hm",
       "jinkoutennen",
       "kameresu"
     ],
@@ -4699,8 +4704,8 @@
     ],
     "related": [
       "sky",
-      "techara",
-      "uratomo"
+      "sokubakkii",
+      "techara"
     ],
     "sourceUrl": "http://zokugo-dict.com/12si/syumikano.htm",
     "eraConfidence": "exact"
@@ -4915,9 +4920,9 @@
       }
     ],
     "related": [
-      "buhiage",
-      "chakeba",
-      "chozuku"
+      "yamanba",
+      "apiru",
+      "buhiage"
     ],
     "sourceUrl": "http://zokugo-dict.com/02i/ibesa.htm",
     "eraConfidence": "exact"
@@ -4960,7 +4965,7 @@
     "related": [
       "akukin",
       "chinsoudan",
-      "messe"
+      "nefure"
     ],
     "sourceUrl": "http://zokugo-dict.com/02i/insuko.htm",
     "eraConfidence": "exact"
@@ -5087,9 +5092,9 @@
       }
     ],
     "related": [
-      "kyuudachi",
-      "mky",
-      "nonpara"
+      "kky",
+      "koso-ad",
+      "kyuudachi"
     ],
     "sourceUrl": "http://zokugo-dict.com/06ka/karatomo.htm",
     "eraConfidence": "exact"
@@ -5175,7 +5180,7 @@
     "related": [
       "gamekon",
       "osietekun",
-      "chikin"
+      "boidoru"
     ],
     "sourceUrl": "http://zokugo-dict.com/08ku/kucharer.htm",
     "eraConfidence": "exact"
@@ -5300,9 +5305,9 @@
       }
     ],
     "related": [
-      "torachira",
-      "torendidorama",
-      "totsuru"
+      "teppan",
+      "tetsuko",
+      "torachira"
     ],
     "sourceUrl": "http://zokugo-dict.com/12si/simonater.htm",
     "eraConfidence": "exact"
@@ -5601,9 +5606,9 @@
       }
     ],
     "related": [
-      "fujoshi",
-      "funiitaa",
-      "furisotsu"
+      "gari-macho",
+      "gasshu",
+      "geserebu"
     ],
     "sourceUrl": "http://zokugo-dict.com/01a/eye-pachi.htm",
     "eraConfidence": "exact"
@@ -5688,8 +5693,8 @@
     ],
     "related": [
       "shakakon",
-      "sky",
-      "sokubakkii"
+      "sokubakkii",
+      "syumikano"
     ],
     "sourceUrl": "http://zokugo-dict.com/01a/aneet.htm",
     "eraConfidence": "exact"
@@ -5730,9 +5735,9 @@
       }
     ],
     "related": [
-      "syumikano",
       "techara",
-      "gogiru"
+      "gogiru",
+      "kameru"
     ],
     "sourceUrl": "http://zokugo-dict.com/02i/incara.htm",
     "eraConfidence": "exact"
@@ -5991,7 +5996,7 @@
     "related": [
       "amakarakei",
       "gal-moji",
-      "karepuri"
+      "syakasyaka"
     ],
     "sourceUrl": "http://zokugo-dict.com/06ka/ganmise.htm",
     "eraConfidence": "exact"
@@ -6033,8 +6038,8 @@
     ],
     "related": [
       "it-suru",
-      "keechuu",
-      "keijiban"
+      "keijiban",
+      "kieneta"
     ],
     "sourceUrl": "http://zokugo-dict.com/07ki/giza.htm",
     "eraConfidence": "exact"
@@ -6204,9 +6209,9 @@
       }
     ],
     "related": [
-      "oyatomo",
-      "pakeshi",
-      "paneega"
+      "paneega",
+      "peaga",
+      "pinpuri"
     ],
     "sourceUrl": "http://zokugo-dict.com/10ko/kosupuri.htm",
     "eraConfidence": "exact"
@@ -6249,8 +6254,8 @@
     ],
     "related": [
       "ganmise",
-      "syakasyaka",
-      "gal-moji"
+      "gal-moji",
+      "syakasyaka"
     ],
     "sourceUrl": "http://zokugo-dict.com/01a/amakarakei.htm",
     "eraConfidence": "exact"
@@ -6292,8 +6297,8 @@
     ],
     "related": [
       "k-ad",
-      "karepuri",
-      "kashiga"
+      "kashiga",
+      "keechuu"
     ],
     "sourceUrl": "http://zokugo-dict.com/07ki/kihen.htm",
     "eraConfidence": "exact"
@@ -6420,9 +6425,9 @@
       }
     ],
     "related": [
-      "imadachi",
-      "isoben",
-      "kamira"
+      "chobora",
+      "ehara",
+      "gendachi"
     ],
     "sourceUrl": "http://zokugo-dict.com/01a/asudol.htm",
     "eraConfidence": "exact"
@@ -6464,8 +6469,8 @@
     ],
     "related": [
       "hikkii",
-      "imakareimakano",
-      "incara"
+      "incara",
+      "kanryuu"
     ],
     "sourceUrl": "http://zokugo-dict.com/01a/arasaa.htm",
     "eraConfidence": "exact"
@@ -6540,9 +6545,9 @@
       }
     ],
     "related": [
+      "kosupa",
       "kou-jya",
-      "kouenjipushii",
-      "kougousei"
+      "kouenjipushii"
     ],
     "sourceUrl": "http://zokugo-dict.com/04e/ecolojiji.htm",
     "eraConfidence": "exact"
@@ -6579,9 +6584,9 @@
       }
     ],
     "related": [
+      "imadachi",
       "isoben",
-      "kamira",
-      "kapoo"
+      "kamira"
     ],
     "sourceUrl": "http://zokugo-dict.com/04e/ehara.htm",
     "eraConfidence": "exact"
@@ -6616,9 +6621,9 @@
       }
     ],
     "related": [
-      "eye-pachi",
-      "fujoshi",
-      "funiitaa"
+      "doenu",
+      "donbiki",
+      "doruche"
     ],
     "sourceUrl": "http://zokugo-dict.com/06ka/gari-macho.htm",
     "eraConfidence": "exact"
@@ -6698,9 +6703,9 @@
       }
     ],
     "related": [
+      "ganburon",
       "ibesa",
-      "k-ban",
-      "kogyarugo"
+      "k-ban"
     ],
     "sourceUrl": "http://zokugo-dict.com/07ki/gal_cir.htm",
     "eraConfidence": "exact"
@@ -6774,9 +6779,9 @@
       }
     ],
     "related": [
-      "negatiburuu",
-      "nemoba",
-      "netobasu"
+      "nariyan",
+      "naru",
+      "naruhaya"
     ],
     "sourceUrl": "http://zokugo-dict.com/07ki/kirao.htm",
     "eraConfidence": "exact"
@@ -7059,9 +7064,9 @@
       }
     ],
     "related": [
+      "aky",
       "aneet",
-      "asudol",
-      "charariiman"
+      "asudol"
     ],
     "sourceUrl": "http://zokugo-dict.com/04e/ac.htm",
     "romaji_kind": "acronym",
@@ -7100,9 +7105,9 @@
       }
     ],
     "related": [
-      "karaagyangu",
       "karatomo",
-      "kecharer"
+      "kecharer",
+      "kky"
     ],
     "sourceUrl": "http://zokugo-dict.com/04e/aky.htm",
     "romaji_kind": "acronym",
@@ -7182,9 +7187,9 @@
       }
     ],
     "related": [
-      "oppapie",
       "tiibii",
-      "jinkoutennen"
+      "oppapie",
+      "eiemu"
     ],
     "sourceUrl": "http://zokugo-dict.com/04e/hm.htm",
     "romaji_kind": "acronym",
@@ -7386,8 +7391,8 @@
     ],
     "related": [
       "techara",
-      "ahosuto",
-      "aky"
+      "ac",
+      "ahosuto"
     ],
     "sourceUrl": "http://zokugo-dict.com/04e/nw.htm",
     "romaji_kind": "acronym",
@@ -7466,7 +7471,7 @@
       }
     ],
     "related": [
-      "moe",
+      "meruga",
       "mojiga",
       "netabare"
     ],
@@ -7507,9 +7512,9 @@
       }
     ],
     "related": [
+      "oriden",
       "samuraiburuu",
-      "aen",
-      "eiemu"
+      "tiibii"
     ],
     "sourceUrl": "http://zokugo-dict.com/04e/skn.htm",
     "romaji_kind": "acronym",
@@ -7548,9 +7553,9 @@
       }
     ],
     "related": [
-      "shakakon",
-      "sokubakkii",
-      "syumikano"
+      "santei",
+      "sekachuu",
+      "shakakon"
     ],
     "sourceUrl": "http://zokugo-dict.com/04e/sky.htm",
     "romaji_kind": "acronym",
@@ -7589,9 +7594,9 @@
       }
     ],
     "related": [
+      "aen",
       "oppapie",
-      "syami-su",
-      "skn"
+      "syami-su"
     ],
     "sourceUrl": "http://zokugo-dict.com/02i/ikahodo.htm",
     "eraConfidence": "exact"
@@ -7665,9 +7670,9 @@
       }
     ],
     "related": [
-      "menhera",
-      "metorosekusharu",
-      "miitsu"
+      "kyaradachi",
+      "maireeji",
+      "mamatomo"
     ],
     "sourceUrl": "http://zokugo-dict.com/05o/otomen.htm",
     "eraConfidence": "exact"
@@ -7706,8 +7711,8 @@
     ],
     "related": [
       "chira-ganmi",
-      "gal-cir",
-      "ganburon"
+      "dondakee",
+      "gal-cir"
     ],
     "sourceUrl": "http://zokugo-dict.com/05o/oranyan.htm",
     "eraConfidence": "exact"
@@ -7783,7 +7788,7 @@
       }
     ],
     "related": [
-      "karaagyangu",
+      "kapoo",
       "karatomo",
       "kecharer"
     ],
@@ -8067,8 +8072,8 @@
     ],
     "related": [
       "sokuru",
-      "santei",
-      "sekachuu"
+      "sekachuu",
+      "shakakon"
     ],
     "sourceUrl": "http://zokugo-dict.com/06ka/kameru.htm",
     "eraConfidence": "exact"
@@ -8146,7 +8151,7 @@
     "related": [
       "yosamakuru",
       "yosanotteru",
-      "hebirote"
+      "katsuraa"
     ],
     "sourceUrl": "http://zokugo-dict.com/11sa/zabiru.htm",
     "eraConfidence": "exact"
@@ -8460,9 +8465,9 @@
       }
     ],
     "related": [
-      "meruga",
-      "moe",
-      "mojiga"
+      "mojiga",
+      "netabare",
+      "netomo"
     ],
     "sourceUrl": "http://zokugo-dict.com/19te/deco-ben.htm",
     "eraConfidence": "exact"
@@ -8662,8 +8667,8 @@
     ],
     "related": [
       "insuko",
-      "nefure",
-      "netoge"
+      "netoge",
+      "nettobenkei"
     ],
     "sourceUrl": "http://zokugo-dict.com/03u/web-nomikai.htm",
     "eraConfidence": "exact"
@@ -9252,8 +9257,8 @@
     ],
     "related": [
       "owakon",
-      "nettobenkei",
-      "yokoresu"
+      "yokoresu",
+      "pochiru"
     ],
     "sourceUrl": "http://zokugo-dict.com/18tu/twidol.htm",
     "eraConfidence": "exact",
@@ -9767,9 +9772,9 @@
       }
     ],
     "related": [
-      "owakon",
       "twitteru",
-      "ragui"
+      "often",
+      "owakon"
     ],
     "sourceUrl": "http://zokugo-dict.com/06ka/kamacho.htm",
     "eraConfidence": "exact"
@@ -9895,9 +9900,9 @@
       }
     ],
     "related": [
+      "chapatsu",
       "masyumaro-girl",
-      "meganejoshi",
-      "chapatsu"
+      "meganejoshi"
     ],
     "sourceUrl": "http://zokugo-dict.com/30ho/pocyari-girl.htm",
     "eraConfidence": "exact"
@@ -10467,8 +10472,8 @@
     ],
     "related": [
       "ofukai",
-      "ragui",
-      "bakatter"
+      "bakatter",
+      "owakon"
     ],
     "sourceUrl": "http://zokugo-dict.com/05o/often.htm",
     "eraConfidence": "exact"
@@ -11681,8 +11686,8 @@
     ],
     "related": [
       "mesiuma",
-      "orz",
-      "kyunsini"
+      "kyunsini",
+      "omg"
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B9%E4%B8%AD%E6%AD%A2%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B",
     "buzz": "定番",
@@ -12986,8 +12991,8 @@
     ],
     "related": [
       "pocyari-girl",
-      "ronge",
-      "masyumaro-girl"
+      "chapatsu",
+      "ronge"
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%83%A1%E3%82%AC%E3%83%8D%E5%A5%B3%E5%AD%90",
     "buzz": "定番",
@@ -19412,9 +19417,9 @@
       }
     ],
     "related": [
-      "omg",
       "rabumeeru",
-      "yubikoi"
+      "yubikoi",
+      "omg"
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%81%8D%E3%82%83%E3%81%AF",
     "buzz": "定番",
@@ -19503,8 +19508,8 @@
     ],
     "related": [
       "shourinjireeshingu",
-      "ganbattedoundoun",
-      "kyuunisuruna"
+      "bijuii",
+      "dekusa"
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja",
     "eraConfidence": "exact",
@@ -19724,7 +19729,7 @@
     "related": [
       "ganberu",
       "poa",
-      "kankan-settai"
+      "kurukuruzoku"
     ],
     "sourceUrl": "http://zokugo-dict.com/01a/akudaikan.htm",
     "eraConfidence": "exact"
@@ -19765,9 +19770,9 @@
       }
     ],
     "related": [
-      "jibetarian",
-      "karipaku",
-      "kozoku"
+      "maibuumu",
+      "mazakon",
+      "nakanuke"
     ],
     "sourceUrl": "http://zokugo-dict.com/01a/ageman.htm",
     "eraConfidence": "exact"
@@ -19899,7 +19904,7 @@
     "related": [
       "shibu-kaji",
       "taoraa",
-      "amuru"
+      "araraa"
     ],
     "sourceUrl": "http://zokugo-dict.com/01a/amura.htm",
     "eraConfidence": "exact"
@@ -19940,9 +19945,9 @@
       }
     ],
     "related": [
-      "jimo-gi",
       "pitaso",
-      "pitatii"
+      "pitatii",
+      "shaka-pan"
     ],
     "sourceUrl": "http://zokugo-dict.com/01a/amuru.htm",
     "eraConfidence": "exact"
@@ -20197,9 +20202,9 @@
       }
     ],
     "related": [
-      "takapii",
-      "yanbaba",
-      "yanegu"
+      "ooru",
+      "pachimon",
+      "sanshunojingi"
     ],
     "sourceUrl": "http://zokugo-dict.com/02i/itamesi.htm",
     "eraConfidence": "exact",
@@ -20372,8 +20377,8 @@
       }
     ],
     "related": [
-      "komurosuru",
       "makuru",
+      "neboru",
       "okeru"
     ],
     "sourceUrl": "http://zokugo-dict.com/04e/ffsuru.htm",
@@ -20464,7 +20469,7 @@
     "related": [
       "yagio",
       "kateinairikon",
-      "kiipukun"
+      "karaagyangu"
     ],
     "sourceUrl": "http://zokugo-dict.com/05o/oirakurikon.htm",
     "eraConfidence": "exact"
@@ -20720,8 +20725,8 @@
     ],
     "related": [
       "nootii",
-      "okeru",
-      "akahara"
+      "akahara",
+      "autoobu-ganchuu"
     ],
     "sourceUrl": "http://zokugo-dict.com/05o/onacyuu.htm",
     "eraConfidence": "exact"
@@ -20806,8 +20811,8 @@
       }
     ],
     "related": [
-      "bakappuru",
       "dasse",
+      "bakappuru",
       "bozu"
     ],
     "sourceUrl": "http://zokugo-dict.com/05o/oyaji-gag.htm",
@@ -20847,9 +20852,9 @@
       }
     ],
     "related": [
+      "takapii",
       "yanbaba",
-      "yanegu",
-      "yanmama"
+      "yanegu"
     ],
     "sourceUrl": "http://zokugo-dict.com/05o/oyajigal.htm",
     "eraConfidence": "exact"
@@ -21107,8 +21112,8 @@
     ],
     "related": [
       "shuumatsu-kon",
-      "shunoraa",
-      "sutookaa-tsuma"
+      "ruutosan",
+      "shunoraa"
     ],
     "sourceUrl": "http://zokugo-dict.com/06ka/karahara.htm",
     "eraConfidence": "exact"
@@ -21149,9 +21154,9 @@
       }
     ],
     "related": [
-      "jikochuu",
       "karahara",
-      "kozoku"
+      "kozoku",
+      "maibuumu"
     ],
     "sourceUrl": "http://zokugo-dict.com/06ka/karipaku.htm",
     "eraConfidence": "exact",
@@ -21234,9 +21239,9 @@
       }
     ],
     "related": [
-      "birushin",
-      "chikin-reesu",
-      "chuunibyou"
+      "geesen",
+      "iero-kaado",
+      "jaritare"
     ],
     "sourceUrl": "http://zokugo-dict.com/06ka/karouji.htm",
     "eraConfidence": "exact"
@@ -21276,8 +21281,8 @@
     ],
     "related": [
       "jimo-gi",
-      "magogyaru",
-      "maro"
+      "jukunenrikon",
+      "kurukuruzoku"
     ],
     "sourceUrl": "http://zokugo-dict.com/06ka/kankan-setai.htm",
     "eraConfidence": "exact"
@@ -21318,7 +21323,7 @@
       }
     ],
     "related": [
-      "kogyaru",
+      "kogyarugo",
       "magogyaru",
       "komurosuru"
     ],
@@ -21361,9 +21366,9 @@
       }
     ],
     "related": [
+      "karepuri",
       "gikoru",
-      "akudaikan",
-      "bantsuu"
+      "akudaikan"
     ],
     "sourceUrl": "http://zokugo-dict.com/06ka/gan-bell.htm",
     "eraConfidence": "exact"
@@ -21709,9 +21714,9 @@
       }
     ],
     "related": [
-      "iketura",
       "choberiba",
-      "choberibu"
+      "choberibu",
+      "choberigu"
     ],
     "sourceUrl": "http://zokugo-dict.com/07ki/capiru.htm",
     "eraConfidence": "exact"
@@ -21965,9 +21970,9 @@
       }
     ],
     "related": [
-      "puchiiede",
-      "ranchinanmin",
-      "risuhara"
+      "risuhara",
+      "saboten-onna",
+      "sankou"
     ],
     "sourceUrl": "http://zokugo-dict.com/09ke/get_suru.htm",
     "eraConfidence": "exact"
@@ -22093,9 +22098,9 @@
       }
     ],
     "related": [
-      "pachimon",
-      "sanshunojingi",
-      "serebu"
+      "bokoru",
+      "aruhara",
+      "babashatsu"
     ],
     "sourceUrl": "http://zokugo-dict.com/10ko/kouendebue.htm",
     "eraConfidence": "exact"
@@ -22137,7 +22142,7 @@
       }
     ],
     "related": [
-      "ganguro",
+      "kogyarugo",
       "magogyaru",
       "komurosuru"
     ],
@@ -22266,9 +22271,9 @@
       }
     ],
     "related": [
-      "aruhara",
       "katatataki",
-      "naishoku"
+      "naishoku",
+      "nakashoku"
     ],
     "sourceUrl": "http://zokugo-dict.com/10ko/gogoichi.htm",
     "eraConfidence": "exact"
@@ -22352,9 +22357,9 @@
       }
     ],
     "related": [
-      "dotakyan",
       "gimuen-zoku",
-      "jibetarian"
+      "jibetarian",
+      "jikochuu"
     ],
     "sourceUrl": "http://zokugo-dict.com/10ko/kozoku.htm",
     "eraConfidence": "exact"
@@ -22481,9 +22486,9 @@
       }
     ],
     "related": [
-      "kogyaru",
       "ganmi",
-      "ganguro"
+      "ganguro",
+      "kogyaru"
     ],
     "sourceUrl": "http://zokugo-dict.com/10ko/komurosuru.htm",
     "eraConfidence": "exact"
@@ -22527,7 +22532,7 @@
     "related": [
       "daiettaa",
       "ganmi",
-      "kogyaru"
+      "kogyarugo"
     ],
     "sourceUrl": "http://zokugo-dict.com/10ko/koyaji.htm",
     "eraConfidence": "exact"
@@ -22569,8 +22574,8 @@
     ],
     "related": [
       "kimawashi",
-      "ganberu",
-      "doggu-iyaa"
+      "berutomo",
+      "ganberu"
     ],
     "sourceUrl": "http://zokugo-dict.com/10ko/konsaba.htm",
     "eraConfidence": "exact"
@@ -22655,8 +22660,8 @@
     ],
     "related": [
       "gogoichi",
-      "nakashoku",
-      "risutora"
+      "risutora",
+      "sotsusara"
     ],
     "sourceUrl": "http://zokugo-dict.com/11sa/service-zangyou.htm",
     "eraConfidence": "exact"
@@ -22693,9 +22698,9 @@
       }
     ],
     "related": [
-      "femio",
       "geroo",
-      "megakon"
+      "megakon",
+      "onza-mayuge"
     ],
     "sourceUrl": "http://zokugo-dict.com/11sa/sagyouotoko.htm",
     "eraConfidence": "exact"
@@ -22769,9 +22774,9 @@
       }
     ],
     "related": [
-      "makuru",
-      "akudaikan",
-      "itameshi"
+      "jukunenrikon",
+      "kankan-settai",
+      "kogyaru"
     ],
     "sourceUrl": "http://zokugo-dict.com/11sa/sadako.htm",
     "eraConfidence": "exact",
@@ -22849,9 +22854,9 @@
       }
     ],
     "related": [
-      "niketsu",
       "puchiiede",
-      "ranchinanmin"
+      "ranchinanmin",
+      "risuhara"
     ],
     "sourceUrl": "http://zokugo-dict.com/11sa/saboten-girl.htm",
     "eraConfidence": "exact"
@@ -22968,8 +22973,8 @@
     ],
     "related": [
       "karipaku",
-      "maibuumu",
-      "mazakon"
+      "mazakon",
+      "niketsu"
     ],
     "sourceUrl": "http://zokugo-dict.com/11sa/sankou.htm",
     "eraConfidence": "exact"
@@ -23085,9 +23090,9 @@
       }
     ],
     "related": [
+      "sutookaa-tsuma",
       "warikomikon",
-      "yagio",
-      "haburu"
+      "yagio"
     ],
     "sourceUrl": "http://zokugo-dict.com/12si/jikocyuu.htm",
     "eraConfidence": "exact",
@@ -23123,9 +23128,9 @@
       }
     ],
     "related": [
-      "babashatsu",
-      "baburu",
-      "berandaa"
+      "birushin",
+      "chuunibyou",
+      "famima"
     ],
     "sourceUrl": "http://zokugo-dict.com/12si/sittaka.htm",
     "eraConfidence": "exact",
@@ -23205,8 +23210,8 @@
     ],
     "related": [
       "otakkii",
-      "taoraa",
-      "amuru"
+      "shibu-kaji",
+      "taoraa"
     ],
     "sourceUrl": "http://zokugo-dict.com/12si/sinora.htm",
     "eraConfidence": "exact"
@@ -23520,8 +23525,8 @@
     ],
     "related": [
       "amuraa",
-      "araraa",
-      "furekaji"
+      "furekaji",
+      "jimo-gi"
     ],
     "sourceUrl": "http://zokugo-dict.com/12si/shaneler.htm",
     "eraConfidence": "exact"
@@ -23598,8 +23603,8 @@
       }
     ],
     "related": [
-      "shinsairikon",
       "shiruhara",
+      "tennenboke",
       "gettosuru"
     ],
     "sourceUrl": "http://zokugo-dict.com/12si/syumatukon.htm",
@@ -23755,9 +23760,9 @@
       }
     ],
     "related": [
-      "maibuumu",
-      "mazakon",
-      "niketsu"
+      "niketsu",
+      "puchiiede",
+      "ranchinanmin"
     ],
     "sourceUrl": "http://zokugo-dict.com/12si/sil-hara.htm",
     "eraConfidence": "exact",
@@ -23793,9 +23798,9 @@
       }
     ],
     "related": [
-      "yanmama",
-      "yarikon",
-      "yayoigao"
+      "akudaikan",
+      "gogoni",
+      "itameshi"
     ],
     "sourceUrl": "http://zokugo-dict.com/13su/steel-collar.htm",
     "eraConfidence": "exact"
@@ -24029,9 +24034,9 @@
       }
     ],
     "related": [
-      "daiettaa",
       "famima",
-      "geesen"
+      "geesen",
+      "iero-kaado"
     ],
     "sourceUrl": "http://zokugo-dict.com/14se/celeb.htm",
     "eraConfidence": "exact",
@@ -24378,9 +24383,9 @@
       }
     ],
     "related": [
-      "domeo",
       "magyou-onna",
-      "monitarian"
+      "monitarian",
+      "paserikun"
     ],
     "sourceUrl": "http://zokugo-dict.com/16ta/takabi.htm",
     "eraConfidence": "exact"
@@ -24419,9 +24424,9 @@
       }
     ],
     "related": [
-      "kankan-settai",
-      "maro",
-      "mitsugukun"
+      "sadako",
+      "seccha",
+      "suchiiru-karaa"
     ],
     "sourceUrl": "http://zokugo-dict.com/16ta/takapi.htm",
     "eraConfidence": "exact"
@@ -24635,9 +24640,9 @@
       }
     ],
     "related": [
+      "neruton",
       "rankon",
-      "ruutosan",
-      "shunoraa"
+      "ruutosan"
     ],
     "sourceUrl": "http://zokugo-dict.com/17ti/teamer.htm",
     "eraConfidence": "exact"
@@ -24809,8 +24814,8 @@
     ],
     "related": [
       "bantsuu",
-      "toreka",
-      "barisan"
+      "barizeo",
+      "karepuri"
     ],
     "sourceUrl": "http://zokugo-dict.com/17ti/cyakumero.htm",
     "eraConfidence": "exact"
@@ -24983,8 +24988,8 @@
       }
     ],
     "related": [
-      "choberigu",
       "choberiba",
+      "choberigu",
       "choberibu"
     ],
     "sourceUrl": "http://zokugo-dict.com/17ti/cyobacyobu.htm",
@@ -25073,8 +25078,8 @@
       }
     ],
     "related": [
-      "choberigu",
       "chobachobu",
+      "choberigu",
       "batchiguu"
     ],
     "sourceUrl": "http://zokugo-dict.com/17ti/cyoberiba.htm",
@@ -25117,9 +25122,9 @@
       }
     ],
     "related": [
-      "choberigu",
       "chori-su",
-      "choberiba"
+      "choberiba",
+      "choberigu"
     ],
     "sourceUrl": "http://zokugo-dict.com/17ti/cyoberibu.htm",
     "eraConfidence": "exact"
@@ -25334,9 +25339,9 @@
       }
     ],
     "related": [
-      "puchiiede",
-      "ranchinanmin",
-      "risuhara"
+      "risuhara",
+      "saboten-onna",
+      "sankou"
     ],
     "sourceUrl": "http://zokugo-dict.com/20to/dotacan.htm",
     "eraConfidence": "exact",
@@ -25422,8 +25427,8 @@
     ],
     "related": [
       "doggu-iyaa",
-      "barisan",
-      "barizeo"
+      "bantsuu",
+      "barisan"
     ],
     "sourceUrl": "http://zokugo-dict.com/20to/toreca.htm",
     "eraConfidence": "exact"
@@ -25552,7 +25557,7 @@
     "related": [
       "nettoaidoru",
       "pokesen",
-      "berutomo"
+      "barizeo"
     ],
     "sourceUrl": "http://zokugo-dict.com/21na/nazobon.htm",
     "eraConfidence": "exact"
@@ -25638,8 +25643,8 @@
     ],
     "related": [
       "toreka",
-      "bantsuu",
-      "barisan"
+      "messe",
+      "moe"
     ],
     "sourceUrl": "http://zokugo-dict.com/20to/dogyear.htm",
     "eraConfidence": "exact"
@@ -25726,7 +25731,7 @@
     "related": [
       "hanapi",
       "komadamu",
-      "chapatsu"
+      "amuru"
     ],
     "sourceUrl": "http://zokugo-dict.com/21na/namaasi.htm",
     "eraConfidence": "exact"
@@ -25767,7 +25772,7 @@
       }
     ],
     "related": [
-      "paserikun",
+      "oiraku-rikon",
       "shikijou-rikon",
       "tasogare-rikon"
     ],
@@ -25810,9 +25815,9 @@
       }
     ],
     "related": [
+      "kiipukun",
       "maruichi",
-      "messhiikun",
-      "naritahakyoku"
+      "messhiikun"
     ],
     "sourceUrl": "http://zokugo-dict.com/21na/naritarikon.htm",
     "eraConfidence": "exact"
@@ -25897,9 +25902,9 @@
       }
     ],
     "related": [
+      "ageman",
       "bekkyokon",
-      "bozu",
-      "dotakyan"
+      "bozu"
     ],
     "sourceUrl": "http://zokugo-dict.com/22ni/niketu.htm",
     "eraConfidence": "exact"
@@ -26115,9 +26120,9 @@
       }
     ],
     "related": [
-      "sutookaa-tsuma",
-      "takapii",
-      "warikomikon"
+      "sadako",
+      "suchiiru-karaa",
+      "suruu"
     ],
     "sourceUrl": "http://zokugo-dict.com/24ne/nebara.htm",
     "eraConfidence": "exact"
@@ -26158,7 +26163,7 @@
       }
     ],
     "related": [
-      "sankou",
+      "shitsurakuen-suru",
       "shinsairikon",
       "shiruhara"
     ],
@@ -26203,7 +26208,7 @@
     "related": [
       "autoobu-ganchuu",
       "onachuu",
-      "shaka-pan"
+      "okeru"
     ],
     "sourceUrl": "http://zokugo-dict.com/25no/notee.htm",
     "eraConfidence": "exact"
@@ -26292,7 +26297,7 @@
     "related": [
       "oyaji-gyagu",
       "romakome",
-      "megahaato"
+      "dasse"
     ],
     "sourceUrl": "http://zokugo-dict.com/26ha/bacupple.htm",
     "eraConfidence": "exact"
@@ -26422,8 +26427,8 @@
     ],
     "related": [
       "nechiketto",
-      "jirai",
-      "nekama"
+      "nekama",
+      "messe"
     ],
     "sourceUrl": "http://zokugo-dict.com/26ha/pasokon.htm",
     "eraConfidence": "exact",
@@ -26463,9 +26468,9 @@
       }
     ],
     "related": [
-      "sagyou-otoko",
-      "seccha",
-      "suchiiru-karaa"
+      "yanmama",
+      "tabai",
+      "noobura"
     ],
     "sourceUrl": "http://zokugo-dict.com/26ha/pachino.htm",
     "eraConfidence": "exact"
@@ -26504,9 +26509,9 @@
       }
     ],
     "related": [
-      "ruutteru",
       "akahara",
-      "babashatsu"
+      "babashatsu",
+      "baburu"
     ],
     "sourceUrl": "http://zokugo-dict.com/26ha/pachimon.htm",
     "eraConfidence": "exact"
@@ -26722,9 +26727,9 @@
       }
     ],
     "related": [
-      "iketura",
       "uuroncha",
-      "abura-gisshu"
+      "abura-gisshu",
+      "jirai"
     ],
     "sourceUrl": "http://zokugo-dict.com/26ha/haniwajyoutai.htm",
     "eraConfidence": "exact"
@@ -26763,9 +26768,9 @@
       }
     ],
     "related": [
-      "iero-kaado",
-      "noobura",
-      "ooru"
+      "serebu",
+      "shittaka",
+      "wangiri"
     ],
     "sourceUrl": "http://zokugo-dict.com/26ha/baba-shatu.htm",
     "eraConfidence": "exact"
@@ -26890,9 +26895,9 @@
       }
     ],
     "related": [
-      "barizeo",
-      "chakumero",
-      "toreka"
+      "toreka",
+      "bantsuu",
+      "barizeo"
     ],
     "sourceUrl": "http://zokugo-dict.com/26ha/bari3.htm",
     "eraConfidence": "exact"
@@ -26934,7 +26939,7 @@
     ],
     "related": [
       "chakumero",
-      "bantsuu",
+      "moe",
       "doggu-iyaa"
     ],
     "sourceUrl": "http://zokugo-dict.com/26ha/bari0.htm",
@@ -26977,8 +26982,8 @@
     ],
     "related": [
       "chakumero",
-      "barisan",
-      "barizeo"
+      "moe",
+      "barisan"
     ],
     "sourceUrl": "http://zokugo-dict.com/26ha/bantuu.htm",
     "eraConfidence": "exact",
@@ -27195,9 +27200,9 @@
       }
     ],
     "related": [
-      "shittaka",
-      "wangiri",
-      "bokoru"
+      "baburu",
+      "berandaa",
+      "chikin-reesu"
     ],
     "sourceUrl": "http://zokugo-dict.com/27hi/birusin.htm",
     "eraConfidence": "exact",
@@ -27325,9 +27330,9 @@
       }
     ],
     "related": [
-      "joumon-gao",
       "megakon",
-      "onza-mayuge"
+      "onza-mayuge",
+      "sagyou-otoko"
     ],
     "sourceUrl": "http://zokugo-dict.com/28hu/femio.htm",
     "eraConfidence": "exact"
@@ -27456,9 +27461,9 @@
       }
     ],
     "related": [
+      "karaagyangu",
       "neruton",
-      "rankon",
-      "ruutosan"
+      "rankon"
     ],
     "sourceUrl": "http://zokugo-dict.com/28hu/hunengomi.htm",
     "eraConfidence": "exact"
@@ -27763,7 +27768,7 @@
     "related": [
       "gettosuru",
       "kokuru",
-      "baburu"
+      "berandaa"
     ],
     "sourceUrl": "http://zokugo-dict.com/30ho/bokoru.htm",
     "eraConfidence": "exact"
@@ -27888,9 +27893,9 @@
       }
     ],
     "related": [
-      "efuefu-suru",
-      "rongeru",
-      "ruutteru"
+      "ruutteru",
+      "nagomashii",
+      "nebaraa"
     ],
     "sourceUrl": "http://zokugo-dict.com/31ma/macru.htm",
     "eraConfidence": "exact"
@@ -28018,9 +28023,9 @@
       }
     ],
     "related": [
+      "naritahakyoku",
       "naritarikon",
-      "oban-chuuru",
-      "oiraku-rikon"
+      "oban-chuuru"
     ],
     "sourceUrl": "http://zokugo-dict.com/31ma/maruichi.htm",
     "eraConfidence": "exact"
@@ -28320,8 +28325,8 @@
     ],
     "related": [
       "kankan-settai",
-      "mitsugukun",
-      "mobariiman"
+      "magogyaru",
+      "maro"
     ],
     "sourceUrl": "http://zokugo-dict.com/36ya/yanbaba.htm",
     "eraConfidence": "exact"
@@ -28360,9 +28365,9 @@
       }
     ],
     "related": [
-      "pachiino",
-      "picchi",
-      "sadako"
+      "yanegu",
+      "yarikon",
+      "yayoigao"
     ],
     "sourceUrl": "http://zokugo-dict.com/36ya/yanmama.htm",
     "eraConfidence": "exact"
@@ -28534,9 +28539,9 @@
       }
     ],
     "related": [
-      "efuefu-suru",
-      "yarikon",
-      "yayoigao"
+      "neboru",
+      "rongeru",
+      "akudaikan"
     ],
     "sourceUrl": "http://zokugo-dict.com/41ru/ruutteru.htm",
     "eraConfidence": "exact"
@@ -28581,7 +28586,7 @@
     "related": [
       "anbiri",
       "shattaa-doori",
-      "sotsusara"
+      "supokon"
     ],
     "sourceUrl": "http://zokugo-dict.com/43ro/6gatubyou.htm",
     "eraConfidence": "exact"
@@ -30937,8 +30942,8 @@
     ],
     "related": [
       "koyaji",
-      "nakanuke",
-      "oniden"
+      "oniden",
+      "kogyaru"
     ],
     "tags": [
       "ギャル語"
@@ -30987,9 +30992,9 @@
       }
     ],
     "related": [
+      "shunoraa",
       "sutookaa-tsuma",
-      "warikomikon",
-      "shitsurakuen-suru"
+      "warikomikon"
     ],
     "tags": [
       "人間関係"
@@ -31188,9 +31193,9 @@
       }
     ],
     "related": [
-      "berandaa",
       "birushin",
-      "chikin-reesu"
+      "chikin-reesu",
+      "daiettaa"
     ],
     "tags": [],
     "added_in": "wave3",
@@ -31237,9 +31242,9 @@
       }
     ],
     "related": [
-      "sadako",
-      "shibu-kaji",
-      "suchiiru-karaa"
+      "oyaji-gyaru",
+      "pachiino",
+      "picchi"
     ],
     "tags": [],
     "added_in": "wave3"
@@ -31335,9 +31340,9 @@
       }
     ],
     "related": [
-      "akudaikan",
-      "femio",
-      "itameshi"
+      "gogoni",
+      "kankan-settai",
+      "kurukuruzoku"
     ],
     "tags": [],
     "added_in": "wave3",
@@ -31384,9 +31389,9 @@
       }
     ],
     "related": [
-      "risuhara",
       "saboten-onna",
-      "sankou"
+      "sankou",
+      "shinsairikon"
     ],
     "tags": [
       "人間関係"
@@ -31434,9 +31439,9 @@
       }
     ],
     "related": [
-      "saboten-onna",
-      "sankou",
-      "shinsairikon"
+      "shinsairikon",
+      "shiruhara",
+      "shuumatsu-kon"
     ],
     "tags": [
       "人間関係"
@@ -31537,7 +31542,7 @@
     "related": [
       "nakanuke",
       "mamagyaru",
-      "bekkyokon"
+      "dotakyan"
     ],
     "tags": [
       "ギャル語",
@@ -31685,9 +31690,9 @@
       }
     ],
     "related": [
-      "shiruhara",
-      "shuumatsu-kon",
-      "ageman"
+      "tennenboke",
+      "ageman",
+      "bekkyokon"
     ],
     "tags": [
       "人間関係"
@@ -31735,9 +31740,9 @@
       }
     ],
     "related": [
-      "haburu",
-      "shitsurakuen-suru",
-      "saboten-onna"
+      "sutookaa-tsuma",
+      "warikomikon",
+      "haburu"
     ],
     "tags": [
       "人間関係"
@@ -31787,7 +31792,7 @@
     "related": [
       "oniden",
       "mamagyaru",
-      "ganmi"
+      "dotakyan"
     ],
     "tags": [
       "ギャル語",
@@ -31984,9 +31989,9 @@
       }
     ],
     "related": [
-      "anadoru",
-      "bakkurekaigi",
-      "chibarii-hiruzu"
+      "domeo",
+      "femio",
+      "fuyuhiko-san"
     ],
     "tags": [],
     "added_in": "wave3"
@@ -32032,9 +32037,9 @@
       }
     ],
     "related": [
-      "ganguro",
+      "ganmi",
       "koyaji",
-      "iketura"
+      "ganguro"
     ],
     "tags": [
       "ギャル語"
@@ -32082,9 +32087,9 @@
       }
     ],
     "related": [
+      "haburu",
       "shitsurakuen-suru",
-      "ageman",
-      "bekkyokon"
+      "ageman"
     ],
     "tags": [
       "人間関係"
@@ -32233,9 +32238,9 @@
       }
     ],
     "related": [
+      "shitsurakuen-suru",
       "maibuumu",
-      "mazakon",
-      "niketsu"
+      "mazakon"
     ],
     "tags": [
       "人間関係"
@@ -32383,9 +32388,9 @@
       }
     ],
     "related": [
-      "mobariiman",
-      "nebaraa",
-      "oyaji-gyaru"
+      "suruu",
+      "takapii",
+      "yanbaba"
     ],
     "tags": [],
     "added_in": "wave3"
@@ -32533,9 +32538,9 @@
       }
     ],
     "related": [
-      "oyaji-gyaru",
-      "pachiino",
-      "picchi"
+      "nebaraa",
+      "neruton",
+      "otakara"
     ],
     "tags": [],
     "added_in": "wave3"
@@ -32581,8 +32586,8 @@
       }
     ],
     "related": [
-      "fuyuhiko-san",
       "ganguro",
+      "gogoni",
       "itameshi"
     ],
     "tags": [],
@@ -32681,7 +32686,7 @@
     "related": [
       "hadekon",
       "kajitetsu",
-      "neruton"
+      "karaagyangu"
     ],
     "tags": [
       "人間関係"
@@ -32780,8 +32785,8 @@
     ],
     "related": [
       "shuumatsu-kon",
-      "gettosuru",
-      "ageman"
+      "tennenboke",
+      "gettosuru"
     ],
     "tags": [
       "人間関係"
@@ -32877,9 +32882,9 @@
       }
     ],
     "related": [
-      "onza-mayuge",
       "sagyou-otoko",
-      "rongeru"
+      "rongeru",
+      "joumon-gao"
     ],
     "tags": [
       "外見"
@@ -32928,9 +32933,9 @@
       }
     ],
     "related": [
-      "nebaraa",
-      "neruton",
-      "otakara"
+      "mitsugukun",
+      "mobariiman",
+      "nagomashii"
     ],
     "tags": [],
     "added_in": "wave3"
@@ -33202,9 +33207,9 @@
         "zh": "叫他“カラーギャング”，有点别扭。"
       }
     ],
-    "first_seen": "2000年頃",
-    "era": "2000s",
-    "eraConfidence": "exact",
+    "first_seen": "1990年代（推定）",
+    "era": "1990s",
+    "eraConfidence": "inferred",
     "status": "死語",
     "sourceUrl": "http://zokugo-dict.com/06ka/color_gang.htm",
     "sources": [
@@ -33220,14 +33225,15 @@
       }
     ],
     "related": [
-      "chobora",
-      "ehara",
-      "gendachi"
+      "niketsu",
+      "puchiiede",
+      "ranchinanmin"
     ],
     "tags": [
       "人間関係"
     ],
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "era_basis": "カラーギャングとは暴走族やチーマーにかわって1990年代後半から首都圏を中心に出てきた不良グループ（非行グループ）のことである http://zokugo-dict.com/06ka/color_gang.htm"
   },
   {
     "slug": "kengai",
@@ -33320,9 +33326,9 @@
       }
     ],
     "related": [
-      "charaji",
-      "charao",
-      "charindaa"
+      "charindaa",
+      "chaririiman",
+      "chiipuri"
     ],
     "tags": [],
     "added_in": "wave3"
@@ -33368,9 +33374,9 @@
       }
     ],
     "related": [
-      "nw",
-      "okira",
-      "oreoretooku"
+      "mky",
+      "nonpara",
+      "nw"
     ],
     "tags": [
       "人間関係"
@@ -33420,7 +33426,7 @@
     "related": [
       "otsu",
       "buccyake",
-      "hm"
+      "eiemu"
     ],
     "tags": [
       "相づち"
@@ -33469,8 +33475,8 @@
     ],
     "related": [
       "rokodoru",
-      "tennenboke",
-      "parasaito"
+      "parasaito",
+      "riajuu"
     ],
     "tags": [
       "人間関係"
@@ -33719,9 +33725,9 @@
       }
     ],
     "related": [
-      "furikomesagi",
       "guradoru",
-      "gyao"
+      "gyao",
+      "imakareimakano"
     ],
     "tags": [
       "人間関係"
@@ -33822,7 +33828,7 @@
     "related": [
       "nakanuke",
       "oniden",
-      "chobora"
+      "charariiman"
     ],
     "tags": [
       "ギャル語",
@@ -33853,9 +33859,9 @@
         "zh": "最近时间线上常刷到“メッセ”。"
       }
     ],
-    "first_seen": "2000年頃",
-    "era": "2000s",
-    "eraConfidence": "exact",
+    "first_seen": "1990年代（推定）",
+    "era": "1990s",
+    "eraConfidence": "inferred",
     "status": "死語",
     "sourceUrl": "http://zokugo-dict.com/34me/mese.htm",
     "sources": [
@@ -33879,7 +33885,8 @@
       "SNS",
       "ネット用語"
     ],
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "era_basis": "日本でも1990年代後半からICQでメッセが浸透 http://zokugo-dict.com/34me/mese.htm"
   },
   {
     "slug": "yamanba",
@@ -33922,9 +33929,9 @@
       }
     ],
     "related": [
-      "jiieichikyuu",
-      "k-ban",
-      "kogyarugo"
+      "gal-cir",
+      "ganburon",
+      "ibesa"
     ],
     "tags": [
       "ギャル語"
@@ -34020,9 +34027,9 @@
       }
     ],
     "related": [
-      "doenu",
-      "donbiki",
-      "doruche"
+      "denpakei",
+      "depaben",
+      "derekake"
     ],
     "tags": [],
     "added_in": "wave3"
@@ -34068,9 +34075,9 @@
       }
     ],
     "related": [
-      "rafuransu",
-      "rasubosu",
-      "reitaa"
+      "reitaa",
+      "renainiito",
+      "riakare"
     ],
     "tags": [],
     "added_in": "wave3"
@@ -34262,8 +34269,8 @@
       }
     ],
     "related": [
+      "syumikano",
       "tamuru",
-      "kanryuu",
       "kuresin"
     ],
     "tags": [
@@ -34362,9 +34369,9 @@
       }
     ],
     "related": [
-      "mky",
       "nw",
-      "oreoretooku"
+      "oreoretooku",
+      "oyajigari"
     ],
     "tags": [
       "人間関係"
@@ -35040,9 +35047,9 @@
         "zh": "叫他“天然・天然ボケ”，有点别扭。"
       }
     ],
-    "first_seen": "2002年頃",
-    "era": "2000s",
-    "eraConfidence": "exact",
+    "first_seen": "1990年代（推定）",
+    "era": "1990s",
+    "eraConfidence": "inferred",
     "status": "定番",
     "sourceUrl": "http://zokugo-dict.com/19te/tennen.htm",
     "sources": [
@@ -35058,14 +35065,15 @@
       }
     ],
     "related": [
-      "imakareimakano",
-      "incara",
-      "kanryuu"
+      "jibetarian",
+      "karipaku",
+      "kozoku"
     ],
     "tags": [
       "人間関係"
     ],
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "era_basis": "天然と略した形では1990年代末辺りから使われるようになり、同時に仲間内など一般の身近な人を対象にしても使われるようになる http://zokugo-dict.com/19te/tennen.htm"
   },
   {
     "slug": "dokuhara",
@@ -35108,9 +35116,9 @@
       }
     ],
     "related": [
-      "kameru",
       "sokuru",
-      "tamuru"
+      "tamuru",
+      "anzenpai"
     ],
     "tags": [
       "人間関係"
@@ -35209,9 +35217,9 @@
       }
     ],
     "related": [
-      "kuresin",
-      "makeinu",
-      "niito"
+      "imakareimakano",
+      "incara",
+      "kanryuu"
     ],
     "tags": [
       "人間関係"
@@ -35259,9 +35267,9 @@
       }
     ],
     "related": [
-      "periru",
       "ponyoru",
-      "ribaasusuru"
+      "ribaasusuru",
+      "sandaru"
     ],
     "tags": [],
     "added_in": "wave3"
@@ -35355,9 +35363,9 @@
       }
     ],
     "related": [
-      "shakakon",
       "sky",
-      "sokubakkii"
+      "sokubakkii",
+      "syumikano"
     ],
     "tags": [
       "人間関係"
@@ -35504,9 +35512,9 @@
       }
     ],
     "related": [
-      "chuupuri",
-      "deco-ben",
-      "dekoraa"
+      "dekoraa",
+      "denshaotoko",
+      "figyua"
     ],
     "tags": [
       "SNS"
@@ -35799,8 +35807,8 @@
     ],
     "related": [
       "kapoo",
-      "kky",
-      "koso-ad"
+      "karatomo",
+      "kecharer"
     ],
     "tags": [
       "人間関係"
@@ -35898,9 +35906,9 @@
       }
     ],
     "related": [
-      "rabuado",
-      "renaiga",
-      "rt"
+      "rt",
+      "shamekou",
+      "shikame"
     ],
     "tags": [
       "SNS"
@@ -35948,9 +35956,9 @@
       }
     ],
     "related": [
+      "ogyaru",
       "purichou",
-      "sikatu",
-      "yamanba"
+      "sikatu"
     ],
     "tags": [
       "ギャル語"
@@ -36048,7 +36056,7 @@
     "related": [
       "pawahara",
       "rokodoru",
-      "tennenboke"
+      "anzenpai"
     ],
     "tags": [
       "人間関係"
@@ -36146,9 +36154,9 @@
       }
     ],
     "related": [
-      "daburuhappiikon",
-      "daburyukei",
-      "dainishinsotsu"
+      "chougunjou",
+      "chuutori",
+      "daa"
     ],
     "tags": [],
     "added_in": "wave3"
@@ -36244,9 +36252,9 @@
       }
     ],
     "related": [
-      "mochiken",
-      "momoten",
-      "mononoke"
+      "mononoke",
+      "moteki",
+      "motepuyo"
     ],
     "tags": [],
     "added_in": "wave3"
@@ -36343,9 +36351,9 @@
       }
     ],
     "related": [
-      "otou",
-      "pawahara",
-      "rokodoru"
+      "kuresin",
+      "niito",
+      "otou"
     ],
     "tags": [
       "人間関係"
@@ -36393,9 +36401,9 @@
       }
     ],
     "related": [
-      "anzenpai",
       "arasaa",
-      "borabaito"
+      "borabaito",
+      "depachika"
     ],
     "tags": [
       "人間関係"
@@ -39147,9 +39155,9 @@
       }
     ],
     "related": [
-      "depachika",
       "dokuhara",
-      "enren"
+      "enren",
+      "furikomesagi"
     ],
     "tags": [
       "人間関係"
@@ -39695,7 +39703,7 @@
     "related": [
       "nettobanchou",
       "nichan",
-      "messe"
+      "nettobenkei"
     ],
     "tags": [
       "SNS",
@@ -39744,9 +39752,9 @@
       }
     ],
     "related": [
-      "nettobenkei",
       "yokoresu",
-      "pochiru"
+      "pochiru",
+      "messe"
     ],
     "tags": [
       "SNS",
@@ -39892,9 +39900,9 @@
       }
     ],
     "related": [
-      "karaagyangu",
-      "karatomo",
-      "kecharer"
+      "imadachi",
+      "isoben",
+      "kamira"
     ],
     "tags": [
       "人間関係"
@@ -40336,9 +40344,9 @@
       }
     ],
     "related": [
-      "yaniru",
       "yansara",
-      "yarakashi"
+      "yarakashi",
+      "yarimeyarimoku"
     ],
     "tags": [],
     "added_in": "wave3"
@@ -40384,9 +40392,9 @@
       }
     ],
     "related": [
-      "kky",
       "koso-ad",
-      "kyuudachi"
+      "kyuudachi",
+      "mky"
     ],
     "tags": [
       "人間関係"
@@ -40482,9 +40490,9 @@
       }
     ],
     "related": [
-      "hamemara",
-      "hamuto",
-      "hashirabon"
+      "gyakupanda",
+      "gyakutama",
+      "hamemara"
     ],
     "tags": [],
     "added_in": "wave3"
@@ -72221,9 +72229,9 @@
       }
     ],
     "related": [
-      "chagiya",
       "chiizuhattogu",
-      "chikkemu"
+      "chikkemu",
+      "choukatsu"
     ],
     "tags": [
       "SNS"
@@ -73913,9 +73921,9 @@
       }
     ],
     "related": [
-      "itakyaku",
       "jihatsu",
-      "jinken"
+      "jinken",
+      "jinkenganai"
     ],
     "tags": [
       "SNS"
@@ -77577,9 +77585,9 @@
       }
     ],
     "related": [
-      "oniripi",
       "otakukoubun",
-      "pawaawaado"
+      "pawaawaado",
+      "resuba"
     ],
     "tags": [
       "SNS",
@@ -81112,9 +81120,9 @@
       }
     ],
     "related": [
-      "resuba",
       "saigaikyuunoatsusa",
-      "shindo"
+      "shindo",
+      "soohara"
     ],
     "tags": [
       "SNS",
@@ -81471,9 +81479,9 @@
       }
     ],
     "related": [
-      "naisupa",
       "nengajoujimai",
-      "ojisankoubun"
+      "ojisankoubun",
+      "oniripi"
     ],
     "tags": [
       "SNS",
@@ -82046,9 +82054,9 @@
       }
     ],
     "related": [
-      "homuma",
       "icchi",
-      "iineran"
+      "iineran",
+      "ikiri"
     ],
     "tags": [
       "SNS"
@@ -83028,9 +83036,9 @@
       }
     ],
     "related": [
+      "fotona",
       "furugijoshi",
-      "gachikoi",
-      "gachikoikoujou"
+      "gachikoi"
     ],
     "tags": [
       "感情"
@@ -83507,9 +83515,9 @@
       }
     ],
     "related": [
+      "kaibunsho",
       "kajuarumendan",
-      "kankokuinteria",
-      "kankokukosume"
+      "kankokuinteria"
     ],
     "tags": [
       "感情"
@@ -86049,9 +86057,9 @@
       }
     ],
     "related": [
-      "giguwaaku",
       "ginnotate",
-      "gohoukoku"
+      "gohoukoku",
+      "gohounenkudasai"
     ],
     "tags": [
       "SNS"
@@ -86403,9 +86411,9 @@
       }
     ],
     "related": [
-      "fanneemu",
       "fiido",
-      "fukkizei"
+      "fukkizei",
+      "furugi"
     ],
     "tags": [
       "SNS"
@@ -86455,9 +86463,9 @@
       }
     ],
     "related": [
-      "soohara",
       "suko",
-      "sutabaku"
+      "sutabaku",
+      "sutaren"
     ],
     "tags": [
       "SNS",
@@ -88641,9 +88649,9 @@
       }
     ],
     "related": [
+      "douka",
       "doutankangei",
-      "eienni",
-      "ekechen"
+      "eienni"
     ],
     "tags": [
       "感情"
@@ -89212,9 +89220,9 @@
       }
     ],
     "related": [
+      "hayakuchiotaku",
       "hitorijikan",
-      "hokansu",
-      "ishikihikuikei"
+      "hokansu"
     ],
     "tags": [
       "感情"
@@ -90083,9 +90091,9 @@
       }
     ],
     "related": [
+      "kasuhara",
       "kawaiinobouryoku",
-      "kawaiitasukaru",
-      "keisotsuni"
+      "kawaiitasukaru"
     ],
     "tags": [
       "感情"
@@ -90706,9 +90714,9 @@
       }
     ],
     "related": [
-      "guuchiku",
       "gyofu",
-      "haishinkiriwasure"
+      "haishinkiriwasure",
+      "hanbono"
     ],
     "tags": [
       "SNS"
@@ -91786,9 +91794,9 @@
       }
     ],
     "related": [
-      "infuruensaa",
       "insuta",
-      "inyouritsui"
+      "inyouritsui",
+      "itakyaku"
     ],
     "tags": [
       "SNS"
@@ -91993,9 +92001,9 @@
       }
     ],
     "related": [
-      "kaishakuicchi",
       "kakinhayachinmade",
-      "kakou"
+      "kakou",
+      "kakuteienshutsu"
     ],
     "tags": [
       "SNS"
@@ -93065,9 +93073,9 @@
       }
     ],
     "related": [
+      "gawa",
       "gekiomo",
-      "genkaiotaku",
-      "goiryokushoushitsu"
+      "genkaiotaku"
     ],
     "tags": [
       "感情"
@@ -93270,9 +93278,9 @@
       }
     ],
     "related": [
+      "kankokukosume",
       "kaofan",
-      "karoriizero",
-      "kasuhara"
+      "karoriizero"
     ],
     "tags": [
       "感情"
@@ -95285,9 +95293,9 @@
       }
     ],
     "related": [
+      "suruna",
       "wanchan",
-      "yabatan",
-      "kimot"
+      "yabatan"
     ],
     "tags": [
       "感情"
@@ -95492,9 +95500,9 @@
       }
     ],
     "related": [
-      "ikiri",
       "ikkimi",
-      "imeson"
+      "imeson",
+      "infuruensaa"
     ],
     "tags": [
       "SNS"
@@ -96158,9 +96166,9 @@
       }
     ],
     "related": [
+      "jouchofuantei",
       "jouka",
-      "junkissa",
-      "kaibunsho"
+      "junkissa"
     ],
     "tags": [
       "感情"
@@ -96210,9 +96218,9 @@
       }
     ],
     "related": [
-      "juukakin",
       "kabeuchi",
-      "kaishakuchigai"
+      "kaishakuchigai",
+      "kaishakuicchi"
     ],
     "tags": [
       "SNS"
@@ -97312,9 +97320,9 @@
       }
     ],
     "related": [
-      "hanbono",
       "hantaazumuun",
-      "hato-koui"
+      "hato-koui",
+      "heaare"
     ],
     "tags": [
       "SNS"
@@ -97465,9 +97473,9 @@
       }
     ],
     "related": [
+      "kimot",
       "sugitemuri",
-      "akakeshi",
-      "ataoka"
+      "akakeshi"
     ],
     "tags": [
       "感情"
@@ -97773,9 +97781,9 @@
       }
     ],
     "related": [
-      "engeejimento",
       "enjoizei",
-      "esuesuaaru"
+      "esuesuaaru",
+      "fanneemu"
     ],
     "tags": [
       "SNS"
@@ -98287,9 +98295,9 @@
       }
     ],
     "related": [
-      "kikennaatsusa",
       "nanameue",
-      "okippa"
+      "okippa",
+      "senjoukousuitai"
     ],
     "tags": [
       "相づち"
@@ -98339,9 +98347,9 @@
       }
     ],
     "related": [
+      "ekechen",
       "emooto",
-      "firumukakou",
-      "fotona"
+      "firumukakou"
     ],
     "tags": [
       "感情"
@@ -98544,9 +98552,9 @@
       }
     ],
     "related": [
+      "migafukai",
       "nanyo",
-      "notami",
-      "suruna"
+      "notami"
     ],
     "tags": [
       "感情"
@@ -99262,9 +99270,9 @@
       }
     ],
     "related": [
+      "gachikoikoujou",
       "gachitoon",
-      "gannae",
-      "gawa"
+      "gannae"
     ],
     "tags": [
       "感情"
@@ -99315,8 +99323,8 @@
     ],
     "related": [
       "ikeoji",
-      "jibunjiku",
-      "jikoga"
+      "ishikihikuikei",
+      "jibunjiku"
     ],
     "tags": [
       "感情"
@@ -100141,9 +100149,9 @@
       }
     ],
     "related": [
-      "kiraa",
-      "kiriban",
-      "kishouza"
+      "kencho",
+      "kihonookee",
+      "kimutako"
     ],
     "tags": [],
     "added_in": "wave7",
@@ -100242,7 +100250,7 @@
     "related": [
       "ashuraa",
       "rekijo",
-      "yubikoi"
+      "shiishii"
     ],
     "tags": [
       "感情"
@@ -100291,9 +100299,9 @@
       }
     ],
     "related": [
-      "ieden",
-      "ikatou",
-      "ikumen"
+      "inpaaku",
+      "iroochi",
+      "jaianizumu"
     ],
     "tags": [],
     "added_in": "wave7",
@@ -100391,9 +100399,9 @@
       }
     ],
     "related": [
-      "zabiru",
-      "repezen",
-      "rosugene"
+      "yansha",
+      "adeejo",
+      "adeosu"
     ],
     "tags": [],
     "added_in": "wave7",
@@ -100489,9 +100497,9 @@
       }
     ],
     "related": [
+      "koikatsu",
       "kokui",
-      "komoraa",
-      "konbinisuto"
+      "komoraa"
     ],
     "tags": [],
     "added_in": "wave7",
@@ -100538,9 +100546,9 @@
       }
     ],
     "related": [
-      "tsunderera",
-      "tsuntere",
-      "uchieko"
+      "torendidorama",
+      "totsuru",
+      "tsunderera"
     ],
     "tags": [],
     "added_in": "wave7",
@@ -100587,9 +100595,9 @@
       }
     ],
     "related": [
+      "miitsu",
       "mikkii",
-      "mirioneeze",
-      "miritarii"
+      "mirioneeze"
     ],
     "tags": [],
     "added_in": "wave7",
@@ -100636,9 +100644,9 @@
       }
     ],
     "related": [
-      "dasaizoku",
-      "debusu",
-      "dekori"
+      "chougunjou",
+      "chuutori",
+      "daa"
     ],
     "tags": [],
     "added_in": "wave7",
@@ -100685,9 +100693,9 @@
       }
     ],
     "related": [
-      "suradansedai",
-      "yansha",
-      "adeejo"
+      "agemono",
+      "ajidoru",
+      "akibakeifasshon"
     ],
     "tags": [],
     "added_in": "wave7",
@@ -100783,9 +100791,9 @@
       }
     ],
     "related": [
+      "kitaa",
       "kitajimakousuke",
-      "kitarou",
-      "koikatsu"
+      "kitarou"
     ],
     "tags": [],
     "added_in": "wave7",
@@ -100832,9 +100840,9 @@
       }
     ],
     "related": [
-      "emuti",
-      "furage",
-      "hitokara"
+      "efukei",
+      "eiwai",
+      "emuemu"
     ],
     "tags": [
       "略語"
@@ -100933,9 +100941,9 @@
       }
     ],
     "related": [
-      "uraoriki",
-      "usanpo",
-      "uubaasekusharu"
+      "tsuntere",
+      "uchieko",
+      "uraoriki"
     ],
     "tags": [],
     "added_in": "wave7",
@@ -101082,9 +101090,9 @@
       }
     ],
     "related": [
-      "tsuyudaku",
-      "yosamakuru",
-      "yosanotteru"
+      "repezen",
+      "rosugene",
+      "suradansedai"
     ],
     "tags": [],
     "added_in": "wave7",
@@ -101433,7 +101441,7 @@
       }
     ],
     "related": [
-      "keiwai",
+      "nagosaa",
       "apiru",
       "chozuku"
     ],
@@ -101486,9 +101494,9 @@
       }
     ],
     "related": [
-      "suruu",
       "sutekijoshi",
-      "sutesasetsu"
+      "sutesasetsu",
+      "suupaakonpanion"
     ],
     "tags": [],
     "added_in": "wave7",
@@ -101535,9 +101543,9 @@
       }
     ],
     "related": [
-      "monaru",
-      "neboru",
-      "periru"
+      "kemiru",
+      "minoru",
+      "misoru"
     ],
     "tags": [],
     "added_in": "wave7",
@@ -101584,9 +101592,9 @@
       }
     ],
     "related": [
-      "yarisaa",
-      "yaruyarusagi",
-      "yashi"
+      "yaniru",
+      "yansara",
+      "yarakashi"
     ],
     "tags": [],
     "added_in": "wave7",
@@ -101633,9 +101641,9 @@
       }
     ],
     "related": [
-      "niiso",
+      "jiieichikyuu",
       "keiwai",
-      "apiru"
+      "niiso"
     ],
     "tags": [
       "ギャル語",
@@ -101686,9 +101694,9 @@
       }
     ],
     "related": [
+      "shiroganeeze",
       "shiroten",
-      "shitakaramesen",
-      "shitsujikafe"
+      "shitakaramesen"
     ],
     "tags": [],
     "added_in": "wave7",
@@ -101735,9 +101743,9 @@
       }
     ],
     "related": [
+      "miritarii",
       "mochiken",
-      "momoten",
-      "mononoke"
+      "momoten"
     ],
     "tags": [],
     "added_in": "wave7",
@@ -101785,9 +101793,9 @@
       }
     ],
     "related": [
+      "jiiootii",
       "keijiban",
-      "komumochi",
-      "netomo"
+      "komumochi"
     ],
     "tags": [
       "SNS"
@@ -101836,9 +101844,9 @@
       }
     ],
     "related": [
-      "oshiootoko",
-      "otaajo",
-      "otagya"
+      "otagya",
+      "otomen",
+      "otonagui"
     ],
     "tags": [],
     "added_in": "wave7",
@@ -101937,8 +101945,8 @@
     ],
     "related": [
       "fasutofasshon",
-      "katsuraa",
-      "koode"
+      "hebirote",
+      "katsuraa"
     ],
     "tags": [
       "外見"
@@ -101987,9 +101995,9 @@
       }
     ],
     "related": [
-      "busudoru",
-      "bususen",
-      "chakare"
+      "binboukujisedai",
+      "bingo",
+      "biniben"
     ],
     "tags": [],
     "added_in": "wave7",
@@ -102036,9 +102044,9 @@
       }
     ],
     "related": [
-      "ariijo",
-      "asasupo",
-      "ashiyareenu"
+      "zakoi",
+      "zakoru",
+      "suradansedai"
     ],
     "tags": [],
     "added_in": "wave7",
@@ -102085,9 +102093,9 @@
       }
     ],
     "related": [
-      "iroochi",
-      "jaianizumu",
-      "japanimeeshon"
+      "hiruzuzoku",
+      "hoteichi",
+      "howaitokikku"
     ],
     "tags": [],
     "added_in": "wave7",
@@ -102236,8 +102244,8 @@
       }
     ],
     "related": [
+      "kameko",
       "nekafe",
-      "jiiootii",
       "tiibii"
     ],
     "tags": [
@@ -102289,9 +102297,9 @@
       }
     ],
     "related": [
-      "nagashimajapan",
-      "nagomashii",
-      "naiteichouja"
+      "naiteichouja",
+      "nakako",
+      "namadoru"
     ],
     "tags": [],
     "added_in": "wave7",
@@ -102338,9 +102346,9 @@
       }
     ],
     "related": [
-      "buihosukei",
-      "darukaji",
-      "dekofuku"
+      "dekofuku",
+      "dekokuro",
+      "efuwansedai"
     ],
     "tags": [
       "外見"
@@ -102540,9 +102548,9 @@
       }
     ],
     "related": [
-      "jimiizu",
       "jisakazoku",
-      "jobu"
+      "jobu",
+      "joshinomi"
     ],
     "tags": [],
     "added_in": "wave7",
@@ -102589,9 +102597,9 @@
       }
     ],
     "related": [
-      "doruche",
-      "dotsukaresama",
-      "doushi"
+      "doyagao",
+      "ecolojiji",
+      "ekimoni"
     ],
     "tags": [],
     "added_in": "wave7",
@@ -102736,9 +102744,9 @@
       }
     ],
     "related": [
-      "binboukujisedai",
-      "bingo",
-      "biniben"
+      "biniben",
+      "binikon",
+      "bonresuhamu"
     ],
     "tags": [],
     "added_in": "wave7",
@@ -102785,9 +102793,9 @@
       }
     ],
     "related": [
-      "moteki",
-      "motepuyo",
-      "muchaburi"
+      "muchaburi",
+      "murikuri",
+      "mushiru"
     ],
     "tags": [],
     "added_in": "wave7",
@@ -102834,9 +102842,9 @@
       }
     ],
     "related": [
-      "joshinomi",
       "josoko",
-      "jubaana"
+      "jubaana",
+      "jukuben"
     ],
     "tags": [],
     "added_in": "wave7",
@@ -102916,9 +102924,9 @@
         "zh": "叫他“熟年離婚”，有点别扭。"
       }
     ],
-    "first_seen": "2005年頃",
-    "era": "2000s",
-    "eraConfidence": "exact",
+    "first_seen": "1990年代（推定）",
+    "era": "1990s",
+    "eraConfidence": "inferred",
     "status": "死語",
     "sourceUrl": "http://zokugo-dict.com/12si/jyukunenrikon.htm",
     "sources": [
@@ -102934,13 +102942,14 @@
       }
     ],
     "related": [
-      "jaianizumu",
-      "japanimeeshon",
-      "jikajou"
+      "yarikon",
+      "yayoigao",
+      "tabai"
     ],
     "tags": [],
     "added_in": "wave7",
-    "scope": "slang"
+    "scope": "slang",
+    "era_basis": "1990年代後半から中高年齢層の離婚がメディアで取り上げられるようになり、熟年離婚という言葉も頻繁に使われた http://zokugo-dict.com/12si/jyukunenrikon.htm"
   },
   {
     "slug": "shindererasaizu",
@@ -103032,9 +103041,9 @@
       }
     ],
     "related": [
+      "risuke",
       "rocket-dan",
-      "rodeo",
-      "rohasu"
+      "rodeo"
     ],
     "tags": [],
     "added_in": "wave7",
@@ -103081,9 +103090,9 @@
       }
     ],
     "related": [
-      "hirarii",
-      "hiruzuzoku",
-      "hoteichi"
+      "hinkaku",
+      "hiotome",
+      "hirarii"
     ],
     "tags": [],
     "added_in": "wave7",
@@ -103179,9 +103188,9 @@
       }
     ],
     "related": [
-      "nikoichi",
-      "nikomo",
-      "nikomochi"
+      "netomo",
+      "nettokafenanmin",
+      "nigatsubyou"
     ],
     "tags": [],
     "added_in": "wave7",
@@ -103279,9 +103288,9 @@
       }
     ],
     "related": [
-      "dotsukaresama",
-      "doushi",
-      "doyagao"
+      "doenu",
+      "donbiki",
+      "doruche"
     ],
     "tags": [],
     "added_in": "wave7",
@@ -103328,9 +103337,9 @@
       }
     ],
     "related": [
-      "hinkaku",
-      "hiotome",
-      "hirarii"
+      "hoteichi",
+      "howaitokikku",
+      "ieden"
     ],
     "tags": [],
     "added_in": "wave7",
@@ -103428,9 +103437,9 @@
       }
     ],
     "related": [
+      "muchaburi",
       "murikuri",
-      "muttsuri",
-      "nadeshikojapan"
+      "muttsuri"
     ],
     "tags": [],
     "added_in": "wave7",
@@ -103477,9 +103486,9 @@
       }
     ],
     "related": [
-      "shamekou",
-      "shikame",
-      "tsunagaaru"
+      "tsunagaaru",
+      "u-hi",
+      "usoden"
     ],
     "tags": [
       "SNS"
@@ -103528,9 +103537,9 @@
       }
     ],
     "related": [
-      "hitokara",
-      "iomifu",
-      "ippi"
+      "miteko",
+      "mushiru",
+      "negakyan"
     ],
     "tags": [
       "略語"
@@ -103629,9 +103638,9 @@
       }
     ],
     "related": [
-      "kosupuri",
       "makunouchi",
-      "meeruzangyou"
+      "meeruzangyou",
+      "meruga"
     ],
     "tags": [
       "SNS"
@@ -103680,9 +103689,9 @@
       }
     ],
     "related": [
-      "naru",
-      "naruhaya",
-      "negatiburuu"
+      "negatiburuu",
+      "nemoba",
+      "netobasu"
     ],
     "tags": [],
     "added_in": "wave7",
@@ -103729,9 +103738,9 @@
       }
     ],
     "related": [
+      "yunibare",
       "guguru",
-      "hekoi",
-      "yafuru"
+      "hekoi"
     ],
     "tags": [
       "ネット用語"
@@ -103780,9 +103789,9 @@
       }
     ],
     "related": [
-      "chougunjou",
-      "chuutori",
-      "daa"
+      "charaji",
+      "charao",
+      "charindaa"
     ],
     "tags": [],
     "added_in": "wave7",
@@ -103829,9 +103838,9 @@
       }
     ],
     "related": [
-      "orikon",
-      "orukara",
-      "osase"
+      "osase",
+      "oshiootoko",
+      "otaajo"
     ],
     "tags": [],
     "added_in": "wave7",
@@ -103929,9 +103938,9 @@
       }
     ],
     "related": [
+      "kaigorikon",
       "kakusakon",
-      "kamenrounin",
-      "kamikami"
+      "kamenrounin"
     ],
     "tags": [],
     "added_in": "wave7",
@@ -103978,9 +103987,9 @@
       }
     ],
     "related": [
+      "iomifu",
       "ippi",
-      "jiben",
-      "jikoman"
+      "jeikei"
     ],
     "tags": [
       "略語"
@@ -104030,9 +104039,9 @@
       }
     ],
     "related": [
-      "damemoto",
-      "damenzu",
-      "danna"
+      "daburuhappiikon",
+      "daburyukei",
+      "dainishinsotsu"
     ],
     "tags": [],
     "added_in": "wave7",
@@ -104079,9 +104088,9 @@
       }
     ],
     "related": [
-      "norisuke",
-      "noukin",
-      "nureochibarikon"
+      "nikushokujoshi",
+      "nora",
+      "norisuke"
     ],
     "tags": [],
     "added_in": "wave7",
@@ -104177,9 +104186,9 @@
       }
     ],
     "related": [
-      "korabo",
-      "kuripa",
-      "mankitsu"
+      "piikei",
+      "piitii",
+      "sabameshi"
     ],
     "tags": [
       "略語"
@@ -104229,9 +104238,9 @@
       }
     ],
     "related": [
+      "maireeji",
       "mamatomo",
-      "mansee",
-      "marugariiman"
+      "mansee"
     ],
     "tags": [],
     "added_in": "wave7",
@@ -104327,9 +104336,9 @@
       }
     ],
     "related": [
-      "jimiizu",
-      "jisakazoku",
-      "jobu"
+      "imori",
+      "inpaaku",
+      "iroochi"
     ],
     "tags": [],
     "added_in": "wave7",
@@ -104376,9 +104385,9 @@
       }
     ],
     "related": [
-      "renainiito",
-      "riakare",
-      "rikatsu"
+      "rikatsu",
+      "rikiishi",
+      "rikurabu"
     ],
     "tags": [],
     "added_in": "wave7",
@@ -104426,8 +104435,8 @@
     ],
     "related": [
       "koode",
-      "oobaanii",
-      "niiso"
+      "niiso",
+      "oobaanii"
     ],
     "tags": [
       "略語",
@@ -104478,9 +104487,9 @@
       }
     ],
     "related": [
-      "nanpabako",
-      "naridon",
-      "nariyan"
+      "nariyan",
+      "naru",
+      "naruhaya"
     ],
     "tags": [],
     "added_in": "wave7",
@@ -104527,9 +104536,9 @@
       }
     ],
     "related": [
+      "gensi-mail",
       "hankare",
-      "k-ad",
-      "kameko"
+      "jiiootii"
     ],
     "tags": [
       "SNS"
@@ -104560,9 +104569,9 @@
         "zh": "最近时间线上常刷到“萌え”。"
       }
     ],
-    "first_seen": "2005年頃",
-    "era": "2000s",
-    "eraConfidence": "exact",
+    "first_seen": "1990年代（推定）",
+    "era": "1990s",
+    "eraConfidence": "inferred",
     "status": "死語",
     "sourceUrl": "http://zokugo-dict.com/35mo/moe.htm",
     "sources": [
@@ -104578,15 +104587,16 @@
       }
     ],
     "related": [
-      "denshaotoko",
-      "figyua",
-      "gensi-mail"
+      "barisan",
+      "chakumero",
+      "karepuri"
     ],
     "tags": [
       "SNS"
     ],
     "added_in": "wave7",
-    "scope": "slang"
+    "scope": "slang",
+    "era_basis": "萌えは1990年代初頭、\"パソコン通信\"の草分けBBSというコミュニケーション媒体で、オタクを中心に使われるようになる http://zokugo-dict.com/35mo/moe.htm"
   },
   {
     "slug": "yurudeko",
@@ -104680,9 +104690,9 @@
       }
     ],
     "related": [
-      "kieneta",
       "kihen",
-      "komumochi"
+      "komumochi",
+      "kosupuri"
     ],
     "tags": [
       "SNS"
@@ -104731,9 +104741,9 @@
       }
     ],
     "related": [
-      "derekake",
-      "doenu",
-      "donbiki"
+      "doruche",
+      "dotsukaresama",
+      "doushi"
     ],
     "tags": [],
     "added_in": "wave7",
@@ -104780,9 +104790,9 @@
       }
     ],
     "related": [
-      "jukunenrikon",
-      "junhiki",
-      "juunigatsubyou"
+      "jubaana",
+      "jukuben",
+      "junhiki"
     ],
     "tags": [],
     "added_in": "wave7",
@@ -104829,9 +104839,9 @@
       }
     ],
     "related": [
-      "jukuben",
-      "jukunenrikon",
-      "junhiki"
+      "jimiizu",
+      "jisakazoku",
+      "jobu"
     ],
     "tags": [],
     "added_in": "wave7",
@@ -104878,9 +104888,9 @@
       }
     ],
     "related": [
-      "kyaradachi",
-      "maireeji",
-      "majiresu"
+      "mamatomo",
+      "mansee",
+      "marugariiman"
     ],
     "tags": [],
     "added_in": "wave7",
@@ -104927,9 +104937,9 @@
       }
     ],
     "related": [
-      "shidoi",
-      "tekui",
-      "hebirote"
+      "nayoi",
+      "puroi",
+      "shidoi"
     ],
     "tags": [],
     "added_in": "wave7",
@@ -104976,9 +104986,9 @@
       }
     ],
     "related": [
-      "gasshu",
-      "geserebu",
-      "ginnotamago"
+      "furisotsu",
+      "ganota",
+      "gari-macho"
     ],
     "tags": [],
     "added_in": "wave7",
@@ -105025,9 +105035,9 @@
       }
     ],
     "related": [
-      "sutesasetsu",
-      "suupaakonpanion",
-      "suupaasentou"
+      "surooraifu",
+      "sutekijoshi",
+      "sutesasetsu"
     ],
     "tags": [],
     "added_in": "wave7",
@@ -105074,9 +105084,9 @@
       }
     ],
     "related": [
+      "pinpuri",
       "pinsha",
-      "poriden",
-      "purichou"
+      "poriden"
     ],
     "tags": [],
     "added_in": "wave7",
@@ -105123,9 +105133,9 @@
       }
     ],
     "related": [
+      "koode",
       "kurashikkupantsu",
-      "kurubushi",
-      "kuurubizu"
+      "kurubushi"
     ],
     "tags": [
       "外見"
@@ -105174,9 +105184,9 @@
       }
     ],
     "related": [
-      "karesen",
-      "kazekyan",
-      "keemaa"
+      "kanariagundan",
+      "kanchihaitteru",
+      "kaosu"
     ],
     "tags": [],
     "added_in": "wave7",
@@ -105223,9 +105233,9 @@
       }
     ],
     "related": [
-      "jukuben",
-      "jukunenrikon",
-      "junhiki"
+      "junhiki",
+      "juunigatsubyou",
+      "kabebon"
     ],
     "tags": [],
     "added_in": "wave7",
@@ -105272,9 +105282,9 @@
       }
     ],
     "related": [
-      "bakkii",
-      "bamen",
-      "bentoudanshi"
+      "bentoudanshi",
+      "biisen",
+      "bijonarii"
     ],
     "tags": [],
     "added_in": "wave7",
@@ -105321,9 +105331,9 @@
       }
     ],
     "related": [
-      "netomo",
-      "nettokafenanmin",
-      "nigatsubyou"
+      "negatiburuu",
+      "nemoba",
+      "netobasu"
     ],
     "tags": [],
     "added_in": "wave7",
@@ -105423,7 +105433,7 @@
     "related": [
       "puroi",
       "shidoi",
-      "tabai"
+      "tekui"
     ],
     "tags": [],
     "added_in": "wave7",
@@ -105470,9 +105480,9 @@
       }
     ],
     "related": [
-      "kencho",
-      "kihonookee",
-      "kimutako"
+      "kappurutsunagi",
+      "karamatsuge",
+      "karesen"
     ],
     "tags": [],
     "added_in": "wave7",
@@ -105519,9 +105529,9 @@
       }
     ],
     "related": [
+      "kougousei",
       "kuinige",
-      "kurukuruzoku",
-      "kyangyaru"
+      "kuurubizu"
     ],
     "tags": [],
     "added_in": "wave7",
@@ -105568,9 +105578,9 @@
       }
     ],
     "related": [
-      "emuemu",
-      "emuti",
-      "fechi"
+      "higamo",
+      "hitokara",
+      "iomifu"
     ],
     "tags": [
       "略語"
@@ -105621,8 +105631,8 @@
     ],
     "related": [
       "hm",
-      "kameresu",
-      "oriden"
+      "jinkoutennen",
+      "kameresu"
     ],
     "tags": [
       "相づち"
@@ -105671,9 +105681,9 @@
       }
     ],
     "related": [
+      "kosupuri",
       "makunouchi",
-      "meeruzangyou",
-      "meruga"
+      "meeruzangyou"
     ],
     "tags": [
       "SNS"
@@ -105722,9 +105732,9 @@
       }
     ],
     "related": [
-      "ekogai",
-      "eye-pachi",
-      "fasutofasshon"
+      "funiitaa",
+      "furisotsu",
+      "ganota"
     ],
     "tags": [],
     "added_in": "wave7",
@@ -105871,9 +105881,9 @@
       }
     ],
     "related": [
-      "gisshu",
-      "gizadon",
-      "gogoni"
+      "eye-pachi",
+      "fujoshi",
+      "funiitaa"
     ],
     "tags": [],
     "added_in": "wave7",
@@ -105920,9 +105930,9 @@
       }
     ],
     "related": [
-      "juunigatsubyou",
-      "kabebon",
-      "kagayakirikon"
+      "kagayakirikon",
+      "kaigorikon",
+      "kakusakon"
     ],
     "tags": [],
     "added_in": "wave7",
@@ -105969,9 +105979,9 @@
       }
     ],
     "related": [
+      "sekiasazoku",
       "sekiru",
-      "semeraa",
-      "serebicchi"
+      "semeraa"
     ],
     "tags": [],
     "added_in": "wave7",
@@ -106018,9 +106028,9 @@
       }
     ],
     "related": [
+      "simonater",
       "sotokomori",
-      "soushokudanshi",
-      "subana"
+      "soushokudanshi"
     ],
     "tags": [],
     "added_in": "wave7",
@@ -106067,9 +106077,9 @@
       }
     ],
     "related": [
-      "mikkii",
-      "mirioneeze",
-      "miritarii"
+      "mansee",
+      "marugariiman",
+      "menhera"
     ],
     "tags": [],
     "added_in": "wave7",
@@ -106217,9 +106227,9 @@
       }
     ],
     "related": [
+      "panko",
       "panpanman",
-      "pera",
-      "pinpuri"
+      "pera"
     ],
     "tags": [],
     "added_in": "wave7",
@@ -106266,9 +106276,9 @@
       }
     ],
     "related": [
-      "piikei",
-      "piitii",
-      "shiiaikei"
+      "tanchira",
+      "tanpa",
+      "tsundere"
     ],
     "tags": [
       "略語"
@@ -106367,9 +106377,9 @@
       }
     ],
     "related": [
+      "rohasu",
       "routiin",
-      "saasen",
-      "sagisha"
+      "saasen"
     ],
     "tags": [],
     "added_in": "wave7",
@@ -106416,9 +106426,9 @@
       }
     ],
     "related": [
-      "doyagao",
-      "ecolojiji",
-      "ekimoni"
+      "ekogai",
+      "eye-pachi",
+      "fujoshi"
     ],
     "tags": [],
     "added_in": "wave7",
@@ -106516,9 +106526,9 @@
       }
     ],
     "related": [
-      "doenu",
-      "donbiki",
-      "doruche"
+      "damemoto",
+      "damenzu",
+      "danna"
     ],
     "tags": [],
     "added_in": "wave7",
@@ -106565,9 +106575,9 @@
       }
     ],
     "related": [
-      "furisotsu",
-      "ganota",
-      "gari-macho"
+      "eye-pachi",
+      "fujoshi",
+      "funiitaa"
     ],
     "tags": [],
     "added_in": "wave7",
@@ -106614,9 +106624,9 @@
       }
     ],
     "related": [
-      "kitaa",
-      "kitajimakousuke",
-      "kitarou"
+      "kitarou",
+      "koikatsu",
+      "kokui"
     ],
     "tags": [],
     "added_in": "wave7",
@@ -106712,9 +106722,9 @@
       }
     ],
     "related": [
-      "gasshu",
-      "geserebu",
-      "ginnotamago"
+      "ecolojiji",
+      "ekimoni",
+      "ekogai"
     ],
     "tags": [],
     "added_in": "wave7",
@@ -106761,9 +106771,9 @@
       }
     ],
     "related": [
-      "mushiru",
-      "nomisaa",
-      "oorumaaku"
+      "mankitsu",
+      "megadoru",
+      "metabo"
     ],
     "tags": [
       "略語"
@@ -106813,9 +106823,9 @@
       }
     ],
     "related": [
-      "dekori",
-      "denpakei",
-      "depaben"
+      "derekake",
+      "doenu",
+      "donbiki"
     ],
     "tags": [],
     "added_in": "wave7",
@@ -106862,9 +106872,9 @@
       }
     ],
     "related": [
-      "denpakei",
-      "depaben",
-      "derekake"
+      "daburuhappiikon",
+      "daburyukei",
+      "dainishinsotsu"
     ],
     "tags": [],
     "added_in": "wave7",
@@ -106911,9 +106921,9 @@
       }
     ],
     "related": [
+      "kinkyorirenai",
       "kinyuukei",
-      "kiraa",
-      "kirao"
+      "kiraa"
     ],
     "tags": [],
     "added_in": "wave7",
@@ -106960,9 +106970,9 @@
       }
     ],
     "related": [
-      "himonoonna",
-      "hinkaku",
-      "hiotome"
+      "higashikokubaru",
+      "hijikimatsuge",
+      "himonoonna"
     ],
     "tags": [],
     "added_in": "wave7",
@@ -107010,9 +107020,9 @@
       }
     ],
     "related": [
-      "kamacho",
       "yokoresu",
-      "akukin"
+      "kamacho",
+      "pochiru"
     ],
     "tags": [
       "SNS",
@@ -107062,9 +107072,9 @@
       }
     ],
     "related": [
-      "dasaizoku",
-      "debusu",
-      "dekokuro"
+      "dekori",
+      "denpakei",
+      "depaben"
     ],
     "tags": [],
     "added_in": "wave7",
@@ -107112,7 +107122,7 @@
     ],
     "related": [
       "k-ban",
-      "kogyarugo",
+      "keiwai",
       "mamagyaru"
     ],
     "tags": [
@@ -107162,9 +107172,9 @@
       }
     ],
     "related": [
-      "gojidasshu",
-      "gyakupanda",
-      "gyakutama"
+      "furisotsu",
+      "ganota",
+      "gari-macho"
     ],
     "tags": [],
     "added_in": "wave7",
@@ -107411,9 +107421,9 @@
       }
     ],
     "related": [
-      "binikon",
-      "bonresuhamu",
-      "buishinema"
+      "bakkii",
+      "bamen",
+      "bentoudanshi"
     ],
     "tags": [],
     "added_in": "wave7",
@@ -107512,9 +107522,9 @@
       }
     ],
     "related": [
+      "jikoga",
       "jikokouteikan",
-      "joucho",
-      "jouchofuantei"
+      "joucho"
     ],
     "tags": [
       "感情"
@@ -108451,9 +108461,9 @@
       }
     ],
     "related": [
-      "heaare",
       "himekatto",
-      "himepu"
+      "himepu",
+      "homuma"
     ],
     "tags": [
       "SNS"
@@ -108806,9 +108816,9 @@
       }
     ],
     "related": [
-      "earipu",
       "eeesuemuaaru",
-      "eenyade"
+      "eenyade",
+      "engeejimento"
     ],
     "tags": [
       "SNS"
@@ -108858,9 +108868,9 @@
       }
     ],
     "related": [
+      "ataoka",
       "babumi",
-      "biiesuesu",
-      "biyouotaku"
+      "biiesuesu"
     ],
     "tags": [
       "感情"
@@ -109946,8 +109956,8 @@
     ],
     "related": [
       "midokusuruu",
-      "toumeikan",
-      "toutomi"
+      "toutomi",
+      "tsuyoi"
     ],
     "tags": [
       "相づち"
@@ -109997,8 +110007,8 @@
       }
     ],
     "related": [
-      "kankokukafe",
       "kaodashienujii",
+      "keisotsuni",
       "keitou"
     ],
     "tags": [
@@ -110448,9 +110458,9 @@
       }
     ],
     "related": [
-      "senjoukousuitai",
       "sorena",
-      "baigaeshi"
+      "baigaeshi",
+      "bunbunharooyuuchuubu"
     ],
     "tags": [
       "相づち"
@@ -110749,9 +110759,9 @@
       }
     ],
     "related": [
-      "gachikoizei",
       "gachizei",
-      "giga"
+      "giga",
+      "giguwaaku"
     ],
     "tags": [
       "SNS"
@@ -110850,9 +110860,9 @@
       }
     ],
     "related": [
-      "gohounenkudasai",
       "gurura",
-      "gurutsuu"
+      "gurutsuu",
+      "guuchiku"
     ],
     "tags": [
       "SNS"
@@ -111306,8 +111316,8 @@
     ],
     "related": [
       "keidaburyuuesukei",
-      "kopipe",
-      "kora"
+      "keiwaiaaru",
+      "kopipe"
     ],
     "tags": [
       "略語"
@@ -111464,7 +111474,7 @@
       }
     ],
     "related": [
-      "oorumaaku",
+      "sabameshi",
       "sakkaa",
       "sakuru"
     ],
@@ -111516,9 +111526,9 @@
       }
     ],
     "related": [
-      "tanpa",
-      "tsundere",
-      "zenkuri"
+      "yuukei",
+      "zenkuri",
+      "aibora"
     ],
     "tags": [
       "略語"
@@ -111617,9 +111627,9 @@
       }
     ],
     "related": [
-      "eye-pachi",
-      "fujoshi",
-      "funiitaa"
+      "ecolojiji",
+      "ekimoni",
+      "ekogai"
     ],
     "tags": [],
     "added_in": "wave8",
@@ -111766,9 +111776,9 @@
       }
     ],
     "related": [
-      "adeosu",
-      "akibakeifasshon",
-      "bikutorian"
+      "bikutorian",
+      "buihosukei",
+      "darukaji"
     ],
     "tags": [
       "外見"
@@ -111817,9 +111827,9 @@
       }
     ],
     "related": [
-      "kougousei",
-      "kuinige",
-      "kurukuruzoku"
+      "komumochi",
+      "konbinisuto",
+      "konkatsu"
     ],
     "tags": [],
     "added_in": "wave8",
@@ -111866,9 +111876,9 @@
       }
     ],
     "related": [
-      "surooraifu",
-      "suruu",
-      "sutekijoshi"
+      "subana",
+      "suiitsu",
+      "suroofuudo"
     ],
     "tags": [],
     "added_in": "wave8",
@@ -111917,7 +111927,7 @@
     "related": [
       "nekafe",
       "regee",
-      "jiiootii"
+      "akukin"
     ],
     "tags": [
       "略語",
@@ -111968,9 +111978,9 @@
       }
     ],
     "related": [
-      "kora",
-      "korabo",
-      "kuripa"
+      "kuripa",
+      "metabo",
+      "metoseku"
     ],
     "tags": [
       "略語"
@@ -112020,9 +112030,9 @@
       }
     ],
     "related": [
-      "dokumo",
-      "emuemu",
-      "fechi"
+      "depaoku",
+      "diikei",
+      "dokumo"
     ],
     "tags": [
       "略語"
@@ -112127,7 +112137,7 @@
     "related": [
       "nomisaa",
       "oobaanii",
-      "sabameshi"
+      "perai"
     ],
     "tags": [
       "略語"
@@ -112177,9 +112187,9 @@
       }
     ],
     "related": [
-      "nariyan",
-      "naru",
-      "naruhaya"
+      "nanakei",
+      "nanpabako",
+      "naridon"
     ],
     "tags": [],
     "added_in": "wave8",
@@ -112326,9 +112336,9 @@
       }
     ],
     "related": [
-      "himonoonna",
-      "hinkaku",
-      "hiotome"
+      "gyakupanda",
+      "gyakutama",
+      "hamemara"
     ],
     "tags": [],
     "added_in": "wave8",
@@ -112375,9 +112385,9 @@
       }
     ],
     "related": [
+      "eiemu",
       "hm",
-      "jinkoutennen",
-      "kameresu"
+      "jinkoutennen"
     ],
     "tags": [
       "相づち"
@@ -112426,8 +112436,8 @@
       }
     ],
     "related": [
+      "nadeshikojapan",
       "nagashimajapan",
-      "nagomashii",
       "naiteichouja"
     ],
     "tags": [],
@@ -112524,9 +112534,9 @@
       }
     ],
     "related": [
-      "yorusupo",
       "yosasoge",
-      "yunikakushi"
+      "yunikakushi",
+      "yurukyara"
     ],
     "tags": [],
     "added_in": "wave8",
@@ -112573,9 +112583,9 @@
       }
     ],
     "related": [
-      "zakoi",
-      "zakoru",
-      "suradansedai"
+      "yome",
+      "yorusupo",
+      "yosasoge"
     ],
     "tags": [],
     "added_in": "wave8",
@@ -112673,9 +112683,9 @@
       }
     ],
     "related": [
-      "kosupa",
-      "kouenjipushii",
-      "kougousei"
+      "kougousei",
+      "kuinige",
+      "kyangyaru"
     ],
     "tags": [],
     "added_in": "wave8",
@@ -112722,9 +112732,9 @@
       }
     ],
     "related": [
-      "charaji",
-      "charao",
-      "charindaa"
+      "binikon",
+      "bonresuhamu",
+      "buishinema"
     ],
     "tags": [],
     "added_in": "wave8",
@@ -112773,7 +112783,7 @@
     "related": [
       "nekafe",
       "regee",
-      "jiiootii"
+      "akukin"
     ],
     "tags": [
       "略語",
@@ -112825,8 +112835,8 @@
     ],
     "related": [
       "chowa",
-      "ikahodo",
-      "tiibii"
+      "skn",
+      "ikahodo"
     ],
     "tags": [
       "ネット用語",
@@ -112876,9 +112886,9 @@
       }
     ],
     "related": [
+      "shitsujikafe",
       "shoukakkou",
-      "shumifushi",
-      "simonater"
+      "shumifushi"
     ],
     "tags": [],
     "added_in": "wave8",
@@ -112925,9 +112935,9 @@
       }
     ],
     "related": [
-      "nakako",
-      "namadoru",
-      "nanakei"
+      "nanakei",
+      "nanpabako",
+      "naridon"
     ],
     "tags": [],
     "added_in": "wave8",
@@ -113006,8 +113016,8 @@
         "zh": "最近时间线上常刷到“カレプリ・彼プリ”。"
       }
     ],
-    "first_seen": "2000年代頃",
-    "era": "2000s",
+    "first_seen": "1990年代（推定）",
+    "era": "1990s",
     "eraConfidence": "inferred",
     "status": "死語",
     "sourceUrl": "http://zokugo-dict.com/06ka/karepuri.htm",
@@ -113026,14 +113036,15 @@
     "related": [
       "yoichomaru",
       "bari-kimazui",
-      "gal-moji"
+      "ganberu"
     ],
     "tags": [
       "ギャル語",
       "SNS"
     ],
     "added_in": "wave8",
-    "scope": "slang"
+    "scope": "slang",
+    "era_basis": "機器内で撮った写真がその場でシールになるもので、1990年代中盤からゲームセンターの人気アイテムとなる） http://zokugo-dict.com/06ka/karepuri.htm"
   },
   {
     "slug": "kanchihaitteru",
@@ -113076,9 +113087,9 @@
       }
     ],
     "related": [
-      "busudoru",
-      "bususen",
-      "chakare"
+      "chakare",
+      "charaji",
+      "charao"
     ],
     "tags": [],
     "added_in": "wave8",
@@ -113125,9 +113136,9 @@
       }
     ],
     "related": [
+      "chozuku",
       "cirjin",
-      "dekoden",
-      "dondakee"
+      "dekoden"
     ],
     "tags": [
       "ギャル語"
@@ -113227,9 +113238,9 @@
       }
     ],
     "related": [
-      "chaririiman",
-      "chiipuri",
-      "chirimon"
+      "buranchi",
+      "buruu",
+      "busaike"
     ],
     "tags": [],
     "added_in": "wave8",
@@ -113276,9 +113287,9 @@
       }
     ],
     "related": [
-      "koikatsu",
-      "kokui",
-      "komoraa"
+      "kirao",
+      "kiriban",
+      "kishouza"
     ],
     "tags": [],
     "added_in": "wave8",
@@ -113374,9 +113385,9 @@
       }
     ],
     "related": [
+      "tekui",
       "udai",
-      "ponyoru",
-      "ribaasusuru"
+      "monaru"
     ],
     "tags": [],
     "added_in": "wave8",
@@ -113423,9 +113434,9 @@
       }
     ],
     "related": [
-      "murikuri",
-      "mushiru",
-      "muttsuri"
+      "momoten",
+      "mononoke",
+      "moteki"
     ],
     "tags": [],
     "added_in": "wave8",
@@ -113472,9 +113483,9 @@
       }
     ],
     "related": [
-      "chishou",
-      "choiota",
-      "choppaya"
+      "busudoru",
+      "bususen",
+      "chakare"
     ],
     "tags": [],
     "added_in": "wave8",
@@ -113521,9 +113532,9 @@
       }
     ],
     "related": [
-      "moteki",
-      "motepuyo",
-      "muchaburi"
+      "mirioneeze",
+      "miritarii",
+      "mochiken"
     ],
     "tags": [],
     "added_in": "wave8",
@@ -113570,9 +113581,9 @@
       }
     ],
     "related": [
-      "mamatomo",
-      "mansee",
-      "marugariiman"
+      "menhera",
+      "metorosekusharu",
+      "miitsu"
     ],
     "tags": [],
     "added_in": "wave8",
@@ -113619,9 +113630,9 @@
       }
     ],
     "related": [
-      "kinkyorirenai",
-      "kinyuukei",
-      "kirao"
+      "kazekyan",
+      "keemaa",
+      "keijiban"
     ],
     "tags": [],
     "added_in": "wave8",
@@ -113668,9 +113679,9 @@
       }
     ],
     "related": [
-      "biisen",
-      "bijonarii",
-      "bimi"
+      "bimi",
+      "binboukujisedai",
+      "bingo"
     ],
     "tags": [],
     "added_in": "wave8",
@@ -113717,9 +113728,9 @@
       }
     ],
     "related": [
-      "imori",
-      "inpaaku",
-      "iroochi"
+      "japanimeeshon",
+      "jikajou",
+      "jimiizu"
     ],
     "tags": [],
     "added_in": "wave8",
@@ -113817,9 +113828,9 @@
       }
     ],
     "related": [
-      "jikoman",
-      "keidaburyuuesukei",
-      "kopipe"
+      "korabo",
+      "mankitsu",
+      "megadoru"
     ],
     "tags": [
       "略語"
@@ -113851,8 +113862,8 @@
         "zh": "叫他“クルクル族”，有点别扭。"
       }
     ],
-    "first_seen": "2000年代頃",
-    "era": "2000s",
+    "first_seen": "1990年代（推定）",
+    "era": "1990s",
     "eraConfidence": "inferred",
     "status": "死語",
     "sourceUrl": "http://zokugo-dict.com/08ku/kurukuruzoku.htm",
@@ -113869,13 +113880,14 @@
       }
     ],
     "related": [
-      "charariiman",
-      "charindaa",
-      "chaririiman"
+      "anadoru",
+      "bakkurekaigi",
+      "chibarii-hiruzu"
     ],
     "tags": [],
     "added_in": "wave8",
-    "scope": "slang"
+    "scope": "slang",
+    "era_basis": "ちなみにナンパ族は1980年代末、クルクル族は1990年代に入ってから普及 http://zokugo-dict.com/08ku/kurukuruzoku.htm"
   },
   {
     "slug": "kurubushi",
@@ -113970,9 +113982,9 @@
       }
     ],
     "related": [
-      "mojiga",
-      "netabare",
-      "oyatomo"
+      "oyatomo",
+      "pakeshi",
+      "paneega"
     ],
     "tags": [
       "SNS"
@@ -114021,9 +114033,9 @@
       }
     ],
     "related": [
-      "sutomyuu",
-      "tainyuu",
-      "tanchira"
+      "supai",
+      "tabeho",
+      "tainyuu"
     ],
     "tags": [
       "略語"
@@ -114073,9 +114085,9 @@
       }
     ],
     "related": [
-      "japanimeeshon",
-      "jikajou",
-      "jimiizu"
+      "itakoku",
+      "jaianizumu",
+      "japanimeeshon"
     ],
     "tags": [],
     "added_in": "wave8",
@@ -114123,8 +114135,8 @@
     ],
     "related": [
       "metoseku",
-      "oobaanii",
-      "niiso"
+      "niiso",
+      "oobaanii"
     ],
     "tags": [
       "略語",
@@ -114157,8 +114169,8 @@
         "zh": "叫他“コギャル語”，有点别扭。"
       }
     ],
-    "first_seen": "2000年代頃",
-    "era": "2000s",
+    "first_seen": "1990年代（推定）",
+    "era": "1990s",
     "eraConfidence": "inferred",
     "status": "死語",
     "sourceUrl": "http://zokugo-dict.com/10ko/kogal_go.htm",
@@ -114175,15 +114187,16 @@
       }
     ],
     "related": [
-      "gal-cir",
-      "ganburon",
-      "ibesa"
+      "komurosuru",
+      "ganguro",
+      "kogyaru"
     ],
     "tags": [
       "ギャル語"
     ],
     "added_in": "wave8",
-    "scope": "slang"
+    "scope": "slang",
+    "era_basis": "コギャル語とは1990年代後半にコギャルの間で使われた独特の言葉のこと http://zokugo-dict.com/10ko/kogal_go.htm"
   },
   {
     "slug": "kokui",
@@ -114257,8 +114270,8 @@
         "zh": "叫他“午後二”，有点别扭。"
       }
     ],
-    "first_seen": "2000年代頃",
-    "era": "2000s",
+    "first_seen": "1990年代（推定）",
+    "era": "1990s",
     "eraConfidence": "inferred",
     "status": "死語",
     "sourceUrl": "http://zokugo-dict.com/10ko/gogoni.htm",
@@ -114275,13 +114288,14 @@
       }
     ],
     "related": [
-      "rikiishi",
-      "rikurabu",
-      "risuke"
+      "femio",
+      "itameshi",
+      "jukunenrikon"
     ],
     "tags": [],
     "added_in": "wave8",
-    "scope": "slang"
+    "scope": "slang",
+    "era_basis": "午後二とは1990年代に普及した『午後一』の派生語として生まれた言葉である http://zokugo-dict.com/10ko/gogoni.htm"
   },
   {
     "slug": "gojidasshu",
@@ -114373,9 +114387,9 @@
       }
     ],
     "related": [
-      "murikuri",
       "muttsuri",
-      "nadeshikojapan"
+      "nadeshikojapan",
+      "nagashimajapan"
     ],
     "tags": [],
     "added_in": "wave8",
@@ -114473,9 +114487,9 @@
       }
     ],
     "related": [
-      "iomifu",
-      "ippi",
-      "jiben"
+      "jeishii",
+      "jiben",
+      "jiijei"
     ],
     "tags": [
       "略語"
@@ -114525,9 +114539,9 @@
       }
     ],
     "related": [
-      "aibora",
-      "buijii",
-      "dokumo"
+      "fechi",
+      "furage",
+      "gouran"
     ],
     "tags": [
       "略語"
@@ -114578,8 +114592,8 @@
     ],
     "related": [
       "buijii",
-      "emuemu",
-      "emuti"
+      "dokumo",
+      "efukei"
     ],
     "tags": [
       "略語"
@@ -114629,9 +114643,9 @@
       }
     ],
     "related": [
-      "sabameshi",
       "sakkaa",
-      "shinekon"
+      "shiiaikei",
+      "shiikei"
     ],
     "tags": [
       "略語"
@@ -114681,9 +114695,9 @@
       }
     ],
     "related": [
-      "hamuto",
-      "hashirabon",
-      "heiwaboke"
+      "hijikimatsuge",
+      "himonoonna",
+      "hinkaku"
     ],
     "tags": [],
     "added_in": "wave8",
@@ -114730,9 +114744,9 @@
       }
     ],
     "related": [
-      "konbinisuto",
-      "konkatsu",
-      "kossari"
+      "kossari",
+      "kosupa",
+      "kouenjipushii"
     ],
     "tags": [],
     "added_in": "wave8",
@@ -114780,8 +114794,8 @@
     ],
     "related": [
       "chakeba",
-      "nagosaa",
-      "keiwai"
+      "keiwai",
+      "nagosaa"
     ],
     "tags": [
       "ギャル語",
@@ -114832,9 +114846,9 @@
       }
     ],
     "related": [
-      "chishou",
-      "choiota",
-      "choppaya"
+      "choppaya",
+      "chougunjou",
+      "chuutori"
     ],
     "tags": [],
     "added_in": "wave8",
@@ -114881,7 +114895,7 @@
       }
     ],
     "related": [
-      "sakuru",
+      "sagisha",
       "sante",
       "sazukarikon"
     ],
@@ -114931,8 +114945,8 @@
     ],
     "related": [
       "sakuru",
-      "shinekon",
-      "sutomyuu"
+      "shiiaikei",
+      "shiikeiwai"
     ],
     "tags": [
       "略語"
@@ -114982,9 +114996,9 @@
       }
     ],
     "related": [
-      "ecolojiji",
-      "ekimoni",
-      "ekogai"
+      "denpakei",
+      "depaben",
+      "derekake"
     ],
     "tags": [],
     "added_in": "wave8",
@@ -115031,9 +115045,9 @@
       }
     ],
     "related": [
-      "nayoi",
-      "puroi",
-      "tabai"
+      "hekoi",
+      "kemarashii",
+      "kimai"
     ],
     "tags": [],
     "added_in": "wave8",
@@ -115080,9 +115094,9 @@
       }
     ],
     "related": [
+      "kora",
       "korabo",
-      "kuripa",
-      "mankitsu"
+      "kuripa"
     ],
     "tags": [
       "略語"
@@ -115132,9 +115146,9 @@
       }
     ],
     "related": [
-      "keidaburyuuesukei",
-      "kopipe",
-      "kora"
+      "nomisaa",
+      "oorumaaku",
+      "perai"
     ],
     "tags": [
       "略語"
@@ -115184,9 +115198,9 @@
       }
     ],
     "related": [
-      "taishokugataniito",
-      "takara",
-      "tamashii"
+      "suupaakonpanion",
+      "suupaasentou",
+      "taishokugataniito"
     ],
     "tags": [],
     "added_in": "wave8",
@@ -115233,9 +115247,9 @@
       }
     ],
     "related": [
-      "omedetakon",
-      "omochikaeri",
-      "omotenashikon"
+      "omotenashikon",
+      "onigai",
+      "oreoreshoukougun"
     ],
     "tags": [],
     "added_in": "wave8",
@@ -115282,9 +115296,9 @@
       }
     ],
     "related": [
-      "kaosu",
-      "kappurutsunagi",
-      "karamatsuge"
+      "kakusakon",
+      "kamenrounin",
+      "kamikami"
     ],
     "tags": [],
     "added_in": "wave8",
@@ -115380,9 +115394,9 @@
       }
     ],
     "related": [
-      "arafoo",
-      "arakan",
-      "areriiman"
+      "areriiman",
+      "ariijo",
+      "asasupo"
     ],
     "tags": [],
     "added_in": "wave8",
@@ -115429,9 +115443,9 @@
       }
     ],
     "related": [
-      "usanpo",
       "uubaasekusharu",
-      "wankooruwaakaa"
+      "wankooruwaakaa",
+      "yakiba"
     ],
     "tags": [],
     "added_in": "wave8",
@@ -115478,9 +115492,9 @@
       }
     ],
     "related": [
-      "riatomo",
-      "sabameshi",
-      "sakkaa"
+      "perai",
+      "piikei",
+      "piitii"
     ],
     "tags": [
       "略語"
@@ -115581,9 +115595,9 @@
       }
     ],
     "related": [
-      "teppan",
       "tetsuko",
-      "torachira"
+      "torachira",
+      "torendidorama"
     ],
     "tags": [],
     "added_in": "wave8",
@@ -115612,8 +115626,8 @@
         "zh": "叫他“スルー”，有点别扭。"
       }
     ],
-    "first_seen": "2000年代頃",
-    "era": "2000s",
+    "first_seen": "1990年代（推定）",
+    "era": "1990s",
     "eraConfidence": "inferred",
     "status": "死語",
     "sourceUrl": "http://zokugo-dict.com/13su/through.htm",
@@ -115630,13 +115644,14 @@
       }
     ],
     "related": [
-      "arafoo",
-      "arakan",
-      "areriiman"
+      "oyaji-gyaru",
+      "pachiino",
+      "picchi"
     ],
     "tags": [],
     "added_in": "wave8",
-    "scope": "slang"
+    "scope": "slang",
+    "era_basis": "これが1990年代に入り、「聞き流す」といった意味で使われるようになり、更にそれが転じて「気にしない」「無視する」といった意味でも使われるようになる http://zokugo-dict.com/13su/through.htm"
   },
   {
     "slug": "zenkuri",
@@ -115731,9 +115746,9 @@
       }
     ],
     "related": [
-      "nanakei",
-      "nanpabako",
-      "naridon"
+      "naiteichouja",
+      "nakako",
+      "namadoru"
     ],
     "tags": [],
     "added_in": "wave8",
@@ -115780,9 +115795,9 @@
       }
     ],
     "related": [
-      "nikushokujoshi",
-      "nora",
-      "norisuke"
+      "norisuke",
+      "noukin",
+      "nureochibarikon"
     ],
     "tags": [],
     "added_in": "wave8",
@@ -115878,9 +115893,9 @@
       }
     ],
     "related": [
-      "agemono",
-      "ajidoru",
-      "anidoru"
+      "anidoru",
+      "arafoo",
+      "arakan"
     ],
     "tags": [],
     "added_in": "wave8",
@@ -116079,9 +116094,9 @@
       }
     ],
     "related": [
+      "reitaa",
       "rekijo",
-      "renainiito",
-      "riakare"
+      "renainiito"
     ],
     "tags": [],
     "added_in": "wave8",
@@ -116128,9 +116143,9 @@
       }
     ],
     "related": [
-      "mankitsu",
-      "metoseku",
-      "mushiru"
+      "miteko",
+      "mushiru",
+      "negakyan"
     ],
     "tags": [
       "略語"
@@ -116180,9 +116195,9 @@
       }
     ],
     "related": [
+      "uratomo",
       "yobitame",
-      "yonfuruenza",
-      "yunibare"
+      "yonfuruenza"
     ],
     "tags": [
       "ネット用語"
@@ -116231,9 +116246,9 @@
       }
     ],
     "related": [
-      "yaruyarusagi",
       "yashi",
-      "yome"
+      "yome",
+      "yorusupo"
     ],
     "tags": [],
     "added_in": "wave8",
@@ -116280,9 +116295,9 @@
       }
     ],
     "related": [
-      "heiwaboke",
-      "higashikokubaru",
-      "hijikimatsuge"
+      "hamuto",
+      "hashirabon",
+      "heiwaboke"
     ],
     "tags": [],
     "added_in": "wave8",
@@ -116329,9 +116344,9 @@
       }
     ],
     "related": [
+      "kashiga",
       "keechuu",
-      "keijiban",
-      "kieneta"
+      "keijiban"
     ],
     "tags": [
       "SNS"
@@ -116380,9 +116395,9 @@
       }
     ],
     "related": [
-      "howaitokikku",
-      "ieden",
-      "ikatou"
+      "higashikokubaru",
+      "hijikimatsuge",
+      "himonoonna"
     ],
     "tags": [],
     "added_in": "wave8",
@@ -116527,9 +116542,9 @@
       }
     ],
     "related": [
+      "chakeba",
       "jiieichikyuu",
-      "nagosaa",
-      "niiso"
+      "keiwai"
     ],
     "tags": [
       "ギャル語",
@@ -116580,9 +116595,9 @@
       }
     ],
     "related": [
-      "kamikami",
-      "kanariagundan",
-      "kanchihaitteru"
+      "kanchihaitteru",
+      "kaosu",
+      "kappurutsunagi"
     ],
     "tags": [],
     "added_in": "wave8",
@@ -116629,9 +116644,9 @@
       }
     ],
     "related": [
-      "damemoto",
-      "damenzu",
-      "danna"
+      "chishou",
+      "choiota",
+      "choppaya"
     ],
     "tags": [],
     "added_in": "wave8",
@@ -116678,9 +116693,9 @@
       }
     ],
     "related": [
-      "hekoi",
-      "kemarashii",
-      "kimai"
+      "ai",
+      "egoi",
+      "gabai"
     ],
     "tags": [],
     "added_in": "wave8",
@@ -116729,7 +116744,7 @@
     "related": [
       "misoru",
       "monaru",
-      "neboru"
+      "periru"
     ],
     "tags": [],
     "added_in": "wave8",
@@ -116825,9 +116840,9 @@
       }
     ],
     "related": [
-      "daburuhappiikon",
-      "daburyukei",
-      "dainishinsotsu"
+      "chaririiman",
+      "chiipuri",
+      "chirimon"
     ],
     "tags": [],
     "added_in": "wave8",
@@ -116874,9 +116889,9 @@
       }
     ],
     "related": [
-      "yunikakushi",
-      "yurukyara",
-      "yuubinposuto"
+      "tsuyudaku",
+      "yaruyarusagi",
+      "yashi"
     ],
     "tags": [],
     "added_in": "wave8",
@@ -116923,9 +116938,9 @@
       }
     ],
     "related": [
-      "kaosu",
-      "kappurutsunagi",
-      "karamatsuge"
+      "karamatsuge",
+      "karesen",
+      "kazekyan"
     ],
     "tags": [],
     "added_in": "wave8",
@@ -117023,9 +117038,9 @@
       }
     ],
     "related": [
-      "atsuhime",
-      "azasu",
-      "baburii"
+      "baburii",
+      "bakkii",
+      "bamen"
     ],
     "tags": [],
     "added_in": "wave8",
@@ -117072,9 +117087,9 @@
       }
     ],
     "related": [
+      "rohasu",
       "routiin",
-      "saasen",
-      "sagisha"
+      "saasen"
     ],
     "tags": [],
     "added_in": "wave8",
@@ -117121,9 +117136,9 @@
       }
     ],
     "related": [
-      "yarakashi",
-      "yarimeyarimoku",
-      "yarinige"
+      "yakiba",
+      "yandere",
+      "yange"
     ],
     "tags": [],
     "added_in": "wave8",
@@ -117152,8 +117167,8 @@
         "zh": "叫他“和ましい”，有点别扭。"
       }
     ],
-    "first_seen": "2000年代頃",
-    "era": "2000s",
+    "first_seen": "1990年代（推定）",
+    "era": "1990s",
     "eraConfidence": "inferred",
     "status": "死語",
     "sourceUrl": "http://zokugo-dict.com/21na/nagomasi.htm",
@@ -117170,13 +117185,14 @@
       }
     ],
     "related": [
-      "wankooruwaakaa",
-      "yakiba",
-      "yandere"
+      "maro",
+      "mitsugukun",
+      "mobariiman"
     ],
     "tags": [],
     "added_in": "wave8",
-    "scope": "slang"
+    "scope": "slang",
+    "era_basis": "和ましいは「和ましい光景」「和ましい親子」といった形で1990年代後半から使われるようになる http://zokugo-dict.com/21na/nagomasi.htm"
   },
   {
     "slug": "nayoi",
@@ -117219,9 +117235,9 @@
       }
     ],
     "related": [
-      "tekui",
       "udai",
-      "sandaru"
+      "tekuru",
+      "tenparu"
     ],
     "tags": [],
     "added_in": "wave8",
@@ -117268,9 +117284,9 @@
       }
     ],
     "related": [
+      "ouchigohan",
       "pagyaru",
-      "panee",
-      "panko"
+      "panee"
     ],
     "tags": [],
     "added_in": "wave8",
@@ -117366,9 +117382,9 @@
       }
     ],
     "related": [
-      "ouchigohan",
-      "panee",
-      "panko"
+      "panko",
+      "panpanman",
+      "pera"
     ],
     "tags": [],
     "added_in": "wave8",
@@ -117469,9 +117485,9 @@
       }
     ],
     "related": [
+      "oshiootoko",
       "otaajo",
-      "otagya",
-      "otomen"
+      "otagya"
     ],
     "tags": [],
     "added_in": "wave8",
@@ -117518,8 +117534,8 @@
       }
     ],
     "related": [
-      "akukin",
       "ekkususupootsu",
+      "jiiootii",
       "kameko"
     ],
     "tags": [
@@ -117571,9 +117587,9 @@
       }
     ],
     "related": [
-      "u-hi",
-      "usoden",
-      "yuujouga"
+      "yuujouga",
+      "giza",
+      "oshantee"
     ],
     "tags": [
       "SNS"
@@ -117622,9 +117638,9 @@
       }
     ],
     "related": [
-      "akukin",
       "nefure",
-      "pochiru"
+      "akukin",
+      "ragui"
     ],
     "tags": [
       "略語",
@@ -117678,8 +117694,8 @@
     ],
     "related": [
       "yuujouga",
-      "kosupuri",
-      "makunouchi"
+      "makunouchi",
+      "meeruzangyou"
     ],
     "tags": [
       "SNS"
@@ -117765,8 +117781,8 @@
         "zh": "叫他“ねぼる”，有点别扭。"
       }
     ],
-    "first_seen": "2000年代頃",
-    "era": "2000s",
+    "first_seen": "1990年代（推定）",
+    "era": "1990s",
     "eraConfidence": "inferred",
     "status": "死語",
     "sourceUrl": "http://zokugo-dict.com/24ne/neboru.htm",
@@ -117783,13 +117799,14 @@
       }
     ],
     "related": [
-      "kemiru",
-      "minoru",
-      "misoru"
+      "amuru",
+      "efuefu-suru",
+      "makuru"
     ],
     "tags": [],
     "added_in": "wave8",
-    "scope": "slang"
+    "scope": "slang",
+    "era_basis": "ねぼるとは「寝坊する」の略としても使われるが、1990年代末辺りから、若者の間で「寝坊」と「サボる」の合成語として使われるようになり、寝坊してそのままサボるという意味で使われる http://zokugo-dict.com/24ne/neboru.htm"
   },
   {
     "slug": "nomisaa",
@@ -117832,9 +117849,9 @@
       }
     ],
     "related": [
-      "tainyuu",
-      "tanchira",
-      "tanpa"
+      "shinekon",
+      "supai",
+      "suriiemu"
     ],
     "tags": [
       "略語"
@@ -117884,9 +117901,9 @@
       }
     ],
     "related": [
+      "sagisha",
       "sante",
-      "sazukarikon",
-      "sekiasazoku"
+      "sazukarikon"
     ],
     "tags": [],
     "added_in": "wave8",
@@ -117933,9 +117950,9 @@
       }
     ],
     "related": [
+      "serebicchi",
       "shanainiito",
-      "shikattingu",
-      "shindererasaizu"
+      "shikattingu"
     ],
     "tags": [],
     "added_in": "wave8",
@@ -118086,9 +118103,9 @@
       }
     ],
     "related": [
-      "denpakei",
-      "depaben",
-      "derekake"
+      "dasaizoku",
+      "debusu",
+      "dekori"
     ],
     "tags": [],
     "added_in": "wave8",
@@ -118135,9 +118152,9 @@
       }
     ],
     "related": [
+      "mononoke",
       "moteki",
-      "motepuyo",
-      "muchaburi"
+      "motepuyo"
     ],
     "tags": [],
     "added_in": "wave8",
@@ -118184,9 +118201,9 @@
       }
     ],
     "related": [
-      "juunigatsubyou",
-      "kabebon",
-      "kagayakirikon"
+      "joshinomi",
+      "josoko",
+      "jubaana"
     ],
     "tags": [],
     "added_in": "wave8",
@@ -118233,9 +118250,9 @@
       }
     ],
     "related": [
-      "jisakazoku",
-      "jobu",
-      "joshinomi"
+      "jikajou",
+      "jimiizu",
+      "jisakazoku"
     ],
     "tags": [],
     "added_in": "wave8",
@@ -118283,9 +118300,9 @@
       }
     ],
     "related": [
+      "nettokafenanmin",
       "pinpuri",
-      "pinsha",
-      "yokoresu"
+      "pinsha"
     ],
     "tags": [
       "SNS"
@@ -118334,9 +118351,9 @@
       }
     ],
     "related": [
-      "aibora",
       "boidoru",
-      "dokumo"
+      "depaoku",
+      "diikei"
     ],
     "tags": [
       "略語"
@@ -118386,9 +118403,9 @@
       }
     ],
     "related": [
-      "teka",
-      "teppan",
-      "tetsuko"
+      "takara",
+      "tamashii",
+      "teka"
     ],
     "tags": [],
     "added_in": "wave8",
@@ -118436,8 +118453,8 @@
     ],
     "related": [
       "furage",
-      "hitokara",
-      "iomifu"
+      "gouran",
+      "higamo"
     ],
     "tags": [
       "略語"
@@ -118487,9 +118504,9 @@
       }
     ],
     "related": [
-      "panpanman",
-      "pera",
-      "poriden"
+      "poriden",
+      "purimaji",
+      "rabukasa"
     ],
     "tags": [],
     "added_in": "wave8",
@@ -118536,9 +118553,9 @@
       }
     ],
     "related": [
+      "kencho",
       "kihonookee",
-      "kimutako",
-      "kinkyorirenai"
+      "kimutako"
     ],
     "tags": [],
     "added_in": "wave8",
@@ -118585,9 +118602,9 @@
       }
     ],
     "related": [
+      "riakare",
       "rikatsu",
-      "rikiishi",
-      "rikurabu"
+      "rikiishi"
     ],
     "tags": [],
     "added_in": "wave8",
@@ -118634,9 +118651,9 @@
       }
     ],
     "related": [
-      "daburuhappiikon",
-      "daburyukei",
-      "dainishinsotsu"
+      "dainishinsotsu",
+      "damemoto",
+      "damenzu"
     ],
     "tags": [],
     "added_in": "wave8",
@@ -118683,9 +118700,9 @@
       }
     ],
     "related": [
+      "shindererasaizu",
       "shinguruberu",
-      "shinnaritarikon",
-      "shiroganeeze"
+      "shinnaritarikon"
     ],
     "tags": [],
     "added_in": "wave8",
@@ -118734,7 +118751,7 @@
     "related": [
       "riatomo",
       "nefure",
-      "furage"
+      "ippi"
     ],
     "tags": [
       "略語",
@@ -118785,9 +118802,9 @@
       }
     ],
     "related": [
-      "messe",
       "netoge",
-      "nettobenkei"
+      "nettobenkei",
+      "ragui"
     ],
     "tags": [
       "SNS",
@@ -118888,9 +118905,9 @@
       }
     ],
     "related": [
-      "howaitokikku",
-      "ieden",
-      "ikatou"
+      "hiruzuzoku",
+      "hoteichi",
+      "howaitokikku"
     ],
     "tags": [],
     "added_in": "wave8",
@@ -118937,9 +118954,9 @@
       }
     ],
     "related": [
-      "sutomyuu",
-      "tainyuu",
-      "tanchira"
+      "tanpa",
+      "tsundere",
+      "wansegu"
     ],
     "tags": [
       "略語"
@@ -119038,9 +119055,9 @@
       }
     ],
     "related": [
-      "tsundere",
-      "zenkuri",
-      "perai"
+      "sutomyuu",
+      "tabeho",
+      "tainyuu"
     ],
     "tags": [
       "略語"
@@ -119090,9 +119107,9 @@
       }
     ],
     "related": [
-      "tsuntere",
       "uchieko",
-      "uraoriki"
+      "uraoriki",
+      "usanpo"
     ],
     "tags": [],
     "added_in": "wave8",
@@ -119139,9 +119156,9 @@
       }
     ],
     "related": [
+      "konbinisuto",
       "konkatsu",
-      "kossari",
-      "kosupa"
+      "kossari"
     ],
     "tags": [],
     "added_in": "wave8",
@@ -119188,9 +119205,9 @@
       }
     ],
     "related": [
-      "gisshu",
-      "gizadon",
-      "gogoni"
+      "gasshu",
+      "geserebu",
+      "ginnotamago"
     ],
     "tags": [],
     "added_in": "wave8",
@@ -119237,9 +119254,9 @@
       }
     ],
     "related": [
-      "agemono",
-      "ajidoru",
-      "anidoru"
+      "yunikakushi",
+      "yurukyara",
+      "yuubinposuto"
     ],
     "tags": [],
     "added_in": "wave8",
@@ -119286,9 +119303,9 @@
       }
     ],
     "related": [
-      "kyangyaru",
-      "kyaradachi",
-      "maireeji"
+      "kossari",
+      "kosupa",
+      "kouenjipushii"
     ],
     "tags": [],
     "added_in": "wave8",
@@ -119335,9 +119352,9 @@
       }
     ],
     "related": [
-      "chiipuri",
-      "chirimon",
-      "chishou"
+      "charariiman",
+      "charindaa",
+      "chaririiman"
     ],
     "tags": [],
     "added_in": "wave8",
@@ -119384,9 +119401,9 @@
       }
     ],
     "related": [
-      "higashikokubaru",
-      "hijikimatsuge",
-      "himonoonna"
+      "hiotome",
+      "hirarii",
+      "hiruzuzoku"
     ],
     "tags": [],
     "added_in": "wave8",
@@ -119533,9 +119550,9 @@
       }
     ],
     "related": [
-      "kuinige",
-      "kurukuruzoku",
-      "kyangyaru"
+      "kyaradachi",
+      "maireeji",
+      "majiresu"
     ],
     "tags": [],
     "added_in": "wave8",
@@ -119582,9 +119599,9 @@
       }
     ],
     "related": [
-      "ariijo",
-      "asasupo",
-      "ashiyareenu"
+      "ashiyareenu",
+      "atsuhime",
+      "azasu"
     ],
     "tags": [],
     "added_in": "wave8",
@@ -119680,9 +119697,9 @@
       }
     ],
     "related": [
+      "rikurabu",
       "risuke",
-      "rodeo",
-      "rohasu"
+      "rodeo"
     ],
     "tags": [],
     "added_in": "wave8",
@@ -119731,8 +119748,8 @@
     ],
     "related": [
       "nettobenkei",
-      "messe",
-      "pochiru"
+      "ragui",
+      "enjyou"
     ],
     "tags": [
       "SNS",
@@ -119831,9 +119848,9 @@
       }
     ],
     "related": [
-      "kaigorikon",
-      "kakusakon",
-      "kamenrounin"
+      "jukuben",
+      "junhiki",
+      "juunigatsubyou"
     ],
     "tags": [],
     "added_in": "wave8",
@@ -119880,9 +119897,9 @@
       }
     ],
     "related": [
-      "kossari",
-      "kosupa",
-      "kouenjipushii"
+      "koikatsu",
+      "kokui",
+      "komoraa"
     ],
     "tags": [],
     "added_in": "wave8",
@@ -119929,9 +119946,9 @@
       }
     ],
     "related": [
-      "iroochi",
-      "itakoku",
-      "jaianizumu"
+      "imori",
+      "inpaaku",
+      "iroochi"
     ],
     "tags": [],
     "added_in": "wave8",
@@ -120032,9 +120049,9 @@
       }
     ],
     "related": [
-      "onigai",
-      "oreoreshoukougun",
-      "oriki"
+      "oriki",
+      "orikon",
+      "orukara"
     ],
     "tags": [],
     "added_in": "wave8",
@@ -120081,9 +120098,9 @@
       }
     ],
     "related": [
-      "gojidasshu",
-      "gyakupanda",
-      "gyakutama"
+      "gisshu",
+      "gizadon",
+      "gojidasshu"
     ],
     "tags": [],
     "added_in": "wave8",
@@ -120183,9 +120200,9 @@
       }
     ],
     "related": [
-      "omotenashikon",
-      "onigai",
-      "oorumaaku"
+      "omedetakon",
+      "omochikaeri",
+      "omotenashikon"
     ],
     "tags": [],
     "added_in": "wave8",
@@ -120235,7 +120252,7 @@
     "related": [
       "saunaa",
       "shibuyaharowin",
-      "sutaren"
+      "toumeikan"
     ],
     "tags": [
       "相づち"
@@ -120285,9 +120302,9 @@
       }
     ],
     "related": [
-      "choukatsu",
       "daikou",
-      "dejitarudetokkusu"
+      "dejitarudetokkusu",
+      "diiemu"
     ],
     "tags": [
       "SNS"
@@ -120389,9 +120406,9 @@
       }
     ],
     "related": [
-      "mashisso",
       "menshon",
-      "moguri"
+      "moguri",
+      "naisupa"
     ],
     "tags": [
       "SNS",
@@ -120596,9 +120613,9 @@
       }
     ],
     "related": [
-      "diiemu",
       "dizuniibaundo",
-      "dokuoya"
+      "dokuoya",
+      "dousetsu"
     ],
     "tags": [
       "SNS"
@@ -121577,9 +121594,9 @@
       }
     ],
     "related": [
-      "furugi",
       "futagokoode",
-      "gaba"
+      "gaba",
+      "gachikoizei"
     ],
     "tags": [
       "SNS"
@@ -121629,9 +121646,9 @@
       }
     ],
     "related": [
-      "jinkenganai",
       "jinkenkyara",
-      "jukenaka"
+      "jukenaka",
+      "juukakin"
     ],
     "tags": [
       "SNS"
@@ -122717,9 +122734,9 @@
       }
     ],
     "related": [
-      "tsuyoi",
       "yurubo",
-      "gesui"
+      "gesui",
+      "kikennaatsusa"
     ],
     "tags": [
       "相づち"
@@ -122769,9 +122786,9 @@
       }
     ],
     "related": [
+      "goiryokushoushitsu",
       "guchiaka",
-      "gyakubari",
-      "hayakuchiotaku"
+      "gyakubari"
     ],
     "tags": [
       "感情"
@@ -123492,9 +123509,9 @@
       }
     ],
     "related": [
-      "kakuteienshutsu",
       "kamihenshuu",
-      "kamitaiou"
+      "kamitaiou",
+      "kankokukafe"
     ],
     "tags": [
       "SNS"
@@ -123544,9 +123561,9 @@
       }
     ],
     "related": [
+      "biyouotaku",
       "bussasaru",
-      "chokomintou",
-      "douka"
+      "chokomintou"
     ],
     "tags": [
       "感情"
@@ -123696,9 +123713,9 @@
       }
     ],
     "related": [
-      "dousetsu",
       "eadoro",
-      "eapu"
+      "eapu",
+      "earipu"
     ],
     "tags": [
       "SNS"
@@ -123906,8 +123923,8 @@
     ],
     "related": [
       "jibunnokigenhajibundetoru",
-      "madearu",
-      "migafukai"
+      "kyuunisuruna",
+      "madearu"
     ],
     "tags": [
       "SNS",
@@ -124109,9 +124126,9 @@
       }
     ],
     "related": [
-      "bunbunharooyuuchuubu",
       "bunshunhou",
-      "burube"
+      "burube",
+      "chagiya"
     ],
     "tags": [
       "SNS"
@@ -124572,9 +124589,9 @@
       }
     ],
     "related": [
-      "karesen",
-      "kazekyan",
-      "keemaa"
+      "keemaa",
+      "kencho",
+      "kihonookee"
     ],
     "tags": [],
     "added_in": "wave9",
@@ -124672,7 +124689,7 @@
     "related": [
       "efuwansedai",
       "fasutofasshon",
-      "katsuraa"
+      "hebirote"
     ],
     "tags": [
       "外見"
@@ -124721,9 +124738,9 @@
       }
     ],
     "related": [
-      "negakyan",
-      "perai",
-      "piikei"
+      "oorumaaku",
+      "piikei",
+      "piitii"
     ],
     "tags": [
       "略語"
@@ -124773,9 +124790,9 @@
       }
     ],
     "related": [
-      "suupaakonpanion",
       "suupaasentou",
-      "taishokugataniito"
+      "taishokugataniito",
+      "takara"
     ],
     "tags": [],
     "added_in": "wave9",
@@ -124822,9 +124839,9 @@
       }
     ],
     "related": [
-      "buranchi",
-      "buruu",
-      "busaike"
+      "biisen",
+      "bijonarii",
+      "bimi"
     ],
     "tags": [],
     "added_in": "wave9",
@@ -124969,9 +124986,9 @@
       }
     ],
     "related": [
-      "gyakupanda",
-      "gyakutama",
-      "hamemara"
+      "hebirote",
+      "heiwaboke",
+      "higashikokubaru"
     ],
     "tags": [],
     "added_in": "wave9",
@@ -125018,9 +125035,9 @@
       }
     ],
     "related": [
-      "nemoba",
-      "netobasu",
-      "nigatsubyou"
+      "nigatsubyou",
+      "nikoichi",
+      "nikomo"
     ],
     "tags": [],
     "added_in": "wave9",
@@ -125067,9 +125084,9 @@
       }
     ],
     "related": [
-      "ganota",
-      "gari-macho",
-      "gasshu"
+      "ginnotamago",
+      "gisshu",
+      "gizadon"
     ],
     "tags": [],
     "added_in": "wave9",
@@ -125116,9 +125133,9 @@
       }
     ],
     "related": [
+      "sakuru",
       "shiikeiwai",
-      "shiishii",
-      "supai"
+      "shiishii"
     ],
     "tags": [
       "略語"
@@ -125168,9 +125185,9 @@
       }
     ],
     "related": [
+      "rachiru",
       "rafuransu",
-      "rasubosu",
-      "reitaa"
+      "rasubosu"
     ],
     "tags": [],
     "added_in": "wave9",
@@ -125266,9 +125283,9 @@
       }
     ],
     "related": [
-      "nikushokujoshi",
-      "nomisaa",
-      "nora"
+      "nikoichi",
+      "nikomo",
+      "nikomochi"
     ],
     "tags": [],
     "added_in": "wave9",
@@ -125364,9 +125381,9 @@
       }
     ],
     "related": [
-      "chakuuta",
-      "chatto",
-      "chokurusu"
+      "chokurusu",
+      "chuupuri",
+      "deco-ben"
     ],
     "tags": [
       "SNS"
@@ -125467,9 +125484,9 @@
       }
     ],
     "related": [
-      "netabare",
-      "netomo",
-      "nettokafenanmin"
+      "nettokafenanmin",
+      "oyatomo",
+      "pakeshi"
     ],
     "tags": [
       "SNS"
@@ -125518,9 +125535,9 @@
       }
     ],
     "related": [
-      "diikei",
-      "gouran",
-      "higamo"
+      "hitokara",
+      "jeishii",
+      "jiben"
     ],
     "tags": [
       "略語"
@@ -125570,9 +125587,9 @@
       }
     ],
     "related": [
+      "jiiootii",
       "k-ad",
-      "kameko",
-      "kashiga"
+      "kameko"
     ],
     "tags": [
       "SNS"
@@ -125622,9 +125639,9 @@
       }
     ],
     "related": [
-      "jiiootii",
       "kieneta",
-      "kihen"
+      "kihen",
+      "kosupuri"
     ],
     "tags": [
       "SNS"
@@ -125675,7 +125692,7 @@
     "related": [
       "yosamakuru",
       "zabiru",
-      "efuwansedai"
+      "fasutofasshon"
     ],
     "tags": [
       "外見"
@@ -125775,9 +125792,9 @@
       }
     ],
     "related": [
-      "kinkyorirenai",
-      "kinyuukei",
-      "kiraa"
+      "kiraa",
+      "kirao",
+      "kiriban"
     ],
     "tags": [],
     "added_in": "wave9",
@@ -125824,9 +125841,9 @@
       }
     ],
     "related": [
-      "eiwai",
       "gouran",
-      "higamo"
+      "higamo",
+      "hitokara"
     ],
     "tags": [
       "略語"
@@ -125925,9 +125942,9 @@
       }
     ],
     "related": [
-      "heiwaboke",
-      "higashikokubaru",
-      "hijikimatsuge"
+      "gisshu",
+      "gizadon",
+      "gojidasshu"
     ],
     "tags": [],
     "added_in": "wave9",
@@ -126023,9 +126040,9 @@
       }
     ],
     "related": [
+      "otomen",
       "otonagui",
-      "otonaniito",
-      "ouchigohan"
+      "otonaniito"
     ],
     "tags": [],
     "added_in": "wave9",
@@ -126072,9 +126089,9 @@
       }
     ],
     "related": [
+      "kieneta",
       "kihen",
-      "komumochi",
-      "kosupuri"
+      "komumochi"
     ],
     "tags": [
       "SNS"
@@ -126126,7 +126143,7 @@
     "related": [
       "tiibii",
       "jinkoutennen",
-      "yuukei"
+      "kameresu"
     ],
     "tags": [
       "略語",
@@ -126177,9 +126194,9 @@
       }
     ],
     "related": [
-      "shiikeiwai",
-      "supai",
-      "suriiemu"
+      "wansegu",
+      "yuukei",
+      "zenkuri"
     ],
     "tags": [
       "略語"
@@ -126229,9 +126246,9 @@
       }
     ],
     "related": [
-      "negakyan",
-      "perai",
-      "piikei"
+      "kora",
+      "korabo",
+      "kuripa"
     ],
     "tags": [
       "略語"
@@ -126281,9 +126298,9 @@
       }
     ],
     "related": [
-      "kamikami",
-      "kanariagundan",
-      "kanchihaitteru"
+      "kabebon",
+      "kagayakirikon",
+      "kaigorikon"
     ],
     "tags": [],
     "added_in": "wave9",
@@ -126330,9 +126347,9 @@
       }
     ],
     "related": [
-      "dasaizoku",
-      "debusu",
-      "dekori"
+      "damemoto",
+      "damenzu",
+      "danna"
     ],
     "tags": [],
     "added_in": "wave9",
@@ -126379,9 +126396,9 @@
       }
     ],
     "related": [
-      "chaririiman",
-      "chiipuri",
-      "chirimon"
+      "chirimon",
+      "chishou",
+      "choiota"
     ],
     "tags": [],
     "added_in": "wave9",
@@ -126428,9 +126445,9 @@
       }
     ],
     "related": [
-      "chobora",
-      "choiota",
-      "choppaya"
+      "chiipuri",
+      "chirimon",
+      "chishou"
     ],
     "tags": [],
     "added_in": "wave9",
@@ -126477,9 +126494,9 @@
       }
     ],
     "related": [
-      "depaoku",
-      "diikei",
-      "efukei"
+      "emuti",
+      "fechi",
+      "furage"
     ],
     "tags": [
       "略語"
@@ -126582,9 +126599,9 @@
       }
     ],
     "related": [
+      "jikoman",
       "keibii",
-      "keiwai",
-      "megadoru"
+      "keidaburyuuesukei"
     ],
     "tags": [
       "略語"
@@ -126634,9 +126651,9 @@
       }
     ],
     "related": [
-      "giza",
-      "oshantee",
-      "atm"
+      "atm",
+      "chakuuta",
+      "chatto"
     ],
     "tags": [
       "SNS"
@@ -126685,9 +126702,9 @@
       }
     ],
     "related": [
-      "hamemara",
-      "hamuto",
-      "hashirabon"
+      "gasshu",
+      "geserebu",
+      "ginnotamago"
     ],
     "tags": [],
     "added_in": "wave9",
@@ -126734,8 +126751,8 @@
       }
     ],
     "related": [
-      "depaoku",
       "diikei",
+      "dokumo",
       "efukei"
     ],
     "tags": [
@@ -126838,9 +126855,9 @@
       }
     ],
     "related": [
-      "meeruzangyou",
       "meruga",
-      "moe"
+      "mojiga",
+      "netabare"
     ],
     "tags": [
       "SNS"
@@ -126889,9 +126906,9 @@
       }
     ],
     "related": [
-      "yurukyara",
       "yuubinposuto",
-      "zakoi"
+      "zakoi",
+      "zakoru"
     ],
     "tags": [],
     "added_in": "wave9",
@@ -126938,8 +126955,8 @@
       }
     ],
     "related": [
-      "piitii",
       "shiikeiwai",
+      "shinekon",
       "supai"
     ],
     "tags": [
@@ -127098,9 +127115,9 @@
       }
     ],
     "related": [
-      "piitii",
-      "shiiaikei",
-      "shiikei"
+      "mankitsu",
+      "megadoru",
+      "metabo"
     ],
     "tags": [
       "略語"
@@ -127204,9 +127221,9 @@
       }
     ],
     "related": [
-      "wansegu",
-      "yuukei",
-      "shinekon"
+      "tabeho",
+      "tainyuu",
+      "tanchira"
     ],
     "tags": [
       "略語"
@@ -127258,7 +127275,7 @@
     "related": [
       "shiiaikei",
       "suriiemu",
-      "tabeho"
+      "sutomyuu"
     ],
     "tags": [
       "略語"
@@ -127309,8 +127326,8 @@
     ],
     "related": [
       "keiwaiaaru",
-      "metabo",
-      "miteko"
+      "kopipe",
+      "kora"
     ],
     "tags": [
       "略語"
@@ -127460,9 +127477,9 @@
       }
     ],
     "related": [
-      "mamatomo",
-      "mansee",
-      "marugariiman"
+      "kougousei",
+      "kuinige",
+      "kyangyaru"
     ],
     "tags": [],
     "added_in": "wave9",
@@ -127558,9 +127575,9 @@
       }
     ],
     "related": [
+      "shinekon",
       "suriiemu",
-      "tabeho",
-      "wansegu"
+      "sutomyuu"
     ],
     "tags": [
       "略語"
@@ -127611,8 +127628,8 @@
     ],
     "related": [
       "jiijei",
-      "keibii",
-      "keiwaiaaru"
+      "jikoman",
+      "keibii"
     ],
     "tags": [
       "略語"
@@ -127693,9 +127710,9 @@
         "zh": "叫他“タバい”，有点别扭。"
       }
     ],
-    "first_seen": "2007年頃",
-    "era": "2000s",
-    "eraConfidence": "exact",
+    "first_seen": "1990年代（推定）",
+    "era": "1990s",
+    "eraConfidence": "inferred",
     "status": "死語",
     "sourceUrl": "http://zokugo-dict.com/16ta/tabai.htm",
     "sources": [
@@ -127711,13 +127728,14 @@
       }
     ],
     "related": [
-      "ai",
-      "egoi",
-      "gabai"
+      "efuefu-suru",
+      "ruutteru",
+      "yanmama"
     ],
     "tags": [],
     "added_in": "wave9",
-    "scope": "slang"
+    "scope": "slang",
+    "era_basis": "たばいとは“やばい”と同義に使われる言葉で、本来の「危ない」「怪しい・胡散臭い」といった意味よりも、1990年代以降若者に使われている「すごい」「のめり込みそうなほど魅力的」といった肯定の意味での使用が多い http://zokugo-dict.com/16ta/tabai.htm"
   },
   {
     "slug": "daburyukei",
@@ -127809,9 +127827,9 @@
       }
     ],
     "related": [
-      "depaoku",
-      "efukei",
-      "eiwai"
+      "eiwai",
+      "emuemu",
+      "emuti"
     ],
     "tags": [
       "略語"
@@ -127863,8 +127881,8 @@
     ],
     "related": [
       "hikinikudesu",
-      "bijuii",
-      "dekusa"
+      "ganbattedoundoun",
+      "mashisso"
     ],
     "tags": [
       "略語",
@@ -127965,9 +127983,9 @@
       }
     ],
     "related": [
+      "marugariiman",
       "menhera",
-      "metorosekusharu",
-      "miitsu"
+      "metorosekusharu"
     ],
     "tags": [],
     "added_in": "wave9",
@@ -128014,9 +128032,9 @@
       }
     ],
     "related": [
-      "menhera",
-      "metorosekusharu",
-      "miitsu"
+      "mikkii",
+      "mirioneeze",
+      "miritarii"
     ],
     "tags": [],
     "added_in": "wave9",
@@ -128114,9 +128132,9 @@
       }
     ],
     "related": [
-      "kirao",
-      "kiriban",
-      "kishouza"
+      "kishouza",
+      "kitaa",
+      "kitajimakousuke"
     ],
     "tags": [],
     "added_in": "wave9",
@@ -128163,9 +128181,9 @@
       }
     ],
     "related": [
-      "bakkii",
-      "bamen",
-      "bentoudanshi"
+      "arafoo",
+      "arakan",
+      "areriiman"
     ],
     "tags": [],
     "added_in": "wave9",
@@ -128212,9 +128230,9 @@
       }
     ],
     "related": [
-      "yome",
-      "yorusupo",
-      "yosasoge"
+      "yarimeyarimoku",
+      "yarinige",
+      "yarisaa"
     ],
     "tags": [],
     "added_in": "wave9",
@@ -128261,9 +128279,9 @@
       }
     ],
     "related": [
-      "geserebu",
-      "ginnotamago",
-      "gisshu"
+      "gojidasshu",
+      "gyakupanda",
+      "gyakutama"
     ],
     "tags": [],
     "added_in": "wave9",
@@ -128311,9 +128329,9 @@
       }
     ],
     "related": [
-      "rabuado",
-      "renaiga",
-      "rt"
+      "rt",
+      "shamekou",
+      "shikame"
     ],
     "tags": [
       "SNS"
@@ -128362,9 +128380,9 @@
       }
     ],
     "related": [
-      "hirarii",
-      "hiruzuzoku",
-      "hoteichi"
+      "hamuto",
+      "hashirabon",
+      "heiwaboke"
     ],
     "tags": [],
     "added_in": "wave9",
@@ -128411,9 +128429,9 @@
       }
     ],
     "related": [
-      "binikon",
-      "bonresuhamu",
-      "buishinema"
+      "buishinema",
+      "buranchi",
+      "buruu"
     ],
     "tags": [],
     "added_in": "wave9",
@@ -128460,9 +128478,9 @@
       }
     ],
     "related": [
+      "kirao",
       "kiriban",
-      "kishouza",
-      "kitaa"
+      "kishouza"
     ],
     "tags": [],
     "added_in": "wave9",
@@ -128509,9 +128527,9 @@
       }
     ],
     "related": [
-      "higamo",
       "jeikei",
-      "jeishii"
+      "jeishii",
+      "jiben"
     ],
     "tags": [
       "略語"
@@ -128561,9 +128579,9 @@
       }
     ],
     "related": [
-      "metabo",
-      "miteko",
-      "negakyan"
+      "riatomo",
+      "sabameshi",
+      "sakkaa"
     ],
     "tags": [
       "略語"
@@ -128613,9 +128631,9 @@
       }
     ],
     "related": [
-      "jeikei",
-      "jeishii",
-      "jiijei"
+      "iomifu",
+      "ippi",
+      "jeikei"
     ],
     "tags": [
       "略語"
@@ -128665,9 +128683,9 @@
       }
     ],
     "related": [
-      "sandaru",
-      "tekuru",
-      "tenparu"
+      "periru",
+      "ponyoru",
+      "ribaasusuru"
     ],
     "tags": [],
     "added_in": "wave9",
@@ -128768,8 +128786,8 @@
     ],
     "related": [
       "hankare",
-      "nettobenkei",
-      "nettokafenanmin"
+      "netomo",
+      "nettobenkei"
     ],
     "tags": [
       "SNS"
@@ -128818,9 +128836,9 @@
       }
     ],
     "related": [
-      "yakiba",
       "yandere",
-      "yange"
+      "yange",
+      "yaniru"
     ],
     "tags": [],
     "added_in": "wave9",
@@ -128867,9 +128885,9 @@
       }
     ],
     "related": [
+      "juunigatsubyou",
       "kabebon",
-      "kagayakirikon",
-      "kaigorikon"
+      "kagayakirikon"
     ],
     "tags": [],
     "added_in": "wave9",
@@ -128916,9 +128934,9 @@
       }
     ],
     "related": [
+      "yafuru",
       "gamekon",
-      "aaruwai",
-      "boidoru"
+      "aaruwai"
     ],
     "tags": [
       "ネット用語"
@@ -128967,9 +128985,9 @@
       }
     ],
     "related": [
+      "k-ad",
       "kashiga",
-      "keechuu",
-      "keijiban"
+      "keechuu"
     ],
     "tags": [
       "SNS"
@@ -129018,9 +129036,9 @@
       }
     ],
     "related": [
-      "tabeho",
-      "wansegu",
-      "yuukei"
+      "aibora",
+      "buijii",
+      "depaoku"
     ],
     "tags": [
       "略語"
@@ -129119,9 +129137,9 @@
       }
     ],
     "related": [
-      "furisotsu",
-      "ganota",
-      "gari-macho"
+      "dotsukaresama",
+      "doushi",
+      "doyagao"
     ],
     "tags": [],
     "added_in": "wave9",
@@ -129217,9 +129235,9 @@
       }
     ],
     "related": [
+      "kyangyaru",
       "kyaradachi",
-      "kyouchu",
-      "maireeji"
+      "kyouchu"
     ],
     "tags": [],
     "added_in": "wave9",
@@ -129266,9 +129284,9 @@
       }
     ],
     "related": [
-      "chougunjou",
-      "chuutori",
-      "daa"
+      "chobora",
+      "choiota",
+      "choppaya"
     ],
     "tags": [],
     "added_in": "wave9",
@@ -129367,9 +129385,9 @@
       }
     ],
     "related": [
-      "josoko",
-      "jubaana",
-      "jukuben"
+      "jobu",
+      "joshinomi",
+      "josoko"
     ],
     "tags": [],
     "added_in": "wave9",
@@ -129416,9 +129434,9 @@
       }
     ],
     "related": [
-      "chougunjou",
-      "chuutori",
-      "daa"
+      "daa",
+      "daburuhappiikon",
+      "daburyukei"
     ],
     "tags": [],
     "added_in": "wave9",
@@ -129563,9 +129581,9 @@
       }
     ],
     "related": [
-      "ikumen",
-      "imori",
-      "inpaaku"
+      "ieden",
+      "ikatou",
+      "ikumen"
     ],
     "tags": [],
     "added_in": "wave9",
@@ -129661,9 +129679,9 @@
       }
     ],
     "related": [
-      "biisen",
-      "bijonarii",
-      "bimi"
+      "ariijo",
+      "asasupo",
+      "ashiyareenu"
     ],
     "tags": [],
     "added_in": "wave9",
@@ -129710,9 +129728,9 @@
       }
     ],
     "related": [
-      "buranchi",
-      "buruu",
-      "busaike"
+      "busaike",
+      "busudoru",
+      "bususen"
     ],
     "tags": [],
     "added_in": "wave9",
@@ -129759,9 +129777,9 @@
       }
     ],
     "related": [
-      "ecolojiji",
-      "ekimoni",
-      "ekogai"
+      "dotsukaresama",
+      "doushi",
+      "doyagao"
     ],
     "tags": [],
     "added_in": "wave9",
@@ -129808,9 +129826,9 @@
       }
     ],
     "related": [
-      "otomen",
-      "otonagui",
-      "otonaniito"
+      "otonaniito",
+      "ouchigohan",
+      "panee"
     ],
     "tags": [],
     "added_in": "wave9",
@@ -129857,9 +129875,9 @@
       }
     ],
     "related": [
-      "kencho",
-      "kihonookee",
-      "kimutako"
+      "kimutako",
+      "kinkyorirenai",
+      "kinyuukei"
     ],
     "tags": [],
     "added_in": "wave9",
@@ -129906,9 +129924,9 @@
       }
     ],
     "related": [
-      "ikumen",
-      "imori",
-      "inpaaku"
+      "hinkaku",
+      "hiotome",
+      "hirarii"
     ],
     "tags": [],
     "added_in": "wave9",
@@ -129955,9 +129973,9 @@
       }
     ],
     "related": [
+      "purichou",
       "purimaji",
-      "rabukasa",
-      "rachiru"
+      "rabukasa"
     ],
     "tags": [],
     "added_in": "wave9",
@@ -130004,9 +130022,9 @@
       }
     ],
     "related": [
-      "zakoru",
-      "tekuru",
-      "tenparu"
+      "tsuyudaku",
+      "yosanotteru",
+      "zabiru"
     ],
     "tags": [],
     "added_in": "wave9",
@@ -130102,9 +130120,9 @@
       }
     ],
     "related": [
-      "mikkii",
-      "mirioneeze",
-      "miritarii"
+      "miteko",
+      "mochiken",
+      "momoten"
     ],
     "tags": [],
     "added_in": "wave9",
@@ -130152,9 +130170,9 @@
       }
     ],
     "related": [
-      "pakeshi",
-      "paneega",
-      "peaga"
+      "peaga",
+      "rabuado",
+      "renaiga"
     ],
     "tags": [
       "SNS"
@@ -130203,9 +130221,9 @@
       }
     ],
     "related": [
+      "onigai",
       "oreoreshoukougun",
-      "oriki",
-      "orikon"
+      "oriki"
     ],
     "tags": [],
     "added_in": "wave9",
@@ -130252,9 +130270,9 @@
       }
     ],
     "related": [
-      "hiruzuzoku",
-      "hoteichi",
-      "howaitokikku"
+      "ikatou",
+      "ikumen",
+      "imori"
     ],
     "tags": [],
     "added_in": "wave9",
@@ -130301,9 +130319,9 @@
       }
     ],
     "related": [
-      "takara",
       "tamashii",
-      "teka"
+      "teka",
+      "teppan"
     ],
     "tags": [],
     "added_in": "wave9",
@@ -130350,9 +130368,9 @@
       }
     ],
     "related": [
-      "gizadon",
-      "gogoni",
-      "gojidasshu"
+      "hamemara",
+      "hamuto",
+      "hashirabon"
     ],
     "tags": [],
     "added_in": "wave9",
@@ -130399,9 +130417,9 @@
       }
     ],
     "related": [
-      "binboukujisedai",
-      "bingo",
-      "biniben"
+      "atsuhime",
+      "azasu",
+      "baburii"
     ],
     "tags": [],
     "added_in": "wave9",
@@ -130448,9 +130466,9 @@
       }
     ],
     "related": [
-      "eiemu",
       "eiwai",
-      "gouran"
+      "emuemu",
+      "emuti"
     ],
     "tags": [
       "略語"
@@ -130500,9 +130518,9 @@
       }
     ],
     "related": [
-      "tsuyudaku",
-      "suiitsu",
-      "suroofuudo"
+      "sandaru",
+      "tekuru",
+      "tenparu"
     ],
     "tags": [],
     "added_in": "wave9",
@@ -130549,9 +130567,9 @@
       }
     ],
     "related": [
-      "periru",
       "ribaasusuru",
-      "sandaru"
+      "sandaru",
+      "tekuru"
     ],
     "tags": [],
     "added_in": "wave9",
@@ -130598,9 +130616,9 @@
       }
     ],
     "related": [
-      "keibii",
-      "keiwaiaaru",
-      "megadoru"
+      "negakyan",
+      "nomisaa",
+      "oorumaaku"
     ],
     "tags": [
       "略語"
@@ -130650,9 +130668,9 @@
       }
     ],
     "related": [
-      "jeikei",
-      "jeishii",
-      "jiijei"
+      "jiijei",
+      "jikoman",
+      "keibii"
     ],
     "tags": [
       "略語"
@@ -130908,9 +130926,9 @@
       }
     ],
     "related": [
-      "yange",
-      "yaniru",
-      "yansara"
+      "usanpo",
+      "uubaasekusharu",
+      "wankooruwaakaa"
     ],
     "tags": [],
     "added_in": "wave9",
@@ -130957,9 +130975,9 @@
       }
     ],
     "related": [
-      "naiteichouja",
-      "nakako",
-      "namadoru"
+      "muttsuri",
+      "nadeshikojapan",
+      "nagashimajapan"
     ],
     "tags": [],
     "added_in": "wave9",
@@ -131156,9 +131174,9 @@
       }
     ],
     "related": [
-      "joshinomi",
-      "josoko",
-      "jubaana"
+      "jaianizumu",
+      "japanimeeshon",
+      "jikajou"
     ],
     "tags": [],
     "added_in": "wave9",
@@ -131254,9 +131272,9 @@
       }
     ],
     "related": [
-      "nikoichi",
-      "nikomo",
-      "nikomochi"
+      "nikomochi",
+      "nikushokujoshi",
+      "nora"
     ],
     "tags": [],
     "added_in": "wave9",
@@ -131303,9 +131321,9 @@
       }
     ],
     "related": [
-      "komumochi",
-      "konbinisuto",
-      "konkatsu"
+      "kitaa",
+      "kitajimakousuke",
+      "kitarou"
     ],
     "tags": [],
     "added_in": "wave9",
@@ -131352,9 +131370,9 @@
       }
     ],
     "related": [
-      "jiben",
-      "jikajou",
-      "jikoman"
+      "ieden",
+      "ikatou",
+      "ikumen"
     ],
     "tags": [],
     "added_in": "wave9",
@@ -131401,9 +131419,9 @@
       }
     ],
     "related": [
-      "yarimeyarimoku",
       "yarinige",
-      "yarisaa"
+      "yarisaa",
+      "yaruyarusagi"
     ],
     "tags": [],
     "added_in": "wave9",
@@ -131450,9 +131468,9 @@
       }
     ],
     "related": [
-      "damemoto",
-      "damenzu",
-      "danna"
+      "danna",
+      "dasaizoku",
+      "debusu"
     ],
     "tags": [],
     "added_in": "wave9",
@@ -131601,9 +131619,9 @@
       }
     ],
     "related": [
-      "mochiken",
-      "momoten",
-      "mononoke"
+      "metorosekusharu",
+      "miitsu",
+      "mikkii"
     ],
     "tags": [],
     "added_in": "wave9",
@@ -131650,9 +131668,9 @@
       }
     ],
     "related": [
-      "koikatsu",
-      "kokui",
-      "komoraa"
+      "komoraa",
+      "konbinisuto",
+      "konkatsu"
     ],
     "tags": [],
     "added_in": "wave9",
@@ -131699,9 +131717,9 @@
       }
     ],
     "related": [
-      "noukin",
-      "nureochibarikon",
-      "oka-rapper"
+      "oka-rapper",
+      "omedetakon",
+      "omochikaeri"
     ],
     "tags": [],
     "added_in": "wave9",
@@ -131748,9 +131766,9 @@
       }
     ],
     "related": [
-      "oka-rapper",
-      "omedetakon",
-      "omochikaeri"
+      "noukin",
+      "nureochibarikon",
+      "oka-rapper"
     ],
     "tags": [],
     "added_in": "wave9",
@@ -131797,9 +131815,9 @@
       }
     ],
     "related": [
+      "kaosu",
       "kappurutsunagi",
-      "karamatsuge",
-      "karesen"
+      "karamatsuge"
     ],
     "tags": [],
     "added_in": "wave9",
@@ -131846,9 +131864,9 @@
       }
     ],
     "related": [
+      "karesen",
       "kazekyan",
-      "keemaa",
-      "kencho"
+      "keemaa"
     ],
     "tags": [],
     "added_in": "wave9",
@@ -131897,7 +131915,7 @@
     "related": [
       "misoru",
       "monaru",
-      "neboru"
+      "periru"
     ],
     "tags": [],
     "added_in": "wave9",
@@ -131944,9 +131962,9 @@
       }
     ],
     "related": [
-      "dotsukaresama",
-      "doushi",
-      "doyagao"
+      "dasaizoku",
+      "debusu",
+      "dekori"
     ],
     "tags": [],
     "added_in": "wave9",
@@ -132144,9 +132162,9 @@
       }
     ],
     "related": [
-      "megadoru",
-      "metabo",
-      "miteko"
+      "keidaburyuuesukei",
+      "keiwaiaaru",
+      "kopipe"
     ],
     "tags": [
       "略語"
@@ -132196,9 +132214,9 @@
       }
     ],
     "related": [
+      "orikon",
       "orukara",
-      "osase",
-      "oshiootoko"
+      "osase"
     ],
     "tags": [],
     "added_in": "wave9",
@@ -132347,7 +132365,7 @@
     "related": [
       "yurukaji",
       "zettairyouiki",
-      "hebirote"
+      "yosamakuru"
     ],
     "tags": [
       "外見"
@@ -132396,9 +132414,9 @@
       }
     ],
     "related": [
-      "kitaa",
-      "kitajimakousuke",
-      "kitarou"
+      "kinkyorirenai",
+      "kinyuukei",
+      "kiraa"
     ],
     "tags": [],
     "added_in": "wave9",
@@ -132546,9 +132564,9 @@
       }
     ],
     "related": [
+      "kamikami",
       "kanariagundan",
-      "kanchihaitteru",
-      "kaosu"
+      "kanchihaitteru"
     ],
     "tags": [],
     "added_in": "wave9",
@@ -132595,9 +132613,9 @@
       }
     ],
     "related": [
-      "purimaji",
-      "rabukasa",
-      "rachiru"
+      "rachiru",
+      "rafuransu",
+      "rasubosu"
     ],
     "tags": [],
     "added_in": "wave9",
@@ -132695,9 +132713,9 @@
       }
     ],
     "related": [
-      "atsuhime",
-      "azasu",
-      "baburii"
+      "agemono",
+      "ajidoru",
+      "anidoru"
     ],
     "tags": [],
     "added_in": "wave9",
@@ -132744,9 +132762,9 @@
       }
     ],
     "related": [
-      "kaigorikon",
-      "kakusakon",
-      "kamenrounin"
+      "kamenrounin",
+      "kamikami",
+      "kanariagundan"
     ],
     "tags": [],
     "added_in": "wave9",
@@ -132794,9 +132812,9 @@
       }
     ],
     "related": [
+      "yubikoi",
       "oyajiru",
-      "pekokyuu",
-      "shiishii"
+      "pekokyuu"
     ],
     "tags": [
       "感情"
@@ -132845,12 +132863,582 @@
       }
     ],
     "related": [
-      "nadeshikojapan",
-      "nagashimajapan",
-      "nagomashii"
+      "motepuyo",
+      "muchaburi",
+      "murikuri"
     ],
     "tags": [],
     "added_in": "wave9",
+    "scope": "slang"
+  },
+  {
+    "slug": "kaikon-w10",
+    "word": "開婚",
+    "kana": "かいこん",
+    "romaji": "kaikon",
+    "pos": "名詞",
+    "categories": [
+      "sns"
+    ],
+    "meaning_zh": "指女性降低条件、妥协后结婚，是1990年代出现的说法。",
+    "meaning_ja": "「開婚」は条件を妥協して結婚することを指す俗語。",
+    "zh_equivalent": "妥协结婚",
+    "nuance": "1990年代の俗語。現在は死語気味で、当時を知る人が懐かしむように使う。",
+    "examples": [
+      {
+        "ja": "条件を妥協して開婚したらしい。",
+        "zh": "听说她降低条件妥协结婚了。"
+      },
+      {
+        "ja": "開婚も一つの選択だよね。",
+        "zh": "妥协结婚也是一种选择。"
+      }
+    ],
+    "first_seen": "1990年頃",
+    "era": "1990s",
+    "eraConfidence": "exact",
+    "status": "定番",
+    "sourceUrl": "http://zokugo-dict.com/06ka/kaikon.htm",
+    "sources": [
+      {
+        "title": "俗語辞典「開婚」",
+        "url": "http://zokugo-dict.com/06ka/kaikon.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
+      }
+    ],
+    "related": [
+      "jijitsukon-w10",
+      "rochuu-w10",
+      "shikon-w10"
+    ],
+    "tags": [],
+    "added_in": "wave10",
+    "scope": "slang"
+  },
+  {
+    "slug": "jijitsukon-w10",
+    "word": "事実婚",
+    "kana": "じじつこん",
+    "romaji": "jijitsukon",
+    "pos": "名詞",
+    "categories": [
+      "sns"
+    ],
+    "meaning_zh": "指没有提交婚姻登记、但事实上处于婚姻状态的关系。",
+    "meaning_ja": "婚姻届は出していないが、事実上婚姻状態にある関係。",
+    "zh_equivalent": "事实婚姻",
+    "nuance": "1990年代の俗語。現在は死語気味で、当時を知る人が懐かしむように使う。",
+    "examples": [
+      {
+        "ja": "二人は事実婚で一緒に住んでる。",
+        "zh": "两人事实婚姻住在一起。"
+      },
+      {
+        "ja": "事実婚だと保険の手続きが面倒。",
+        "zh": "事实婚姻保险手续很麻烦。"
+      }
+    ],
+    "first_seen": "1992年頃",
+    "era": "1990s",
+    "eraConfidence": "exact",
+    "status": "定番",
+    "sourceUrl": "http://zokugo-dict.com/12si/jijitukon.htm",
+    "sources": [
+      {
+        "title": "俗語辞典「事実婚」",
+        "url": "http://zokugo-dict.com/12si/jijitukon.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
+      }
+    ],
+    "related": [
+      "kaikon-w10",
+      "rochuu-w10",
+      "shikon-w10"
+    ],
+    "tags": [],
+    "added_in": "wave10",
+    "scope": "slang"
+  },
+  {
+    "slug": "shikon-w10",
+    "word": "試婚",
+    "kana": "しこん",
+    "romaji": "shikon",
+    "pos": "名詞",
+    "categories": [
+      "sns"
+    ],
+    "meaning_zh": "指试婚、婚前同居，1990年代末的说法。",
+    "meaning_ja": "同棲を指す俗語。",
+    "zh_equivalent": "试婚",
+    "nuance": "1990年代の俗語。現在は死語気味で、当時を知る人が懐かしむように使う。",
+    "examples": [
+      {
+        "ja": "試婚してから結婚を決めた。",
+        "zh": "试婚后才决定结婚。"
+      },
+      {
+        "ja": "試婚は慎重でいいと思う。",
+        "zh": "试婚挺慎重的。"
+      }
+    ],
+    "first_seen": "1999年頃",
+    "era": "1990s",
+    "eraConfidence": "exact",
+    "status": "定番",
+    "sourceUrl": "http://zokugo-dict.com/12si/sikon.htm",
+    "sources": [
+      {
+        "title": "俗語辞典「試婚」",
+        "url": "http://zokugo-dict.com/12si/sikon.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
+      }
+    ],
+    "related": [
+      "jijitsukon-w10",
+      "kaikon-w10",
+      "rochuu-w10"
+    ],
+    "tags": [],
+    "added_in": "wave10",
+    "scope": "slang"
+  },
+  {
+    "slug": "binbaa-w10",
+    "word": "ビンバー",
+    "kana": "びんばー",
+    "romaji": "binbaa",
+    "pos": "名詞",
+    "categories": [
+      "sns"
+    ],
+    "meaning_zh": "指强调自己贫穷、像穷鬼一样的说法，1990年出现。",
+    "meaning_ja": "貧乏を強調した言葉。",
+    "zh_equivalent": "穷鬼",
+    "nuance": "1990年代の俗語。現在は死語気味で、当時を知る人が懐かしむように使う。",
+    "examples": [
+      {
+        "ja": "今月はビンバー確定。",
+        "zh": "这个月确定穷鬼。"
+      },
+      {
+        "ja": "ビンバーでも推しは諦めない。",
+        "zh": "再穷也不放弃推。"
+      }
+    ],
+    "first_seen": "1990年頃",
+    "era": "1990s",
+    "eraConfidence": "exact",
+    "status": "定番",
+    "sourceUrl": "http://zokugo-dict.com/27hi/binber.htm",
+    "sources": [
+      {
+        "title": "俗語辞典「ビンバー」",
+        "url": "http://zokugo-dict.com/27hi/binber.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
+      }
+    ],
+    "related": [],
+    "tags": [],
+    "added_in": "wave10",
+    "scope": "slang"
+  },
+  {
+    "slug": "rochuu-w10",
+    "word": "路チュウ",
+    "kana": "ろちゅう",
+    "romaji": "rochuu",
+    "pos": "名詞",
+    "categories": [
+      "sns"
+    ],
+    "meaning_zh": "指在路上接吻，1998年出现的说法，现在已较少用。",
+    "meaning_ja": "路上でキスをすること。",
+    "zh_equivalent": "街头接吻",
+    "nuance": "1990年代の俗語。現在は死語気味で、当時を知る人が懐かしむように使う。",
+    "examples": [
+      {
+        "ja": "駅前で路チュウは恥ずかしい。",
+        "zh": "在车站前街头接吻很羞耻。"
+      },
+      {
+        "ja": "路チュウは若者だけの特権？",
+        "zh": "街头接吻是年轻人特权？"
+      }
+    ],
+    "first_seen": "1998年頃",
+    "era": "1990s",
+    "eraConfidence": "exact",
+    "status": "定番",
+    "sourceUrl": "http://zokugo-dict.com/43ro/rochu-1.htm",
+    "sources": [
+      {
+        "title": "俗語辞典「路チュウ」",
+        "url": "http://zokugo-dict.com/43ro/rochu-1.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
+      }
+    ],
+    "related": [
+      "shikon-w10",
+      "jijitsukon-w10",
+      "kaikon-w10"
+    ],
+    "tags": [],
+    "added_in": "wave10",
+    "scope": "slang"
+  },
+  {
+    "slug": "wanko-w10",
+    "word": "ワンコ",
+    "kana": "わんこ",
+    "romaji": "wanko",
+    "pos": "名詞",
+    "categories": [
+      "sns"
+    ],
+    "meaning_zh": "指狗，1999年流行的可爱叫法，也用于宠物。",
+    "meaning_ja": "犬を指す俗語。",
+    "zh_equivalent": "狗狗",
+    "nuance": "1990年代の俗語。現在は死語気味で、当時を知る人が懐かしむように使う。",
+    "examples": [
+      {
+        "ja": "ワンコが庭で走ってる。",
+        "zh": "狗狗在院子里跑。"
+      },
+      {
+        "ja": "ワンコの散歩に行ってくる。",
+        "zh": "去遛狗。"
+      }
+    ],
+    "first_seen": "1999年頃",
+    "era": "1990s",
+    "eraConfidence": "exact",
+    "status": "定番",
+    "sourceUrl": "http://zokugo-dict.com/44wa/wanko.htm",
+    "sources": [
+      {
+        "title": "俗語辞典「ワンコ」",
+        "url": "http://zokugo-dict.com/44wa/wanko.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
+      }
+    ],
+    "related": [],
+    "tags": [],
+    "added_in": "wave10",
+    "scope": "slang"
+  },
+  {
+    "slug": "oora-w10",
+    "word": "オーラ",
+    "kana": "おーら",
+    "romaji": "oora",
+    "pos": "名詞",
+    "categories": [
+      "sns"
+    ],
+    "meaning_zh": "指人或物散发出的、吸引人的独特气场；1990年代后半才广泛渗透。",
+    "meaning_ja": "人や物が発する人を惹きつける独特の雰囲気。",
+    "zh_equivalent": "气场",
+    "nuance": "1990年代の俗語。現在は死語気味で、当時を知る人が懐かしむように使う。",
+    "examples": [
+      {
+        "ja": "あの人、オーラがすごい。",
+        "zh": "那个人气场很强。"
+      },
+      {
+        "ja": "推しのオーラにやられた。",
+        "zh": "被推的气场击中了。"
+      }
+    ],
+    "first_seen": "1990年代（推定）",
+    "era": "1990s",
+    "eraConfidence": "inferred",
+    "era_basis": "「一般に広く浸透したのは1990年代後半に入ってからである」 http://zokugo-dict.com/05o/aura.htm",
+    "status": "定番",
+    "sourceUrl": "http://zokugo-dict.com/05o/aura.htm",
+    "sources": [
+      {
+        "title": "俗語辞典「オーラ」",
+        "url": "http://zokugo-dict.com/05o/aura.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
+      }
+    ],
+    "related": [
+      "iketura"
+    ],
+    "tags": [],
+    "added_in": "wave10",
+    "scope": "slang"
+  },
+  {
+    "slug": "takedasuru-w10",
+    "word": "タケダする",
+    "kana": "たけだする",
+    "romaji": "takedasuru",
+    "pos": "動詞",
+    "categories": [
+      "sns"
+    ],
+    "meaning_zh": "指通宵、熬夜，1990年代中顷已被「コムロする」取代。",
+    "meaning_ja": "徹夜すること。",
+    "zh_equivalent": "通宵",
+    "nuance": "1990年代の俗語。現在は死語気味で、当時を知る人が懐かしむように使う。",
+    "examples": [
+      {
+        "ja": "レポートでタケダする。",
+        "zh": "为报告通宵。"
+      },
+      {
+        "ja": "タケダするのは若い頃だけ。",
+        "zh": "通宵只限年轻时候。"
+      }
+    ],
+    "first_seen": "1990年代（推定）",
+    "era": "1990s",
+    "eraConfidence": "inferred",
+    "era_basis": "「1990年代中頃には同義語『コムロする』と入れ替わるように死語となっている」 http://zokugo-dict.com/16ta/takedasuru.htm",
+    "status": "定番",
+    "sourceUrl": "http://zokugo-dict.com/16ta/takedasuru.htm",
+    "sources": [
+      {
+        "title": "俗語辞典「タケダする」",
+        "url": "http://zokugo-dict.com/16ta/takedasuru.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
+      }
+    ],
+    "related": [],
+    "tags": [],
+    "added_in": "wave10",
+    "scope": "slang"
+  },
+  {
+    "slug": "wanren-w10",
+    "word": "ワンレン",
+    "kana": "わんれん",
+    "romaji": "wanren",
+    "pos": "名詞",
+    "categories": [
+      "sns"
+    ],
+    "meaning_zh": "「ワンレングスカット」的缩写，指一边齐的长发发型，1980年代到1990年代初流行。",
+    "meaning_ja": "ワンレングス（カット）の略。",
+    "zh_equivalent": "齐长发",
+    "nuance": "1990年代の俗語。現在は死語気味で、当時を知る人が懐かしむように使う。",
+    "examples": [
+      {
+        "ja": "ワンレンにしようか迷う。",
+        "zh": "在犹豫要不要剪齐长发。"
+      },
+      {
+        "ja": "ワンレンは昭和のイメージ。",
+        "zh": "齐长发是昭和印象。"
+      }
+    ],
+    "first_seen": "1990年代（推定）",
+    "era": "1990s",
+    "eraConfidence": "inferred",
+    "era_basis": "「ワンレンが流行したのは1980年代から1990年代初頭にかけて」 http://zokugo-dict.com/44wa/oneren.htm",
+    "status": "定番",
+    "sourceUrl": "http://zokugo-dict.com/44wa/oneren.htm",
+    "sources": [
+      {
+        "title": "俗語辞典「ワンレン」",
+        "url": "http://zokugo-dict.com/44wa/oneren.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
+      }
+    ],
+    "related": [
+      "gyaru-w10",
+      "iketura"
+    ],
+    "tags": [],
+    "added_in": "wave10",
+    "scope": "slang"
+  },
+  {
+    "slug": "anpan-w10",
+    "word": "アンパン",
+    "kana": "あんぱん",
+    "romaji": "anpan",
+    "pos": "名詞",
+    "categories": [
+      "sns"
+    ],
+    "meaning_zh": "指吸胶/稀释剂游玩及其本身，1990年代末在学生中扩散的隐语。",
+    "meaning_ja": "シンナー遊び及びシンナー自体を指す隠語。",
+    "zh_equivalent": "吸胶（隐语）",
+    "nuance": "1990年代の俗語。現在は死語気味で、当時を知る人が懐かしむように使う。",
+    "examples": [
+      {
+        "ja": "アンパンは危険だから絶対ダメ。",
+        "zh": "吸胶很危险，绝对不行。"
+      },
+      {
+        "ja": "アンパンの話は聞きたくない。",
+        "zh": "不想听吸胶的事。"
+      }
+    ],
+    "first_seen": "1990年代（推定）",
+    "era": "1990s",
+    "eraConfidence": "inferred",
+    "era_basis": "「1990年代末から学生を中心に若者の間で普及した」 http://zokugo-dict.com/01a/anpan.htm",
+    "status": "定番",
+    "sourceUrl": "http://zokugo-dict.com/01a/anpan.htm",
+    "sources": [
+      {
+        "title": "俗語辞典「アンパン」",
+        "url": "http://zokugo-dict.com/01a/anpan.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
+      }
+    ],
+    "related": [],
+    "tags": [],
+    "added_in": "wave10",
+    "scope": "slang"
+  },
+  {
+    "slug": "gyaru-w10",
+    "word": "ギャル",
+    "kana": "ぎゃる",
+    "romaji": "gyaru",
+    "pos": "名詞",
+    "categories": [
+      "sns"
+    ],
+    "meaning_zh": "指年轻、有活力、爱打扮的女性；1990年代一度成死语，1997 年因「コギャル」再流行。",
+    "meaning_ja": "若くて元気のいい女性。",
+    "zh_equivalent": "辣妹",
+    "nuance": "1990年代の俗語。現在は死語気味で、当時を知る人が懐かしむように使う。",
+    "examples": [
+      {
+        "ja": "あのギャル集団、楽しそう。",
+        "zh": "那群辣妹看起来很开心。"
+      },
+      {
+        "ja": "ギャル文化がまた来てる。",
+        "zh": "辣妹文化又回来了。"
+      }
+    ],
+    "first_seen": "1990年代（推定）",
+    "era": "1990s",
+    "eraConfidence": "inferred",
+    "era_basis": "「1990年代に入りギャルは一旦死語扱いされるものの、1997年に『コギャル』など…流行」 http://zokugo-dict.com/07ki/gal.htm",
+    "status": "定番",
+    "sourceUrl": "http://zokugo-dict.com/07ki/gal.htm",
+    "sources": [
+      {
+        "title": "俗語辞典「ギャル」",
+        "url": "http://zokugo-dict.com/07ki/gal.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
+      }
+    ],
+    "related": [
+      "wanren-w10",
+      "iketura"
+    ],
+    "tags": [],
+    "added_in": "wave10",
+    "scope": "slang"
+  },
+  {
+    "slug": "tsuppari-w10",
+    "word": "ツッパリ",
+    "kana": "つっぱり",
+    "romaji": "tsuppari",
+    "pos": "名詞",
+    "categories": [
+      "sns"
+    ],
+    "meaning_zh": "指年轻人逞强、虚张声势，也指不良少年；1990年代被「ヤンキー」取代。",
+    "meaning_ja": "若者が虚勢を張ること。",
+    "zh_equivalent": "逞强/不良",
+    "nuance": "1990年代の俗語。現在は死語気味で、当時を知る人が懐かしむように使う。",
+    "examples": [
+      {
+        "ja": "ツッパリはもう古い。",
+        "zh": "逞强已经过时了。"
+      },
+      {
+        "ja": "昔のツッパリは怖かった。",
+        "zh": "以前的不良很可怕。"
+      }
+    ],
+    "first_seen": "1990年代（推定）",
+    "era": "1990s",
+    "eraConfidence": "inferred",
+    "era_basis": "「1980年代末から1990年代にはヤンキーという言葉がそれに取って代わった」 http://zokugo-dict.com/18tu/tuppari.htm",
+    "status": "定番",
+    "sourceUrl": "http://zokugo-dict.com/18tu/tuppari.htm",
+    "sources": [
+      {
+        "title": "俗語辞典「ツッパリ」",
+        "url": "http://zokugo-dict.com/18tu/tuppari.htm",
+        "kind": "entry"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
+      }
+    ],
+    "related": [],
+    "tags": [],
+    "added_in": "wave10",
     "scope": "slang"
   }
 ]
