@@ -18,7 +18,7 @@ const ALLOWED = [
 ];
 
 const EXPLICIT = new Map([
-  ['relation', '人間関係'], ['人間関係', '人間関係'], ['sns', 'SNS'], ['SNS', 'SNS'],
+  ['relation', null], ['人間関係', '人間関係'], ['sns', 'SNS'], ['SNS', 'SNS'],
   ['emotion', '感情'], ['aizuchi', '相づち'], ['相づち', '相づち'],
   ['职场', '仕事'], ['仕事', '仕事'], ['工作', '仕事'], ['上班族', '仕事'], ['职业', '仕事'],
   ['时尚', 'ファッション'], ['ファッション', 'ファッション'], ['穿搭', 'ファッション'], ['服装', 'ファッション'],
@@ -86,7 +86,7 @@ const PRIORITY = [
   'ミーム', 'SNS', 'ネット用語',
   '人間関係', '感情', '相づち',
 ];
-const CATEGORY_BASE = { relation: '人間関係', emotion: '感情', aizuchi: '相づち', sns: 'SNS' };
+const CATEGORY_BASE = { emotion: '感情', aizuchi: '相づち', sns: 'SNS' };
 const newCounts = Object.fromEntries(ALLOWED.map((tag) => [tag, 0]));
 const dropped = new Set();
 
@@ -97,13 +97,13 @@ for (const word of words) {
     if (next) mapped.add(next);
     else dropped.add(tag);
   }
-  const base = CATEGORY_BASE[word.categories?.[0]] ?? '人間関係';
+  const base = CATEGORY_BASE[word.categories?.[0]] ?? null;
   const output = [];
   for (const tag of PRIORITY) {
     if (output.length >= 3) break;
     if (mapped.has(tag) && !output.includes(tag)) output.push(tag);
   }
-  if (output.length === 0) output.push(base);
+  if (output.length === 0 && base) output.push(base);
   word.tags = output.slice(0, 3);
   for (const tag of word.tags) newCounts[tag] += 1;
 }

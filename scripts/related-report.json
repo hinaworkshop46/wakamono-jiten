@@ -1,14 +1,10 @@
 {
-  "generatedAt": "2026-12-11T13:58:34.111Z",
-  "totalWords": 1701,
-  "totalEdges": 5103,
+  "generatedAt": "2026-12-11T14:23:07.221Z",
+  "totalWords": 1951,
+  "totalEdges": 5853,
   "maxIndegree": 8,
-  "maxTarget": "hakanaionna",
+  "maxTarget": "hisukoubun",
   "topTargets": [
-    {
-      "slug": "hakanaionna",
-      "count": 8
-    },
     {
       "slug": "hisukoubun",
       "count": 8
@@ -46,10 +42,6 @@
       "count": 8
     },
     {
-      "slug": "ataoka",
-      "count": 7
-    },
-    {
       "slug": "atarimaekaiwai",
       "count": 7
     },
@@ -58,15 +50,15 @@
       "count": 7
     },
     {
+      "slug": "bamo",
+      "count": 7
+    },
+    {
       "slug": "biiesuesu",
       "count": 7
     },
     {
       "slug": "bijuii",
-      "count": 7
-    },
-    {
-      "slug": "chattojiipiitii",
       "count": 7
     },
     {
@@ -82,16 +74,24 @@
       "count": 7
     },
     {
-      "slug": "douumusukurooringu",
+      "slug": "deshinuu",
+      "count": 7
+    },
+    {
+      "slug": "ekechen",
+      "count": 7
+    },
+    {
+      "slug": "firumukakou",
       "count": 7
     }
   ],
   "byWordCount": {
-    "3": 1701
+    "3": 1951
   },
   "pickedKind": {
-    "semantic": 1881,
-    "era": 3219,
+    "semantic": 1768,
+    "era": 4082,
     "category": 3,
     "any": 0
   },

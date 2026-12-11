@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-11T13:58:15.044Z",
+  "generatedAt": "2026-12-11T14:22:58.285Z",
   "batchFiles": [
-    "scripts/batches/wave5-hara.json"
+    "scripts/batches/wave6-hara.json"
   ],
   "counts": {
     "added": 250,
