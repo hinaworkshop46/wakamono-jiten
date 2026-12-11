@@ -3707,3 +3707,63 @@ a.kana-neighbor:hover,
     font-size: 0.8rem;
   }
 }
+
+
+/* --------------------------------------------------------------------------
+   /hot/ tabs
+   -------------------------------------------------------------------------- */
+
+.hot-tabs {
+  margin-top: 2px;
+}
+
+.hot-tablist {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 24px;
+  margin-bottom: 18px;
+  border-bottom: 1px solid var(--border);
+}
+
+.hot-tab {
+  appearance: none;
+  margin-bottom: -1px;
+  padding: 9px 2px 11px;
+  background: none;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  color: var(--muted);
+  font: inherit;
+  font-size: 0.92rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.hot-tab:hover {
+  color: var(--text);
+}
+
+.hot-tab[aria-selected="true"] {
+  color: var(--text);
+  border-bottom-color: var(--coral);
+}
+
+.hot-tab:focus-visible {
+  outline: 2px solid var(--coral);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+.hot-tabpanel {
+  outline: none;
+}
+
+.hot-tabpanel:focus-visible {
+  outline: 2px solid var(--coral);
+  outline-offset: 4px;
+  border-radius: 4px;
+}
+
+.hot-tabpanel .hot-section {
+  margin-block: 0;
+}
