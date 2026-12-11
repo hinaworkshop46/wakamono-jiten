@@ -34,6 +34,8 @@ scripts/
   wave11-report.md        wave11 新語・流行語大賞 C 源 10 条
   wave12-sources.json     wave12 补第二来源的 80 条清单
   wave12-report.md        wave12 单一来源回填报告
+  wave13-sources.json     wave13 补第二来源的 80 条清单
+  wave13-report.md        wave13 报告
   report.mjs              总数/年代/状态/来源/缺字段/重复统计
   lib/romaji.mjs          かな → ローマ字、slug
   batches/
@@ -236,7 +238,7 @@ npm run scope-review
 - work/person：`scope=work/person / …`
 - general：写清一般词/惯用句/社会用语的依据
 
-当前 2,958 条：slang 2,940 / work 14 / person 4；已删 27 条 general（见 `removed`）。
+当前 3,055 条：slang 3,037 / work 14 / person 4；已删 27 条 general（见 `removed`）。
 `むかつく` 按协调者指示保留为 slang。
 
 ## 6.6 tags / related 维护
