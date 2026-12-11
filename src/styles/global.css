@@ -305,7 +305,7 @@ main {
 }
 
 .brand-zh {
-  font-size: 0.7rem;
+  font-size: 0.78rem;
   color: var(--muted);
   letter-spacing: 0.1em;
 }
@@ -2261,10 +2261,6 @@ main {
 
   .brand {
     flex: 0 0 auto;
-  }
-
-  .brand-zh {
-    font-size: 0.8rem;
   }
 
   .site-nav {
