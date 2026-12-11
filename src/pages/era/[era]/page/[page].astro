@@ -27,10 +27,10 @@ const to = Math.min(page * PAGE_SIZE, entries.length);
 const canonicalPath = pagerPath(eraPath(era.slug), page);
 
 const title = era.slug === '2026'
-  ? `2026年新语・流行语｜${era.name}の流行語（${page}/${totalPages}ページ）｜若者言葉ミニ辞典`
+  ? `2026年の新語・流行語（${page}/${totalPages}ページ）｜若者言葉ミニ辞典`
   : `${era.name}の流行語（${page}/${totalPages}ページ）｜若者言葉ミニ辞典`;
 const description = era.slug === '2026'
-  ? `2026年新语・流行语：2026 年出现的日本新词与流行语，共 ${entries.length} 个。第 ${page} 页收录第 ${from}〜${to} 个，附日文原词、读音、中文意思与出处。`
+  ? `2026 年出现的日本新词与流行语，共 ${entries.length} 个。第 ${page} 页收录第 ${from}〜${to} 个，附日文原词、读音、中文意思与出处。`
   : `${era.name}（${era.slug}）的日本流行语词条，共 ${entries.length} 个。第 ${page} 页收录第 ${from}〜${to} 个，附日文原词、读音、中文意思与出处。`;
 
 const jsonLd = [
