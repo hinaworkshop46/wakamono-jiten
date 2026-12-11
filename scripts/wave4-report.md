@@ -84,3 +84,10 @@ build: 1,534 页 / 2.58s
 - 2019/2020 词 20 条 + 2020s 181 条，严格说不是全部「2026 新词」；选择时按原田最新年份排序，2020 后新词已优先用尽。
 - 历史 664 条单一来源本轮未动，等可收池定稿后统一补。
 - 删除 general 后 `/era/1980s/` 125、`/era/1990s/` 272，仍有内容。
+
+
+## 数据修复（PR #13 复核后）
+
+- `related` 全库重算：去掉首字母填充，改为「同 categories + 共享 ≥2 语义 tags」或「同 era + 同 categories」，每词 3 条；最大被关联 10（旧值 382），见 `scripts/related-report.json`。
+- `tags` 清洗：移除 2,486 个年代/status/buzz/来源/词形标签，保留 796 个语义标签；词表见 `scripts/tags-vocabulary.json`。
+- `meaning_ja` 的 11 处误插「グルメ」改为「言葉」；`validate` 新增 `meaning_ja` 不得含「グルメ」规则。

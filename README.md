@@ -135,7 +135,7 @@ node scripts/validate.mjs && node scripts/report.mjs
      "status": "旬",
      "sources": [{ "title": "……", "url": "https://example.com/article" }],
      "related": ["sorena"],
-     "tags": ["2026", "SNS"]
+     "tags": ["SNS", "推し活"]
    }
    ```
 
@@ -152,13 +152,13 @@ node scripts/validate.mjs && node scripts/report.mjs
    - `scope`（可选）：`work` / `person` / `slang` / `net` / `sns`；作品/人物必须标，`general` 普通词不入库
    - `pos`：12 个基础词性（名詞/動詞/形容詞/形容動詞/副詞/感動詞/接尾辞/慣用句/フレーズ/擬音語/方言/顔文字）；细分写 `pos_sub`
    - `romaji_kind`（可选）：`acronym` / `english` / `symbol` / `legacy`，用于缩写等不按 kana 生成的形式
+   - `tags`：只放语义标签（分类/场景/语域），不要放年代、status、buzz、来源或词形
+   - `related`：2–3 条；同 categories 且共享 ≥2 tags，或同 era + 同 categories；不要按首字母填充
    - `status`：`旬` / `定番` / `死語` 之一，显示在词条页与卡片徽标上
    - `examples`：1–2 组，`ja` / `zh` 不能为空；`ja` ≤ 30 字，口语化（会被渲染成聊天界面）
    - `sources`：至少 1 条，`url` 必须是 http(s)
-   - `related`：数组，其中的 slug 必须存在，且不能是自己；新词可先留空数组
    - `sourceUrl`：http(s) URL，指向该词的主要来源页
    - `sources[]`：新词条至少 2 条，至少 1 条是词条级页面；`kind: "entry" | "index"` 标明
-   - `tags`：自由字符串数组，仅作展示；`/2026/` 与年代页由 `era` 决定，不再看 `tags`
 
    旧数据缺少 `era` / `status` 时，`words.js` 仍会按 `first_seen` / `tags` 暂定推导，但
    `validate.mjs` 已要求全件显式写全；新增数据不要依赖 fallback。

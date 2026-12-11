@@ -18,6 +18,10 @@ scripts/
   qa-check.mjs            结构 QA + 10% 抜き取りレビュー出力
   scope-review.mjs        全库准入判定（slang/work/person/general，basis 引用 kind/era/buzz）
   scope-review.json       准入判定结果（27 条 general 已删除）
+  clean-tags.mjs          tags 清洗（去年代/status/buzz/来源/词形）
+  tags-vocabulary.json    清洗后的 tags 去重词表
+  rebuild-related.mjs     related 全库重算（语义 tags / 同年代+分类，cap 50）
+  related-report.json     related 分布检查报告
   wave4-report.md         wave4 250 条统计/抽样/可收池报告
   report.mjs              总数/年代/状态/来源/缺字段/重复统计
   lib/romaji.mjs          かな → ローマ字、slug
@@ -199,6 +203,17 @@ npm run scope-review
 
 当前 1,451 条：slang 1,433 / work 14 / person 4；已删 27 条 general（见 `removed`）。
 `むかつく` 按协调者指示保留为 slang。
+
+## 6.6 tags / related 维护
+
+```sh
+node scripts/clean-tags.mjs
+node scripts/rebuild-related.mjs
+```
+
+- `tags` 只保留语义标签（分类、场景、语域）；年代/status/buzz/来源/词形全部移除。
+- `related` 全库重算：同 categories 且共享 ≥2 tags，或同 era + 同 categories；每词 2–3 条，任一目标被关联 ≤50 次。
+- `related-report.json` 输出 max indegree、top targets、每词条数分布；超过 50 会直接失败。
 
 ## 7. report.mjs — 统计
 
