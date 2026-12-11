@@ -41,6 +41,25 @@ const GENERAL = new Map([
   ['soccer', ['サッカー', '普通名词，不是流行语']],
 ]);
 
+const REMOVED_CATEGORIES = {
+  nekowokaburu: ['relation', 'emotion'],
+  komike: ['sns'],
+  kanshasai: ['relation'],
+  dankainosedai: ['relation'],
+  aikata: ['relation'],
+  akaten: ['relation'],
+  gakusai: ['relation'],
+  hinshuku: ['emotion'],
+  mukatsuku: ['emotion'],
+  jukujo: ['relation'],
+  ameyoko: ['relation'],
+  kanpe: ['relation'],
+  kateinaibekkyo: ['relation'],
+  jijitsukon: ['relation'],
+  shikon: ['relation'],
+  kaikon: ['relation'],
+};
+
 const SLANG_MARKERS = /(若者|俗語|ネット|SNS|JK|JC|ギャル|コギャル|ミーム|TikTok|インスタ|Twitter|X|ブログ|掲示板|動画|推し|アイドル|オタク|不良|ヤンキー|新語|流行語|流行|死語|定番|バズ|年度|業界|隠語|略語|造語|合成語|和製英語|カタカナ語|顔文字|擬音|方言|学校|学生|制服|恋愛|婚活|キャバ|ホスト|ゲーム|アニメ|漫画|曲|歌詞|ダンス)/i;
 
 function hostOf(url) {
@@ -58,7 +77,7 @@ for (const [slug, [word, reason]] of GENERAL) {
   entries.push({
     word: current?.word ?? word,
     slug,
-    currentCategories: current?.categories ?? null,
+    currentCategories: current?.categories ?? REMOVED_CATEGORIES[slug] ?? null,
     verdict: 'general',
     basis: reason,
     recommendation: 'delete',
