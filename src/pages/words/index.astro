@@ -2,14 +2,30 @@
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import SearchBox from '../../components/SearchBox.astro';
+import WordCard from '../../components/WordCard.astro';
+import KanaRowIndex from '../../components/KanaRowIndex.astro';
+import Pagination from '../../components/Pagination.astro';
 import { absoluteUrl, withBase } from '../../lib/site.js';
-import { KANA_ROWS, kanaPath } from '../../lib/kana.js';
-import { words, wordsByKanaRow } from '../../lib/words.js';
+import { kanaPath } from '../../lib/kana.js';
+import { PAGE_SIZE } from '../../lib/pagination.js';
+import { words } from '../../lib/words.js';
+import {
+  groupPageEntries,
+  groupRangeLabel,
+  wordPageMeta,
+  wordPagePath,
+  wordPages,
+  wordPageTotal,
+  wordRows,
+} from '../../lib/word-pages.js';
 
-const groups = KANA_ROWS.map((row) => ({
-  row,
-  entries: wordsByKanaRow(row.slug),
-})).filter((group) => group.entries.length > 0);
+const page = 1;
+const entries = wordPages[0] ?? [];
+const groups = groupPageEntries(entries, page);
+const rangeLabel = groupRangeLabel(groups);
+const meta = wordPageMeta(page);
+const rowInfo = new Map(wordRows.map((group) => [group.row.slug, group]));
+const rangeText = meta.from === meta.to ? `第 ${meta.from}` : `第 ${meta.from}〜${meta.to}`;
 
 const jsonLd = [
   {
@@ -24,8 +40,8 @@ const jsonLd = [
 ---
 
 <BaseLayout
-  title="全部词条｜日本流行語ミニ辞典"
-  description={`日本流行语辞典的全部 ${words.length} 个词条入口，按五十音行分组；点进去看该行词条，附假名、中文网络语对照、年代与语感。`}
+  title={`全部词条（共 ${words.length} 词·按五十音行分组）｜日本流行語ミニ辞典`}
+  description={`日本流行语辞典全部 ${words.length} 个词条，按五十音行分组，每页 ${PAGE_SIZE} 条。本页收录${rangeLabel}的 ${entries.length} 个词条（${rangeText} / 共 ${meta.total} 词，第 ${page}/${wordPageTotal} 页），附假名、中文对照与年代。`}
   canonicalPath="/words/"
   current="words"
   jsonLd={jsonLd}
@@ -36,37 +52,54 @@ const jsonLd = [
     <p class="page-eyebrow">全量索引</p>
     <h1>全部词条</h1>
     <p class="page-lead">
-      共 {words.length} 个词条，按五十音行分组。先选一行，再点具体词条看释义、例文和出处；也可以直接搜。
+      共 {words.length} 个词条，按五十音行分组、每页 {PAGE_SIZE} 条。先选一行，或直接翻页；点具体词条看释义、例文和出处。
     </p>
-    <p class="page-count">共 {words.length} 词</p>
+    <p class="page-count">
+      共 {words.length} 词 · 第 {page}/{wordPageTotal} 页 · 本页 {entries.length} 条
+    </p>
   </header>
 
   <SearchBox />
 
-  <section class="section kana-index-section" aria-labelledby="kana-index-title">
+  <KanaRowIndex rows={wordRows} compact />
+
+  <section class="word-list" aria-labelledby="word-list-title">
     <div class="section-head">
-      <h2 id="kana-index-title">按五十音行进入</h2>
-      <span class="section-kicker">{groups.length} 行</span>
+      <h2 id="word-list-title">词条列表</h2>
+      <span class="section-kicker">{rangeLabel} · {rangeText} / {meta.total}</span>
     </div>
-    <ul class="kana-index-grid">
-      {groups.map((group) => (
-        <li>
-          <a class="kana-entry-card" href={withBase(kanaPath(group.row.slug))}>
-            <span class="kana-entry-head">
-              <span class="kana-entry-label" lang="ja">{group.row.label}</span>
-              <span class="kana-entry-count">{group.entries.length} 词</span>
-            </span>
-            <span class="kana-entry-samples">
-              {group.entries.slice(0, 3).map((word) => (
-                <span class="kana-sample" lang="ja">{word.word}</span>
-              ))}
-            </span>
-            <span class="kana-entry-arrow">查看这一行 →</span>
+
+    {groups.map((group) => (
+      <section
+        class="kana-section"
+        id={`kana-${group.row.slug}`}
+        aria-labelledby={`kana-${group.row.slug}-title`}
+      >
+        <div class="kana-section-head">
+          <h3 class="kana-section-title" id={`kana-${group.row.slug}-title`}>
+            <span lang="ja">{group.row.label}</span>
+            {group.continued && <span class="kana-section-cont">（续）</span>}
+          </h3>
+          <a class="kana-section-link" href={withBase(kanaPath(group.row.slug))}>
+            该行全部 {(rowInfo.get(group.row.slug)?.entries.length ?? group.entries.length)} 词 →
           </a>
-        </li>
-      ))}
-    </ul>
+        </div>
+        <ul class="word-grid">
+          {group.entries.map((word) => <WordCard word={word} />)}
+        </ul>
+      </section>
+    ))}
   </section>
+
+  <Pagination
+    current={page}
+    total={wordPageTotal}
+    hrefFor={wordPagePath}
+    ariaLabel="全部词条分页"
+    summary={`第 ${page} / ${wordPageTotal} 页 · 每页 ${PAGE_SIZE} 条`}
+  />
+
+  <KanaRowIndex rows={wordRows} />
 
   <p class="source-note">
     想按分类或年代找？也可以从<a href={withBase('/#categories')}>分类</a>、<a href={withBase('/era/')}>年代</a>或<a href={withBase('/hot/')}>热度榜</a>进入。

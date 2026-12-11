@@ -1,0 +1,67 @@
+---
+import { withBase } from '../lib/site.js';
+import { kanaPath } from '../lib/kana.js';
+import { pagerPath } from '../lib/pagination.js';
+
+// rows: [{ row, entries, pages }] — 五十音行ごとの件数と、行内のページ番号リンク。
+// compact: 一覧ページ上部の「行だけ」のジャンプナビ（サンプル・ページ番号は出さない）。
+const { rows = [], currentRow = '', currentPage = 0, compact = false } = Astro.props;
+---
+
+{compact ? (
+  <nav class="kana-jump" aria-label="按五十音行跳转">
+    {rows.map(({ row, entries }) => (
+      <a
+        class:list={['kana-jump-link', { current: currentRow === row.slug }]}
+        href={withBase(kanaPath(row.slug))}
+        aria-current={currentRow === row.slug && currentPage === 1 ? 'page' : undefined}
+      >
+        <span lang="ja">{row.label}</span>
+        <span class="kana-jump-count">{entries.length}</span>
+      </a>
+    ))}
+  </nav>
+) : (
+  <section class="row-index" aria-labelledby="row-index-title">
+    <div class="section-head">
+      <h2 id="row-index-title">按五十音行 · 行内索引</h2>
+      <span class="section-kicker">{rows.length} 行</span>
+    </div>
+    <ul class="kana-index-grid">
+      {rows.map(({ row, entries, pages }) => (
+        <li class="kana-entry-card row-entry-card" style={`--row-count:${entries.length}`}>
+          <a
+            class="kana-entry-head"
+            href={withBase(kanaPath(row.slug))}
+            aria-current={currentRow === row.slug && currentPage === 1 ? 'page' : undefined}
+          >
+            <span class="kana-entry-label" lang="ja">{row.label}</span>
+            <span class="kana-entry-count">{entries.length} 词</span>
+          </a>
+          <span class="kana-entry-samples">
+            {entries.slice(0, 3).map((word) => (
+              <span class="kana-sample" lang="ja">{word.word}</span>
+            ))}
+          </span>
+          {pages > 1 ? (
+            <span class="row-index-pages" aria-label={`${row.label} 行内分页`}>
+              {Array.from({ length: pages }, (_, index) => index + 1).map((page) =>
+                currentRow === row.slug && currentPage === page ? (
+                  <span class="row-index-page current" aria-current="page">{page}</span>
+                ) : (
+                  <a
+                    class="row-index-page"
+                    href={withBase(pagerPath(kanaPath(row.slug), page))}
+                    aria-label={`${row.label} 第 ${page} 页`}
+                  >{page}</a>
+                )
+              )}
+            </span>
+          ) : (
+            <a class="row-index-page" href={withBase(kanaPath(row.slug))}>进入</a>
+          )}
+        </li>
+      ))}
+    </ul>
+  </section>
+)}

@@ -1,9 +1,8 @@
 ---
-import Breadcrumbs from '../../components/Breadcrumbs.astro';
-import BaseLayout from '../../layouts/BaseLayout.astro';
-import WordCard from '../../components/WordCard.astro';
+import WordListPage from '../../components/WordListPage.astro';
 import { absoluteUrl, BUILD_DATE, withBase } from '../../lib/site.js';
 import { ERAS, eraPath } from '../../lib/eras.js';
+import { PAGE_SIZE, pagerPath, paginate } from '../../lib/pagination.js';
 import { wordsByEra } from '../../lib/words.js';
 
 export function getStaticPaths() {
@@ -15,14 +14,21 @@ export function getStaticPaths() {
 
 const { era } = Astro.props;
 const entries = wordsByEra(era.slug);
+const pages = paginate(entries);
+const totalPages = pages.length;
+const page = 1;
+const shown = pages[0] ?? [];
 const isEmpty = entries.length === 0;
+const to = shown.length;
 
 const title = isEmpty
   ? `${era.name}の流行語（収録中）｜日本流行語ミニ辞典`
-  : `${era.name}の流行語｜日本流行語ミニ辞典`;
+  : totalPages > 1
+    ? `${era.name}の流行語（1/${totalPages}ページ）｜日本流行語ミニ辞典`
+    : `${era.name}の流行語｜日本流行語ミニ辞典`;
 const description = isEmpty
   ? `${era.name}的流行语正在收录中。可以先浏览 2010s 与 2020s 年代页。`
-  : `${era.name}（${era.slug}）的日本流行语词条，共 ${entries.length} 个。附日文原词、读音、中文意思与出处。`;
+  : `${era.name}（${era.slug}）的日本流行语词条，共 ${entries.length} 个。第 ${page} 页收录第 1〜${to} 个，附日文原词、读音、中文意思与出处。`;
 const robots = isEmpty ? 'noindex, follow' : 'index, follow';
 
 const jsonLd = [
@@ -35,30 +41,36 @@ const jsonLd = [
     ],
   },
 ];
+
+const pager =
+  totalPages > 1
+    ? {
+        current: page,
+        total: totalPages,
+        hrefFor: (target) => pagerPath(eraPath(era.slug), target),
+        ariaLabel: `${era.name} 分页`,
+        summary: `第 ${page} / ${totalPages} 页 · 每页 ${PAGE_SIZE} 条`,
+      }
+    : null;
 ---
 
-<BaseLayout
+<WordListPage
   title={title}
   description={description}
   canonicalPath={eraPath(era.slug)}
-  current={era.slug === '2026' ? '2026' : 'words'}
   robots={robots}
   jsonLd={jsonLd}
+  current={era.slug === '2026' ? '2026' : 'words'}
+  breadcrumbItems={[{ label: '首页', path: '/' }, { label: era.name }]}
+  eyebrow={`${era.label} · 年代`}
+  heading={`${era.name}的流行语`}
+  headingSub={totalPages > 1 ? `1 / ${totalPages} 页` : ''}
+  lead={era.feature}
+  countText={isEmpty ? '正在收录中' : `共 ${entries.length} 个词条 · 第 ${page}/${totalPages} 页`}
+  entries={shown}
+  pager={pager}
 >
-  <Breadcrumbs items={[{ label: '首页', path: '/' }, { label: era.name }]} />
-
-  <header class="page-header">
-    <p class="page-eyebrow">{era.label} · 年代</p>
-    <h1>{era.name}的流行语</h1>
-    <p class="page-lead">{era.feature}</p>
-    <p class="page-count">{isEmpty ? '正在收录中' : `共 ${entries.length} 个词条`}</p>
-  </header>
-
-  {entries.length > 0 ? (
-    <ul class="word-grid">
-      {entries.map((word) => <WordCard word={word} />)}
-    </ul>
-  ) : (
+  <Fragment slot="empty">
     <div class="empty-state">
       <p>{era.name}的流行语正在收录中。</p>
       <p class="small muted">可以先看看这两个年代：</p>
@@ -67,7 +79,7 @@ const jsonLd = [
         <a class="era-nav-link" href={withBase(eraPath('2020s'))}>2020s · 2020 年代</a>
       </nav>
     </div>
-  )}
+  </Fragment>
 
   <nav class="era-nav" aria-label="年代">
     {ERAS.map((item) => (
@@ -87,4 +99,4 @@ const jsonLd = [
   )}
 
   <p class="page-updated">最后更新：{BUILD_DATE}</p>
-</BaseLayout>
+</WordListPage>

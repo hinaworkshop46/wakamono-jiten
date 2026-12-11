@@ -1,0 +1,58 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Breadcrumbs from './Breadcrumbs.astro';
+import Pagination from './Pagination.astro';
+import WordCard from './WordCard.astro';
+
+// 分類・年代・五十音行など「一覧ページ」の共通骨格。
+// ページ情報・canonical・JSON-LD は呼び出し側が渡す（各ページ固有のタイトルと説明を保つ）。
+const {
+  title,
+  description,
+  canonicalPath,
+  robots = 'index, follow',
+  jsonLd = [],
+  breadcrumbItems = [],
+  eyebrow = '',
+  heading = '',
+  headingSub = '',
+  lead = '',
+  countText = '',
+  entries = [],
+  pager = null,
+  current = 'words',
+} = Astro.props;
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  canonicalPath={canonicalPath}
+  current={current}
+  robots={robots}
+  jsonLd={jsonLd}
+>
+  <Breadcrumbs items={breadcrumbItems} />
+
+  <header class="page-header">
+    <p class="page-eyebrow">{eyebrow}</p>
+    <h1>
+      {heading}
+      {headingSub && <span class="h1-sub">{headingSub}</span>}
+    </h1>
+    <p class="page-lead">{lead}</p>
+    <p class="page-count">{countText}</p>
+  </header>
+
+  {entries.length > 0 ? (
+    <ul class="word-grid">
+      {entries.map((word) => <WordCard word={word} />)}
+    </ul>
+  ) : (
+    <slot name="empty" />
+  )}
+
+  {pager && pager.total > 1 && <Pagination {...pager} />}
+
+  <slot />
+</BaseLayout>

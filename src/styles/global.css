@@ -594,17 +594,6 @@ main {
   color: var(--text);
 }
 
-.today-card::after {
-  content: "🎀";
-  position: absolute;
-  top: 16px;
-  right: 18px;
-  font-size: 1.5rem;
-  line-height: 1;
-  opacity: 0.9;
-  pointer-events: none;
-}
-
 .today-main,
 .today-side {
   display: flex;
@@ -2514,10 +2503,6 @@ body {
   border-color: color-mix(in srgb, var(--coral) 26%, var(--border));
 }
 
-.today-card::after {
-  content: none;
-}
-
 .today-label {
   display: inline-flex;
   align-items: center;
@@ -2951,9 +2936,420 @@ body {
     font-size: 0.94rem;
   }
 }
+/* --------------------------------------------------------------------------
+   Scale additions: pagination / row index / neighbor links
+   -------------------------------------------------------------------------- */
+
+.section-note {
+  margin: -4px 0 16px;
+  font-size: 0.84rem;
+  line-height: 1.7;
+  color: var(--muted);
+}
+
+/* pager */
+
+.pager {
+  margin: 30px 0 10px;
+  padding: 16px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.pager-summary {
+  margin: 0 0 12px;
+  text-align: center;
+  font-size: 0.78rem;
+  color: var(--muted);
+}
+
+.pager-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.pager-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  min-height: 44px;
+  padding: 0 15px;
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-pill);
+  color: var(--text);
+  font-size: 0.84rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: border-color 0.15s ease, color 0.15s ease;
+}
+
+.pager-btn:hover {
+  border-color: var(--coral);
+  color: var(--coral-deep);
+}
+
+.pager-btn.is-disabled {
+  opacity: 0.42;
+  font-weight: 400;
+}
+
+.pager-pages {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.pager-page {
+  display: inline-grid;
+  place-items: center;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0 8px;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  background: var(--surface);
+  color: var(--text);
+  font-size: 0.84rem;
+  text-decoration: none;
+}
+
+a.pager-page:hover {
+  border-color: var(--coral);
+  color: var(--coral-deep);
+}
+
+.pager-page.current {
+  background: var(--coral-tint);
+  border-color: var(--coral);
+  color: var(--coral-ink);
+  font-weight: 700;
+}
+
+.pager-gap {
+  padding: 0 2px;
+  color: var(--faint);
+}
+
+/* kana row index (cards with in-row page links) */
+
+.row-index {
+  margin-block: 24px 8px;
+}
+
+.row-entry-card {
+  gap: 10px;
+}
+
+.row-entry-card:hover {
+  transform: none;
+  border-color: var(--border-strong);
+  box-shadow: var(--shadow);
+}
+
+.row-entry-card .kana-entry-head {
+  color: inherit;
+  text-decoration: none;
+  border-radius: 10px;
+}
+
+.row-entry-card .kana-entry-head:hover {
+  color: var(--coral-deep);
+}
+
+.row-index-pages {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px;
+  margin-top: auto;
+  padding-top: 4px;
+  border-top: 1px dashed var(--border);
+}
+
+.row-index-pages::before {
+  content: "页";
+  margin-right: 2px;
+  font-size: 0.7rem;
+  color: var(--faint);
+}
+
+.row-index-page {
+  display: inline-grid;
+  place-items: center;
+  min-width: 32px;
+  min-height: 32px;
+  padding: 0 6px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--surface);
+  color: var(--muted);
+  font-size: 0.74rem;
+  text-decoration: none;
+}
+
+a.row-index-page:hover {
+  border-color: var(--coral);
+  color: var(--coral-deep);
+}
+
+.row-index-page.current {
+  background: var(--coral-tint);
+  border-color: var(--coral);
+  color: var(--coral-ink);
+  font-weight: 700;
+}
+
+/* grouped word listing */
+
+.word-list {
+  margin-top: 26px;
+}
+
+.kana-section {
+  margin-top: 26px;
+  scroll-margin-top: 86px;
+}
+
+.kana-section:first-of-type {
+  margin-top: 6px;
+}
+
+.kana-section-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 6px 12px;
+  margin-bottom: 12px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--border);
+}
+
+.kana-section-title {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  margin: 0;
+  font-family: var(--font-round);
+  font-size: 1.18rem;
+  letter-spacing: 0.03em;
+}
+
+.kana-section-cont {
+  font-family: var(--font-sans);
+  font-size: 0.72rem;
+  font-weight: 400;
+  color: var(--muted);
+}
+
+.kana-section-link {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--coral-ink);
+  text-decoration: none;
+}
+
+.kana-section-link:hover {
+  text-decoration: underline;
+}
+
+/* word-page neighbors */
+
+.neighbor-group {
+  margin-top: 16px;
+}
+
+.neighbor-group:first-of-type {
+  margin-top: 6px;
+}
+
+.kana-neighbors {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.kana-neighbor {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-height: 44px;
+  padding: 12px 16px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  color: var(--text);
+  text-decoration: none;
+  transition: border-color 0.15s ease, transform 0.15s ease;
+}
+
+a.kana-neighbor:hover {
+  transform: translateY(-1px);
+  border-color: var(--coral);
+  color: var(--text);
+}
+
+.kana-neighbor.is-empty {
+  justify-content: center;
+  border-style: dashed;
+  box-shadow: none;
+  color: var(--muted);
+  font-size: 0.82rem;
+}
+
+.kana-neighbor-label {
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: var(--muted);
+}
+
+.kana-neighbor-word {
+  font-family: var(--font-round);
+  font-size: 1.08rem;
+  font-weight: 700;
+}
+
+.kana-neighbor-kana {
+  font-size: 0.72rem;
+  color: var(--muted);
+}
+
+@media (max-width: 480px) {
+  .kana-neighbors {
+    grid-template-columns: 1fr;
+  }
+
+  .pager {
+    padding: 12px;
+  }
+
+  .pager-btn {
+    padding-inline: 12px;
+  }
+
+  .pager-page {
+    min-width: 40px;
+    min-height: 40px;
+  }
+}
+
+/* compact kana jump nav (top of /words/ pages) */
+
+.kana-jump {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 18px 0 4px;
+}
+
+.kana-jump-link {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 4px;
+  min-height: 40px;
+  padding: 0 13px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-pill);
+  color: var(--text);
+  font-size: 0.84rem;
+  text-decoration: none;
+  transition: border-color 0.15s ease, color 0.15s ease;
+}
+
+.kana-jump-link:hover {
+  border-color: var(--coral);
+  color: var(--coral-deep);
+}
+
+.kana-jump-link.current {
+  border-color: var(--coral);
+  background: var(--coral-tint);
+  color: var(--coral-ink);
+}
+
+.kana-jump-count {
+  font-size: 0.68rem;
+  color: var(--muted);
+}
+
+/* keep the row index compact on narrow screens */
+
+@media (max-width: 559px) {
+  .row-index .kana-index-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+  }
+
+  .row-entry-card {
+    padding: 12px;
+    gap: 6px;
+  }
+
+  .row-entry-card .kana-entry-label {
+    font-size: 1.1rem;
+  }
+
+  .row-entry-card .kana-entry-count {
+    padding: 1px 7px;
+    font-size: 0.68rem;
+  }
+
+  .row-entry-card .kana-entry-samples {
+    display: none;
+  }
+
+  .row-index-pages {
+    border-top: 0;
+    padding-top: 0;
+  }
+
+  .row-index-page {
+    min-width: 32px;
+    min-height: 32px;
+    font-size: 0.68rem;
+  }
+}
 
 @media (max-width: 679px) {
   .example-stack {
     padding-inline: 10px;
   }
+}
+
+/* 分页 / 五十音跳转：保留状态差异，但不用彩色底块 */
+.pager-btn:hover,
+a.pager-page:hover,
+a.row-index-page:hover,
+a.kana-neighbor:hover,
+.kana-jump-link:hover,
+.row-entry-card .kana-entry-head:hover {
+  border-color: var(--border-strong);
+  color: var(--text);
+}
+
+.pager-page.current,
+.row-index-page.current,
+.kana-jump-link.current {
+  background: var(--surface-alt);
+  border-color: var(--text);
+  color: var(--text);
+}
+
+.kana-section-link {
+  color: var(--text);
 }
