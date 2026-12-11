@@ -1,16 +1,15 @@
 {
-  "generatedAt": "2026-12-11T13:31:24.987Z",
+  "generatedAt": "2026-12-11T13:36:18.811Z",
   "summary": {
-    "checked": 552,
+    "checked": 542,
     "failed": 0,
     "passRate": 1,
-    "lowSupportSignal": 205,
+    "lowSupportSignal": 204,
     "verdictsProvided": false
   },
   "failures": [],
   "lowSupportSignal": [
     "takenokozoku",
-    "dankainosedai",
     "fukeru",
     "wazatoraman",
     "sodaigomi",

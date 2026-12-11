@@ -1,12 +1,17 @@
 #!/usr/bin/env node
 /**
- * 全库准入筛查：按「只收若者言葉/ネット用語/SNS語/JK語/年度流行語；作品/人物可收但标 scope」
- * 的规则，给每条词一个 verdict（slang / work / person / general）和理由。
+ * 全库准入判定：slang / work / person / general。
  *
- * 输出 scripts/scope-review.json。general 条目应在数据里删除，或标 scope=general 且不生成词条页。
- * 本脚本只读，不修改 words.json；删除/标注由人工或修复脚本完成。
+ * 规则（协调者 2026-12）:
+ *  - slang: 若者言葉・俗語・ネット用語・SNS語・JK語・年度流行語・ミーム
+ *  - work / person: 作品名・角色名・艺人名，收但标 scope，且不放入感情/关系分类
+ *  - general: 一般名詞・一般動詞・慣用句・社会用語（団塊の世代、赤点、学祭、顰蹙、猫を被る 等）
+ *  - 边界：1980s ギャル語源、制服/学校語、業界隠語即使字面普通也属 slang
+ *
+ * 输出 scripts/scope-review.json：
+ *   word / slug / currentCategories / verdict / basis / recommendation / present
  */
-import { existsSync, readFileSync, writeFileSync } from 'node:fs';
+import { readFileSync, writeFileSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -15,67 +20,103 @@ const ROOT = resolve(__dirname, '..');
 const DATA = resolve(ROOT, 'src/data/words.json');
 const OUT = resolve(__dirname, 'scope-review.json');
 
-// 已确认的普通词/一般惯用句：不是若者語、ネット語、年度流行語，也不是作品/人物。
+// 已判定 general、并从 words.json 删除的条目。保留在这里作为审计记录。
 const GENERAL = new Map([
-  ['nekowokaburu', '「猫を被る」是普通惯用句，不是流行语。'],
-  ['komike', 'コミケ是 1975 年起的一般同人展会简称，不是年度流行语。'],
-  ['soccer', 'サッカー是普通名词，不是流行语。'],
-  ['kanshasai', '感謝祭是美国/加拿大的普通节日词，不是日本流行语。'],
+  ['nekowokaburu', ['猫を被る', '一般慣用句（first_seen 1900年頃），不是流行语']],
+  ['komike', ['コミケ', '一般同人展会简称（1975 年起），不是年度流行语']],
+  ['kanshasai', ['感謝祭', '美国/加拿大普通节日词，不是日本流行语']],
+  ['dankainosedai', ['団塊の世代', '普通人口世代称呼（社会用語）']],
+  ['aikata', ['相方', '普通名词（搭档/另一半），非若者語']],
+  ['akaten', ['赤点', '普通学校用语（不及格分）']],
+  ['gakusai', ['学祭', '普通校园简称（学园祭）']],
+  ['hinshuku', ['顰蹙', '普通书面词（皱眉/招人反感）']],
+  ['mukatsuku', ['むかつく', '普通口语动词（生气/不爽）']],
+  ['jukujo', ['熟女', '普通成人词（成熟女性）']],
+  ['ameyoko', ['アメ横', '地名/商店街名，不是流行语']],
+  ['kanpe', ['カンペ', '普通业界简称（提词板/小抄）']],
+  ['kateinaibekkyo', ['家庭内別居', '社会/婚姻用语，不是若者語']],
+  ['jijitsukon', ['事実婚', '法律/社会用语，不是流行语']],
+  ['shikon', ['試婚', '社会/婚恋用语，不是流行语']],
+  ['kaikon', ['開婚', '社会/婚恋用语，不是流行语']],
+  ['soccer', ['サッカー', '普通名词，不是流行语']],
 ]);
 
-const WORK = new Set([
-  'chiikawa','choukaguyahime','hiroaka','kuresin','rocket-dan','doramakuin','bakuretsu',
-  'bakuretsu-aishiteru','shanhaiganidansu','chikinbanana','mosi-mosi','earopikurusu','yes-tokyo','nantokanare',
-]);
-const PERSON = new Set(['darvish','murakamisama','shootaimu','futiififutii']);
+const REMOVED_CATEGORIES = {
+  nekowokaburu: ['relation', 'emotion'],
+  komike: ['sns'],
+  kanshasai: ['relation'],
+  dankainosedai: ['relation'],
+  aikata: ['relation'],
+  akaten: ['relation'],
+  gakusai: ['relation'],
+  hinshuku: ['emotion'],
+  mukatsuku: ['emotion'],
+  jukujo: ['relation'],
+  ameyoko: ['relation'],
+  kanpe: ['relation'],
+  kateinaibekkyo: ['relation'],
+  jijitsukon: ['relation'],
+  shikon: ['relation'],
+  kaikon: ['relation'],
+};
 
-const SLANG_MARKERS = /(2026|流行語|流行语|SNS|ネット|ネットスラング|若者|JK|JC|ギャル|コギャル|俗語|略語|造語|ミーム|TikTok|インスタ|Twitter|X|ブログ|掲示板|動画|推し活|アイドル|オタク|不良|ヤンキー|新語|時事|流行|死語|定番|年度|バズ|SNS語|ネット語)/i;
+const SLANG_MARKERS = /(若者|俗語|ネット|SNS|JK|JC|ギャル|コギャル|ミーム|TikTok|インスタ|Twitter|X|ブログ|掲示板|動画|推し|アイドル|オタク|不良|ヤンキー|新語|流行語|流行|死語|定番|バズ|年度|業界|隠語|略語|造語|合成語|和製英語|カタカナ語|顔文字|擬音|方言|学校|学生|制服|恋愛|婚活|キャバ|ホスト|ゲーム|アニメ|漫画|曲|歌詞|ダンス)/i;
 
-const words = JSON.parse(readFileSync(DATA, 'utf8'));
+function hostOf(url) {
+  try { return new URL(url).host.replace(/^www\./, ''); } catch { return '(invalid)'; }
+}
+
+const words = readJson(DATA);
 const entries = [];
 const counts = { slang: 0, work: 0, person: 0, general: 0 };
-const removed = [];
 
-for (const [slug, reason] of GENERAL) {
-  const word = words.find((entry) => entry.slug === slug);
-  if (!word) {
-    removed.push({ slug, word: null, verdict: 'general', reason, present: false });
-    continue;
-  }
+function readJson(path) { return JSON.parse(readFileSync(path, 'utf8')); }
+
+for (const [slug, [word, reason]] of GENERAL) {
+  const current = words.find((entry) => entry.slug === slug);
   entries.push({
-    word: word.word,
+    word: current?.word ?? word,
     slug,
-    currentCategories: word.categories ?? [],
+    currentCategories: current?.categories ?? REMOVED_CATEGORIES[slug] ?? null,
     verdict: 'general',
-    reason,
-    present: true,
+    basis: reason,
+    recommendation: 'delete',
+    present: Boolean(current),
   });
   counts.general += 1;
 }
 
 for (const word of words) {
   if (GENERAL.has(word.slug)) continue;
+  const tags = (word.tags ?? []).join(' ');
+  const source = hostOf(word.sourceUrl);
+  const basis = `source: ${source}; first_seen: ${word.first_seen}; tags: ${tags || '(none)'}`;
+
   let verdict = 'slang';
-  let reason = 'zokugo/原田英语流行语来源，含若者語/ネット語/年度流行語/圈层语标记';
-  if (word.scope === 'work' || WORK.has(word.slug)) {
+  let recommendation = 'keep';
+  let reason = basis;
+  if (word.scope === 'work') {
     verdict = 'work';
-    reason = '作品名/角色名/曲名，按 scope=work 收录';
-  } else if (word.scope === 'person' || PERSON.has(word.slug)) {
+    recommendation = 'mark';
+    reason = `scope=work; ${basis}`;
+  } else if (word.scope === 'person') {
     verdict = 'person';
-    reason = '艺人/选手等特定人物，按 scope=person 收录';
+    recommendation = 'mark';
+    reason = `scope=person; ${basis}`;
   } else if (word.scope === 'general') {
     verdict = 'general';
-    reason = '数据里标了 scope=general';
-  } else if (!SLANG_MARKERS.test(`${word.word} ${word.meaning_ja} ${word.nuance} ${(word.tags ?? []).join(' ')}`)) {
-    // 没有 slang 标记也不直接判 general，避免误删 1990s 流行语；默认 slang，理由写弱信号。
-    reason = '缺少显式 slang 标记，但来源为俗语辞典/原田英语；保守判 slang，建议人工复核';
+    recommendation = 'delete';
+    reason = `scope=general; ${basis}`;
+  } else if (!SLANG_MARKERS.test(`${word.word} ${word.meaning_ja} ${word.nuance} ${tags}`)) {
+    reason = `弱い slang 信号（无显式标记，但来源为俗语词典/原田英语）; ${basis}`;
   }
   entries.push({
     word: word.word,
     slug: word.slug,
     currentCategories: word.categories ?? [],
     verdict,
-    reason,
+    basis: reason,
+    recommendation,
     present: true,
   });
   counts[verdict] += 1;
@@ -83,12 +124,13 @@ for (const word of words) {
 
 const payload = {
   generatedAt: new Date().toISOString(),
-  criteria: '只收若者言葉/ネット用語/SNS語/JK語/年度流行語；作品/人物可收但标 scope；普通词/一般惯用句判 general',
+  criteria: 'slang=若者/俗語/ネット/SNS/JK/年度流行語/ミーム；work/person=作品/人物并标 scope；general=普通词/惯用句/社会用语，不收',
   total: entries.length,
+  currentTotal: words.length,
   counts,
-  removed,
+  removed: entries.filter((entry) => !entry.present).map((entry) => entry.slug),
   entries: entries.sort((a, b) => a.verdict.localeCompare(b.verdict) || a.slug.localeCompare(b.slug)),
 };
 writeFileSync(OUT, `${JSON.stringify(payload, null, 2)}\n`, 'utf8');
-console.log(`scope-review: ${payload.total} 条 → ${OUT}`);
-console.log(`  slang ${counts.slang} / work ${counts.work} / person ${counts.person} / general ${counts.general}`);
+console.log(`scope-review: ${entries.length} rows (current ${words.length}) → ${OUT}`);
+console.log(`  slang ${counts.slang} / work ${counts.work} / person ${counts.person} / general ${counts.general} (removed ${payload.removed.length})`);

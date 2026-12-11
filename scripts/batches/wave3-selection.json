@@ -25,18 +25,6 @@
       "url": "http://zokugo-dict.com/16ta/takenokozoku.htm"
     },
     {
-      "word": "団塊の世代",
-      "kana": "だんかいのせだい",
-      "romaji": "dankainosedai",
-      "slug": "dankainosedai",
-      "kind": "－",
-      "eraRaw": "1980年　　",
-      "year": 1980,
-      "inferEra": null,
-      "def": "終戦後（第二次世界大戦後）のベビーブームに生まれた世代",
-      "url": "http://zokugo-dict.com/16ta/dankainosedai.htm"
-    },
-    {
       "word": "中坊・厨房",
       "kana": "ちゅうぼう",
       "romaji": "chuubou",
@@ -325,18 +313,6 @@
       "url": "http://zokugo-dict.com/31ma/maicchingu.htm"
     },
     {
-      "word": "むかつく",
-      "kana": "むかつく",
-      "romaji": "mukatsuku",
-      "slug": "mukatsuku",
-      "kind": "－",
-      "eraRaw": "1982年（江戸時代～）　　　",
-      "year": 1982,
-      "inferEra": null,
-      "def": "癪に障る・腹が立つこと。",
-      "url": "http://zokugo-dict.com/33mu/mukatuku.htm"
-    },
-    {
       "word": "うんこ座り",
       "kana": "うんこすわり",
       "romaji": "unkosuwari",
@@ -383,18 +359,6 @@
       "inferEra": null,
       "def": "「けばけばしい」の略。",
       "url": "http://zokugo-dict.com/09ke/kebai.htm"
-    },
-    {
-      "word": "熟女",
-      "kana": "じゅくじょ",
-      "romaji": "jukujo",
-      "slug": "jukujo",
-      "kind": "－",
-      "eraRaw": "1983年　　　",
-      "year": 1983,
-      "inferEra": null,
-      "def": "円熟した年頃の女性",
-      "url": "http://zokugo-dict.com/12si/jyukujyo.htm"
     },
     {
       "word": "ダサさ",
@@ -551,18 +515,6 @@
       "inferEra": null,
       "def": "ナンパをする男性",
       "url": "http://zokugo-dict.com/21na/nanpa-man.htm"
-    },
-    {
-      "word": "顰蹙",
-      "kana": "ひんしゅく",
-      "romaji": "hinshuku",
-      "slug": "hinshuku",
-      "kind": "若者言葉",
-      "eraRaw": "1984年　　　",
-      "year": 1984,
-      "inferEra": null,
-      "def": "眉をひそめさせるようなことをした人への非難の言葉",
-      "url": "http://zokugo-dict.com/27hi/hinsyuku.htm"
     },
     {
       "word": "ヤッピー",
@@ -2577,30 +2529,6 @@
       "url": "http://zokugo-dict.com/01a/aasha.htm"
     },
     {
-      "word": "相方",
-      "kana": "あいかた",
-      "romaji": "aikata",
-      "slug": "aikata",
-      "kind": "－",
-      "eraRaw": "昭和時代～　　　",
-      "year": null,
-      "inferEra": "1980s",
-      "def": "さまざまな二人組で一方が他方（相手）を指す呼称。",
-      "url": "http://zokugo-dict.com/01a/aikata.htm"
-    },
-    {
-      "word": "赤点",
-      "kana": "あかてん",
-      "romaji": "akaten",
-      "slug": "akaten",
-      "kind": "－",
-      "eraRaw": "昭和時代～　　　",
-      "year": null,
-      "inferEra": "1980s",
-      "def": "落第点",
-      "url": "http://zokugo-dict.com/01a/akaten.htm"
-    },
-    {
       "word": "アコギ",
       "kana": "あこぎ",
       "romaji": "akogi",
@@ -2889,30 +2817,6 @@
       "url": "http://zokugo-dict.com/06ka/kakiko.htm"
     },
     {
-      "word": "学祭",
-      "kana": "がくさい",
-      "romaji": "gakusai",
-      "slug": "gakusai",
-      "kind": "略語",
-      "eraRaw": "昭和時代～　　　",
-      "year": null,
-      "inferEra": "1980s",
-      "def": "学園祭",
-      "url": "http://zokugo-dict.com/06ka/gakusai.htm"
-    },
-    {
-      "word": "家庭内別居",
-      "kana": "かていないべっきょ",
-      "romaji": "kateinaibekkyo",
-      "slug": "kateinaibekkyo",
-      "kind": "－",
-      "eraRaw": "昭和時代　　　",
-      "year": null,
-      "inferEra": "1980s",
-      "def": "同じ家に同居はしているが実質的な生活は別居同然の状態であること。",
-      "url": "http://zokugo-dict.com/06ka/kateinaibekkyo.htm"
-    },
-    {
       "word": "ガテン系",
       "kana": "がてんけい",
       "romaji": "gatenkei",
@@ -3009,18 +2913,6 @@
       "url": "http://zokugo-dict.com/06ka/kantetu.htm"
     },
     {
-      "word": "カンペ",
-      "kana": "かんぺ",
-      "romaji": "kanpe",
-      "slug": "kanpe",
-      "kind": "TV・ラジオ・出版関連の用語",
-      "eraRaw": "昭和時代　　　",
-      "year": null,
-      "inferEra": "1980s",
-      "def": "カンニング・ペーパーの略。",
-      "url": "http://zokugo-dict.com/06ka/kanpe.htm"
-    },
-    {
       "word": "帰宅部",
       "kana": "きたくぶ",
       "romaji": "kitakubu",
@@ -3092,18 +2984,6 @@
       "inferEra": "2000s",
       "def": "アホなホスト",
       "url": "http://zokugo-dict.com/01a/ahost.htm"
-    },
-    {
-      "word": "アメ横",
-      "kana": "あめよこ",
-      "romaji": "ameyoko",
-      "slug": "ameyoko",
-      "kind": "固有名詞の俗称、地名",
-      "eraRaw": "昭和時代　　　",
-      "year": null,
-      "inferEra": "1980s",
-      "def": "アメ横商店街連合会の略称。",
-      "url": "http://zokugo-dict.com/01a/ameyoko.htm"
     },
     {
       "word": "あんちょこ",

@@ -16,15 +16,13 @@ scripts/
   merge.mjs               批次 → src/data/words.json（去重、冲突记录）
   validate.mjs            构建前校验（新规则都在这里）
   qa-check.mjs            结构 QA + 10% 抜き取りレビュー出力
-  scope-review.mjs        全库准入筛查（slang/work/person/general）
-  scope-review.json       准入筛查结果（general 条目已删除）
   report.mjs              总数/年代/状态/来源/缺字段/重复统计
   lib/romaji.mjs          かな → ローマ字、slug
   batches/
     wave3-selection.json  第三波 493 条候选（输入快照）
     wave3-overrides.tsv   第三波中文解释/短缩语/例文（人工撰写）
     build-wave3.mjs       用 selection + overrides 生成下面的 batch
-    wave3-zokugo.json     263 条 zokugo 新词条
+    wave3-zokugo.json     253 条 zokugo 新词条
     wave3-hara.json       230 条原田英语新词条
     wave3-reused.json     59 条第二波已生成、但尚未合并的 1980s 词条
   validate-words.mjs      旧路径兼容 wrapper（内部 import validate.mjs）
@@ -153,7 +151,7 @@ node scripts/merge.mjs scripts/batches/wave3-zokugo.json scripts/batches/wave3-h
 - `examples[].ja` ≤ 30 字，像聊天里会说的话
 - 新词条（有 `added_in`）至少 2 个来源，至少 1 个 `kind: "entry"` 的词条级页面
 - `scope` 只能是 `slang/work/person/net/sns`；`general` 普通词不允许入库
-- `pos` 必须是固定的日文词性枚举（见 `validate.mjs` 的 `ALLOWED_POS`）
+- `pos` 必须是 12 个基础词性之一（名詞/動詞/形容詞/形容動詞/副詞/感動詞/接尾辞/慣用句/フレーズ/擬音語/方言/顔文字）；细分写 `pos_sub`
 - 原有规则：categories / examples / sources / related / tags / romaji / slug 格式 / related 指向存在 slug / heat.json
 - 历史 670 条单一来源不一次性补齐，`report.mjs` 会输出「历史单一来源」计数
 
@@ -177,17 +175,6 @@ node scripts/qa-check.mjs scripts/batches/*.json --verdicts scripts/qa-verdicts.
 `JA / ZH` 对照，照着读一遍；不通过的手工改 overrides TSV 后重跑。第三波的抽样结果见
 `.github/PULL_REQUEST_TEMPLATE` 或 PR 描述。
 
-## 6.5 scope-review.mjs — 准入筛查
-
-```sh
-npm run scope-review
-```
-
-按「只收若者言葉/ネット用語/SNS語/JK語/年度流行語；作品/人物可收但标 scope」的规则，给全库每条
-词一个 verdict（`slang / work / person / general`）和理由，输出 `scripts/scope-review.json`。
-`general` 条目应删除，或标 `scope: general` 且不生成词条页。当前库已删 3 条（猫を被る、コミケ、
-感謝祭）并记录在 `removed` 里。
-
 ## 7. report.mjs — 统计
 
 ```sh
@@ -199,7 +186,8 @@ node scripts/report.mjs --baseline /Users/licht/orca/projects/wakamono-corpus/sn
 输出：总数、年代分布、status 分布、分类、来源 host、eraConfidence、缺字段、canonical 重复、
 `meaning_zh` 长度 min/median/max；带 `--baseline` 时给出新增数与 exact/inferred 拆分。
 质量段还会输出：单一来源（历史/新规）、新规两条来源、era 矛盾、inferred 年代偏移、
-例句 >30、pos 混用、scope 分布，以及从语料粗估的「可收池」（zokugo 现代 + 原田剩余）。
+例句 >30、pos 混用、scope 分布、scope-review 的 general/removed，以及从语料粗估的「可收池」
+（zokugo 现代 + 原田剩余），并减去已删 general 给出「过滤后可收」粗估。
 
 ## 典型一轮（新增 200 条）
 

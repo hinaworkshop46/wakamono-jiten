@@ -130,7 +130,8 @@ word<TAB>meaning_zh<TAB>zh_equivalent<TAB>status<TAB>categories<TAB>nuance<TAB>e
   自动加 1 条索引来源并标 `sources[].kind = entry/index`；不要把榜单页当唯一来源。
 - **added_in**：builder 按 `--prefix` 自动写（如 `wave4`），validator 用它区分新规/历史来源要求。
 - **scope**：作品名/角色名标 `scope: "work"`，艺人/选手标 `scope: "person"`；普通名词/动词不收
-  （`scope: "general"` 会被 validate 拒绝）。
+  （`scope: "general"` 会被 validate 拒绝）。新词先跑 `npm run scope-review`，general 不进入 batch。
+- **pos**：只能写 12 个基础词性之一，细分放 `pos_sub`（例：`pos: "名詞", pos_sub: "略語"`）。
 - **罗马字**：默认由 kana 生成；纯缩写/英文/符号才写 `romaji_kind`，不要手填英文名
   （`darvish` 应为 `darubisshu`，`twidol` 应为 `tsuidoru`）。
 
@@ -238,7 +239,7 @@ ASTRO_TELEMETRY_DISABLED=1 npm run build
 
 ```sh
 ls dist/era/1980s/index.html dist/era/1990s/index.html
-grep -o '1,227' dist/index.html | head
+grep -o '1,211' dist/index.html | head
 ```
 
 > 不要改 `src/pages/words/index.astro` 的分页/搜索索引结构（另一个 worker 的分支）。

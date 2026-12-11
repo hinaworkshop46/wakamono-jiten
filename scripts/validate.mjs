@@ -53,11 +53,8 @@ const OPTIONAL_STRING_FIELDS = ['eraConfidence'];
 const ERA_CONFIDENCE = new Set(['exact', 'inferred']);
 const ROMAJI_KINDS = new Set(['acronym', 'english', 'symbol', 'legacy']);
 const ALLOWED_POS = new Set([
-  '名詞', '名詞・動詞', '名詞・動詞（サ変）', '名詞・形容動詞', '名詞・感動詞', '名詞・副詞', '名詞・サ変',
-  '名詞（略語）', '名詞（略称）', '名詞（固有名詞）', '名詞（固有名詞の愛称）', '名詞（和製英語）',
-  '動詞', '動詞（サ変）', '形容詞', '形容動詞', 'ナ形容詞', '副詞', '副詞・サ変', '副詞・形容動詞', '副詞句',
-  '感動詞', '感動詞（略語）', '感動詞（造語）', '感情表現（造語）', '接尾辞', 'フレーズ', 'フレーズ（歌詞）',
-  '慣用句', '慣用句（ミーム）', '決まり文句', '略語', '方言', '顔文字', '擬音語',
+  '名詞', '動詞', '形容詞', '形容動詞', '副詞', '感動詞',
+  '接尾辞', '慣用句', 'フレーズ', '擬音語', '方言', '顔文字',
 ]);
 const ALLOWED_SCOPES = new Set(['slang', 'work', 'person', 'general', 'net', 'sns']);
 const ERA_ORDER = ['1980s', '1990s', '2000s', '2010s', '2020s', '2026'];
@@ -289,6 +286,13 @@ data.forEach((entry, index) => {
       fail(`${at}: pos 混用了简体中文「${entry.pos}」，请统一为日文词性`);
     } else if (!ALLOWED_POS.has(entry.pos)) {
       fail(`${at}: pos 「${entry.pos}」不在允许的日文词性枚举内`);
+    }
+    if (entry.pos_sub !== undefined) {
+      if (typeof entry.pos_sub !== 'string' || entry.pos_sub.trim() === '') {
+        fail(`${at}: pos_sub 必须是非空字符串`);
+      } else if (/[词叹动惯缀语专]/u.test(entry.pos_sub)) {
+        fail(`${at}: pos_sub 混用了简体中文「${entry.pos_sub}」`);
+      }
     }
   }
 

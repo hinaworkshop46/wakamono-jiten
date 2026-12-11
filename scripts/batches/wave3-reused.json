@@ -322,7 +322,7 @@
     "word": "イタ電",
     "kana": "いたでん",
     "romaji": "itaden",
-    "pos": "名詞（略語）",
+    "pos": "名詞",
     "categories": [
       "relation"
     ],
@@ -368,7 +368,8 @@
       "1980s",
       "死語"
     ],
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "pos_sub": "略語"
   },
   {
     "slug": "usopyon",
@@ -588,7 +589,7 @@
     "word": "追いコン",
     "kana": "おいこん",
     "romaji": "oikon",
-    "pos": "名詞（略語）",
+    "pos": "名詞",
     "categories": [
       "relation"
     ],
@@ -634,7 +635,8 @@
       "1980s",
       "定番"
     ],
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "pos_sub": "略語"
   },
   {
     "slug": "okushon",
@@ -853,7 +855,7 @@
     "word": "鬼のように",
     "kana": "おにのように",
     "romaji": "oninoyouni",
-    "pos": "副詞句",
+    "pos": "副詞",
     "categories": [
       "emotion"
     ],
@@ -899,7 +901,8 @@
       "1980s",
       "死語"
     ],
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "pos_sub": "副詞句"
   },
   {
     "slug": "obatarian",
@@ -1065,7 +1068,7 @@
     "word": "家教",
     "kana": "かきょう",
     "romaji": "kakyou",
-    "pos": "名詞（略語）",
+    "pos": "名詞",
     "categories": [
       "relation"
     ],
@@ -1111,7 +1114,8 @@
       "1980s",
       "死語"
     ],
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "pos_sub": "略語"
   },
   {
     "slug": "kateinairikon",
@@ -1384,7 +1388,7 @@
     "word": "合コン",
     "kana": "ごうこん",
     "romaji": "goukon",
-    "pos": "名詞（略語）",
+    "pos": "名詞",
     "categories": [
       "relation"
     ],
@@ -1430,7 +1434,8 @@
       "1980s",
       "定番"
     ],
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "pos_sub": "略語"
   },
   {
     "slug": "goorudokaraa",
@@ -1808,7 +1813,7 @@
     "word": "ファミレス",
     "kana": "ふぁみれす",
     "romaji": "famiresu",
-    "pos": "名詞（略語）",
+    "pos": "名詞",
     "categories": [
       "relation"
     ],
@@ -1854,7 +1859,8 @@
       "1980s",
       "定番"
     ],
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "pos_sub": "略語"
   },
   {
     "slug": "puuko",
@@ -1914,7 +1920,7 @@
     "word": "プーする",
     "kana": "ぷーする",
     "romaji": "puusuru",
-    "pos": "動詞（サ変）",
+    "pos": "動詞",
     "categories": [
       "relation"
     ],
@@ -1960,7 +1966,8 @@
       "1980s",
       "定番"
     ],
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "pos_sub": "サ変"
   },
   {
     "slug": "puutaro",
@@ -2020,7 +2027,7 @@
     "word": "ブッチ・ぶっちする",
     "kana": "ぶっち",
     "romaji": "bucchi",
-    "pos": "名詞・動詞（サ変）",
+    "pos": "名詞",
     "categories": [
       "relation"
     ],
@@ -2066,7 +2073,8 @@
       "1980s",
       "定番"
     ],
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "pos_sub": "サ変"
   },
   {
     "slug": "furiitaa",
@@ -2126,7 +2134,7 @@
     "word": "ヘタウマ・下手巧",
     "kana": "へたうま",
     "romaji": "hetauma",
-    "pos": "名詞・形容動詞",
+    "pos": "名詞",
     "categories": [
       "emotion"
     ],
@@ -2172,7 +2180,8 @@
       "1980s",
       "定番"
     ],
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "pos_sub": "形容動詞"
   },
   {
     "slug": "berusassa",
@@ -2285,7 +2294,7 @@
     "word": "ボディコン",
     "kana": "ぼでぃこん",
     "romaji": "bodikon",
-    "pos": "名詞（和製英語）",
+    "pos": "名詞",
     "categories": [
       "relation"
     ],
@@ -2331,14 +2340,15 @@
       "1980s",
       "定番"
     ],
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "pos_sub": "和製英語"
   },
   {
     "slug": "masuosan",
     "word": "マスオさん",
     "kana": "ますおさん",
     "romaji": "masuosan",
-    "pos": "名詞（固有名詞）",
+    "pos": "名詞",
     "categories": [
       "relation"
     ],
@@ -2384,14 +2394,15 @@
       "1980s",
       "定番"
     ],
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "pos_sub": "固有名詞"
   },
   {
     "slug": "mamadoru",
     "word": "ママドル",
     "kana": "ままどる",
     "romaji": "mamadoru",
-    "pos": "名詞（和製英語）",
+    "pos": "名詞",
     "categories": [
       "relation"
     ],
@@ -2437,7 +2448,8 @@
       "1980s",
       "定番"
     ],
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "pos_sub": "和製英語"
   },
   {
     "slug": "mitsubachizoku",
@@ -2762,7 +2774,7 @@
     "word": "リゾラバ",
     "kana": "りぞらば",
     "romaji": "rizoraba",
-    "pos": "名詞（略語）",
+    "pos": "名詞",
     "categories": [
       "relation"
     ],
@@ -2808,14 +2820,15 @@
       "1980s",
       "死語"
     ],
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "pos_sub": "略語"
   },
   {
     "slug": "roiho",
     "word": "ロイホ",
     "kana": "ろいほ",
     "romaji": "roiho",
-    "pos": "名詞（固有名詞）",
+    "pos": "名詞",
     "categories": [
       "relation"
     ],
@@ -2861,14 +2874,15 @@
       "1980s",
       "定番"
     ],
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "pos_sub": "固有名詞"
   },
   {
     "slug": "waapusuru",
     "word": "ワープする",
     "kana": "わーぷする",
     "romaji": "waapusuru",
-    "pos": "動詞（サ変）",
+    "pos": "動詞",
     "categories": [
       "emotion"
     ],
@@ -2914,14 +2928,15 @@
       "1980s",
       "定番"
     ],
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "pos_sub": "サ変"
   },
   {
     "slug": "washinton-kurabu",
     "word": "ワシントンクラブ",
     "kana": "わしんとんくらぶ",
     "romaji": "washintonkurabu",
-    "pos": "名詞（固有名詞）",
+    "pos": "名詞",
     "categories": [
       "relation"
     ],
@@ -2967,7 +2982,8 @@
       "1980s",
       "死語"
     ],
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "pos_sub": "固有名詞"
   },
   {
     "slug": "wachaa",
@@ -3028,7 +3044,7 @@
     "word": "ワンコン",
     "kana": "わんこん",
     "romaji": "wankon",
-    "pos": "名詞（略語）",
+    "pos": "名詞",
     "categories": [
       "relation"
     ],
@@ -3074,7 +3090,8 @@
       "1980s",
       "死語"
     ],
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "pos_sub": "略語"
   },
   {
     "slug": "wanrenbusu",

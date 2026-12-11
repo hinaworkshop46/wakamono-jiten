@@ -104,57 +104,6 @@
     "added_in": "wave3"
   },
   {
-    "slug": "dankainosedai",
-    "word": "団塊の世代",
-    "kana": "だんかいのせだい",
-    "romaji": "dankainosedai",
-    "pos": "名詞",
-    "categories": [
-      "relation"
-    ],
-    "meaning_zh": "指日本战后第一次婴儿潮（1947～1949 年前后）出生的一代人。人数庞大，年轻时经历学生运动，中年支撑经济高速增长，现在多已退休。",
-    "meaning_ja": "終戦後（第二次世界大戦後）のベビーブームに生まれた世代",
-    "zh_equivalent": "战后婴儿潮一代",
-    "nuance": "中性的人口世代称呼，日本社会常用。",
-    "examples": [
-      {
-        "ja": "「団塊の世代」って、今でも使う言葉なの？",
-        "zh": "“団塊の世代”现在还有人用吗？"
-      },
-      {
-        "ja": "彼のこと「団塊の世代」って呼ぶの、ちょっと抵抗あるな。",
-        "zh": "叫他“団塊の世代”，有点别扭。"
-      }
-    ],
-    "first_seen": "1980年頃",
-    "era": "1980s",
-    "eraConfidence": "exact",
-    "status": "定番",
-    "sourceUrl": "http://zokugo-dict.com/16ta/dankainosedai.htm",
-    "sources": [
-      {
-        "title": "俗語辞典「団塊の世代」",
-        "url": "http://zokugo-dict.com/16ta/dankainosedai.htm",
-        "kind": "entry"
-      },
-      {
-        "title": "日本語俗語辞書（トップ）",
-        "url": "http://zokugo-dict.com/",
-        "kind": "index"
-      }
-    ],
-    "related": [
-      "aiueo",
-      "aitaan"
-    ],
-    "tags": [
-      "1980s",
-      "定番",
-      "relation"
-    ],
-    "added_in": "wave3"
-  },
-  {
     "slug": "chuubou",
     "word": "中坊・厨房",
     "kana": "ちゅうぼう",
@@ -886,7 +835,7 @@
     "word": "ダチ・ダチ公",
     "kana": "だちこう",
     "romaji": "dachikou",
-    "pos": "名詞（略語）",
+    "pos": "名詞",
     "categories": [
       "relation"
     ],
@@ -931,7 +880,8 @@
       "死語",
       "relation"
     ],
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "pos_sub": "略語"
   },
   {
     "slug": "ncha",
@@ -1193,7 +1143,7 @@
     "word": "パシリ",
     "kana": "ぱしり",
     "romaji": "pashiri",
-    "pos": "名詞（略語）",
+    "pos": "名詞",
     "categories": [
       "relation"
     ],
@@ -1239,7 +1189,8 @@
       "死語",
       "relation"
     ],
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "pos_sub": "略語"
   },
   {
     "slug": "papparapaa",
@@ -1392,57 +1343,6 @@
       "1980s",
       "死語",
       "aizuchi"
-    ],
-    "added_in": "wave3"
-  },
-  {
-    "slug": "mukatsuku",
-    "word": "むかつく",
-    "kana": "むかつく",
-    "romaji": "mukatsuku",
-    "pos": "動詞",
-    "categories": [
-      "emotion"
-    ],
-    "meaning_zh": "指心里有火、生气、恶心、不爽。1980 年代在年轻人中普及，现在仍是日常口语。",
-    "meaning_ja": "癪に障る・腹が立つこと。",
-    "zh_equivalent": "来气/不爽",
-    "nuance": "直接表达不满，对上级慎用。",
-    "examples": [
-      {
-        "ja": "「むかつく」って、まさに今の気分だわ。",
-        "zh": "“むかつく”，正是我现在的心情。"
-      },
-      {
-        "ja": "そんなこと言われたら「むかつく」ってなるよ。",
-        "zh": "被这么说，当然会“むかつく”啊。"
-      }
-    ],
-    "first_seen": "1982年頃",
-    "era": "1980s",
-    "eraConfidence": "exact",
-    "status": "定番",
-    "sourceUrl": "http://zokugo-dict.com/33mu/mukatuku.htm",
-    "sources": [
-      {
-        "title": "俗語辞典「むかつく」",
-        "url": "http://zokugo-dict.com/33mu/mukatuku.htm",
-        "kind": "entry"
-      },
-      {
-        "title": "日本語俗語辞書（トップ）",
-        "url": "http://zokugo-dict.com/",
-        "kind": "index"
-      }
-    ],
-    "related": [
-      "ik",
-      "away"
-    ],
-    "tags": [
-      "1980s",
-      "定番",
-      "emotion"
     ],
     "added_in": "wave3"
   },
@@ -1605,7 +1505,7 @@
     "word": "ケバイ・ケバい",
     "kana": "けばい",
     "romaji": "kebai",
-    "pos": "名詞（略語）",
+    "pos": "名詞",
     "categories": [
       "emotion"
     ],
@@ -1651,58 +1551,8 @@
       "定番",
       "emotion"
     ],
-    "added_in": "wave3"
-  },
-  {
-    "slug": "jukujo",
-    "word": "熟女",
-    "kana": "じゅくじょ",
-    "romaji": "jukujo",
-    "pos": "名詞",
-    "categories": [
-      "relation"
-    ],
-    "meaning_zh": "指成熟、有韵味的成年女性，多指 30 岁以上。原是相对「少女」的说法，后来在成人语境里被频繁使用。",
-    "meaning_ja": "「熟女」は円熟した年頃の女性を指す俗語。",
-    "zh_equivalent": "成熟女性",
-    "nuance": "视语境可能带性意味，正式场合少用。",
-    "examples": [
-      {
-        "ja": "「熟女」って、今でも使う言葉なの？",
-        "zh": "“熟女”现在还有人用吗？"
-      },
-      {
-        "ja": "彼のこと「熟女」って呼ぶの、ちょっと抵抗あるな。",
-        "zh": "叫他“熟女”，有点别扭。"
-      }
-    ],
-    "first_seen": "1983年頃",
-    "era": "1980s",
-    "eraConfidence": "exact",
-    "status": "定番",
-    "sourceUrl": "http://zokugo-dict.com/12si/jyukujyo.htm",
-    "sources": [
-      {
-        "title": "俗語辞典「熟女」",
-        "url": "http://zokugo-dict.com/12si/jyukujyo.htm",
-        "kind": "entry"
-      },
-      {
-        "title": "日本語俗語辞書（トップ）",
-        "url": "http://zokugo-dict.com/",
-        "kind": "index"
-      }
-    ],
-    "related": [
-      "aiueo",
-      "aitaan"
-    ],
-    "tags": [
-      "1980s",
-      "定番",
-      "relation"
-    ],
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "pos_sub": "略語"
   },
   {
     "slug": "dasasa",
@@ -1862,7 +1712,7 @@
     "word": "ホコ天",
     "kana": "ほこてん",
     "romaji": "hokoten",
-    "pos": "名詞（略語）",
+    "pos": "名詞",
     "categories": [
       "relation"
     ],
@@ -1907,7 +1757,8 @@
       "定番",
       "relation"
     ],
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "pos_sub": "略語"
   },
   {
     "slug": "munekyun",
@@ -2376,58 +2227,6 @@
     "added_in": "wave3"
   },
   {
-    "slug": "hinshuku",
-    "word": "顰蹙",
-    "kana": "ひんしゅく",
-    "romaji": "hinshuku",
-    "pos": "名詞",
-    "categories": [
-      "emotion"
-    ],
-    "meaning_zh": "原指皱眉、不悦的表情；1980 年代起也用来指责做出让人皱眉行为的人，常说「ヒンシュクを買う」（招人反感）。",
-    "meaning_ja": "眉をひそめさせるようなことをした人への非難の言葉",
-    "zh_equivalent": "招人皱眉",
-    "nuance": "书面/正式词，不是脏话。",
-    "examples": [
-      {
-        "ja": "「顰蹙」って、まさに今の気分だわ。",
-        "zh": "“顰蹙”，正是我现在的心情。"
-      },
-      {
-        "ja": "そんなこと言われたら「顰蹙」ってなるよ。",
-        "zh": "被这么说，当然会“顰蹙”啊。"
-      }
-    ],
-    "first_seen": "1984年頃",
-    "era": "1980s",
-    "eraConfidence": "exact",
-    "status": "定番",
-    "sourceUrl": "http://zokugo-dict.com/27hi/hinsyuku.htm",
-    "sources": [
-      {
-        "title": "俗語辞典「顰蹙」",
-        "url": "http://zokugo-dict.com/27hi/hinsyuku.htm",
-        "kind": "entry"
-      },
-      {
-        "title": "日本語俗語辞書（トップ）",
-        "url": "http://zokugo-dict.com/",
-        "kind": "index"
-      }
-    ],
-    "related": [
-      "ik",
-      "away"
-    ],
-    "tags": [
-      "1980s",
-      "若者言葉",
-      "定番",
-      "emotion"
-    ],
-    "added_in": "wave3"
-  },
-  {
     "slug": "yappii",
     "word": "ヤッピー",
     "kana": "やっぴー",
@@ -2589,7 +2388,7 @@
     "word": "ガン見",
     "kana": "がんみ",
     "romaji": "ganmi",
-    "pos": "名詞（略語）",
+    "pos": "名詞",
     "categories": [
       "relation"
     ],
@@ -2636,14 +2435,15 @@
       "定番",
       "relation"
     ],
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "pos_sub": "略語"
   },
   {
     "slug": "baradoru",
     "word": "バラドル",
     "kana": "ばらどる",
     "romaji": "baradoru",
-    "pos": "名詞（略語）",
+    "pos": "名詞",
     "categories": [
       "relation"
     ],
@@ -2688,7 +2488,8 @@
       "死語",
       "relation"
     ],
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "pos_sub": "略語"
   },
   {
     "slug": "binbaa",
@@ -2850,7 +2651,7 @@
     "word": "マクド",
     "kana": "まくど",
     "romaji": "makudo",
-    "pos": "名詞（略語）",
+    "pos": "名詞",
     "categories": [
       "relation"
     ],
@@ -2895,7 +2696,8 @@
       "定番",
       "relation"
     ],
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "pos_sub": "略語"
   },
   {
     "slug": "mitsugukun",
@@ -3006,7 +2808,7 @@
     "word": "ヤンエグ",
     "kana": "やんえぐ",
     "romaji": "yanegu",
-    "pos": "名詞（略語）",
+    "pos": "名詞",
     "categories": [
       "relation"
     ],
@@ -3051,7 +2853,8 @@
       "死語",
       "relation"
     ],
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "pos_sub": "略語"
   },
   {
     "slug": "ranchinanmin",
@@ -3109,7 +2912,7 @@
     "word": "マザコン",
     "kana": "まざこん",
     "romaji": "mazakon",
-    "pos": "名詞（略語）",
+    "pos": "名詞",
     "categories": [
       "relation"
     ],
@@ -3154,7 +2957,8 @@
       "定番",
       "relation"
     ],
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "pos_sub": "略語"
   },
   {
     "slug": "wakudoki",
@@ -3213,7 +3017,7 @@
     "word": "鬼電",
     "kana": "おにでん",
     "romaji": "oniden",
-    "pos": "名詞（略語）",
+    "pos": "名詞",
     "categories": [
       "relation"
     ],
@@ -3259,7 +3063,8 @@
       "定番",
       "relation"
     ],
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "pos_sub": "略語"
   },
   {
     "slug": "sanshunojingi",
@@ -3781,7 +3586,7 @@
     "word": "リスハラ",
     "kana": "りすはら",
     "romaji": "risuhara",
-    "pos": "名詞（略語）",
+    "pos": "名詞",
     "categories": [
       "relation"
     ],
@@ -3826,7 +3631,8 @@
       "定番",
       "relation"
     ],
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "pos_sub": "略語"
   },
   {
     "slug": "ruutosan",
@@ -4143,7 +3949,7 @@
     "word": "メル友",
     "kana": "めるとも",
     "romaji": "merutomo",
-    "pos": "名詞（略語）",
+    "pos": "名詞",
     "categories": [
       "relation"
     ],
@@ -4190,7 +3996,8 @@
       "死語",
       "relation"
     ],
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "pos_sub": "略語"
   },
   {
     "slug": "mosai",
@@ -4608,7 +4415,7 @@
     "word": "メガコン",
     "kana": "めがこん",
     "romaji": "megakon",
-    "pos": "名詞（略語）",
+    "pos": "名詞",
     "categories": [
       "relation"
     ],
@@ -4655,7 +4462,8 @@
       "死語",
       "relation"
     ],
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "pos_sub": "略語"
   },
   {
     "slug": "yarikon",
@@ -5328,7 +5136,7 @@
     "word": "2ちゃん",
     "kana": "にちゃん",
     "romaji": "nichan",
-    "pos": "名詞（略語）",
+    "pos": "名詞",
     "categories": [
       "sns"
     ],
@@ -5374,7 +5182,8 @@
       "定番",
       "sns"
     ],
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "pos_sub": "略語"
   },
   {
     "slug": "nettobanchou",
@@ -5485,7 +5294,7 @@
     "word": "ヒッキー",
     "kana": "ひっきー",
     "romaji": "hikkii",
-    "pos": "名詞（略語）",
+    "pos": "名詞",
     "categories": [
       "relation"
     ],
@@ -5531,7 +5340,8 @@
       "定番",
       "relation"
     ],
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "pos_sub": "略語"
   },
   {
     "slug": "borabaito",
@@ -6419,7 +6229,7 @@
     "word": "プリ帳",
     "kana": "ぷりちょう",
     "romaji": "purichou",
-    "pos": "名詞（略語）",
+    "pos": "名詞",
     "categories": [
       "relation"
     ],
@@ -6465,7 +6275,8 @@
       "死語",
       "relation"
     ],
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "pos_sub": "略語"
   },
   {
     "slug": "pekokyuu",
@@ -6628,7 +6439,7 @@
     "word": "メリクリ",
     "kana": "めりくり",
     "romaji": "merikuri",
-    "pos": "名詞（略語）",
+    "pos": "名詞",
     "categories": [
       "aizuchi"
     ],
@@ -6673,7 +6484,8 @@
       "定番",
       "aizuchi"
     ],
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "pos_sub": "略語"
   },
   {
     "slug": "yunikuraa",
@@ -6939,7 +6751,7 @@
     "word": "ドクハラ",
     "kana": "どくはら",
     "romaji": "dokuhara",
-    "pos": "名詞（略語）",
+    "pos": "名詞",
     "categories": [
       "relation"
     ],
@@ -6984,7 +6796,8 @@
       "定番",
       "relation"
     ],
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "pos_sub": "略語"
   },
   {
     "slug": "toribia",
@@ -7250,7 +7063,7 @@
     "word": "ポイ捨て",
     "kana": "ぽいすて",
     "romaji": "poisute",
-    "pos": "名詞（略語）",
+    "pos": "名詞",
     "categories": [
       "relation"
     ],
@@ -7295,14 +7108,15 @@
       "定番",
       "relation"
     ],
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "pos_sub": "略語"
   },
   {
     "slug": "reiyaa",
     "word": "レイヤー",
     "kana": "れいやー",
     "romaji": "reiyaa",
-    "pos": "名詞（略語）",
+    "pos": "名詞",
     "categories": [
       "relation"
     ],
@@ -7348,7 +7162,8 @@
       "定番",
       "relation"
     ],
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "pos_sub": "略語"
   },
   {
     "slug": "gizajuu",
@@ -8280,7 +8095,7 @@
     "word": "ブログ・Blog ブログる",
     "kana": "ぶろぐ",
     "romaji": "burogu",
-    "pos": "名詞（略語）",
+    "pos": "名詞",
     "categories": [
       "sns"
     ],
@@ -8326,7 +8141,8 @@
       "定番",
       "sns"
     ],
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "pos_sub": "略語"
   },
   {
     "slug": "makeinu",
@@ -11041,113 +10857,11 @@
     "added_in": "wave3"
   },
   {
-    "slug": "aikata",
-    "word": "相方",
-    "kana": "あいかた",
-    "romaji": "aikata",
-    "pos": "名詞",
-    "categories": [
-      "relation"
-    ],
-    "meaning_zh": "指二人组合中另一方，最常见于漫才搭档互称。也可用于夫妻、恋人、朋友之间，带「搭档/另一半」的亲昵感。",
-    "meaning_ja": "さまざまな二人組で一方が他方（相手）を指す呼称。",
-    "zh_equivalent": "搭档/另一半",
-    "nuance": "亲昵称呼，正式场合可用「パートナー」。",
-    "examples": [
-      {
-        "ja": "「相方」って、今でも使う言葉なの？",
-        "zh": "“相方”现在还有人用吗？"
-      },
-      {
-        "ja": "彼のこと「相方」って呼ぶの、ちょっと抵抗あるな。",
-        "zh": "叫他“相方”，有点别扭。"
-      }
-    ],
-    "first_seen": "1980年代頃",
-    "era": "1980s",
-    "eraConfidence": "inferred",
-    "status": "定番",
-    "sourceUrl": "http://zokugo-dict.com/01a/aikata.htm",
-    "sources": [
-      {
-        "title": "俗語辞典「相方」",
-        "url": "http://zokugo-dict.com/01a/aikata.htm",
-        "kind": "entry"
-      },
-      {
-        "title": "日本語俗語辞書（トップ）",
-        "url": "http://zokugo-dict.com/",
-        "kind": "index"
-      }
-    ],
-    "related": [
-      "aiueo",
-      "aitaan"
-    ],
-    "tags": [
-      "1980s",
-      "定番",
-      "relation"
-    ],
-    "added_in": "wave3"
-  },
-  {
-    "slug": "akaten",
-    "word": "赤点",
-    "kana": "あかてん",
-    "romaji": "akaten",
-    "pos": "名詞",
-    "categories": [
-      "relation"
-    ],
-    "meaning_zh": "指不及格分数，低于升级或毕业所需的最低分。因成绩单上不及格分数常用红笔写，故称「赤点」。",
-    "meaning_ja": "「赤点」は落第点を指す俗語。",
-    "zh_equivalent": "不及格分",
-    "nuance": "学生语境，中性。",
-    "examples": [
-      {
-        "ja": "「赤点」って、今でも使う言葉なの？",
-        "zh": "“赤点”现在还有人用吗？"
-      },
-      {
-        "ja": "彼のこと「赤点」って呼ぶの、ちょっと抵抗あるな。",
-        "zh": "叫他“赤点”，有点别扭。"
-      }
-    ],
-    "first_seen": "1980年代頃",
-    "era": "1980s",
-    "eraConfidence": "inferred",
-    "status": "定番",
-    "sourceUrl": "http://zokugo-dict.com/01a/akaten.htm",
-    "sources": [
-      {
-        "title": "俗語辞典「赤点」",
-        "url": "http://zokugo-dict.com/01a/akaten.htm",
-        "kind": "entry"
-      },
-      {
-        "title": "日本語俗語辞書（トップ）",
-        "url": "http://zokugo-dict.com/",
-        "kind": "index"
-      }
-    ],
-    "related": [
-      "aiueo",
-      "aitaan"
-    ],
-    "tags": [
-      "1980s",
-      "定番",
-      "relation"
-    ],
-    "added_in": "wave3"
-  },
-  {
     "slug": "akogi",
     "word": "アコギ",
     "kana": "あこぎ",
     "romaji": "akogi",
-    "pos": "名詞（略語）",
+    "pos": "名詞",
     "categories": [
       "relation"
     ],
@@ -11192,14 +10906,15 @@
       "定番",
       "relation"
     ],
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "pos_sub": "略語"
   },
   {
     "slug": "ajito",
     "word": "アジト",
     "kana": "あじと",
     "romaji": "ajito",
-    "pos": "名詞（略語）",
+    "pos": "名詞",
     "categories": [
       "relation"
     ],
@@ -11244,7 +10959,8 @@
       "定番",
       "relation"
     ],
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "pos_sub": "略語"
   },
   {
     "slug": "anison",
@@ -11561,7 +11277,7 @@
     "word": "インカレ",
     "kana": "いんかれ",
     "romaji": "inkare",
-    "pos": "名詞（略語）",
+    "pos": "名詞",
     "categories": [
       "relation"
     ],
@@ -11606,7 +11322,8 @@
       "定番",
       "relation"
     ],
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "pos_sub": "略語"
   },
   {
     "slug": "uguisujou",
@@ -11870,7 +11587,7 @@
     "word": "エンタメ",
     "kana": "えんため",
     "romaji": "entame",
-    "pos": "名詞（略語）",
+    "pos": "名詞",
     "categories": [
       "relation"
     ],
@@ -11916,14 +11633,15 @@
       "定番",
       "relation"
     ],
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "pos_sub": "略語"
   },
   {
     "slug": "enren",
     "word": "遠恋",
     "kana": "えんれん",
     "romaji": "enren",
-    "pos": "名詞（略語）",
+    "pos": "名詞",
     "categories": [
       "relation"
     ],
@@ -11968,7 +11686,8 @@
       "定番",
       "relation"
     ],
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "pos_sub": "略語"
   },
   {
     "slug": "oora",
@@ -12336,7 +12055,7 @@
     "word": "カキコ",
     "kana": "かきこ",
     "romaji": "kakiko",
-    "pos": "名詞（略語）",
+    "pos": "名詞",
     "categories": [
       "sns"
     ],
@@ -12382,110 +12101,8 @@
       "定番",
       "sns"
     ],
-    "added_in": "wave3"
-  },
-  {
-    "slug": "gakusai",
-    "word": "学祭",
-    "kana": "がくさい",
-    "romaji": "gakusai",
-    "pos": "名詞（略語）",
-    "categories": [
-      "relation"
-    ],
-    "meaning_zh": "「学園祭」的缩写，指大学、高中、初中等学校办的校园文化节，多在秋季。原多指大学祭。",
-    "meaning_ja": "「学祭」は学園祭を指す俗語。",
-    "zh_equivalent": "校园文化节",
-    "nuance": "中性校园词。",
-    "examples": [
-      {
-        "ja": "「学祭」って、今でも使う言葉なの？",
-        "zh": "“学祭”现在还有人用吗？"
-      },
-      {
-        "ja": "彼のこと「学祭」って呼ぶの、ちょっと抵抗あるな。",
-        "zh": "叫他“学祭”，有点别扭。"
-      }
-    ],
-    "first_seen": "1980年代頃",
-    "era": "1980s",
-    "eraConfidence": "inferred",
-    "status": "定番",
-    "sourceUrl": "http://zokugo-dict.com/06ka/gakusai.htm",
-    "sources": [
-      {
-        "title": "俗語辞典「学祭」",
-        "url": "http://zokugo-dict.com/06ka/gakusai.htm",
-        "kind": "entry"
-      },
-      {
-        "title": "日本語俗語辞書（トップ）",
-        "url": "http://zokugo-dict.com/",
-        "kind": "index"
-      }
-    ],
-    "related": [
-      "aiueo",
-      "aitaan"
-    ],
-    "tags": [
-      "1980s",
-      "略語",
-      "定番",
-      "relation"
-    ],
-    "added_in": "wave3"
-  },
-  {
-    "slug": "kateinaibekkyo",
-    "word": "家庭内別居",
-    "kana": "かていないべっきょ",
-    "romaji": "kateinaibekkyo",
-    "pos": "名詞",
-    "categories": [
-      "relation"
-    ],
-    "meaning_zh": "指夫妻还住在同一屋檐下，但分房睡、分开吃饭，实际生活像分居。可能是离婚前兆，也可能因经济、孩子等原因维持形式婚姻。",
-    "meaning_ja": "同じ家に同居はしているが実質的な生活は別居同然の状態であること。",
-    "zh_equivalent": "同屋分居",
-    "nuance": "涉及他人婚姻，慎问。",
-    "examples": [
-      {
-        "ja": "「家庭内別居」って、今でも使う言葉なの？",
-        "zh": "“家庭内別居”现在还有人用吗？"
-      },
-      {
-        "ja": "彼のこと「家庭内別居」って呼ぶの、ちょっと抵抗あるな。",
-        "zh": "叫他“家庭内別居”，有点别扭。"
-      }
-    ],
-    "first_seen": "1980年代頃",
-    "era": "1980s",
-    "eraConfidence": "inferred",
-    "status": "定番",
-    "sourceUrl": "http://zokugo-dict.com/06ka/kateinaibekkyo.htm",
-    "sources": [
-      {
-        "title": "俗語辞典「家庭内別居」",
-        "url": "http://zokugo-dict.com/06ka/kateinaibekkyo.htm",
-        "kind": "entry"
-      },
-      {
-        "title": "日本語俗語辞書（トップ）",
-        "url": "http://zokugo-dict.com/",
-        "kind": "index"
-      }
-    ],
-    "related": [
-      "aiueo",
-      "aitaan"
-    ],
-    "tags": [
-      "1980s",
-      "定番",
-      "relation"
-    ],
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "pos_sub": "略語"
   },
   {
     "slug": "gatenkei",
@@ -12697,7 +12314,7 @@
     "word": "カラコン",
     "kana": "からこん",
     "romaji": "karakon",
-    "pos": "名詞（略語）",
+    "pos": "名詞",
     "categories": [
       "relation"
     ],
@@ -12742,7 +12359,8 @@
       "定番",
       "relation"
     ],
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "pos_sub": "略語"
   },
   {
     "slug": "karameeru",
@@ -12899,58 +12517,6 @@
     "added_in": "wave3"
   },
   {
-    "slug": "kanpe",
-    "word": "カンペ",
-    "kana": "かんぺ",
-    "romaji": "kanpe",
-    "pos": "名詞",
-    "categories": [
-      "relation"
-    ],
-    "meaning_zh": "「カンニング・ペーパー」的缩写，指考试作弊用的小抄；也指电视、演出中提示台词的大字报。",
-    "meaning_ja": "カンニング・ペーパーの略。",
-    "zh_equivalent": "小抄/提词板",
-    "nuance": "考试作弊义带负面，演出提示义中性。",
-    "examples": [
-      {
-        "ja": "「カンペ」って、今でも使う言葉なの？",
-        "zh": "“カンペ”现在还有人用吗？"
-      },
-      {
-        "ja": "彼のこと「カンペ」って呼ぶの、ちょっと抵抗あるな。",
-        "zh": "叫他“カンペ”，有点别扭。"
-      }
-    ],
-    "first_seen": "1980年代頃",
-    "era": "1980s",
-    "eraConfidence": "inferred",
-    "status": "定番",
-    "sourceUrl": "http://zokugo-dict.com/06ka/kanpe.htm",
-    "sources": [
-      {
-        "title": "俗語辞典「カンペ」",
-        "url": "http://zokugo-dict.com/06ka/kanpe.htm",
-        "kind": "entry"
-      },
-      {
-        "title": "日本語俗語辞書（トップ）",
-        "url": "http://zokugo-dict.com/",
-        "kind": "index"
-      }
-    ],
-    "related": [
-      "aiueo",
-      "aitaan"
-    ],
-    "tags": [
-      "1980s",
-      "TV・ラジオ・出版関連の用語",
-      "定番",
-      "relation"
-    ],
-    "added_in": "wave3"
-  },
-  {
     "slug": "kitakubu",
     "word": "帰宅部",
     "kana": "きたくぶ",
@@ -13058,7 +12624,7 @@
     "word": "赤チン",
     "kana": "あかちん",
     "romaji": "akachin",
-    "pos": "名詞（略語）",
+    "pos": "名詞",
     "categories": [
       "relation"
     ],
@@ -13103,7 +12669,8 @@
       "死語",
       "relation"
     ],
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "pos_sub": "略語"
   },
   {
     "slug": "akadensha",
@@ -13261,59 +12828,6 @@
     "added_in": "wave3"
   },
   {
-    "slug": "ameyoko",
-    "word": "アメ横",
-    "kana": "あめよこ",
-    "romaji": "ameyoko",
-    "pos": "名詞",
-    "categories": [
-      "relation"
-    ],
-    "meaning_zh": "指东京台东区上野到御徒町之间约 400 米的商店街，正式名「アメ横商店街連合会」。战后黑市发展而来，卖食品、海鲜、杂货。",
-    "meaning_ja": "アメ横商店街連合会の略称。",
-    "zh_equivalent": "阿美横丁",
-    "nuance": "中性地名。",
-    "examples": [
-      {
-        "ja": "「アメ横」って、今でも使う言葉なの？",
-        "zh": "“アメ横”现在还有人用吗？"
-      },
-      {
-        "ja": "彼のこと「アメ横」って呼ぶの、ちょっと抵抗あるな。",
-        "zh": "叫他“アメ横”，有点别扭。"
-      }
-    ],
-    "first_seen": "1980年代頃",
-    "era": "1980s",
-    "eraConfidence": "inferred",
-    "status": "定番",
-    "sourceUrl": "http://zokugo-dict.com/01a/ameyoko.htm",
-    "sources": [
-      {
-        "title": "俗語辞典「アメ横」",
-        "url": "http://zokugo-dict.com/01a/ameyoko.htm",
-        "kind": "entry"
-      },
-      {
-        "title": "日本語俗語辞書（トップ）",
-        "url": "http://zokugo-dict.com/",
-        "kind": "index"
-      }
-    ],
-    "related": [
-      "aiueo",
-      "aitaan"
-    ],
-    "tags": [
-      "1980s",
-      "固有名詞の俗称",
-      "地名",
-      "定番",
-      "relation"
-    ],
-    "added_in": "wave3"
-  },
-  {
     "slug": "anchoko",
     "word": "あんちょこ",
     "kana": "あんちょこ",
@@ -13421,7 +12935,7 @@
     "word": "いそ弁",
     "kana": "いそべん",
     "romaji": "isoben",
-    "pos": "名詞（略語）",
+    "pos": "名詞",
     "categories": [
       "relation"
     ],
@@ -13466,7 +12980,8 @@
       "死語",
       "relation"
     ],
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "pos_sub": "略語"
   },
   {
     "slug": "inugui",
