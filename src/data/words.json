@@ -41,7 +41,26 @@
     "era": "2020s",
     "status": "旬",
     "sourceUrl": "https://mdpr.jp/news/detail/4882097",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "気づいたら3時間ショート動画見てた",
+        "zh": "一不留神刷了三小时短视频。"
+      },
+      {
+        "from": "me",
+        "ja": "俺もドパガキだったわ",
+        "zh": "我也是多巴胺小鬼。"
+      },
+      {
+        "from": "other",
+        "ja": "同志",
+        "zh": "同志。"
+      }
+    ],
+    "risk_level": "注意",
+    "risk_note": "自嘲可以，说别人是骂人"
   },
   {
     "slug": "frenemy",
@@ -85,7 +104,21 @@
     "era": "2026",
     "status": "旬",
     "sourceUrl": "https://mdpr.jp/news/detail/4882097",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "あの子、フレネミーっぽい",
+        "zh": "那孩子有点像塑料朋友。"
+      },
+      {
+        "from": "me",
+        "ja": "友達の顔して敵なやつね",
+        "zh": "表面朋友、实际敌人那种。"
+      }
+    ],
+    "risk_level": "失礼",
+    "risk_note": "当面说等于撕破脸"
   },
   {
     "slug": "metsu",
@@ -129,7 +162,21 @@
     "status": "旬",
     "sourceUrl": "https://mdpr.jp/news/detail/4882097",
     "eraConfidence": "exact",
-    "pos_sub": "感情表現（造語）"
+    "pos_sub": "感情表現（造語）",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "推しの新曲で滅した",
+        "zh": "被推的新曲弄得要灭了。"
+      },
+      {
+        "from": "me",
+        "ja": "それ、心持ってかれるやつ",
+        "zh": "那是心被拿走的那种。"
+      }
+    ],
+    "risk_level": "注意",
+    "risk_note": "夸张自嘲；对不熟的人别用"
   },
   {
     "slug": "gyun",
@@ -168,7 +215,21 @@
     "era": "2020s",
     "status": "旬",
     "sourceUrl": "https://lab.weiden-haus.com/column/wakamono-kotoba-2026/",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "推しの新ビジュでギュンきた",
+        "zh": "被推的新造型「心动暴击」了。"
+      },
+      {
+        "from": "me",
+        "ja": "心臓つかまれたね",
+        "zh": "心脏被攥住了吧。"
+      }
+    ],
+    "risk_level": "注意",
+    "risk_note": "推活/朋友间；对当事人别用"
   },
   {
     "slug": "meroi",
@@ -212,7 +273,21 @@
     "status": "定番",
     "sourceUrl": "https://lab.weiden-haus.com/column/wakamono-kotoba-2026/",
     "status_basis": "first_seen 早于 2024，按长期通用处理，不标旬",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "その曲のサビ、メロい",
+        "zh": "那首歌副歌太「上头」了。"
+      },
+      {
+        "from": "me",
+        "ja": "沼る予感しかしない",
+        "zh": "只感觉要陷进去。"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "夸作品/推；对真人外貌慎用"
   },
   {
     "slug": "biju",
@@ -252,7 +327,21 @@
     "era": "2010s",
     "status": "定番",
     "sourceUrl": "https://lab.weiden-haus.com/column/wakamono-kotoba-2026/",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "今日のビジュ、過去いち",
+        "zh": "今天的颜值是历史最佳。"
+      },
+      {
+        "from": "me",
+        "ja": "鏡見てから言おう",
+        "zh": "照完镜子再说。"
+      }
+    ],
+    "risk_level": "注意",
+    "risk_note": "夸偶像/朋友；对长辈别用"
   },
   {
     "slug": "rebechi",
@@ -293,7 +382,21 @@
     "status": "定番",
     "sourceUrl": "https://lab.weiden-haus.com/column/wakamono-kotoba-2026/",
     "eraConfidence": "exact",
-    "pos_sub": "形容動詞"
+    "pos_sub": "形容動詞",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "あの子の画力、レベチ",
+        "zh": "那人的画功完全另一个层级。"
+      },
+      {
+        "from": "me",
+        "ja": "比べる土俵が違う",
+        "zh": "比较的擂台不一样。"
+      }
+    ],
+    "risk_level": "注意",
+    "risk_note": "夸人；当面比较会尴尬"
   },
   {
     "slug": "chappie",
@@ -333,7 +436,21 @@
     "status": "旬",
     "sourceUrl": "https://lab.weiden-haus.com/column/wakamono-kotoba-2026/",
     "eraConfidence": "exact",
-    "pos_sub": "固有名詞の愛称"
+    "pos_sub": "固有名詞の愛称",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "レポート、チャッピーに相談した",
+        "zh": "报告找 ChatGPT 商量了。"
+      },
+      {
+        "from": "me",
+        "ja": "それ先生にバレたら終わり",
+        "zh": "被老师发现就完了。"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间；正式文书别用"
   },
   {
     "slug": "kamigatou",
@@ -373,7 +490,21 @@
     "status": "旬",
     "sourceUrl": "https://mdpr.jp/news/detail/4882097",
     "eraConfidence": "exact",
-    "pos_sub": "造語"
+    "pos_sub": "造語",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "神対応ありがとう、神がとう",
+        "zh": "谢谢神对应，神级感谢。"
+      },
+      {
+        "from": "me",
+        "ja": "神がとう、語彙力",
+        "zh": "神级感谢，词汇量呢。"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "推活/服务；对上司别用"
   },
   {
     "slug": "seyayona",
@@ -412,7 +543,21 @@
     "era": "2026",
     "status": "旬",
     "sourceUrl": "https://mdpr.jp/news/detail/4882097",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "あの曲、よかったよな",
+        "zh": "那首歌不错吧。"
+      },
+      {
+        "from": "me",
+        "ja": "せやよな",
+        "zh": "就是说啊。"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "同辈；对上司别用"
   },
   {
     "slug": "soui",
@@ -451,7 +596,21 @@
     "era": "2026",
     "status": "旬",
     "sourceUrl": "https://mdpr.jp/news/detail/4882097",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "このぬいかわいい？",
+        "zh": "这个玩偶可爱吗？"
+      },
+      {
+        "from": "me",
+        "ja": "総意！",
+        "zh": "全员一致！"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "粉丝间；正式会议别用"
   },
   {
     "slug": "tagiru",
@@ -490,7 +649,21 @@
     "era": "2026",
     "status": "旬",
     "sourceUrl": "https://mdpr.jp/news/detail/4882097",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "この曲聴くとたぎる",
+        "zh": "听这歌就燃起来。"
+      },
+      {
+        "from": "me",
+        "ja": "燃えてるね",
+        "zh": "你燃起来了。"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友/粉丝；正式场合别用"
   },
   {
     "slug": "nantokanare",
@@ -532,7 +705,21 @@
     "era_basis": "first_seen 主年代 2026 年（电影公开后）",
     "eraConfidence": "exact",
     "scope": "work",
-    "pos_sub": "決まり文句"
+    "pos_sub": "決まり文句",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "締切やばい、なんとかなれーッ",
+        "zh": "截止日要命，总会好起来的——！"
+      },
+      {
+        "from": "me",
+        "ja": "なんとかならない",
+        "zh": "不会好起来的。"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "自嘲打气；正式场合别用"
   },
   {
     "slug": "reishou",
@@ -572,7 +759,21 @@
     "status": "旬",
     "sourceUrl": "https://mdpr.jp/news/detail/4882097",
     "eraConfidence": "exact",
-    "pos_sub": "動詞"
+    "pos_sub": "動詞",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "冷笑系の顔やめて",
+        "zh": "别摆冷笑系的脸。"
+      },
+      {
+        "from": "me",
+        "ja": "冷笑、染みついてる",
+        "zh": "冷笑已经刻进脸了。"
+      }
+    ],
+    "risk_level": "注意",
+    "risk_note": "自嘲；对认真的人别用"
   },
   {
     "slug": "sukinahitofilter",
@@ -612,7 +813,21 @@
     "era": "2026",
     "status": "旬",
     "sourceUrl": "https://mdpr.jp/news/detail/4882097",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "好きな人フィルターで見てる",
+        "zh": "我开着「喜欢的人滤镜」看他。"
+      },
+      {
+        "from": "me",
+        "ja": "それ、相手にも失礼",
+        "zh": "那对对方也挺失礼。"
+      }
+    ],
+    "risk_level": "注意",
+    "risk_note": "自嘲/调侃；对当事人别用"
   },
   {
     "slug": "kigakikunenee",
@@ -652,7 +867,21 @@
     "status": "旬",
     "sourceUrl": "https://mdpr.jp/news/detail/4882097",
     "eraConfidence": "exact",
-    "pos_sub": "ミーム"
+    "pos_sub": "ミーム",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "気が利くねぇ",
+        "zh": "真会体贴人啊。"
+      },
+      {
+        "from": "me",
+        "ja": "褒めてる？",
+        "zh": "这是在夸我？"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间；对上司别用"
   },
   {
     "slug": "egui",
@@ -691,7 +920,21 @@
     "era": "2010s",
     "status": "定番",
     "sourceUrl": "https://lab.weiden-haus.com/column/wakamono-kotoba-2026/",
-    "eraConfidence": "inferred"
+    "eraConfidence": "inferred",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "この曲、エグくない？",
+        "zh": "这首歌不「离谱」吗？"
+      },
+      {
+        "from": "me",
+        "ja": "エグい、最高",
+        "zh": "离谱，最高。"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "夸/贬两义；看语气"
   },
   {
     "slug": "emoi",
@@ -734,7 +977,21 @@
     "era": "2010s",
     "status": "定番",
     "sourceUrl": "https://lab.weiden-haus.com/column/wakamono-kotoba-list-2026/",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "夕焼けエモい",
+        "zh": "晚霞好 emo。"
+      },
+      {
+        "from": "me",
+        "ja": "エモいで済ませるな",
+        "zh": "别一句 emo 就完事。"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友/作品；正式场合别用"
   },
   {
     "slug": "toutoi",
@@ -773,7 +1030,21 @@
     "era": "2010s",
     "status": "定番",
     "sourceUrl": "https://lab.weiden-haus.com/column/wakamono-kotoba-list-2026/",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "推しの笑顔、尊い",
+        "zh": "推的笑容，太尊了。"
+      },
+      {
+        "from": "me",
+        "ja": "拝むしかない",
+        "zh": "只能拜了。"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "推活；对真人别过度"
   },
   {
     "slug": "numa",
@@ -812,7 +1083,21 @@
     "era": "2010s",
     "status": "定番",
     "sourceUrl": "https://lab.weiden-haus.com/column/wakamono-kotoba-list-2026/",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "このゲーム、沼すぎる",
+        "zh": "这游戏太「沼」了。"
+      },
+      {
+        "from": "me",
+        "ja": "抜けられないね",
+        "zh": "出不来了。"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "自嘲；对别人说会冒犯"
   },
   {
     "slug": "sorena",
@@ -855,7 +1140,21 @@
     "era": "2010s",
     "status": "定番",
     "sourceUrl": "https://lab.weiden-haus.com/column/wakamono-kotoba-2026/",
-    "eraConfidence": "inferred"
+    "eraConfidence": "inferred",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "今日もう眠い",
+        "zh": "今天已经困了。"
+      },
+      {
+        "from": "me",
+        "ja": "それな",
+        "zh": "就是说啊。"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "同辈；对上司别用"
   },
   {
     "slug": "kusa",
@@ -899,7 +1198,21 @@
     "status": "定番",
     "sourceUrl": "https://lab.weiden-haus.com/column/wakamono-kotoba-2026/",
     "eraConfidence": "inferred",
-    "pos_sub": "感動詞"
+    "pos_sub": "感動詞",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "その写真、草",
+        "zh": "那张照片，笑死。"
+      },
+      {
+        "from": "me",
+        "ja": "草しか生えない",
+        "zh": "只能长草了。"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "网络/朋友；正式场合别用"
   },
   {
     "slug": "pien",
@@ -938,7 +1251,21 @@
     "era": "2010s",
     "status": "死語",
     "sourceUrl": "https://lab.weiden-haus.com/column/wakamono-kotoba-2026/",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "テスト落ちた、ぴえん",
+        "zh": "考试挂了，嘤。"
+      },
+      {
+        "from": "me",
+        "ja": "ぴえんで済む点数？",
+        "zh": "这分数是「嘤」就能过去的？"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "卖萌；正式场合别用"
   },
   {
     "slug": "oshi",
@@ -977,7 +1304,21 @@
     "era": "2010s",
     "status": "定番",
     "sourceUrl": "https://lab.weiden-haus.com/column/wakamono-kotoba-list-2026/",
-    "eraConfidence": "inferred"
+    "eraConfidence": "inferred",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "推しが尊い",
+        "zh": "推太尊了。"
+      },
+      {
+        "from": "me",
+        "ja": "推しに生きてるね",
+        "zh": "你为推而活。"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "粉丝间；对不熟的人别用"
   },
   {
     "slug": "youkya",
@@ -1016,7 +1357,21 @@
     "era": "2010s",
     "status": "定番",
     "sourceUrl": "https://lab.weiden-haus.com/column/wakamono-kotoba-2026/",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "陽キャのノリについていけない",
+        "zh": "跟不上阳角的节奏。"
+      },
+      {
+        "from": "me",
+        "ja": "陰キャは無理しなくていい",
+        "zh": "阴角不用硬跟。"
+      }
+    ],
+    "risk_level": "注意",
+    "risk_note": "朋友间；对内向的人别贴标签"
   },
   {
     "slug": "inkya",
@@ -1055,7 +1410,21 @@
     "era": "2010s",
     "status": "定番",
     "sourceUrl": "https://lab.weiden-haus.com/column/wakamono-kotoba-2026/",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "陰キャだから集合写真つらい",
+        "zh": "因为是阴角，合照好难受。"
+      },
+      {
+        "from": "me",
+        "ja": "端っこでいい",
+        "zh": "站边上就好。"
+      }
+    ],
+    "risk_level": "注意",
+    "risk_note": "自嘲；对别人说失礼"
   },
   {
     "slug": "riajuu",
@@ -1094,7 +1463,21 @@
     "era": "2000s",
     "status": "死語",
     "sourceUrl": "https://oshimedia.jp/?p=7947",
-    "eraConfidence": "inferred"
+    "eraConfidence": "inferred",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "リア充の友達が眩しい",
+        "zh": "现充朋友好耀眼。"
+      },
+      {
+        "from": "me",
+        "ja": "SNS見すぎ",
+        "zh": "你 SNS 看太多了。"
+      }
+    ],
+    "risk_level": "注意",
+    "risk_note": "自嘲/调侃；对当事人别用"
   },
   {
     "slug": "kaeruka",
@@ -1137,7 +1520,21 @@
     "era": "2020s",
     "status": "定番",
     "sourceUrl": "https://lab.weiden-haus.com/column/wakamono-kotoba-2026/",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "彼の走り方見て蛙化現象起きた",
+        "zh": "看他跑步的样子，突然下头了。"
+      },
+      {
+        "from": "me",
+        "ja": "それ、好きじゃなかっただけ",
+        "zh": "那只是你没那么喜欢。"
+      }
+    ],
+    "risk_level": "注意",
+    "risk_note": "恋爱自嘲；对当事人别用"
   },
   {
     "slug": "nioiwa",
@@ -1177,7 +1574,21 @@
     "era": "2010s",
     "status": "定番",
     "sourceUrl": "https://lab.weiden-haus.com/column/wakamono-kotoba-2026/",
-    "eraConfidence": "inferred"
+    "eraConfidence": "inferred",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "この写真、匂わせすぎ",
+        "zh": "这张照片暗示太明显。"
+      },
+      {
+        "from": "me",
+        "ja": "バレバレ",
+        "zh": "早就看出来了。"
+      }
+    ],
+    "risk_level": "注意",
+    "risk_note": "恋爱八卦；当事人面前别用"
   },
   {
     "slug": "bazuru",
@@ -1216,7 +1627,21 @@
     "era": "2010s",
     "status": "定番",
     "sourceUrl": "https://lab.weiden-haus.com/column/wakamono-kotoba-list-2026/",
-    "eraConfidence": "inferred"
+    "eraConfidence": "inferred",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "この動画バズるかな",
+        "zh": "这视频会火吗？"
+      },
+      {
+        "from": "me",
+        "ja": "バズったら奢って",
+        "zh": "火了请客。"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "创作者间；对客户别用"
   },
   {
     "slug": "maunto",
@@ -1257,7 +1682,21 @@
     "status": "定番",
     "sourceUrl": "https://note.com/weiden_haus_lab/n/nd46114bc55a2",
     "eraConfidence": "inferred",
-    "pos_sub": "動詞"
+    "pos_sub": "動詞",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "その言い方、マウントでしょ",
+        "zh": "那种说法是在秀优越吧。"
+      },
+      {
+        "from": "me",
+        "ja": "自覚ないのが怖い",
+        "zh": "没自觉才可怕。"
+      }
+    ],
+    "risk_level": "失礼",
+    "risk_note": "对上司说等于挑衅"
   },
   {
     "slug": "kaiwai",
@@ -1296,7 +1735,21 @@
     "era": "2020s",
     "status": "定番",
     "sourceUrl": "https://lab.weiden-haus.com/column/wakamono-kotoba-2026/",
-    "eraConfidence": "inferred"
+    "eraConfidence": "inferred",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "風呂キャンセル界隈の人？",
+        "zh": "你是「不洗澡圈」的人？"
+      },
+      {
+        "from": "me",
+        "ja": "界隈でくくらないで",
+        "zh": "别把我归进某个圈。"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "同好间；正式场合别用"
   },
   {
     "slug": "chirui",
@@ -1335,7 +1788,21 @@
     "era": "2010s",
     "status": "定番",
     "sourceUrl": "https://lab.weiden-haus.com/column/wakamono-kotoba-2026/",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "このカフェ、チルい",
+        "zh": "这家咖啡店好 chill。"
+      },
+      {
+        "from": "me",
+        "ja": "チルい、寝る",
+        "zh": "chill，睡了。"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友/咖啡店；商务别用"
   },
   {
     "slug": "jiwaru",
@@ -1374,7 +1841,8 @@
     "era": "2020s",
     "status": "定番",
     "sourceUrl": "https://lab.weiden-haus.com/column/wakamono-kotoba-2026/",
-    "eraConfidence": "inferred"
+    "eraConfidence": "inferred",
+    "risk_level": "安全"
   },
   {
     "slug": "pikiru",
@@ -1413,7 +1881,8 @@
     "era": "2020s",
     "status": "定番",
     "sourceUrl": "https://oshimedia.jp/?p=7947",
-    "eraConfidence": "inferred"
+    "eraConfidence": "inferred",
+    "risk_level": "安全"
   },
   {
     "slug": "shabai",
@@ -1454,7 +1923,8 @@
     "status": "定番",
     "sourceUrl": "https://oshimedia.jp/?p=7947",
     "era_basis": "first_seen 主年代 2020 年代（词义变化）",
-    "eraConfidence": "inferred"
+    "eraConfidence": "inferred",
+    "risk_level": "注意"
   },
   {
     "slug": "taipa",
@@ -1493,7 +1963,21 @@
     "era": "2020s",
     "status": "定番",
     "sourceUrl": "https://lab.weiden-haus.com/column/wakamono-kotoba-2026/",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "この動画、倍速で見てる",
+        "zh": "这视频我倍速看。"
+      },
+      {
+        "from": "me",
+        "ja": "タイパ重視すぎ",
+        "zh": "太重视时间性价比了。"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "自嘲；对长辈别用"
   },
   {
     "slug": "menbure",
@@ -1533,7 +2017,21 @@
     "status": "定番",
     "sourceUrl": "https://lab.weiden-haus.com/column/wakamono-kotoba-2026/",
     "eraConfidence": "exact",
-    "pos_sub": "動詞"
+    "pos_sub": "動詞",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "上司の一言でメンブレした",
+        "zh": "上司一句话我就精神崩了。"
+      },
+      {
+        "from": "me",
+        "ja": "メンブレ、お疲れ",
+        "zh": "精神崩了，辛苦了。"
+      }
+    ],
+    "risk_level": "注意",
+    "risk_note": "自嘲；对同事别用"
   },
   {
     "slug": "wanchan",
@@ -1573,7 +2071,21 @@
     "status": "定番",
     "sourceUrl": "https://lab.weiden-haus.com/column/wakamono-kotoba-2026/",
     "eraConfidence": "inferred",
-    "pos_sub": "副詞"
+    "pos_sub": "副詞",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "ワンチャンある？",
+        "zh": "说不定有机会？"
+      },
+      {
+        "from": "me",
+        "ja": "ワンチャンない",
+        "zh": "一点机会都没有。"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友间；正式场合别用"
   },
   {
     "slug": "gachi",
@@ -1731,7 +2243,8 @@
     "era": "2020s",
     "status": "旬",
     "sourceUrl": "https://lab.weiden-haus.com/column/wakamono-kotoba-2026/",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "risk_level": "注意"
   },
   {
     "slug": "jaika",
@@ -1770,7 +2283,8 @@
     "era": "2020s",
     "status": "旬",
     "sourceUrl": "https://lab.weiden-haus.com/column/wakamono-kotoba-2026/",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "risk_level": "注意"
   },
   {
     "slug": "ehoeho",
@@ -1809,7 +2323,8 @@
     "era": "2020s",
     "status": "旬",
     "sourceUrl": "https://lab.weiden-haus.com/column/wakamono-kotoba-2026/",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "risk_level": "安全"
   },
   {
     "slug": "moreru",
@@ -1887,7 +2402,8 @@
     "era": "2020s",
     "status": "定番",
     "sourceUrl": "https://lab.weiden-haus.com/column/wakamono-kotoba-2026/",
-    "eraConfidence": "inferred"
+    "eraConfidence": "inferred",
+    "risk_level": "安全"
   },
   {
     "slug": "kawachii",
@@ -1927,7 +2443,8 @@
     "status": "定番",
     "sourceUrl": "https://oshimedia.jp/?p=7947",
     "status_basis": "first_seen 早于 2024，按长期通用处理，不标旬",
-    "eraConfidence": "inferred"
+    "eraConfidence": "inferred",
+    "risk_level": "安全"
   },
   {
     "slug": "akeome",
@@ -1963,6 +2480,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/01a/akeome.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -2008,6 +2530,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/02i/ikemen.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -2051,6 +2578,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/03u/u-hi.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -2095,6 +2627,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/05o/okira.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -2178,6 +2715,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/05o/onakura.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -2217,6 +2759,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/05o/oyasan_gal.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -2257,6 +2804,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/07ki/gal_mama.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -2296,6 +2848,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/09ke/kecharer.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -2340,6 +2897,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/10ko/kosupure.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -2379,6 +2941,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/12si/syakasyaka.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -2418,6 +2985,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/19te/techara.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -2461,6 +3033,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/19te/defo.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -2505,6 +3082,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/02i/itai.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -2548,6 +3130,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/01a/ageage.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -2587,6 +3174,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/01a/ajidoru.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -2631,6 +3223,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/05o/okugome.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -2670,6 +3267,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/05o/offer.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -2710,6 +3312,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/07ki/garuo.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -2841,6 +3448,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/12si/jimotthi.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -2880,6 +3492,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/13su/zuima.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -2919,6 +3536,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/13su/zuku.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -2962,6 +3584,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/13su/sutaba.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -3005,6 +3632,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/26ha/hacyakeru.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -3048,6 +3680,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/26ha/bangal.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -3088,6 +3725,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/26ha/haniwa-look.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -3127,6 +3769,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/15so/sokuru.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -3166,6 +3813,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/17ti/chinsoudan.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -3209,6 +3861,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/26ha/hanketu.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -3300,6 +3957,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/05o/otai.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -3339,6 +4001,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/07ki/gal_moji.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -3378,6 +4045,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/09ke/k-ad.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -3421,6 +4093,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/09ke/k-ban.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -3465,6 +4142,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/10ko/kosuru.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -3508,6 +4190,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/12si/sikatu.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -3551,6 +4238,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/12si/jyomoi.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -3594,6 +4286,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/16ta/tamuru.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -3637,6 +4334,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/05o/ogyaru.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -3678,6 +4380,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/05o/oka-rapper.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -3722,6 +4429,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/05o/osietekun.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -3765,6 +4477,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/08ku/kurorekisi.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -3808,6 +4525,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/02i/imadachi.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -3852,6 +4574,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/12si/syame.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -3944,6 +4671,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/02i/imosh.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -3987,6 +4719,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/02i/itakoku.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -4031,6 +4768,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/02i/inatai.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -4074,6 +4816,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/03u/upu.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -4117,6 +4864,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/06ka/kankoru.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -4160,6 +4912,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/07ki/gyao.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -4202,6 +4959,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/09ke/get_ru.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -4245,6 +5007,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/12si/shakakon.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -4289,6 +5056,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/17ti/charariiman.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -4333,6 +5105,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/21na/natui.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -4374,6 +5151,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/28hu/busamen.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -4417,6 +5199,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/28hu/buccyake.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -4460,6 +5247,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/29he/pele-hantei.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -4504,6 +5296,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/34me/mesiuma.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -4546,6 +5343,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/36ya/yange.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -4589,6 +5391,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/43ro/rocket_dan.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -4633,6 +5440,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/05o/ogyaru-zu.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -4676,6 +5488,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/10ko/kou-jya.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -4720,6 +5537,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/12si/syumikano.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -4763,6 +5585,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/07ki/kieneta.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -4806,6 +5633,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/05o/otonakai.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -4849,6 +5681,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/17ti/chu-jya.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -4894,6 +5731,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/01a/aen.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -4937,6 +5779,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/02i/ibesa.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -4980,6 +5827,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/02i/insuko.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -5023,6 +5875,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/03u/uzamoi.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -5066,6 +5923,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/06ka/gasiru.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -5109,6 +5971,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/06ka/karatomo.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -5152,6 +6019,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/07ki/girisee.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -5195,6 +6067,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/08ku/kucharer.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -5236,6 +6113,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/09ke/kemiru.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -5279,6 +6161,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/11sa/cirjin.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -5322,6 +6209,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/12si/simonater.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -5365,6 +6257,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/13su/schuhara.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -5408,6 +6305,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/07ki/kyuudachi.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -5451,6 +6353,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/09ke/gensi_mail.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -5494,6 +6401,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/09ke/gendachi.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -5537,6 +6449,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/01a/it-suru.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -5581,6 +6498,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/05o/orz.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -5623,6 +6545,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/01a/eye-pachi.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -5666,6 +6593,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/01a/away.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -5709,6 +6641,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/01a/aneet.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -5752,6 +6689,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/02i/incara.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -5795,6 +6737,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/02i/inpa.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -5838,6 +6785,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/05o/otapapa.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -5881,6 +6833,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/05o/onapeko.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -5924,6 +6881,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/05o/origa.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -5967,6 +6929,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/06ka/kamayatuona.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -6011,6 +6978,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/06ka/ganmise.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -6054,6 +7026,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/07ki/giza.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -6097,6 +7074,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/08ku/guradoru.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -6140,6 +7122,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/09ke/gamekon.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -6183,6 +7170,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/10ko/gogiru.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -6226,6 +7218,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/10ko/kosupuri.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -6270,6 +7267,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/01a/amakarakei.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -6313,6 +7315,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/07ki/kihen.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -6356,6 +7363,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/07ki/kyouchu.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -6399,6 +7411,11 @@
       {
         "title": "日本語俗語辞書",
         "url": "http://zokugo-dict.com/05o/oyatomo.htm"
+      },
+      {
+        "title": "日本語俗語辞書（トップ）",
+        "url": "http://zokugo-dict.com/",
+        "kind": "index"
       }
     ],
     "related": [
@@ -10897,7 +11914,21 @@
     "sourceUrl": "https://mdpr.jp/news/detail/4784512",
     "eraConfidence": "exact",
     "scope": "work",
-    "pos_sub": "歌詞"
+    "pos_sub": "歌詞",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "ば・く・れ・つ♡って言っとけばいい？",
+        "zh": "我说「爆·裂·爱·你♡」就行？"
+      },
+      {
+        "from": "me",
+        "ja": "言っとけばノリで済む",
+        "zh": "说了就能蒙混过去。"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "跟节奏玩；正式场合别用"
   },
   {
     "slug": "bikkurishita",
@@ -10937,7 +11968,21 @@
     "status": "旬",
     "sourceUrl": "https://mdpr.jp/news/detail/4784512",
     "eraConfidence": "exact",
-    "pos_sub": "決まり文句"
+    "pos_sub": "決まり文句",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "びっくりした、幽霊かと思った",
+        "zh": "吓一跳，还以为是幽灵。"
+      },
+      {
+        "from": "me",
+        "ja": "いや、洗濯物でしょ",
+        "zh": "不，那是晾的衣服吧。"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "搞笑用；真惊讶时别用"
   },
   {
     "slug": "bondoro",
@@ -10977,7 +12022,21 @@
     "status": "旬",
     "sourceUrl": "https://mdpr.jp/news/detail/4784512",
     "eraConfidence": "exact",
-    "pos_sub": "略語"
+    "pos_sub": "略語",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "ボンドロ集めてる",
+        "zh": "我在收集水滴贴纸。"
+      },
+      {
+        "from": "me",
+        "ja": "貼る場所ないでしょ",
+        "zh": "没地方贴吧。"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "同好间；正式场合别用"
   },
   {
     "slug": "tagosaku",
@@ -11016,7 +12075,21 @@
     "era": "2026",
     "status": "旬",
     "sourceUrl": "https://mdpr.jp/news/detail/4784512",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "タゴサク構文で説明するね",
+        "zh": "我用「田吾作句式」说明。"
+      },
+      {
+        "from": "me",
+        "ja": "それ、結局何も言ってない",
+        "zh": "那结果什么都没说。"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "玩梗；正式说明别用"
   },
   {
     "slug": "watashii",
@@ -11055,7 +12128,21 @@
     "era": "2026",
     "status": "旬",
     "sourceUrl": "https://mdpr.jp/news/detail/4784512",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "私！？♡って言えばいい？",
+        "zh": "我说「我！？♡」就行？"
+      },
+      {
+        "from": "me",
+        "ja": "可愛く決まった",
+        "zh": "可爱地定下来了。"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "粉丝/朋友；对长辈别用"
   },
   {
     "slug": "aau",
@@ -11094,7 +12181,21 @@
     "era": "2026",
     "status": "旬",
     "sourceUrl": "https://mdpr.jp/news/detail/4784512",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "マクド行った、ｱｰｳ",
+        "zh": "去了麦当劳，啊—呜。"
+      },
+      {
+        "from": "me",
+        "ja": "それだけで通じるの",
+        "zh": "这样就通用了？"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "网络/朋友；正式场合别用"
   },
   {
     "slug": "iiyokoi",
@@ -11140,7 +12241,8 @@
     "sourceUrl": "https://www.haradaeigo.com/slang/ja",
     "buzz": "定番",
     "eraConfidence": "exact",
-    "pos_sub": "決まり文句"
+    "pos_sub": "決まり文句",
+    "risk_level": "安全"
   },
   {
     "slug": "iiyokoiyo",
@@ -11186,7 +12288,8 @@
     "sourceUrl": "https://www.haradaeigo.com/slang/ja",
     "buzz": "定番",
     "eraConfidence": "exact",
-    "pos_sub": "決まり文句"
+    "pos_sub": "決まり文句",
+    "risk_level": "安全"
   },
   {
     "slug": "reopa",
@@ -11496,7 +12599,21 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%83%9C%E3%82%AB%E3%83%AD%E5%B9%B4%E9%BD%A2",
     "buzz": "毎日見る",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "ボカロ年齢、実年齢より上だった",
+        "zh": "V 家年龄比实际年龄大。"
+      },
+      {
+        "from": "me",
+        "ja": "曲の古さがバレる",
+        "zh": "曲子年代暴露了。"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "同好间；对不熟的人别用"
   },
   {
     "slug": "usoko",
@@ -11541,7 +12658,8 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%81%86%E3%81%9D%E3%81%93",
     "buzz": "定番",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "risk_level": "失礼"
   },
   {
     "slug": "oshiosame",
@@ -11585,7 +12703,8 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E6%8E%A8%E3%81%97%E7%B4%8D%E3%82%81",
     "buzz": "毎日見る",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "risk_level": "安全"
   },
   {
     "slug": "cheke",
@@ -11811,7 +12930,8 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%83%A9%E3%83%B3%E3%82%AA%E3%83%95",
     "buzz": "定番",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "risk_level": "安全"
   },
   {
     "slug": "shirotoshitsumon",
@@ -11993,7 +13113,8 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E6%8E%A8%E3%81%97%E3%82%B0%E3%83%A9",
     "buzz": "定番",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "risk_level": "安全"
   },
   {
     "slug": "choe",
@@ -12037,7 +13158,8 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%81%A1%E3%82%87%E3%81%88",
     "buzz": "毎日見る",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "risk_level": "安全"
   },
   {
     "slug": "aiueongaku",
@@ -12082,7 +13204,8 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%81%82%E3%81%84%E3%81%86%E3%81%88%E3%81%8A%E3%82%93%E3%81%8C%E3%81%8F",
     "buzz": "定番",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "risk_level": "安全"
   },
   {
     "slug": "uzaa",
@@ -12126,7 +13249,8 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%81%86%E3%81%96%E3%81%82",
     "buzz": "定番",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "risk_level": "安全"
   },
   {
     "slug": "haraheri",
@@ -12170,7 +13294,8 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E8%85%B9%E3%81%B8%E3%82%8A",
     "buzz": "定番",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "risk_level": "安全"
   },
   {
     "slug": "omesu",
@@ -12216,7 +13341,8 @@
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%81%8A%E3%82%81%E3%81%99",
     "buzz": "定番",
     "eraConfidence": "exact",
-    "pos_sub": "略語"
+    "pos_sub": "略語",
+    "risk_level": "安全"
   },
   {
     "slug": "mataaka",
@@ -12351,7 +13477,21 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%82%B4%E3%82%B8%E3%83%A9%E3%82%A8%E3%83%AB%E3%83%8B%E3%83%BC%E3%83%8B%E3%83%A7",
     "buzz": "毎日見る",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "今年の夏、ゴジラエルニーニョらしい",
+        "zh": "今年夏天好像是哥斯拉厄尔尼诺。"
+      },
+      {
+        "from": "me",
+        "ja": "名前が強すぎ",
+        "zh": "名字太强了。"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "聊天气；正式场合别用"
   },
   {
     "slug": "chikinbanana",
@@ -12396,7 +13536,8 @@
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%83%81%E3%82%AD%E3%83%B3%E3%83%90%E3%83%8A%E3%83%8A",
     "buzz": "定番",
     "eraConfidence": "exact",
-    "scope": "work"
+    "scope": "work",
+    "risk_level": "安全"
   },
   {
     "slug": "doramakuin",
@@ -12442,7 +13583,8 @@
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%83%89%E3%83%A9%E3%83%9E%E3%82%AF%E3%82%A4%E3%83%B3",
     "buzz": "毎日見る",
     "eraConfidence": "exact",
-    "scope": "work"
+    "scope": "work",
+    "risk_level": "注意"
   },
   {
     "slug": "reishoukaiwai",
@@ -12487,7 +13629,8 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E5%86%B7%E7%AC%91%E7%95%8C%E9%9A%88",
     "buzz": "定番",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "risk_level": "安全"
   },
   {
     "slug": "panai",
@@ -12620,7 +13763,21 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/Yes-%E6%9D%B1%E4%BA%AC",
     "eraConfidence": "exact",
-    "scope": "work"
+    "scope": "work",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "Yes-東京、全員で歌うと壮観",
+        "zh": "Yes-东京全员唱起来很壮观。"
+      },
+      {
+        "from": "me",
+        "ja": "9組60人、圧",
+        "zh": "9 组 60 人，压迫感。"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "粉丝间；对不熟的人别用"
   },
   {
     "slug": "paapurukigyou",
@@ -12665,7 +13822,8 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%83%91%E3%83%BC%E3%83%97%E3%83%AB%E4%BC%81%E6%A5%AD",
     "buzz": "定番",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "risk_level": "注意"
   },
   {
     "slug": "jakee",
@@ -12754,7 +13912,21 @@
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E4%B8%8A%E6%B5%B7%E8%9F%B9%E3%83%80%E3%83%B3%E3%82%B9",
     "buzz": "今バズり中",
     "eraConfidence": "exact",
-    "scope": "work"
+    "scope": "work",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "上海蟹ダンス踊れる？",
+        "zh": "会跳上海蟹舞吗？"
+      },
+      {
+        "from": "me",
+        "ja": "蟹の手だけなら",
+        "zh": "只会蟹钳手势。"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友/TikTok；正式场合别用"
   },
   {
     "slug": "nihonoodebuneko",
@@ -12799,7 +13971,21 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%83%8B%E3%83%9B%E3%83%B3%E3%82%AA%E3%82%AA%E3%83%87%E3%83%96%E3%83%8D%E3%82%B3",
     "buzz": "毎日見る",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "うちの猫、ニホンオオデブネコ",
+        "zh": "我家猫是「日本大胖猫」。"
+      },
+      {
+        "from": "me",
+        "ja": "図鑑に載りそう",
+        "zh": "能上图鉴了。"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "猫/网络；对猫主人别用"
   },
   {
     "slug": "kappurupuri",
@@ -12845,7 +14031,8 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%82%AB%E3%83%83%E3%83%97%E3%83%AB%E3%83%97%E3%83%AA",
     "buzz": "定番",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "risk_level": "注意"
   },
   {
     "slug": "sotsupuri",
@@ -12891,7 +14078,8 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E5%8D%92%E3%83%97%E3%83%AA",
     "buzz": "定番",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "risk_level": "注意"
   },
   {
     "slug": "meganekappuru",
@@ -12936,7 +14124,8 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%83%A1%E3%82%AC%E3%83%8D%E3%82%AB%E3%83%83%E3%83%97%E3%83%AB",
     "buzz": "定番",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "risk_level": "注意"
   },
   {
     "slug": "diguru",
@@ -13253,7 +14442,8 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E8%83%8C%E5%BE%B3%E3%82%B0%E3%83%AB%E3%83%A1",
     "buzz": "今バズり中",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "risk_level": "安全"
   },
   {
     "slug": "chowayo",
@@ -13298,7 +14488,8 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%81%A1%E3%82%87%E3%82%8F%E3%82%88%E3%83%BC",
     "buzz": "定番",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "risk_level": "安全"
   },
   {
     "slug": "chowa",
@@ -13344,7 +14535,8 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%81%A1%E3%82%87%E3%82%8F",
     "buzz": "定番",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "risk_level": "安全"
   },
   {
     "slug": "bakaomoroi",
@@ -13928,7 +15120,21 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%83%95%E3%82%A7%E3%83%AA%E3%83%81%E3%83%B3%E9%A1%94",
     "buzz": "毎日見る",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "最近フェリチン顔でさ",
+        "zh": "最近是「缺铁脸」。"
+      },
+      {
+        "from": "me",
+        "ja": "鉄足りてない",
+        "zh": "铁不足了。"
+      }
+    ],
+    "risk_level": "注意",
+    "risk_note": "自嘲外貌；对别人说失礼"
   },
   {
     "slug": "boime",
@@ -13973,7 +15179,8 @@
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%83%9C%E3%82%A4%E3%83%A1",
     "buzz": "定番",
     "eraConfidence": "exact",
-    "pos_sub": "略語"
+    "pos_sub": "略語",
+    "risk_level": "安全"
   },
   {
     "slug": "kimot",
@@ -14198,7 +15405,21 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%82%B9%E3%82%BF%E3%83%80%E9%A1%94",
     "buzz": "毎日見る",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "タイプはスタダ顔",
+        "zh": "我的类型是星尘脸。"
+      },
+      {
+        "from": "me",
+        "ja": "清潔感で勝負",
+        "zh": "靠清爽感取胜。"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "聊长相；对当事人别用"
   },
   {
     "slug": "wisshukoa",
@@ -14243,7 +15464,8 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%82%A6%E3%82%A3%E3%83%83%E3%82%B7%E3%83%A5%E3%82%B3%E3%82%A2",
     "buzz": "毎日見る",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "risk_level": "安全"
   },
   {
     "slug": "makaronshiriaru",
@@ -14287,7 +15509,8 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%83%9E%E3%82%AB%E3%83%AD%E3%83%B3%E3%82%B7%E3%83%AA%E3%82%A2%E3%83%AB",
     "buzz": "毎日見る",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "risk_level": "安全"
   },
   {
     "slug": "otokokorogashi",
@@ -14509,7 +15732,21 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%81%97%E3%81%8C%E3%81%BF%E3%81%A4%E3%81%8D%E7%A4%BE%E5%93%A1",
     "buzz": "定番",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "転職したいけど、しがみつき社員やってる",
+        "zh": "想跳槽，却当着「死抱公司员工」。"
+      },
+      {
+        "from": "me",
+        "ja": "辞める勇気だけが足りない",
+        "zh": "只差辞职的勇气。"
+      }
+    ],
+    "risk_level": "注意",
+    "risk_note": "自嘲/同事吐槽；上司面前别用"
   },
   {
     "slug": "dannourakoubun",
@@ -14553,7 +15790,21 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E5%A3%87%E3%83%8E%E6%B5%A6%E6%A7%8B%E6%96%87",
     "buzz": "毎日見る",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "当店にも壇ノ浦構文はございます",
+        "zh": "本店也有「坛之浦句式」。"
+      },
+      {
+        "from": "me",
+        "ja": "何でもございますね",
+        "zh": "还真是什么都有。"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "懂梗的人之间；正式说明别用"
   },
   {
     "slug": "moshitora",
@@ -14599,7 +15850,8 @@
     "buzz": "ちょい古",
     "status_basis": "原田英語バズ度=ちょい古（人工复核：仍可理解，不自动判死语）",
     "eraConfidence": "exact",
-    "pos_sub": "略語"
+    "pos_sub": "略語",
+    "risk_level": "安全"
   },
   {
     "slug": "chokubi",
@@ -14642,7 +15894,8 @@
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E7%9B%B4%E7%BE%8E",
     "buzz": "毎日見る",
     "eraConfidence": "exact",
-    "pos_sub": "略語"
+    "pos_sub": "略語",
+    "risk_level": "安全"
   },
   {
     "slug": "masute",
@@ -14732,7 +15985,21 @@
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E6%9C%80%E5%BE%8C%E3%81%AE%E9%A4%83%E5%AD%90%E3%81%8B",
     "buzz": "毎日見る",
     "eraConfidence": "exact",
-    "pos_sub": "決まり文句"
+    "pos_sub": "決まり文句",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "誰も発表しない、最後の餃子か",
+        "zh": "没人发言，最后一个饺子吗。"
+      },
+      {
+        "from": "me",
+        "ja": "早く取れ",
+        "zh": "快夹走。"
+      }
+    ],
+    "risk_level": "注意",
+    "risk_note": "朋友/会议吐槽；正式场合别用"
   },
   {
     "slug": "yokatta-kono-kyori-de",
@@ -14778,7 +16045,21 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E8%89%AF%E3%81%8B%E3%81%A3%E3%81%9F-%E3%81%93%E3%81%AE%E8%B7%9D%E9%9B%A2%E3%81%A7",
     "eraConfidence": "exact",
-    "pos_sub": "決まり文句"
+    "pos_sub": "決まり文句",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "他人の炎上、良かった-この距離で",
+        "zh": "别人炎上，还好我离得远。"
+      },
+      {
+        "from": "me",
+        "ja": "距離で生きてる",
+        "zh": "靠距离活着。"
+      }
+    ],
+    "risk_level": "注意",
+    "risk_note": "网络吐槽；当事人面前别用"
   },
   {
     "slug": "tanukihamouoshimaidesu",
@@ -14825,7 +16106,8 @@
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%81%9F%E3%81%AC%E3%81%8D%E3%81%AF%E3%82%82%E3%81%86%E3%81%8A%E3%81%97%E3%81%BE%E3%81%84%E3%81%A7%E3%81%99",
     "buzz": "毎日見る",
     "eraConfidence": "exact",
-    "pos_sub": "決まり文句"
+    "pos_sub": "決まり文句",
+    "risk_level": "注意"
   },
   {
     "slug": "reishougakkou",
@@ -14870,7 +16152,21 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E5%86%B7%E7%AC%91%E5%AD%A6%E6%A0%A1",
     "buzz": "毎日見る",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "冷笑学校の卒業生？",
+        "zh": "你是冷笑学校毕业的？"
+      },
+      {
+        "from": "me",
+        "ja": "出席日数足りない",
+        "zh": "出席天数不够。"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "同好间；对不熟的人别用"
   },
   {
     "slug": "banzai-kaomoji",
@@ -14917,7 +16213,8 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E2%B8%9C(%CB%83-%E1%B4%97-%CB%82-)%E2%B8%9D",
     "status_basis": "first_seen 早于 2024，按长期通用处理，不标旬",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "risk_level": "安全"
   },
   {
     "slug": "saikorosuteekisenpai",
@@ -15051,7 +16348,21 @@
       "sukinahitofilter"
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E6%96%B0%E3%83%81%E3%83%A3%E3%83%BC%E3%83%B3",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "新チャーンって呼んでいい？",
+        "zh": "可以叫你「新チャーン」吗？"
+      },
+      {
+        "from": "me",
+        "ja": "呼ばれた側の反応見たい",
+        "zh": "想看被叫的人的反应。"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "粉丝间；对演员本人别用"
   },
   {
     "slug": "koredokukamo",
@@ -15098,7 +16409,21 @@
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%81%93%E3%82%8C%E6%AF%92%E3%81%8B%E3%82%82",
     "buzz": "毎日見る",
     "eraConfidence": "exact",
-    "pos_sub": "決まり文句"
+    "pos_sub": "決まり文句",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "雪触った、これ毒かも",
+        "zh": "摸了雪，这不会有毒吧。"
+      },
+      {
+        "from": "me",
+        "ja": "毒なわけない",
+        "zh": "不可能有毒。"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "玩梗；真危险时别用"
   },
   {
     "slug": "owairaihahayattenai",
@@ -15145,7 +16470,8 @@
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%81%8A%E7%AC%91%E3%81%84%E3%81%AF%E6%B5%81%E8%A1%8C%E3%81%A3%E3%81%A6%E3%81%AA%E3%81%84",
     "buzz": "定番",
     "eraConfidence": "exact",
-    "pos_sub": "決まり文句"
+    "pos_sub": "決まり文句",
+    "risk_level": "注意"
   },
   {
     "slug": "serogaki",
@@ -15190,7 +16516,21 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%82%BB%E3%83%AD%E3%82%AC%E3%82%AD",
     "buzz": "今バズり中",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "朝散歩してる、セロガキだから",
+        "zh": "早上在散步，因为我是血清素小鬼。"
+      },
+      {
+        "from": "me",
+        "ja": "ドパガキの反対ね",
+        "zh": "多巴胺小鬼的反面。"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "自嘲健康；对别人说教别用"
   },
   {
     "slug": "choukaguyahime",
@@ -15234,7 +16574,8 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E8%B6%85%E3%81%8B%E3%81%90%E3%82%84%E5%A7%AB",
     "eraConfidence": "exact",
-    "scope": "work"
+    "scope": "work",
+    "risk_level": "安全"
   },
   {
     "slug": "dopaoba",
@@ -15280,7 +16621,8 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%83%89%E3%83%91%E3%82%AA%E3%83%90",
     "buzz": "毎日見る",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "risk_level": "注意"
   },
   {
     "slug": "uow",
@@ -15327,7 +16669,8 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%81%86%E3%81%8Aw",
     "buzz": "毎日見る",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "risk_level": "失礼"
   },
   {
     "slug": "geragera-kaomoji",
@@ -15373,7 +16716,8 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%EA%89%82%F0%9F%A4%A3%F0%90%A4%94%F0%90%A4%94",
     "buzz": "毎日見る",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "risk_level": "安全"
   },
   {
     "slug": "bataamochi",
@@ -15415,7 +16759,8 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%83%90%E3%82%BF%E3%83%BC%E9%A4%85",
     "buzz": "毎日見る",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "risk_level": "安全"
   },
   {
     "slug": "biaru",
@@ -15458,7 +16803,8 @@
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E5%BE%AE%E3%82%A2%E3%83%AB",
     "buzz": "定番",
     "eraConfidence": "exact",
-    "pos_sub": "略語"
+    "pos_sub": "略語",
+    "risk_level": "安全"
   },
   {
     "slug": "gachichuuka",
@@ -15500,7 +16846,8 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%82%AC%E3%83%81%E4%B8%AD%E8%8F%AF",
     "buzz": "定番",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "risk_level": "安全"
   },
   {
     "slug": "shigoowa",
@@ -15635,7 +16982,8 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E6%B3%A5%E6%84%9F",
     "buzz": "毎日見る",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "risk_level": "安全"
   },
   {
     "slug": "suridi-furutsu-aisu",
@@ -15679,7 +17027,8 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/3D%E3%83%95%E3%83%AB%E3%83%BC%E3%83%84%E3%82%A2%E3%82%A4%E3%82%B9",
     "buzz": "毎日見る",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "risk_level": "安全"
   },
   {
     "slug": "oshipi",
@@ -15725,7 +17074,8 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E6%8E%A8%E3%81%97%E3%81%B4",
     "buzz": "定番",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "risk_level": "注意"
   },
   {
     "slug": "futonkikku",
@@ -15815,7 +17165,8 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/AI%E6%9A%B4%E8%B5%B0",
     "buzz": "定番",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "risk_level": "安全"
   },
   {
     "slug": "watashitoku",
@@ -15952,7 +17303,8 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%82%81%E3%81%98%E3%82%8B%E3%81%97%E3%83%81%E3%83%A3%E3%83%BC%E3%83%A0",
     "buzz": "毎日見る",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "risk_level": "安全"
   },
   {
     "slug": "shirokuropotechi",
@@ -15996,7 +17348,8 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E7%99%BD%E9%BB%92%E3%83%9D%E3%83%86%E3%83%81",
     "buzz": "定番",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "risk_level": "安全"
   },
   {
     "slug": "kamogawatoukankaku",
@@ -16084,7 +17437,8 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E6%82%AA%E5%BD%B9%E4%BC%9A%E8%AD%B0%E5%AE%A4",
     "buzz": "今バズり中",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "risk_level": "安全"
   },
   {
     "slug": "suikansukuiizu",
@@ -16128,7 +17482,8 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E6%B0%B4%E6%84%9F%E3%82%B9%E3%82%AF%E3%82%A4%E3%83%BC%E3%82%BA",
     "buzz": "今バズり中",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "risk_level": "安全"
   },
   {
     "slug": "kubishita-kaiwai",
@@ -16174,7 +17529,21 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E9%A6%96%E4%B8%8B%E7%95%8C%E9%9A%88",
     "buzz": "毎日見る",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "首下界隈の写真撮ってきた",
+        "zh": "拍了「脖子以下圈」的照片。"
+      },
+      {
+        "from": "me",
+        "ja": "顔出さずに勝つ気だ",
+        "zh": "打算不露脸取胜。"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "拍照玩梗；职场别用"
   },
   {
     "slug": "nijuuissai-kyabajou-vlog",
@@ -16219,7 +17588,21 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/21%E6%AD%B3%E3%82%AD%E3%83%A3%E3%83%90%E5%AC%A2Vlog",
     "buzz": "毎日見る",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "21歳キャバ嬢Vlogやります",
+        "zh": "我来拍「21岁夜店女孩Vlog」。"
+      },
+      {
+        "from": "me",
+        "ja": "いや、それ今日の服だけ",
+        "zh": "不，那只是你今天的衣服。"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "玩梗用；认真介绍职业时别用"
   },
   {
     "slug": "naporeon-dezain",
@@ -16263,7 +17646,8 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%83%8A%E3%83%9D%E3%83%AC%E3%82%AA%E3%83%B3%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3",
     "buzz": "毎日見る",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "risk_level": "安全"
   },
   {
     "slug": "kigaruni-jojo-yondekure",
@@ -16309,7 +17693,8 @@
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E6%B0%97%E8%BB%BD%E3%81%AB%E3%82%B8%E3%83%A7%E3%82%B8%E3%83%A7%E3%81%A3%E3%81%A6%E5%91%BC%E3%82%93%E3%81%A7%E3%81%8F%E3%82%8C",
     "buzz": "今バズり中",
     "eraConfidence": "exact",
-    "pos_sub": "決まり文句"
+    "pos_sub": "決まり文句",
+    "risk_level": "注意"
   },
   {
     "slug": "yamanotesen-isshuu-wookingu",
@@ -16353,7 +17738,8 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E5%B1%B1%E6%89%8B%E7%B7%9A%E4%B8%80%E5%91%A8%E3%82%A6%E3%82%A9%E3%83%BC%E3%82%AD%E3%83%B3%E3%82%B0",
     "buzz": "毎日見る",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "risk_level": "安全"
   },
   {
     "slug": "pakipaki-sukuiizu",
@@ -16397,7 +17783,8 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%83%91%E3%82%AD%E3%83%91%E3%82%AD%E3%82%B9%E3%82%AF%E3%82%A4%E3%83%BC%E3%82%BA",
     "buzz": "毎日見る",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "risk_level": "安全"
   },
   {
     "slug": "uutan-sanrinsha",
@@ -16441,7 +17828,8 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja",
     "buzz": "定番",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "risk_level": "安全"
   },
   {
     "slug": "hato-koui",
@@ -16531,7 +17919,8 @@
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%82%A8%E3%82%A2%E3%83%AD%E3%83%94%E3%82%AF%E3%83%AB%E3%82%B9",
     "buzz": "今バズり中",
     "eraConfidence": "exact",
-    "scope": "work"
+    "scope": "work",
+    "risk_level": "安全"
   },
   {
     "slug": "orunyoja-meiku",
@@ -16575,7 +17964,8 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%82%AA%E3%83%AB%E3%83%B3%E3%83%A8%E3%82%B8%E3%83%A3%E3%83%A1%E3%82%A4%E3%82%AF",
     "buzz": "毎日見る",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "risk_level": "安全"
   },
   {
     "slug": "morumoru-meiku",
@@ -16619,7 +18009,8 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%83%A2%E3%83%AB%E3%83%A2%E3%83%AB%E3%83%A1%E3%82%A4%E3%82%AF",
     "buzz": "毎日見る",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "risk_level": "安全"
   },
   {
     "slug": "karakon-chou",
@@ -16663,7 +18054,8 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%82%AB%E3%83%A9%E3%82%B3%E3%83%B3%E5%B8%B3",
     "buzz": "定番",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "risk_level": "安全"
   },
   {
     "slug": "separeeto-kisei",
@@ -16707,7 +18099,8 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%82%BB%E3%83%91%E3%83%AC%E3%83%BC%E3%83%88%E5%B8%B0%E7%9C%81",
     "buzz": "毎日見る",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "risk_level": "注意"
   },
   {
     "slug": "buruu-matcha",
@@ -16751,7 +18144,8 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%83%96%E3%83%AB%E3%83%BC%E6%8A%B9%E8%8C%B6",
     "buzz": "定番",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "risk_level": "安全"
   },
   {
     "slug": "sake-kuzu",
@@ -16885,7 +18279,8 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%82%BB%E3%83%AD",
     "buzz": "毎日見る",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "risk_level": "安全"
   },
   {
     "slug": "tategata-shooto-dorama",
@@ -16929,7 +18324,8 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E7%B8%A6%E5%9E%8B%E3%82%B7%E3%83%A7%E3%83%BC%E3%83%88%E3%83%89%E3%83%A9%E3%83%9E",
     "buzz": "毎日見る",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "risk_level": "安全"
   },
   {
     "slug": "dopa",
@@ -16974,7 +18370,8 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%83%89%E3%83%91",
     "buzz": "毎日見る",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "risk_level": "安全"
   },
   {
     "slug": "konro-kyanseru-kaiwai",
@@ -17019,7 +18416,8 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%82%B3%E3%83%B3%E3%83%AD%E3%82%AD%E3%83%A3%E3%83%B3%E3%82%BB%E3%83%AB%E7%95%8C%E9%9A%88",
     "buzz": "毎日見る",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "risk_level": "安全"
   },
   {
     "slug": "shin-biju",
@@ -17154,7 +18552,8 @@
     "sourceUrl": "https://www.haradaeigo.com/slang/ja",
     "buzz": "定番",
     "eraConfidence": "exact",
-    "pos_sub": "決まり文句"
+    "pos_sub": "決まり文句",
+    "risk_level": "失礼"
   },
   {
     "slug": "inshuu-mura",
@@ -17198,7 +18597,8 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E5%9B%A0%E7%BF%92%E6%9D%91",
     "buzz": "定番",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "risk_level": "安全"
   },
   {
     "slug": "eguchi",
@@ -17243,7 +18643,8 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%82%A8%E3%82%B0%E3%81%A1",
     "buzz": "定番",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "risk_level": "安全"
   },
   {
     "slug": "daaku-pataan",
@@ -17331,7 +18732,8 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%83%89%E3%83%91%E3%83%95%E3%83%BC%E3%83%89",
     "buzz": "毎日見る",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "risk_level": "安全"
   },
   {
     "slug": "umakaku-fuudo",
@@ -17375,7 +18777,8 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%81%86%E3%81%BE%E7%A2%BA%E3%83%95%E3%83%BC%E3%83%89",
     "buzz": "毎日見る",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "risk_level": "安全"
   },
   {
     "slug": "minto-koa",
@@ -17419,7 +18822,8 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%83%9F%E3%83%B3%E3%83%88%E3%82%B3%E3%82%A2",
     "buzz": "毎日見る",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "risk_level": "安全"
   },
   {
     "slug": "ai-kusai",
@@ -17464,7 +18868,8 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/AI%E3%81%8F%E3%81%95%E3%81%84",
     "buzz": "毎日見る",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "risk_level": "失礼"
   },
   {
     "slug": "fukkaru",
@@ -17736,7 +19141,8 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%83%A1%E3%83%B3%E3%83%91",
     "buzz": "毎日見る",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "risk_level": "安全"
   },
   {
     "slug": "nise-kichikyoku",
@@ -17825,7 +19231,21 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%82%B5%E3%82%A4%E3%82%BC%E9%A3%B2%E3%81%BF",
     "buzz": "毎日見る",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "サイゼでワイン頼んでサイゼ飲みしてる",
+        "zh": "在萨莉亚点葡萄酒，搞萨莉亚酒局。"
+      },
+      {
+        "from": "me",
+        "ja": "それもう居酒屋じゃん",
+        "zh": "那不就是居酒屋吗。"
+      }
+    ],
+    "risk_level": "安全",
+    "risk_note": "朋友/学生局自然，商务饭局别用"
   },
   {
     "slug": "ao-kippu",
@@ -17869,7 +19289,8 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E9%9D%92%E5%88%87%E7%AC%A6",
     "buzz": "毎日見る",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "risk_level": "安全"
   },
   {
     "slug": "dake-bento",
@@ -18049,7 +19470,8 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%82%BE%E3%82%B9%E7%B3%BB",
     "buzz": "毎日見る",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "risk_level": "注意"
   },
   {
     "slug": "fijikaru-ai",
@@ -18230,7 +19652,8 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%81%A1%E3%82%87%E3%83%BC%E7%9B%9B%E3%82%8C%E3%81%A6%E3%82%8B",
     "buzz": "毎日見る",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "risk_level": "安全"
   },
   {
     "slug": "zaurusu",
@@ -18275,7 +19698,8 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%82%B6%E3%82%A6%E3%83%AB%E3%82%B9",
     "buzz": "毎日見る",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "risk_level": "安全"
   },
   {
     "slug": "akari-shinjiteru-karana",
@@ -18636,7 +20060,8 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%81%B0%E3%82%8A%E6%B0%97%E3%81%BE%E3%81%9A%E3%81%84",
     "buzz": "今バズり中",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "risk_level": "安全"
   },
   {
     "slug": "oi-nige",
@@ -18681,7 +20106,8 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E8%80%81%E3%81%84%E9%80%83%E3%81%92",
     "buzz": "毎日見る",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "risk_level": "注意"
   },
   {
     "slug": "nyasu",
@@ -18816,7 +20242,8 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E4%B8%8A%E7%AD%89%E7%95%8C%E9%9A%88",
     "buzz": "今バズり中",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "risk_level": "安全"
   },
   {
     "slug": "yoko-baunsu",
@@ -18860,7 +20287,8 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E6%A8%AA%E3%83%90%E3%82%A6%E3%83%B3%E3%82%B9",
     "buzz": "今バズり中",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "risk_level": "安全"
   },
   {
     "slug": "nakenakute-shinu",
@@ -18907,7 +20335,8 @@
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E6%B3%A3%E3%81%91%E3%81%AA%E3%81%8F%E3%81%A6%E3%81%97%E3%81%AC",
     "buzz": "毎日見る",
     "eraConfidence": "exact",
-    "pos_sub": "決まり文句"
+    "pos_sub": "決まり文句",
+    "risk_level": "注意"
   },
   {
     "slug": "inochi-no-sunadokei",
@@ -18951,7 +20380,8 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E5%91%BD%E3%81%AE%E7%A0%82%E6%99%82%E8%A8%88",
     "buzz": "今バズり中",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "risk_level": "安全"
   },
   {
     "slug": "rifando-houshiki",
@@ -18995,7 +20425,8 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%83%AA%E3%83%95%E3%82%A1%E3%83%B3%E3%83%89%E6%96%B9%E5%BC%8F",
     "buzz": "毎日見る",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "risk_level": "安全"
   },
   {
     "slug": "nagaoshi-shite-yonkee",
@@ -19178,7 +20609,8 @@
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E7%A7%81%E3%81%AB%E5%98%98%E3%81%AF%E3%81%A4%E3%81%8B%E3%81%AA%E3%81%84%E3%81%A7",
     "buzz": "毎日見る",
     "eraConfidence": "exact",
-    "pos_sub": "決まり文句"
+    "pos_sub": "決まり文句",
+    "risk_level": "安全"
   },
   {
     "slug": "bakuretsu-aishiteru",
@@ -19225,7 +20657,8 @@
     "buzz": "毎日見る",
     "eraConfidence": "exact",
     "scope": "work",
-    "pos_sub": "決まり文句"
+    "pos_sub": "決まり文句",
+    "risk_level": "安全"
   },
   {
     "slug": "dopa-oya",
@@ -19272,7 +20705,8 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%83%89%E3%83%91%E8%A6%AA",
     "buzz": "毎日見る",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "risk_level": "注意"
   },
   {
     "slug": "orudo-yunikuro",
@@ -19497,7 +20931,8 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/mosi-mosi",
     "eraConfidence": "exact",
-    "scope": "work"
+    "scope": "work",
+    "risk_level": "安全"
   },
   {
     "slug": "anone-unun-sorede-unun",
@@ -19543,7 +20978,8 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja",
     "eraConfidence": "exact",
-    "pos_sub": "決まり文句"
+    "pos_sub": "決まり文句",
+    "risk_level": "安全"
   },
   {
     "slug": "aikora",
@@ -56827,7 +58263,8 @@
       "SNS"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "risk_level": "安全"
   },
   {
     "slug": "uruuji",
@@ -56879,7 +58316,8 @@
       "SNS"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "risk_level": "安全"
   },
   {
     "slug": "gyurareru",
@@ -56934,7 +58372,8 @@
       "感情"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "risk_level": "注意"
   },
   {
     "slug": "kuiya",
@@ -56988,7 +58427,8 @@
       "感情"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "risk_level": "安全"
   },
   {
     "slug": "kukkiimeiku",
@@ -57037,7 +58477,8 @@
     ],
     "tags": [],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "risk_level": "安全"
   },
   {
     "slug": "kumadamasashikoode",
@@ -57091,7 +58532,8 @@
       "感情"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "risk_level": "安全"
   },
   {
     "slug": "kojeyahhoo",
@@ -57146,7 +58588,8 @@
       "感情"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "risk_level": "安全"
   },
   {
     "slug": "shiirukoukan",
@@ -57199,7 +58642,8 @@
       "人間関係"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "risk_level": "注意"
   },
   {
     "slug": "shootosuriipaa",
@@ -57251,7 +58695,8 @@
       "SNS"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "risk_level": "安全"
   },
   {
     "slug": "supiki",
@@ -57302,7 +58747,8 @@
       "SNS"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "risk_level": "安全"
   },
   {
     "slug": "sumahonoujou",
@@ -57355,7 +58801,8 @@
       "人間関係"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "risk_level": "注意"
   },
   {
     "slug": "sekubo",
@@ -57408,7 +58855,8 @@
       "人間関係"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "risk_level": "注意"
   },
   {
     "slug": "serokatsu",
@@ -57463,7 +58911,8 @@
       "感情"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "risk_level": "注意"
   },
   {
     "slug": "sooranbushijiyuugata",
@@ -57518,7 +58967,8 @@
       "感情"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "risk_level": "注意"
   },
   {
     "slug": "dodopagaki",
@@ -57571,7 +59021,8 @@
       "人間関係"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "risk_level": "注意"
   },
   {
     "slug": "dopai",
@@ -57623,7 +59074,8 @@
       "SNS"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "risk_level": "安全"
   },
   {
     "slug": "dobaichokomochi",
@@ -57676,7 +59128,8 @@
       "人間関係"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "risk_level": "注意"
   },
   {
     "slug": "doparu",
@@ -57731,7 +59184,8 @@
       "感情"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "risk_level": "注意"
   },
   {
     "slug": "tomokore",
@@ -57784,7 +59238,8 @@
       "人間関係"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "risk_level": "注意"
   },
   {
     "slug": "nafusabusoku",
@@ -57837,7 +59292,8 @@
       "感情"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "risk_level": "安全"
   },
   {
     "slug": "nyaodane",
@@ -57891,7 +59347,8 @@
       "SNS"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "risk_level": "安全"
   },
   {
     "slug": "honmayadenandeyanenshirankedo",
@@ -57946,7 +59403,8 @@
       "相づち"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "risk_level": "注意"
   },
   {
     "slug": "merojoi",
@@ -57998,7 +59456,8 @@
       "SNS"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "risk_level": "安全"
   },
   {
     "slug": "rikuryuu",
@@ -58053,7 +59512,8 @@
       "感情"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "risk_level": "注意"
   },
   {
     "slug": "ribuuto",
@@ -58105,7 +59565,8 @@
       "SNS"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "risk_level": "安全"
   },
   {
     "slug": "rukkizumufuushiga",
@@ -58158,7 +59619,8 @@
       "人間関係"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "risk_level": "注意"
   },
   {
     "slug": "roatorippingu",
@@ -58212,7 +59674,8 @@
       "感情"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "risk_level": "安全"
   },
   {
     "slug": "ronjebiti",
@@ -58264,7 +59727,8 @@
       "SNS"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "risk_level": "安全"
   },
   {
     "slug": "hanakotoisshonihanawakunsagasou",
@@ -58320,7 +59784,8 @@
       "感情"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "risk_level": "注意"
   },
   {
     "slug": "gaarameiku",
@@ -58372,7 +59837,8 @@
       "SNS"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "risk_level": "安全"
   },
   {
     "slug": "gaikokujinsettou",
@@ -58425,7 +59891,8 @@
       "人間関係"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "risk_level": "注意"
   },
   {
     "slug": "ganbattedoundoun",
@@ -58480,7 +59947,8 @@
       "相づち"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "risk_level": "注意"
   },
   {
     "slug": "kyuuto",
@@ -58532,7 +60000,8 @@
       "SNS"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "risk_level": "安全"
   },
   {
     "slug": "naiteruinumiimu",
@@ -58584,7 +60053,8 @@
       "SNS"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "risk_level": "安全"
   },
   {
     "slug": "kuroukyanserukaiwai",
@@ -58637,7 +60107,8 @@
       "人間関係"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "risk_level": "注意"
   },
   {
     "slug": "genzaikononamaehatsukawareteimasen",
@@ -58690,7 +60161,8 @@
       "人間関係"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "risk_level": "注意"
   },
   {
     "slug": "kokushobi",
@@ -58739,7 +60211,8 @@
     ],
     "tags": [],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "risk_level": "安全"
   },
   {
     "slug": "shourinjireeshingu",
@@ -58794,7 +60267,8 @@
       "相づち"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "risk_level": "注意"
   },
   {
     "slug": "tamagawadekoishitai",
@@ -58847,7 +60321,8 @@
       "人間関係"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "risk_level": "注意"
   },
   {
     "slug": "tennyokaiwai",
@@ -58900,7 +60375,8 @@
       "人間関係"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "risk_level": "注意"
   },
   {
     "slug": "tenjineiru",
@@ -58953,7 +60429,8 @@
       "人間関係"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "risk_level": "注意"
   },
   {
     "slug": "beppangireikyoku",
@@ -59006,7 +60483,8 @@
       "人間関係"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "risk_level": "注意"
   },
   {
     "slug": "houchoukyanserukaiwai",
@@ -59061,7 +60539,8 @@
       "感情"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "risk_level": "注意"
   },
   {
     "slug": "bokuranokachidaomaenomakeda",
@@ -59114,7 +60593,8 @@
       "人間関係"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "risk_level": "注意"
   },
   {
     "slug": "metsupoozu",
@@ -59169,7 +60649,8 @@
       "人間関係"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "risk_level": "注意"
   },
   {
     "slug": "yorunoodoriko",
@@ -59221,7 +60702,8 @@
       "SNS"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "risk_level": "安全"
   },
   {
     "slug": "reishoukei",
@@ -59276,7 +60758,8 @@
       "感情"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "risk_level": "注意"
   },
   {
     "slug": "koitoki",
@@ -59329,7 +60812,8 @@
       "人間関係"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "risk_level": "注意"
   },
   {
     "slug": "hakanaionna",
@@ -59385,7 +60869,8 @@
       "感情"
     ],
     "added_in": "wave4",
-    "scope": "slang"
+    "scope": "slang",
+    "risk_level": "注意"
   },
   {
     "slug": "imakore",
@@ -152442,8 +153927,8 @@
         "zh": "这个说法很常用。"
       },
       {
-        "ja": "私は囲いじゃなくて、遠くから見守る派",
-        "zh": "口语里常听到。"
+        "ja": "囲いじゃなくて、遠くから見守る派",
+        "zh": "不是围栏粉，是远远看着派。"
       }
     ],
     "first_seen": "2012年頃",
@@ -152946,8 +154431,8 @@
         "zh": "这个说法很常用。"
       },
       {
-        "ja": "私は声だけで顔出しはしない派",
-        "zh": "口语里常听到。"
+        "ja": "声だけで顔出しはしない派",
+        "zh": "只出声、不露脸派。"
       }
     ],
     "first_seen": "2012年頃",

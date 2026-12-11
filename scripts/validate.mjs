@@ -426,6 +426,77 @@ data.forEach((entry, index) => {
       }
     });
   }
+
+  // dialogue: 任意。あれば 2–4 輪、from は other/me、ja/zh 必須、目標語が 1 回以上。
+  if (entry.dialogue !== undefined) {
+    if (!Array.isArray(entry.dialogue) || entry.dialogue.length < 2 || entry.dialogue.length > 4) {
+      fail(`${at}: dialogue は 2–4 輪の配列が必要です`);
+    } else {
+      let mentioned = false;
+      const placeholder = entry.word.includes('〇〇');
+      const parts = placeholder ? entry.word.split('〇〇').filter((part) => part.length >= 2) : [];
+      entry.dialogue.forEach((turn, i) => {
+        if (!turn || typeof turn !== 'object') {
+          fail(`${at}: dialogue[${i}] がオブジェクトではありません`);
+          return;
+        }
+        if (!['other', 'me'].includes(turn.from)) {
+          fail(`${at}: dialogue[${i}].from は other/me のみ（実際: ${turn.from}）`);
+        }
+        if (typeof turn.ja !== 'string' || turn.ja.trim() === '') {
+          fail(`${at}: dialogue[${i}].ja が空です`);
+        } else if (turn.ja.length > 30) {
+          fail(`${at}: dialogue[${i}].ja が 30 字超（${turn.ja.length}）`);
+        }
+        if (typeof turn.zh !== 'string' || turn.zh.trim() === '') {
+          fail(`${at}: dialogue[${i}].zh が空です`);
+        }
+        if (typeof turn.ja === 'string' && placeholder) {
+          if (turn.ja.includes('〇〇')) {
+            fail(`${at}: dialogue[${i}].ja に「〇〇」が残っています`);
+          }
+          if (parts.some((part) => turn.ja.includes(part))) mentioned = true;
+        } else if (typeof turn.ja === 'string' && entry.word && turn.ja.includes(entry.word)) {
+          mentioned = true;
+        }
+      });
+      if (!mentioned) {
+        fail(`${at}: dialogue に目標語「${entry.word}」が 1 回も出ていません`);
+      }
+    }
+  }
+
+  // risk_level / risk_note: 任意。付けるなら両方。
+  if (entry.risk_level !== undefined) {
+    if (!['安全', '注意', '失礼'].includes(entry.risk_level)) {
+      fail(`${at}: risk_level は 安全/注意/失礼 のいずれか（実際: ${entry.risk_level}）`);
+    }
+    if (entry.risk_note !== undefined && (typeof entry.risk_note !== 'string' || entry.risk_note.trim() === '')) {
+      fail(`${at}: risk_note が空です`);
+    }
+  }
+});
+
+// dialogue の同一文チェック（同一词条内の重複 + 跨词条の重複）
+const dialogueOwners = new Map();
+data.forEach((entry, index) => {
+  if (!entry || !Array.isArray(entry.dialogue)) return;
+  const at = `[${index}] ${entry.slug ?? '(slug なし)'}`;
+  const seen = new Set();
+  for (const turn of entry.dialogue) {
+    if (!turn || typeof turn.ja !== 'string') continue;
+    const ja = turn.ja.trim();
+    if (seen.has(ja)) {
+      fail(`${at}: dialogue 内で同じ文が重複しています「${ja}」`);
+    }
+    seen.add(ja);
+    const owner = dialogueOwners.get(ja);
+    if (owner) {
+      fail(`${at}: dialogue の文が他词条と重複しています「${ja}」← ${owner}`);
+    } else {
+      dialogueOwners.set(ja, at);
+    }
+  }
 });
 
 // related の参照先チェック（全 slug 収集後）
