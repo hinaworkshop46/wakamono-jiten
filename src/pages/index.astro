@@ -1,7 +1,7 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import SearchBox from '../components/SearchBox.astro';
-import HotRanking from '../components/HotRanking.astro';
+import HomeRanking from '../components/HomeRanking.astro';
 import { HEAT_PATH, heat } from '../lib/heat.js';
 import { absoluteUrl, SITE_NAME, SITE_NAME_ZH, withBase } from '../lib/site.js';
 import {
@@ -76,19 +76,17 @@ const jsonLd = [
   )}
 
   <div class="home-rankings">
-    <HotRanking
+    <HomeRanking
       id="latest"
       title="最新热词"
-      words={heat.latest.slice(0, 6)}
-      ranked
+      words={heat.latest.slice(0, 5)}
       href={HEAT_PATH}
     />
 
-    <HotRanking
+    <HomeRanking
       id="popular"
       title="常用热词"
-      words={heat.popular.slice(0, 6)}
-      ranked
+      words={heat.popular.slice(0, 5)}
       href={HEAT_PATH}
     />
   </div>
