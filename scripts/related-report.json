@@ -1,0 +1,99 @@
+{
+  "generatedAt": "2026-12-11T13:51:55.317Z",
+  "totalWords": 1451,
+  "totalEdges": 4353,
+  "maxIndegree": 10,
+  "maxTarget": "hisukoubun",
+  "topTargets": [
+    {
+      "slug": "hisukoubun",
+      "count": 10
+    },
+    {
+      "slug": "kaijidana",
+      "count": 10
+    },
+    {
+      "slug": "deshinuu",
+      "count": 9
+    },
+    {
+      "slug": "hakanaionna",
+      "count": 9
+    },
+    {
+      "slug": "hanakotoisshonihanawakunsagasou",
+      "count": 9
+    },
+    {
+      "slug": "kawaiitasukaru",
+      "count": 9
+    },
+    {
+      "slug": "kojeyahhoo",
+      "count": 9
+    },
+    {
+      "slug": "koubun",
+      "count": 9
+    },
+    {
+      "slug": "oiragaikushikaneena",
+      "count": 9
+    },
+    {
+      "slug": "oiragaikushikaneena-2",
+      "count": 9
+    },
+    {
+      "slug": "shafu",
+      "count": 9
+    },
+    {
+      "slug": "heiseijoji",
+      "count": 8
+    },
+    {
+      "slug": "atarimaekaiwai",
+      "count": 7
+    },
+    {
+      "slug": "bachiboko",
+      "count": 7
+    },
+    {
+      "slug": "chuki",
+      "count": 7
+    },
+    {
+      "slug": "douumusukurooringu",
+      "count": 7
+    },
+    {
+      "slug": "emubiitiiai",
+      "count": 7
+    },
+    {
+      "slug": "furokyanserukaiwai",
+      "count": 7
+    },
+    {
+      "slug": "gainennui",
+      "count": 7
+    },
+    {
+      "slug": "gengoka",
+      "count": 7
+    }
+  ],
+  "byWordCount": {
+    "3": 1451
+  },
+  "pickedKind": {
+    "semantic": 1455,
+    "era": 2895,
+    "category": 3,
+    "any": 0
+  },
+  "cap": 50
+}

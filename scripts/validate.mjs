@@ -204,6 +204,9 @@ data.forEach((entry, index) => {
   }
 
   // 読み（kana）は必須。空欄・記号だけは不可。
+  if (typeof entry.meaning_ja === 'string' && /グルメ/.test(entry.meaning_ja)) {
+    fail(`${at}: meaning_ja 不得包含「グルメ」（疑似误插入，应写「言葉」或具体类别）`);
+  }
   if (typeof entry.kana === 'string' && Array.from(entry.kana.trim()).length === 0) {
     fail(`${at}: kana（読み）が空です`);
   }

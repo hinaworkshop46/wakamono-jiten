@@ -2,7 +2,7 @@
 
 为中文读者编写的日本流行语辞典。每个词都有日文原词、读音、中文意思、中文网络语对照、真实语感和出处。
 
-当前词库 **1,211 条**（1980s 133 / 1990s 272 / 2000s 264 / 2010s 167 / 2020s 310 / 2026 65）。
+当前词库 **1,451 条**（1980s 125 / 1990s 272 / 2000s 262 / 2010s 187 / 2020s 491 / 2026 114）。
 
 Astro 5 静态站，无 React/Vue/Svelte 集成，无 CSS 框架，零外部请求。
 
@@ -135,7 +135,7 @@ node scripts/validate.mjs && node scripts/report.mjs
      "status": "旬",
      "sources": [{ "title": "……", "url": "https://example.com/article" }],
      "related": ["sorena"],
-     "tags": ["2026", "SNS"]
+     "tags": ["SNS", "推し活"]
    }
    ```
 
@@ -152,13 +152,13 @@ node scripts/validate.mjs && node scripts/report.mjs
    - `scope`（可选）：`work` / `person` / `slang` / `net` / `sns`；作品/人物必须标，`general` 普通词不入库
    - `pos`：12 个基础词性（名詞/動詞/形容詞/形容動詞/副詞/感動詞/接尾辞/慣用句/フレーズ/擬音語/方言/顔文字）；细分写 `pos_sub`
    - `romaji_kind`（可选）：`acronym` / `english` / `symbol` / `legacy`，用于缩写等不按 kana 生成的形式
+   - `tags`：只放语义标签（分类/场景/语域），不要放年代、status、buzz、来源或词形
+   - `related`：2–3 条；同 categories 且共享 ≥2 tags，或同 era + 同 categories；不要按首字母填充
    - `status`：`旬` / `定番` / `死語` 之一，显示在词条页与卡片徽标上
    - `examples`：1–2 组，`ja` / `zh` 不能为空；`ja` ≤ 30 字，口语化（会被渲染成聊天界面）
    - `sources`：至少 1 条，`url` 必须是 http(s)
-   - `related`：数组，其中的 slug 必须存在，且不能是自己；新词可先留空数组
    - `sourceUrl`：http(s) URL，指向该词的主要来源页
    - `sources[]`：新词条至少 2 条，至少 1 条是词条级页面；`kind: "entry" | "index"` 标明
-   - `tags`：自由字符串数组，仅作展示；`/2026/` 与年代页由 `era` 决定，不再看 `tags`
 
    旧数据缺少 `era` / `status` 时，`words.js` 仍会按 `first_seen` / `tags` 暂定推导，但
    `validate.mjs` 已要求全件显式写全；新增数据不要依赖 fallback。
@@ -178,7 +178,7 @@ scripts/merge.mjs            批次合并 + 冲突记录
 scripts/report.mjs           词库统计
 scripts/qa-check.mjs         结构 QA + 10% 抽样
 scripts/scope-review.mjs     全库准入筛查（slang/work/person/general）
-scripts/scope-review.json    准入判定结果（17 条 general 已删除）
+scripts/scope-review.json    准入判定结果（27 条 general 已删除）
 scripts/select-candidates.mjs 从语料挑未收录候选
 scripts/batches/             第三波 selection / overrides / 生成的 batch
 src/data/words.json          词条数据（唯一数据源）
