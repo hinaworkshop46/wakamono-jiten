@@ -56,6 +56,11 @@ const ALLOWED_POS = new Set([
   '名詞', '動詞', '形容詞', '形容動詞', '副詞', '感動詞',
   '接尾辞', '慣用句', 'フレーズ', '擬音語', '方言', '顔文字',
 ]);
+const ALLOWED_TAGS = new Set([
+  '人間関係', '感情', '評価', '煽り', '自嘲', '相づち', '恋愛', '仕事', '学校', '外見',
+  'ファッション', 'SNS', 'ネット用語', 'ミーム', '推し活', 'ギャル語', 'JK語', '略語', '方言', '決まり文句',
+]);
+
 const ALLOWED_SCOPES = new Set(['slang', 'work', 'person', 'general', 'net', 'sns']);
 const ERA_ORDER = ['1980s', '1990s', '2000s', '2010s', '2020s', '2026'];
 const inferredShifts = [];
@@ -410,9 +415,14 @@ data.forEach((entry, index) => {
   if (!Array.isArray(entry.tags)) {
     fail(`${at}: tags は配列である必要があります`);
   } else {
+    if (entry.tags.length < 1 || entry.tags.length > 3) {
+      fail(`${at}: tags は 1–3 個必要です（実際: ${entry.tags.length}）`);
+    }
     entry.tags.forEach((tag, i) => {
       if (typeof tag !== 'string' || tag.trim() === '') {
         fail(`${at}: tags[${i}] が空です`);
+      } else if (!ALLOWED_TAGS.has(tag)) {
+        fail(`${at}: tags[${i}] 「${tag}」は許可された 20 タグ外です`);
       }
     });
   }
