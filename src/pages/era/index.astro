@@ -2,7 +2,7 @@
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import EraTimeline from '../../components/EraTimeline.astro';
-import { absoluteUrl, withBase } from '../../lib/site.js';
+import { absoluteUrl } from '../../lib/site.js';
 import { words } from '../../lib/words.js';
 
 const jsonLd = [
@@ -29,13 +29,9 @@ const jsonLd = [
   <header class="page-header">
     <p class="page-eyebrow">年代</p>
     <h1>按年代浏览</h1>
-    <p class="page-lead">从 1980 年代到 2026 年，按初出年代排列。</p>
     <p class="page-count">共 {words.length} 个词条</p>
   </header>
 
   <EraTimeline />
 
-  <p class="source-note">
-    也可以从<a href={withBase('/hot/')}>热度榜</a>或<a href={withBase('/words/')}>全部词条</a>进入。
-  </p>
 </BaseLayout>

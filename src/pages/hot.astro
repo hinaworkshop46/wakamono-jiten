@@ -3,7 +3,7 @@ import Breadcrumbs from '../components/Breadcrumbs.astro';
 import HotRanking from '../components/HotRanking.astro';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { heat } from '../lib/heat.js';
-import { absoluteUrl, BUILD_DATE, withBase } from '../lib/site.js';
+import { absoluteUrl, BUILD_DATE } from '../lib/site.js';
 import { wordPath } from '../lib/words.js';
 
 const itemList = (name, entries) => ({
@@ -36,7 +36,7 @@ const jsonLd = [
 
 <BaseLayout
   title="热度榜｜若者言葉ミニ辞典"
-  description={`日本流行语的最新热词榜与常用热词榜。${heat.method}，更新于 ${heat.updated}。`}
+  description={`日本流行语的最新热词榜与常用热词榜，更新于 ${heat.updated}。`}
   canonicalPath="/hot/"
   current="hot"
   jsonLd={jsonLd}
@@ -44,11 +44,7 @@ const jsonLd = [
   <Breadcrumbs items={[{ label: '首页', path: '/' }, { label: '热度榜' }]} showCurrent={false} />
 
   <header class="page-header">
-    <p class="page-eyebrow">编辑热度</p>
     <h1>热度榜</h1>
-    <p class="page-lead">
-      编辑热度，不是搜索量。最新榜看「最近谁在讨论」，常用榜看「日常谁还在用」。
-    </p>
     <p class="page-count">
       最新热词 {heat.latest.length} 个 · 常用热词 {heat.popular.length} 个 ·
       更新于 {heat.updated}
@@ -61,7 +57,6 @@ const jsonLd = [
     words={heat.latest}
     ranked
     layout="list"
-    note="最近一两年进入视野、讨论度上升的词，按编辑热度从高到低排列。"
   />
 
   <HotRanking
@@ -70,24 +65,7 @@ const jsonLd = [
     words={heat.popular}
     ranked
     layout="list"
-    note="长期稳定使用、已经进入日常会话的「定番」词，按编辑热度从高到低排列。"
   />
-
-  <section class="award-box" aria-labelledby="hot-method-title">
-    <h2 id="hot-method-title">榜单说明</h2>
-    <p>数据口径：{heat.method}。</p>
-    <p>
-      榜单用于呈现编辑关注度，不代表实际搜索量、销量或官方排名；同一个词条可能同时出现在两个榜单里。
-    </p>
-    <p>
-      更新时间：<time datetime={heat.updated}>{heat.updated}</time>。榜单随编辑整理不定期更新，词条的释义、语感与出处以各词条页为准。
-    </p>
-    <p>
-      继续浏览：<a href={withBase('/words/')}>全部词条</a>
-      ·
-      <a href={withBase('/era/')}>按年代浏览</a>
-    </p>
-  </section>
 
   <p class="page-updated">最后更新：{BUILD_DATE}</p>
 </BaseLayout>

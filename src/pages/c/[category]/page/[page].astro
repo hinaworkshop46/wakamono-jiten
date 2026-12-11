@@ -1,7 +1,8 @@
 ---
 import WordListPage from '../../../../components/WordListPage.astro';
+import FilterIndex from '../../../../components/FilterIndex.astro';
 import { CATEGORIES } from '../../../../lib/categories.js';
-import { absoluteUrl, withBase } from '../../../../lib/site.js';
+import { absoluteUrl } from '../../../../lib/site.js';
 import { PAGE_SIZE, pagerPath, paginate } from '../../../../lib/pagination.js';
 import { categoryPath, wordsByCategory } from '../../../../lib/words.js';
 
@@ -67,12 +68,9 @@ const pager = {
   eyebrow="分类"
   heading={category.nameZh}
   headingSub={`${page} / ${totalPages} 页`}
-  lead={`${category.vibe}。本页是${category.nameZh}的第 ${from}〜${to} 个词条。`}
   countText={`共 ${entries.length} 个词条 · 第 ${page}/${totalPages} 页`}
   entries={shown}
   pager={pager}
 >
-  <p class="source-note">
-    也可以从<a href={withBase('/#categories')}>其他分类</a>或<a href={withBase('/words/')}>全部词条</a>进入。
-  </p>
+  <FilterIndex slot="before" activeType="category" activeSlug={category.slug} />
 </WordListPage>

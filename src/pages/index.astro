@@ -2,19 +2,9 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import SearchBox from '../components/SearchBox.astro';
 import HotRanking from '../components/HotRanking.astro';
-import EraTimeline from '../components/EraTimeline.astro';
-import { CATEGORIES } from '../lib/categories.js';
 import { HEAT_PATH, heat } from '../lib/heat.js';
+import { absoluteUrl, SITE_NAME, SITE_NAME_ZH, withBase } from '../lib/site.js';
 import {
-  absoluteUrl,
-  SITE_NAME,
-  SITE_NAME_ZH,
-  SITE_TAGLINE,
-  withBase,
-} from '../lib/site.js';
-import {
-  categoryCounts,
-  categoryPath,
   primaryCategory,
   primaryStatus,
   shortDefinition,
@@ -22,7 +12,6 @@ import {
   words,
 } from '../lib/words.js';
 
-const counts = categoryCounts();
 const today = heat.latest[0] ?? null;
 const todayStatus = today ? primaryStatus(today) : null;
 const todayCategory = today ? primaryCategory(today) : null;
@@ -33,7 +22,7 @@ const jsonLd = [
     '@type': 'WebSite',
     name: SITE_NAME,
     alternateName: SITE_NAME_ZH,
-    description: SITE_TAGLINE,
+    description: SITE_NAME_ZH,
     url: absoluteUrl('/'),
     inLanguage: ['zh-CN', 'ja'],
   },
@@ -42,13 +31,12 @@ const jsonLd = [
 
 <BaseLayout
   title={`${SITE_NAME}｜看不懂的日本流行语，这里都有`}
-  description={SITE_TAGLINE}
+  description={`${SITE_NAME_ZH}，收录 ${words.length} 个词条。`}
   canonicalPath="/"
   current="home"
   jsonLd={jsonLd}
 >
   <section class="hero">
-    <p class="hero-eyebrow">日本流行语速查</p>
     <h1>
       <span class="hero-title-line">看不懂的日本流行语，</span>
       <span class="hero-title-accent">这里都有</span>
@@ -60,11 +48,9 @@ const jsonLd = [
     <section class="section today-section" aria-labelledby="today-title">
       <div class="section-head">
         <h2 id="today-title">今日热词</h2>
-        <span class="section-kicker">每天一个</span>
       </div>
       <a class="today-card" href={withBase(wordPath(today.slug))}>
         <span class="today-main">
-          <span class="today-label">今日热词</span>
           <span class="today-word" lang="ja">{today.word}</span>
           <span class="today-reading">
             <span lang="ja">{today.kana}</span>
@@ -89,64 +75,31 @@ const jsonLd = [
     </section>
   )}
 
-  <HotRanking
-    id="latest"
-    title="最新热词"
-    words={heat.latest.slice(0, 6)}
-    ranked
-    href={HEAT_PATH}
-  />
+  <div class="home-rankings">
+    <HotRanking
+      id="latest"
+      title="最新热词"
+      words={heat.latest.slice(0, 6)}
+      ranked
+      href={HEAT_PATH}
+    />
 
-  <HotRanking
-    id="popular"
-    title="常用热词"
-    words={heat.popular.slice(0, 6)}
-    ranked
-    href={HEAT_PATH}
-  />
-
-  <p class="hot-method">
-    <strong>编辑热度，不是搜索量。</strong>
-    更新于 {heat.updated}。完整口径见
-    <a href={withBase(HEAT_PATH)}>热度榜</a>。
-  </p>
-
-  <section class="section" id="categories" aria-labelledby="categories-title">
-    <div class="section-head">
-      <h2 id="categories-title">分类</h2>
-      <a class="section-link" href={withBase('/words/')}>全部词条 →</a>
-    </div>
-    <ul class="category-grid">
-      {CATEGORIES.map((category, index) => (
-        <li>
-          <a class="category-card" href={withBase(categoryPath(category.slug))}>
-            <span class="category-index" aria-hidden="true">{String(index + 1).padStart(2, '0')}</span>
-            <span class="category-name">{category.nameZh}</span>
-            <span class="category-name-ja" lang="ja">{category.name}</span>
-            <span class="category-count">{counts[category.slug]} 个词条</span>
-            <span class="category-desc">{category.vibe}</span>
-          </a>
-        </li>
-      ))}
-    </ul>
-  </section>
-
-  <section class="section" id="eras" aria-labelledby="eras-title">
-    <div class="section-head">
-      <h2 id="eras-title">按年代</h2>
-      <a class="section-link" href={withBase('/era/')}>全部年代 →</a>
-    </div>
-    <EraTimeline variant="compact" />
-  </section>
+    <HotRanking
+      id="popular"
+      title="常用热词"
+      words={heat.popular.slice(0, 6)}
+      ranked
+      href={HEAT_PATH}
+    />
+  </div>
 
   <section class="cta-band" aria-labelledby="all-words-title">
     <div>
-      <p class="cta-kicker">收录中</p>
-      <h2 id="all-words-title">全部 {words.length} 个词条，慢慢逛</h2>
+      <h2 id="all-words-title">共 {words.length} 个词条</h2>
     </div>
     <div class="cta-actions">
       <a class="btn btn-primary" href={withBase('/words/')}>全部词条 →</a>
-      <a class="btn btn-ghost" href={withBase('/hot/')}>看热度榜</a>
+      <a class="btn btn-ghost" href={withBase('/hot/')}>热度榜</a>
     </div>
   </section>
 </BaseLayout>

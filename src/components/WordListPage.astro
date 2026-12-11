@@ -35,12 +35,12 @@ const {
   <Breadcrumbs items={breadcrumbItems} />
 
   <header class="page-header">
-    <p class="page-eyebrow">{eyebrow}</p>
+    {eyebrow && <p class="page-eyebrow">{eyebrow}</p>}
     <h1>
       {heading}
       {headingSub && <span class="h1-sub">{headingSub}</span>}
     </h1>
-    <p class="page-lead">{lead}</p>
+    {lead && <p class="page-lead">{lead}</p>}
     <p class="page-count">{countText}</p>
   </header>
 

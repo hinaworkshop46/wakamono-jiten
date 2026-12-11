@@ -2,7 +2,8 @@ import { absoluteUrl } from './site.js';
 import { KANA_ROWS } from './kana.js';
 import { CATEGORIES } from './categories.js';
 import { ERAS } from './eras.js';
-import { wordPath, words, wordsByCategory, wordsByEra, wordsByKanaRow } from './words.js';
+import { TAGS, tagPath } from './tags.js';
+import { wordPath, words, wordsByCategory, wordsByEra, wordsByKanaRow, wordsByTag } from './words.js';
 import { paginate, pagerPath } from './pagination.js';
 
 /**
@@ -58,12 +59,23 @@ function eraUrls() {
   return urls;
 }
 
+function tagUrls() {
+  const urls = [];
+  for (const tag of TAGS) {
+    const entries = wordsByTag(tag.slug);
+    if (entries.length === 0) continue;
+    urls.push(...lastPageUrl(tagPath(tag.slug), paginate(entries).length));
+  }
+  return urls;
+}
+
 /** sitemap-index に並べるセクション定義（URL は絶対 URL）。 */
 export function sitemapSections() {
   const sections = [
     { id: 'pages', urls: pageUrls() },
     { id: 'categories', urls: categoryUrls() },
     { id: 'eras', urls: eraUrls() },
+    { id: 'tags', urls: tagUrls() },
   ];
 
   wordDetailChunks().forEach((chunk, index) => {
