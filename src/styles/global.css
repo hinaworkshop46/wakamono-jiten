@@ -1310,6 +1310,26 @@ a.era-chip:hover {
   background: var(--accent-soft);
 }
 
+.empty-state {
+  padding: 1.25rem 1.15rem;
+  background: var(--surface);
+  border: 1px dashed var(--border-strong);
+  border-radius: var(--radius);
+}
+
+.empty-state p {
+  margin: 0 0 0.4rem;
+  color: var(--muted);
+}
+
+.empty-state p:last-of-type {
+  margin-bottom: 0.8rem;
+}
+
+.empty-state .era-nav {
+  margin-top: 0;
+}
+
 /* --------------------------------------------------------------------------
    Responsive
    -------------------------------------------------------------------------- */
