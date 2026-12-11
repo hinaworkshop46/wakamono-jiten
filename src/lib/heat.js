@@ -1,5 +1,3 @@
-import { existsSync, readFileSync } from 'node:fs';
-import { fileURLToPath } from 'node:url';
 import { eraRank } from './eras.js';
 import { BUILD_DATE } from './site.js';
 import { words, wordsBySlug } from './words.js';
@@ -11,9 +9,16 @@ import { words, wordsBySlug } from './words.js';
  * latest / popular が空のときは words.json から機械的に fallback を組む。
  *   - latest  : era が 2026 / 2020s の語を first_seen の新しい順に 20 件
  *   - popular : status が「定番」の語を era の新しい順に 20 件
+ *
+ * JSON は import.meta.glob でビルド時に取り込む。readFileSync + import.meta.url
+ * だと本番ビルドでモジュールがバンドルされた場所を指してしまい、fallback に
+ * 落ちるため。
  */
 
-const HEAT_FILE = fileURLToPath(new URL('../data/heat.json', import.meta.url));
+const heatModules = import.meta.glob('../data/heat.json', {
+  eager: true,
+  import: 'default',
+});
 
 export const HEAT_MAX = 20;
 
@@ -60,16 +65,12 @@ export function fallbackPopular(limit = HEAT_MAX) {
 }
 
 function readHeatFile(warnings) {
-  if (!existsSync(HEAT_FILE)) {
+  const data = Object.values(heatModules)[0];
+  if (data === undefined) {
     warnings.push('src/data/heat.json 不存在，使用 fallback 榜单。');
     return null;
   }
-  try {
-    return JSON.parse(readFileSync(HEAT_FILE, 'utf8'));
-  } catch (error) {
-    warnings.push(`src/data/heat.json 读取失败（${error.message}），使用 fallback 榜单。`);
-    return null;
-  }
+  return data;
 }
 
 function resolveList(rawSlugs, fallback, label, warnings) {

@@ -592,6 +592,14 @@ main {
   margin: -0.15rem 0 0.85rem;
 }
 
+.hot-method {
+  margin: 0.9rem 0 0;
+  font-size: 0.75rem;
+  line-height: 1.6;
+  color: var(--faint);
+  opacity: 0.8;
+}
+
 .hot-grid,
 .hot-list {
   list-style: none;

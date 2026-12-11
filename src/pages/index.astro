@@ -61,7 +61,7 @@ const jsonLd = [
     words={heat.latest.slice(0, 8)}
     ranked
     href={HEAT_PATH}
-    note={`按编辑热度排序（综合讨论样本与年度榜单，非搜索量），更新于 ${heat.updated}。`}
+    note={`更新于 ${heat.updated}。`}
   />
 
   <HotRanking
@@ -70,6 +70,8 @@ const jsonLd = [
     words={heat.popular.slice(0, 8)}
     href={HEAT_PATH}
   />
+
+  <p class="hot-method">{heat.method}</p>
 
   <section class="section" id="categories" aria-labelledby="categories-title">
     <div class="section-head">
