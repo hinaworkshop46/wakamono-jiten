@@ -44,7 +44,9 @@ import { withBase } from '../lib/site.js';
       String(value ?? '')
         .normalize('NFKC')
         .toLowerCase()
-        .replace(/[\u30a1-\u30f6]/g, (ch) => String.fromCharCode(ch.charCodeAt(0) - 0x60));
+        .replace(/[\u30a1-\u30f6]/g, (ch) => String.fromCharCode(ch.charCodeAt(0) - 0x60))
+        // ローマ字の区切り（空白・ハイフン・アンダースコア・中黒）は同一視する
+        .replace(/[\s\-_・]/g, '');
 
     async function loadIndex() {
       if (entries) return entries;
@@ -127,7 +129,7 @@ import { withBase } from '../lib/site.js';
       }
 
       // 「日文原词 中文」のように空白区切りで絞り込める（AND 検索）
-      const tokens = normalize(query).split(/\s+/).filter(Boolean);
+      const tokens = rawQuery.trim().split(/\s+/).map(normalize).filter(Boolean);
 
       try {
         const all = await loadIndex();

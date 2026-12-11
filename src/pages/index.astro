@@ -103,7 +103,7 @@ const jsonLd = [
       <h2 id="latest-title">最新收录</h2>
       <a class="section-link" href={withBase('/words/')}>全部词条 →</a>
     </div>
-    <p class="section-note">按初出年代从新到旧，同一年代内按五十音顺，取 12 条。</p>
+    <p class="section-note">先列 2026 新词，再按初出年代从新到旧，同一年代内按五十音顺，取 12 条。全量词条见「全部词条」。</p>
     {latest.length > 0 ? (
       <ul class="word-grid">
         {latest.map((word) => <WordCard word={word} />)}

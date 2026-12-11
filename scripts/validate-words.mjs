@@ -115,8 +115,8 @@ data.forEach((entry, index) => {
     slugs.add(entry.slug);
   }
 
-  if (entry.romaji !== undefined && (typeof entry.romaji !== 'string' || !/^[a-z0-9 -]+$/.test(entry.romaji))) {
-    fail(`${at}: romaji は小文字英数字・空白・ハイフンのみ使用できます（実際: "${entry.romaji}"）`);
+  if (entry.romaji !== undefined && (typeof entry.romaji !== 'string' || !/^[a-z0-9 _-]+$/.test(entry.romaji))) {
+    fail(`${at}: romaji は小文字英数字・空白・ハイフン・アンダースコアのみ使用できます（実際: "${entry.romaji}"）`);
   }
 
   // era / status: 新 schema では全件必須・固定列挙
