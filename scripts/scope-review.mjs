@@ -105,7 +105,7 @@ function basisOf(word) {
     if (signal) return `kind=${signal.kind} / era=${signal.era} / source=zokugo-dict.com`;
   }
   if (source === 'haradaeigo.com') {
-    return `buzz=${word.buzz || 'n/a'} / first_seen=${word.first_seen} / pos=${word.pos} / source=haradaeigo.com`;
+    return `buzz=${word.buzz || 'n/a'} / status=${word.status || 'n/a'} / first_seen=${word.first_seen} / pos=${word.pos} / source=haradaeigo.com`;
   }
   return `source=${source} / first_seen=${word.first_seen} / pos=${word.pos} / tags=${(word.tags ?? []).join(',') || '(none)'}`;
 }
