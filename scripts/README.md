@@ -126,7 +126,8 @@ node scripts/merge.mjs scripts/batches/wave3-zokugo.json scripts/batches/wave3-h
 
 行为：
 
-- 按 canonical key 判断重复（word 优先；reading 只用于「假名/汉字表记差」的同词）。
+- 只按 **word** 的 canonical key 判断重复。读音相同但词形不同的词（ニキ / 二季）**不会**被合并；
+  表记ゆれ（片假名/平假名、长音、中黑）由 normalize 吸收。
 - 冲突时比较字段充实度，**保留更全的一条**，缺的字段从另一条补。
 - 保留已有 slug（不破坏 URL）；新 slug 冲突时自动加 `-2`、`-3`。
 - 冲突写 `scripts/merge-conflicts.json`。
