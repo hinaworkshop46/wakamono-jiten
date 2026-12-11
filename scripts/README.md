@@ -16,6 +16,8 @@ scripts/
   merge.mjs               批次 → src/data/words.json（去重、冲突记录）
   validate.mjs            构建前校验（新规则都在这里）
   qa-check.mjs            结构 QA + 10% 抜き取りレビュー出力
+  scope-review.mjs        全库准入筛查（slang/work/person/general）
+  scope-review.json       准入筛查结果（general 条目已删除）
   report.mjs              总数/年代/状态/来源/缺字段/重复统计
   lib/romaji.mjs          かな → ローマ字、slug
   batches/
@@ -174,6 +176,17 @@ node scripts/qa-check.mjs scripts/batches/*.json --verdicts scripts/qa-verdicts.
 语义判定（「中文是否被日文原释义支撑」）需要人读。`--sample 0.1` 会按 seed 抽 10% 打印
 `JA / ZH` 对照，照着读一遍；不通过的手工改 overrides TSV 后重跑。第三波的抽样结果见
 `.github/PULL_REQUEST_TEMPLATE` 或 PR 描述。
+
+## 6.5 scope-review.mjs — 准入筛查
+
+```sh
+npm run scope-review
+```
+
+按「只收若者言葉/ネット用語/SNS語/JK語/年度流行語；作品/人物可收但标 scope」的规则，给全库每条
+词一个 verdict（`slang / work / person / general`）和理由，输出 `scripts/scope-review.json`。
+`general` 条目应删除，或标 `scope: general` 且不生成词条页。当前库已删 3 条（猫を被る、コミケ、
+感謝祭）并记录在 `removed` 里。
 
 ## 7. report.mjs — 统计
 

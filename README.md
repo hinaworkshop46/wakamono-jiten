@@ -2,7 +2,7 @@
 
 为中文读者编写的日本流行语辞典。每个词都有日文原词、读音、中文意思、中文网络语对照、真实语感和出处。
 
-当前词库 **1,227 条**（1980s 145 / 1990s 276 / 2000s 264 / 2010s 167 / 2020s 310 / 2026 65）。
+当前词库 **1,224 条**（1980s 143 / 1990s 275 / 2000s 264 / 2010s 167 / 2020s 310 / 2026 65）。
 
 Astro 5 静态站，无 React/Vue/Svelte 集成，无 CSS 框架，零外部请求。
 
@@ -176,6 +176,7 @@ scripts/normalize.mjs        去重键规范化
 scripts/merge.mjs            批次合并 + 冲突记录
 scripts/report.mjs           词库统计
 scripts/qa-check.mjs         结构 QA + 10% 抽样
+scripts/scope-review.mjs     全库准入筛查（slang/work/person/general）
 scripts/select-candidates.mjs 从语料挑未收录候选
 scripts/batches/             第三波 selection / overrides / 生成的 batch
 src/data/words.json          词条数据（唯一数据源）
