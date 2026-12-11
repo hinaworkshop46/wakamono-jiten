@@ -1,0 +1,4032 @@
+{
+  "generatedAt": "2026-12-11T13:58:26.555Z",
+  "allowedTags": [
+    "人間関係",
+    "感情",
+    "評価",
+    "煽り",
+    "自嘲",
+    "相づち",
+    "恋愛",
+    "仕事",
+    "学校",
+    "外見",
+    "ファッション",
+    "SNS",
+    "ネット用語",
+    "ミーム",
+    "推し活",
+    "ギャル語",
+    "JK語",
+    "略語",
+    "方言",
+    "決まり文句"
+  ],
+  "oldTagCount": 796,
+  "droppedTagCount": 602,
+  "newTagCounts": {
+    "自嘲": 15,
+    "SNS": 688,
+    "人間関係": 946,
+    "感情": 293,
+    "推し活": 40,
+    "外見": 40,
+    "評価": 35,
+    "相づち": 93,
+    "恋愛": 56,
+    "ギャル語": 51,
+    "決まり文句": 16,
+    "学校": 23,
+    "ファッション": 46,
+    "ネット用語": 77,
+    "方言": 4,
+    "ミーム": 30,
+    "煽り": 20,
+    "JK語": 40,
+    "仕事": 56,
+    "略語": 5
+  },
+  "oldTags": [
+    {
+      "tag": "relation",
+      "count": 579,
+      "newTag": "人間関係"
+    },
+    {
+      "tag": "sns",
+      "count": 382,
+      "newTag": "SNS"
+    },
+    {
+      "tag": "emotion",
+      "count": 164,
+      "newTag": "感情"
+    },
+    {
+      "tag": "若者言葉",
+      "count": 121,
+      "newTag": null
+    },
+    {
+      "tag": "aizuchi",
+      "count": 70,
+      "newTag": "相づち"
+    },
+    {
+      "tag": "ネットスラング",
+      "count": 45,
+      "newTag": "ネット用語"
+    },
+    {
+      "tag": "SNS",
+      "count": 43,
+      "newTag": "SNS"
+    },
+    {
+      "tag": "JK語",
+      "count": 27,
+      "newTag": "JK語"
+    },
+    {
+      "tag": "职场",
+      "count": 25,
+      "newTag": "仕事"
+    },
+    {
+      "tag": "ギャル語",
+      "count": 24,
+      "newTag": "ギャル語"
+    },
+    {
+      "tag": "时尚",
+      "count": 22,
+      "newTag": "ファッション"
+    },
+    {
+      "tag": "KY語",
+      "count": 19,
+      "newTag": null
+    },
+    {
+      "tag": "恋爱",
+      "count": 18,
+      "newTag": "恋愛"
+    },
+    {
+      "tag": "口语",
+      "count": 17,
+      "newTag": null
+    },
+    {
+      "tag": "恋愛",
+      "count": 16,
+      "newTag": "恋愛"
+    },
+    {
+      "tag": "ファッション",
+      "count": 15,
+      "newTag": "ファッション"
+    },
+    {
+      "tag": "自嘲",
+      "count": 15,
+      "newTag": "自嘲"
+    },
+    {
+      "tag": "辣妹语",
+      "count": 15,
+      "newTag": "ギャル語"
+    },
+    {
+      "tag": "家庭",
+      "count": 14,
+      "newTag": "人間関係"
+    },
+    {
+      "tag": "情绪",
+      "count": 13,
+      "newTag": "感情"
+    },
+    {
+      "tag": "贬称",
+      "count": 13,
+      "newTag": "評価"
+    },
+    {
+      "tag": "外貌",
+      "count": 12,
+      "newTag": "外見"
+    },
+    {
+      "tag": "吐槽",
+      "count": 12,
+      "newTag": "煽り"
+    },
+    {
+      "tag": "不良・ヤクザ用語",
+      "count": 11,
+      "newTag": null
+    },
+    {
+      "tag": "游戏",
+      "count": 11,
+      "newTag": null
+    },
+    {
+      "tag": "网络",
+      "count": 11,
+      "newTag": "ネット用語"
+    },
+    {
+      "tag": "TikTok",
+      "count": 9,
+      "newTag": "SNS"
+    },
+    {
+      "tag": "网络梗",
+      "count": 9,
+      "newTag": "ミーム"
+    },
+    {
+      "tag": "コギャル語・ギャル関連",
+      "count": 8,
+      "newTag": "ギャル語"
+    },
+    {
+      "tag": "感情語",
+      "count": 8,
+      "newTag": "感情"
+    },
+    {
+      "tag": "偶像",
+      "count": 8,
+      "newTag": "推し活"
+    },
+    {
+      "tag": "女性",
+      "count": 8,
+      "newTag": null
+    },
+    {
+      "tag": "追星",
+      "count": 8,
+      "newTag": "推し活"
+    },
+    {
+      "tag": "美食",
+      "count": 8,
+      "newTag": null
+    },
+    {
+      "tag": "饮食",
+      "count": 8,
+      "newTag": null
+    },
+    {
+      "tag": "X",
+      "count": 7,
+      "newTag": null
+    },
+    {
+      "tag": "婚恋",
+      "count": 7,
+      "newTag": "恋愛"
+    },
+    {
+      "tag": "社会",
+      "count": 7,
+      "newTag": null
+    },
+    {
+      "tag": "年轻人",
+      "count": 7,
+      "newTag": null
+    },
+    {
+      "tag": "贬义",
+      "count": 7,
+      "newTag": "評価"
+    },
+    {
+      "tag": "AI",
+      "count": 6,
+      "newTag": null
+    },
+    {
+      "tag": "口头禅",
+      "count": 6,
+      "newTag": "決まり文句"
+    },
+    {
+      "tag": "社会现象",
+      "count": 6,
+      "newTag": null
+    },
+    {
+      "tag": "上班族",
+      "count": 6,
+      "newTag": "仕事"
+    },
+    {
+      "tag": "推し活",
+      "count": 6,
+      "newTag": "推し活"
+    },
+    {
+      "tag": "生活方式",
+      "count": 6,
+      "newTag": null
+    },
+    {
+      "tag": "男性",
+      "count": 6,
+      "newTag": null
+    },
+    {
+      "tag": "比喻",
+      "count": 6,
+      "newTag": null
+    },
+    {
+      "tag": "漫画",
+      "count": 6,
+      "newTag": null
+    },
+    {
+      "tag": "职业",
+      "count": 6,
+      "newTag": "仕事"
+    },
+    {
+      "tag": "隐语",
+      "count": 6,
+      "newTag": "ネット用語"
+    },
+    {
+      "tag": "2ちゃんねる",
+      "count": 5,
+      "newTag": "ネット用語"
+    },
+    {
+      "tag": "Twitter",
+      "count": 5,
+      "newTag": "SNS"
+    },
+    {
+      "tag": "Z世代",
+      "count": 5,
+      "newTag": null
+    },
+    {
+      "tag": "カタカナ英語",
+      "count": 5,
+      "newTag": null
+    },
+    {
+      "tag": "メール",
+      "count": 5,
+      "newTag": null
+    },
+    {
+      "tag": "挨拶",
+      "count": 5,
+      "newTag": "決まり文句"
+    },
+    {
+      "tag": "学校言葉",
+      "count": 5,
+      "newTag": "学校"
+    },
+    {
+      "tag": "感叹",
+      "count": 5,
+      "newTag": "相づち"
+    },
+    {
+      "tag": "玩梗",
+      "count": 5,
+      "newTag": "ミーム"
+    },
+    {
+      "tag": "若者語",
+      "count": 5,
+      "newTag": null
+    },
+    {
+      "tag": "人群称呼",
+      "count": 5,
+      "newTag": "人間関係"
+    },
+    {
+      "tag": "性格",
+      "count": 5,
+      "newTag": null
+    },
+    {
+      "tag": "穿搭",
+      "count": 5,
+      "newTag": "ファッション"
+    },
+    {
+      "tag": "属性",
+      "count": 5,
+      "newTag": null
+    },
+    {
+      "tag": "美容・ファッション用語",
+      "count": 5,
+      "newTag": "外見"
+    },
+    {
+      "tag": "評価",
+      "count": 5,
+      "newTag": "評価"
+    },
+    {
+      "tag": "发型",
+      "count": 5,
+      "newTag": "外見"
+    },
+    {
+      "tag": "离婚",
+      "count": 5,
+      "newTag": "恋愛"
+    },
+    {
+      "tag": "IT",
+      "count": 4,
+      "newTag": null
+    },
+    {
+      "tag": "学校",
+      "count": 4,
+      "newTag": "学校"
+    },
+    {
+      "tag": "玩笑",
+      "count": 4,
+      "newTag": null
+    },
+    {
+      "tag": "梗",
+      "count": 4,
+      "newTag": "ミーム"
+    },
+    {
+      "tag": "手机",
+      "count": 4,
+      "newTag": null
+    },
+    {
+      "tag": "消费",
+      "count": 4,
+      "newTag": null
+    },
+    {
+      "tag": "人物",
+      "count": 4,
+      "newTag": "人間関係"
+    },
+    {
+      "tag": "性别",
+      "count": 4,
+      "newTag": "人間関係"
+    },
+    {
+      "tag": "夫妻",
+      "count": 4,
+      "newTag": "人間関係"
+    },
+    {
+      "tag": "网络用语",
+      "count": 4,
+      "newTag": "ネット用語"
+    },
+    {
+      "tag": "动作",
+      "count": 4,
+      "newTag": null
+    },
+    {
+      "tag": "动漫",
+      "count": 4,
+      "newTag": null
+    },
+    {
+      "tag": "强调",
+      "count": 4,
+      "newTag": null
+    },
+    {
+      "tag": "电视剧",
+      "count": 4,
+      "newTag": null
+    },
+    {
+      "tag": "缩写",
+      "count": 4,
+      "newTag": "略語"
+    },
+    {
+      "tag": "艺人",
+      "count": 4,
+      "newTag": null
+    },
+    {
+      "tag": "问候",
+      "count": 4,
+      "newTag": "決まり文句"
+    },
+    {
+      "tag": "骚扰",
+      "count": 4,
+      "newTag": null
+    },
+    {
+      "tag": "LINE",
+      "count": 3,
+      "newTag": "SNS"
+    },
+    {
+      "tag": "OL",
+      "count": 3,
+      "newTag": "仕事"
+    },
+    {
+      "tag": "アニメ由来",
+      "count": 3,
+      "newTag": null
+    },
+    {
+      "tag": "お笑い",
+      "count": 3,
+      "newTag": null
+    },
+    {
+      "tag": "メディア",
+      "count": 3,
+      "newTag": null
+    },
+    {
+      "tag": "委婉语",
+      "count": 3,
+      "newTag": null
+    },
+    {
+      "tag": "外見",
+      "count": 3,
+      "newTag": "外見"
+    },
+    {
+      "tag": "街头",
+      "count": 3,
+      "newTag": null
+    },
+    {
+      "tag": "学生",
+      "count": 3,
+      "newTag": "学校"
+    },
+    {
+      "tag": "感情表現",
+      "count": 3,
+      "newTag": "感情"
+    },
+    {
+      "tag": "感叹词",
+      "count": 3,
+      "newTag": "相づち"
+    },
+    {
+      "tag": "教育",
+      "count": 3,
+      "newTag": null
+    },
+    {
+      "tag": "携帯",
+      "count": 3,
+      "newTag": null
+    },
+    {
+      "tag": "健康",
+      "count": 3,
+      "newTag": null
+    },
+    {
+      "tag": "婚姻",
+      "count": 3,
+      "newTag": "恋愛"
+    },
+    {
+      "tag": "社会新闻",
+      "count": 3,
+      "newTag": null
+    },
+    {
+      "tag": "社会问题",
+      "count": 3,
+      "newTag": null
+    },
+    {
+      "tag": "情侣",
+      "count": 3,
+      "newTag": "恋愛"
+    },
+    {
+      "tag": "心理",
+      "count": 3,
+      "newTag": "感情"
+    },
+    {
+      "tag": "人間関係",
+      "count": 3,
+      "newTag": "人間関係"
+    },
+    {
+      "tag": "人物評価",
+      "count": 3,
+      "newTag": "評価"
+    },
+    {
+      "tag": "人际",
+      "count": 3,
+      "newTag": "人間関係"
+    },
+    {
+      "tag": "相づち",
+      "count": 3,
+      "newTag": "相づち"
+    },
+    {
+      "tag": "俗语",
+      "count": 3,
+      "newTag": null
+    },
+    {
+      "tag": "体型",
+      "count": 3,
+      "newTag": "外見"
+    },
+    {
+      "tag": "大学",
+      "count": 3,
+      "newTag": "学校"
+    },
+    {
+      "tag": "短视频",
+      "count": 3,
+      "newTag": "SNS"
+    },
+    {
+      "tag": "中年男性",
+      "count": 3,
+      "newTag": null
+    },
+    {
+      "tag": "年轻人用语",
+      "count": 3,
+      "newTag": null
+    },
+    {
+      "tag": "媒体",
+      "count": 3,
+      "newTag": null
+    },
+    {
+      "tag": "表情",
+      "count": 3,
+      "newTag": "外見"
+    },
+    {
+      "tag": "不良",
+      "count": 3,
+      "newTag": null
+    },
+    {
+      "tag": "舞蹈",
+      "count": 3,
+      "newTag": null
+    },
+    {
+      "tag": "文字游戏",
+      "count": 3,
+      "newTag": null
+    },
+    {
+      "tag": "平成",
+      "count": 3,
+      "newTag": null
+    },
+    {
+      "tag": "儿童",
+      "count": 3,
+      "newTag": null
+    },
+    {
+      "tag": "无业",
+      "count": 3,
+      "newTag": "仕事"
+    },
+    {
+      "tag": "网络语",
+      "count": 3,
+      "newTag": "ネット用語"
+    },
+    {
+      "tag": "聊天",
+      "count": 3,
+      "newTag": null
+    },
+    {
+      "tag": "辣妹",
+      "count": 3,
+      "newTag": "ギャル語"
+    },
+    {
+      "tag": "动画",
+      "count": 3,
+      "newTag": null
+    },
+    {
+      "tag": "卡拉OK",
+      "count": 3,
+      "newTag": null
+    },
+    {
+      "tag": "弹幕",
+      "count": 3,
+      "newTag": "SNS"
+    },
+    {
+      "tag": "怀旧",
+      "count": 3,
+      "newTag": null
+    },
+    {
+      "tag": "愤怒",
+      "count": 3,
+      "newTag": "感情"
+    },
+    {
+      "tag": "搞笑",
+      "count": 3,
+      "newTag": null
+    },
+    {
+      "tag": "电视",
+      "count": 3,
+      "newTag": null
+    },
+    {
+      "tag": "电话",
+      "count": 3,
+      "newTag": null
+    },
+    {
+      "tag": "经济",
+      "count": 3,
+      "newTag": null
+    },
+    {
+      "tag": "综艺",
+      "count": 3,
+      "newTag": null
+    },
+    {
+      "tag": "调侃",
+      "count": 3,
+      "newTag": "煽り"
+    },
+    {
+      "tag": "JK语",
+      "count": 2,
+      "newTag": "JK語"
+    },
+    {
+      "tag": "アイドル",
+      "count": 2,
+      "newTag": "推し活"
+    },
+    {
+      "tag": "オタク",
+      "count": 2,
+      "newTag": "推し活"
+    },
+    {
+      "tag": "オタク語",
+      "count": 2,
+      "newTag": "推し活"
+    },
+    {
+      "tag": "オタク文化",
+      "count": 2,
+      "newTag": "推し活"
+    },
+    {
+      "tag": "カタカナ語",
+      "count": 2,
+      "newTag": null
+    },
+    {
+      "tag": "ニコ生",
+      "count": 2,
+      "newTag": "ネット用語"
+    },
+    {
+      "tag": "ネット",
+      "count": 2,
+      "newTag": "ネット用語"
+    },
+    {
+      "tag": "ネット用語",
+      "count": 2,
+      "newTag": "ネット用語"
+    },
+    {
+      "tag": "安室奈美惠",
+      "count": 2,
+      "newTag": null
+    },
+    {
+      "tag": "医疗",
+      "count": 2,
+      "newTag": null
+    },
+    {
+      "tag": "育儿",
+      "count": 2,
+      "newTag": null
+    },
+    {
+      "tag": "影视",
+      "count": 2,
+      "newTag": null
+    },
+    {
+      "tag": "音源",
+      "count": 2,
+      "newTag": null
+    },
+    {
+      "tag": "下ネタ",
+      "count": 2,
+      "newTag": "ミーム"
+    },
+    {
+      "tag": "加班",
+      "count": 2,
+      "newTag": "仕事"
+    },
+    {
+      "tag": "外食",
+      "count": 2,
+      "newTag": null
+    },
+    {
+      "tag": "感情",
+      "count": 2,
+      "newTag": "感情"
+    },
+    {
+      "tag": "玩具",
+      "count": 2,
+      "newTag": null
+    },
+    {
+      "tag": "喜悦",
+      "count": 2,
+      "newTag": "感情"
+    },
+    {
+      "tag": "恐怖",
+      "count": 2,
+      "newTag": null
+    },
+    {
+      "tag": "芸能",
+      "count": 2,
+      "newTag": null
+    },
+    {
+      "tag": "午餐",
+      "count": 2,
+      "newTag": null
+    },
+    {
+      "tag": "御宅",
+      "count": 2,
+      "newTag": "推し活"
+    },
+    {
+      "tag": "功能机",
+      "count": 2,
+      "newTag": null
+    },
+    {
+      "tag": "好吃",
+      "count": 2,
+      "newTag": null
+    },
+    {
+      "tag": "工作方式",
+      "count": 2,
+      "newTag": "仕事"
+    },
+    {
+      "tag": "行业用语",
+      "count": 2,
+      "newTag": "仕事"
+    },
+    {
+      "tag": "行为",
+      "count": 2,
+      "newTag": null
+    },
+    {
+      "tag": "合成词",
+      "count": 2,
+      "newTag": null
+    },
+    {
+      "tag": "婚礼",
+      "count": 2,
+      "newTag": "恋愛"
+    },
+    {
+      "tag": "混乱",
+      "count": 2,
+      "newTag": null
+    },
+    {
+      "tag": "自行车",
+      "count": 2,
+      "newTag": null
+    },
+    {
+      "tag": "手感",
+      "count": 2,
+      "newTag": null
+    },
+    {
+      "tag": "酒",
+      "count": 2,
+      "newTag": null
+    },
+    {
+      "tag": "就业",
+      "count": 2,
+      "newTag": "仕事"
+    },
+    {
+      "tag": "女高中生",
+      "count": 2,
+      "newTag": "JK語"
+    },
+    {
+      "tag": "女生用词",
+      "count": 2,
+      "newTag": null
+    },
+    {
+      "tag": "照片",
+      "count": 2,
+      "newTag": null
+    },
+    {
+      "tag": "省钱",
+      "count": 2,
+      "newTag": null
+    },
+    {
+      "tag": "称呼",
+      "count": 2,
+      "newTag": "人間関係"
+    },
+    {
+      "tag": "上镜",
+      "count": 2,
+      "newTag": "外見"
+    },
+    {
+      "tag": "食べ物",
+      "count": 2,
+      "newTag": null
+    },
+    {
+      "tag": "世代",
+      "count": 2,
+      "newTag": null
+    },
+    {
+      "tag": "生活",
+      "count": 2,
+      "newTag": null
+    },
+    {
+      "tag": "生活习惯",
+      "count": 2,
+      "newTag": null
+    },
+    {
+      "tag": "接尾辞",
+      "count": 2,
+      "newTag": null
+    },
+    {
+      "tag": "俗語",
+      "count": 2,
+      "newTag": null
+    },
+    {
+      "tag": "打工",
+      "count": 2,
+      "newTag": "仕事"
+    },
+    {
+      "tag": "大头贴",
+      "count": 2,
+      "newTag": null
+    },
+    {
+      "tag": "宅",
+      "count": 2,
+      "newTag": "推し活"
+    },
+    {
+      "tag": "男女关系",
+      "count": 2,
+      "newTag": "恋愛"
+    },
+    {
+      "tag": "中年女性",
+      "count": 2,
+      "newTag": null
+    },
+    {
+      "tag": "跳槽",
+      "count": 2,
+      "newTag": "仕事"
+    },
+    {
+      "tag": "追剧",
+      "count": 2,
+      "newTag": null
+    },
+    {
+      "tag": "甜点",
+      "count": 2,
+      "newTag": null
+    },
+    {
+      "tag": "独居",
+      "count": 2,
+      "newTag": null
+    },
+    {
+      "tag": "年龄",
+      "count": 2,
+      "newTag": null
+    },
+    {
+      "tag": "派生語",
+      "count": 2,
+      "newTag": null
+    },
+    {
+      "tag": "拍照",
+      "count": 2,
+      "newTag": null
+    },
+    {
+      "tag": "反差",
+      "count": 2,
+      "newTag": null
+    },
+    {
+      "tag": "反应",
+      "count": 2,
+      "newTag": null
+    },
+    {
+      "tag": "批评",
+      "count": 2,
+      "newTag": "評価"
+    },
+    {
+      "tag": "美容",
+      "count": 2,
+      "newTag": "外見"
+    },
+    {
+      "tag": "美妆",
+      "count": 2,
+      "newTag": "ファッション"
+    },
+    {
+      "tag": "品牌",
+      "count": 2,
+      "newTag": null
+    },
+    {
+      "tag": "不良文化",
+      "count": 2,
+      "newTag": null
+    },
+    {
+      "tag": "舞曲",
+      "count": 2,
+      "newTag": null
+    },
+    {
+      "tag": "服装",
+      "count": 2,
+      "newTag": "ファッション"
+    },
+    {
+      "tag": "粉丝",
+      "count": 2,
+      "newTag": "推し活"
+    },
+    {
+      "tag": "便利店",
+      "count": 2,
+      "newTag": null
+    },
+    {
+      "tag": "暴力",
+      "count": 2,
+      "newTag": null
+    },
+    {
+      "tag": "容姿ネタ",
+      "count": 2,
+      "newTag": "外見"
+    },
+    {
+      "tag": "料理",
+      "count": 2,
+      "newTag": null
+    },
+    {
+      "tag": "老牌网络语",
+      "count": 2,
+      "newTag": "ネット用語"
+    },
+    {
+      "tag": "傲慢",
+      "count": 2,
+      "newTag": null
+    },
+    {
+      "tag": "夸张",
+      "count": 2,
+      "newTag": null
+    },
+    {
+      "tag": "减肥",
+      "count": 2,
+      "newTag": "外見"
+    },
+    {
+      "tag": "动漫衍生",
+      "count": 2,
+      "newTag": null
+    },
+    {
+      "tag": "对战",
+      "count": 2,
+      "newTag": null
+    },
+    {
+      "tag": "惊讶",
+      "count": 2,
+      "newTag": "感情"
+    },
+    {
+      "tag": "挖苦",
+      "count": 2,
+      "newTag": "煽り"
+    },
+    {
+      "tag": "毕业",
+      "count": 2,
+      "newTag": "学校"
+    },
+    {
+      "tag": "爱好",
+      "count": 2,
+      "newTag": null
+    },
+    {
+      "tag": "类型",
+      "count": 2,
+      "newTag": null
+    },
+    {
+      "tag": "缩短",
+      "count": 2,
+      "newTag": null
+    },
+    {
+      "tag": "联谊",
+      "count": 2,
+      "newTag": null
+    },
+    {
+      "tag": "脸型",
+      "count": 2,
+      "newTag": "外見"
+    },
+    {
+      "tag": "讽刺",
+      "count": 2,
+      "newTag": null
+    },
+    {
+      "tag": "评价",
+      "count": 2,
+      "newTag": "評価"
+    },
+    {
+      "tag": "谐音",
+      "count": 2,
+      "newTag": null
+    },
+    {
+      "tag": "购物",
+      "count": 2,
+      "newTag": null
+    },
+    {
+      "tag": "运势",
+      "count": 2,
+      "newTag": null
+    },
+    {
+      "tag": "韩系妆",
+      "count": 2,
+      "newTag": null
+    },
+    {
+      "tag": "韩国",
+      "count": 2,
+      "newTag": null
+    },
+    {
+      "tag": "韩语",
+      "count": 2,
+      "newTag": null
+    },
+    {
+      "tag": "颜文字",
+      "count": 2,
+      "newTag": "ミーム"
+    },
+    {
+      "tag": "饮品",
+      "count": 2,
+      "newTag": null
+    },
+    {
+      "tag": "2ch",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "3K",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "80末90初",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "IT用語",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "Jump+",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "K-POP",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "Netflix",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "NHK",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "OA设备",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "OL用语",
+      "count": 1,
+      "newTag": "仕事"
+    },
+    {
+      "tag": "SF",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "SNS口语",
+      "count": 1,
+      "newTag": "SNS"
+    },
+    {
+      "tag": "TikTok直播",
+      "count": 1,
+      "newTag": "SNS"
+    },
+    {
+      "tag": "T恤",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "VR",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "VTuber",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "V家",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "V系",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "X/Discord",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "X吐槽",
+      "count": 1,
+      "newTag": "煽り"
+    },
+    {
+      "tag": "アスキーアート",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "アニメ",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "いじめ",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "イモい",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "オタク用語",
+      "count": 1,
+      "newTag": "推し活"
+    },
+    {
+      "tag": "オフ会",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "お笑い由来",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "カフェ",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "ガラケー",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "ギャグ",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "キャラ語",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "クラブ",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "グルメ",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "ケータイ",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "ゲーム用語",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "コギャル語",
+      "count": 1,
+      "newTag": "ギャル語"
+    },
+    {
+      "tag": "サブカル",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "ジャニーズ",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "ストレス発散",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "スポーツ",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "スポーツ由来",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "ディズニー",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "テンション",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "ときめき",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "ナンパ",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "ハラスメント",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "ファッション用語",
+      "count": 1,
+      "newTag": "ファッション"
+    },
+    {
+      "tag": "ファン用語",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "フレーズ",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "ホスト用語",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "マナー",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "モテ仕草",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "ヤンキー",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "ゆとり語",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "暗号",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "意大利",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "慰问",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "移居",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "衣服",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "育児",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "一口闷",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "飲食店",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "丑闻",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "英語",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "英语",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "演唱会",
+      "count": 1,
+      "newTag": "推し活"
+    },
+    {
+      "tag": "炎上",
+      "count": 1,
+      "newTag": "煽り"
+    },
+    {
+      "tag": "音フェチ",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "音楽",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "音楽ファン",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "音楽用語",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "音乐",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "可爱",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "可爱语",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "家人称呼",
+      "count": 1,
+      "newTag": "人間関係"
+    },
+    {
+      "tag": "家务育儿",
+      "count": 1,
+      "newTag": "人間関係"
+    },
+    {
+      "tag": "科技",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "歌曲",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "歌詞",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "火锅",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "花街",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "俄罗斯梗",
+      "count": 1,
+      "newTag": "ミーム"
+    },
+    {
+      "tag": "解压玩具",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "外表",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "外貌歧视",
+      "count": 1,
+      "newTag": "外見"
+    },
+    {
+      "tag": "外来词",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "外来语",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "角色",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "学生言葉",
+      "count": 1,
+      "newTag": "学校"
+    },
+    {
+      "tag": "学生用语",
+      "count": 1,
+      "newTag": "学校"
+    },
+    {
+      "tag": "学术梗",
+      "count": 1,
+      "newTag": "ミーム"
+    },
+    {
+      "tag": "掛け合い",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "喝酒",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "活动名",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "完结话题",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "感想",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "感谢",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "看护",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "関西",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "眼镜",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "機能電話",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "季节性",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "起哄",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "擬音",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "虐待",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "休闲",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "吸烟",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "旧称",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "拒绝",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "京都",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "叫停",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "恐怖片",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "教授",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "禁忌",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "句式",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "句尾",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "空腹",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "偶像化",
+      "count": 1,
+      "newTag": "推し活"
+    },
+    {
+      "tag": "寓言",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "形容詞化",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "形容词",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "警告",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "芸能ネタ",
+      "count": 1,
+      "newTag": "ミーム"
+    },
+    {
+      "tag": "嫌恶",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "言い換え",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "限量",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "古着",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "古典",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "呼び名",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "固定说法",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "故意错写",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "誇張表現",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "跨年",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "雇用",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "午休",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "語呂",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "交通",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "公共礼仪",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "公共场所",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "公园",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "口感",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "口語",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "口癖",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "后缀",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "校园",
+      "count": 1,
+      "newTag": "学校"
+    },
+    {
+      "tag": "構文",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "考古",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "考据",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "航空",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "行政",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "行业",
+      "count": 1,
+      "newTag": "仕事"
+    },
+    {
+      "tag": "高中女生",
+      "count": 1,
+      "newTag": "学校"
+    },
+    {
+      "tag": "合コン",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "合成图",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "豪宅",
+      "count": 1,
+      "newTag": "推し活"
+    },
+    {
+      "tag": "告白",
+      "count": 1,
+      "newTag": "恋愛"
+    },
+    {
+      "tag": "婚姻形态",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "婚后同住",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "座り方",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "催婚",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "催促",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "裁员",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "罪恶感",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "作品",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "作品名",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "雑誌発",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "撒谎",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "刺激",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "四字熟語もじり",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "姿势",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "死亡flag",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "字数梗",
+      "count": 1,
+      "newTag": "ミーム"
+    },
+    {
+      "tag": "時事",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "時事ネタ",
+      "count": 1,
+      "newTag": "ミーム"
+    },
+    {
+      "tag": "自我提升",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "自动化",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "失手",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "失约",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "失误",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "社会学",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "社会议题",
+      "count": 1,
+      "newTag": "仕事"
+    },
+    {
+      "tag": "社交平台",
+      "count": 1,
+      "newTag": "人間関係"
+    },
+    {
+      "tag": "謝罪",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "借贷",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "主播",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "主妇",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "取消",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "取笑",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "手机依赖",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "手工",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "手帐",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "手账",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "趣味",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "酒会",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "酒局",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "酒桌",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "首饰",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "就活",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "修饰语",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "祝贺",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "初高中",
+      "count": 1,
+      "newTag": "学校"
+    },
+    {
+      "tag": "女学生",
+      "count": 1,
+      "newTag": "学校"
+    },
+    {
+      "tag": "女子会",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "女性标签",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "女性说法",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "女生类型",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "商业街",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "昭和",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "松弛感",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "消費",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "消费观",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "省事",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "省字",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "笑声",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "城市",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "常识",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "情人节",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "状态",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "職場",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "食品",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "信号",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "心理战",
+      "count": 1,
+      "newTag": "感情"
+    },
+    {
+      "tag": "新人",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "新词",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "新闻",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "神曲",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "身材",
+      "count": 1,
+      "newTag": "外見"
+    },
+    {
+      "tag": "身体改造",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "震惊",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "人群",
+      "count": 1,
+      "newTag": "人間関係"
+    },
+    {
+      "tag": "人口减少",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "人物比喻",
+      "count": 1,
+      "newTag": "人間関係"
+    },
+    {
+      "tag": "人物評",
+      "count": 1,
+      "newTag": "人間関係"
+    },
+    {
+      "tag": "人物评价",
+      "count": 1,
+      "newTag": "評価"
+    },
+    {
+      "tag": "人名",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "人设",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "推活",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "世代差",
+      "count": 1,
+      "newTag": "人間関係"
+    },
+    {
+      "tag": "世代論",
+      "count": 1,
+      "newTag": "人間関係"
+    },
+    {
+      "tag": "世代讽刺",
+      "count": 1,
+      "newTag": "人間関係"
+    },
+    {
+      "tag": "制裁",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "制造业",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "性",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "性嗜好",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "性别角色",
+      "count": 1,
+      "newTag": "人間関係"
+    },
+    {
+      "tag": "性别扮演",
+      "count": 1,
+      "newTag": "人間関係"
+    },
+    {
+      "tag": "性别气质",
+      "count": 1,
+      "newTag": "人間関係"
+    },
+    {
+      "tag": "性骚扰",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "成瘾",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "正面评价",
+      "count": 1,
+      "newTag": "評価"
+    },
+    {
+      "tag": "青春",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "青春期",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "接送",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "洗发",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "洗脑",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "洗脑神曲",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "銭湯",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "前置",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "粗俗",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "粗话强调",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "素足",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "双载",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "早起",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "相撲用語",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "走神",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "造假",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "足球",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "速度",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "多巴胺",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "多义",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "打招呼",
+      "count": 1,
+      "newTag": "決まり文句"
+    },
+    {
+      "tag": "打赏",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "体育",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "体形",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "対義語",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "待业",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "退休",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "台词",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "大学生",
+      "count": 1,
+      "newTag": "学校"
+    },
+    {
+      "tag": "大喜利",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "大笑",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "大人感",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "大妈",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "宅文化",
+      "count": 1,
+      "newTag": "推し活"
+    },
+    {
+      "tag": "短信",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "短剧",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "胆怯",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "男言葉",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "男女交往",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "地方就业",
+      "count": 1,
+      "newTag": "仕事"
+    },
+    {
+      "tag": "地方衰退",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "地名",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "智能手机",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "中高生",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "中餐",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "中老年",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "中间型公司",
+      "count": 1,
+      "newTag": "仕事"
+    },
+    {
+      "tag": "挑战",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "蝶豆花",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "調子",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "直播礼仪",
+      "count": 1,
+      "newTag": "SNS"
+    },
+    {
+      "tag": "直播弹幕",
+      "count": 1,
+      "newTag": "SNS"
+    },
+    {
+      "tag": "直销",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "通宵",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "通讯",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "低饱和",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "程度",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "店名缩写",
+      "count": 1,
+      "newTag": "略語"
+    },
+    {
+      "tag": "甜",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "甜品",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "徒步",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "賭博用語",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "都市生活",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "土气",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "倒語",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "冬季",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "冬天",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "搭配",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "搭讪",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "盗窃",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "同音ネタ",
+      "count": 1,
+      "newTag": "ミーム"
+    },
+    {
+      "tag": "同形异义",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "同好",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "同人图",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "童年",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "道谢",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "内衣",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "日晒",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "日式英语",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "日常",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "日剧",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "猫",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "年始",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "年末",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "年终晒图",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "年龄歧视",
+      "count": 1,
+      "newTag": "評価"
+    },
+    {
+      "tag": "派生词",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "派对",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "配信",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "博弈",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "薄荷绿",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "髪型",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "皮肉",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "被炉",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "美学",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "美瞳",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "美术",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "百货",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "表白",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "不良用语",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "不露脸",
+      "count": 1,
+      "newTag": "外見"
+    },
+    {
+      "tag": "不伦",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "不还",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "富裕",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "附和",
+      "count": 1,
+      "newTag": "相づち"
+    },
+    {
+      "tag": "副詞",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "物品",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "物价",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "分号",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "分手",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "粉丝梗",
+      "count": 1,
+      "newTag": "推し活"
+    },
+    {
+      "tag": "粉丝话题",
+      "count": 1,
+      "newTag": "推し活"
+    },
+    {
+      "tag": "粉丝语",
+      "count": 1,
+      "newTag": "推し活"
+    },
+    {
+      "tag": "文具",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "文字遊び",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "平价",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "偏好",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "偏见",
+      "count": 1,
+      "newTag": "評価"
+    },
+    {
+      "tag": "返答",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "便当",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "保守",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "保暖",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "母婴",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "包装",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "宝可梦",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "方言",
+      "count": 1,
+      "newTag": "方言"
+    },
+    {
+      "tag": "方言注意",
+      "count": 1,
+      "newTag": "方言"
+    },
+    {
+      "tag": "法律",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "泡泡袜",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "萌え属性",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "房地产",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "暴走族",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "棒球",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "北海道",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "摩托",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "魔改",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "万圣节",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "漫画発",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "漫画表现",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "味",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "未婚",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "迷因币梗",
+      "count": 1,
+      "newTag": "ミーム"
+    },
+    {
+      "tag": "免税",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "模仿",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "模仿梗",
+      "count": 1,
+      "newTag": "ミーム"
+    },
+    {
+      "tag": "毛巾",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "律师",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "略称",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "旅行",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "冷笑话",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "冷淡",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "冷幽默",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "礼物",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "礼仪",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "恋母",
+      "count": 1,
+      "newTag": "恋愛"
+    },
+    {
+      "tag": "恋爱占卜",
+      "count": 1,
+      "newTag": "恋愛"
+    },
+    {
+      "tag": "老话",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "个人网站",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "假货",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "做饭",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "冰河期",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "圈子",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "圈内黑话",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "夸奖",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "孕期",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "已婚女性",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "广告",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "广播",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "广岛方言",
+      "count": 1,
+      "newTag": "方言"
+    },
+    {
+      "tag": "拉人进房",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "收集",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "收入",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "收藏",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "收纳",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "气象",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "衍生节目",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "熬夜",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "爬宠",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "稍旧",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "缺席",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "缺铁",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "网络招呼",
+      "count": 1,
+      "newTag": "ネット用語"
+    },
+    {
+      "tag": "网络迷因",
+      "count": 1,
+      "newTag": "ミーム"
+    },
+    {
+      "tag": "网络老词",
+      "count": 1,
+      "newTag": "ネット用語"
+    },
+    {
+      "tag": "网络图像",
+      "count": 1,
+      "newTag": "ネット用語"
+    },
+    {
+      "tag": "网络隐语",
+      "count": 1,
+      "newTag": "ネット用語"
+    },
+    {
+      "tag": "聊天室",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "跟踪",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "邀约",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "鄙夷",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "东京",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "临阵取消",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "书籍",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "亚文化",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "优衣库",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "传呼机",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "偷拍",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "关系",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "关西",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "关西起源",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "关西腔",
+      "count": 1,
+      "newTag": "方言"
+    },
+    {
+      "tag": "关西话",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "兴趣",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "养老",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "军事用语",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "军装风",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "刘海",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "创业",
+      "count": 1,
+      "newTag": "仕事"
+    },
+    {
+      "tag": "办公设备",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "动物",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "劳动",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "单身生活",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "卡牌",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "厕所",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "嘻哈",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "团伙",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "圣诞",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "备胎",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "复古",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "妆容",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "妈妈友",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "宠物",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "宠物昵称",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "审美",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "寻呼机",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "应援",
+      "count": 1,
+      "newTag": "推し活"
+    },
+    {
+      "tag": "应答",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "弹子球",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "归属感",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "忧郁",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "怀疑",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "恶作剧",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "惊叹",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "扭蛋",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "拖长音",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "拟音词",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "拟态",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "拟态词",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "择偶",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "择偶标准",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "挖宝",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "时事",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "时间",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "时间管理",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "暧昧",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "杂志",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "杂货",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "权力骚扰",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "构词",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "标签",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "涩谷",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "烦躁",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "热血",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "热潮",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "热搜",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "爱好者",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "现象",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "电影",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "确认",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "视线",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "稳妥",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "笔记",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "简称",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "约会",
+      "count": 1,
+      "newTag": "恋愛"
+    },
+    {
+      "tag": "约定",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "纪念",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "纪念曲",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "经营者",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "结婚",
+      "count": 1,
+      "newTag": "恋愛"
+    },
+    {
+      "tag": "统计",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "缓和气氛",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "羡慕",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "职业焦虑",
+      "count": 1,
+      "newTag": "仕事"
+    },
+    {
+      "tag": "职业分类",
+      "count": 1,
+      "newTag": "仕事"
+    },
+    {
+      "tag": "职场女性",
+      "count": 1,
+      "newTag": "仕事"
+    },
+    {
+      "tag": "节约",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "获得",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "袜子",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "订阅",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "认输",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "论坛黑话",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "设计",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "评论",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "评论区",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "诈骗",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "诊断测试",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "语音",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "语源",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "语义变化",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "说谎",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "账号",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "贴图版",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "赞美",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "转变",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "轻度低落",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "轻量同意",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "过年",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "连锁店",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "选举",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "邻里",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "铁道",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "铃声",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "阴阳怪气",
+      "count": 1,
+      "newTag": "煽り"
+    },
+    {
+      "tag": "隐私",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "隐身",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "韩系",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "韩流",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "风险",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "饭圈",
+      "count": 1,
+      "newTag": null
+    },
+    {
+      "tag": "饮酒",
+      "count": 1,
+      "newTag": null
+    }
+  ],
+  "finalWordCount": 1701
+}

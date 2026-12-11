@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-11T13:49:09.387Z",
+  "generatedAt": "2026-12-11T13:58:49.895Z",
   "criteria": "slang=若者/俗語/ネット/SNS/JK/年度流行語/ミーム；work/person=作品/人物并标 scope；general=普通词/惯用句/社会用语，不收",
-  "total": 1478,
-  "currentTotal": 1451,
+  "total": 1728,
+  "currentTotal": 1701,
   "counts": {
-    "slang": 1433,
+    "slang": 1683,
     "work": 14,
     "person": 4,
     "general": 27
@@ -420,7 +420,7 @@
         "sns"
       ],
       "verdict": "slang",
-      "basis": "source=mdpr.jp / first_seen=2026年 / pos=フレーズ / tags=2026,CM,ミーム",
+      "basis": "source=mdpr.jp / first_seen=2026年 / pos=フレーズ / tags=SNS",
       "recommendation": "keep",
       "present": true
     },
@@ -534,6 +534,17 @@
       ],
       "verdict": "slang",
       "basis": "keep：kind=－ / era=1990年（江戸時代～），作为性俗语保留",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "あげみざわ",
+      "slug": "agemizawa",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=死語 / first_seen=2017年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -716,6 +727,18 @@
       "present": true
     },
     {
+      "word": "赤スパ",
+      "slug": "akasupa",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2019年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "あけおめ",
       "slug": "akeome",
       "currentCategories": [
@@ -769,6 +792,18 @@
       ],
       "verdict": "slang",
       "basis": "kind=－ / era=1998年 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "アクスタ",
+      "slug": "akusuta",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2018年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -918,6 +953,18 @@
       "present": true
     },
     {
+      "word": "アンフェ",
+      "slug": "anfe",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2018年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "アニソン",
       "slug": "anison",
       "currentCategories": [
@@ -925,6 +972,18 @@
       ],
       "verdict": "slang",
       "basis": "kind=－ / era=平成時代 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "案件",
+      "slug": "anken",
+      "currentCategories": [
+        "sns",
+        "aizuchi"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2017年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -1074,6 +1133,18 @@
       "present": true
     },
     {
+      "word": "アルムナイ",
+      "slug": "arumunai",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2018年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "朝シャン",
       "slug": "asashan",
       "currentCategories": [
@@ -1136,6 +1207,19 @@
       ],
       "verdict": "slang",
       "basis": "kind=若者言葉、略語 / era=2006年 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "あたおか",
+      "slug": "ataoka",
+      "currentCategories": [
+        "sns",
+        "emotion",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2017年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -1211,6 +1295,29 @@
       "present": true
     },
     {
+      "word": "あざまる水産",
+      "slug": "azamarusuisan",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=死語 / first_seen=2017年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "あざとい",
+      "slug": "azatoi",
+      "currentCategories": [
+        "emotion",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2018年頃 / pos=形容詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "あざと女子",
       "slug": "azatojoshi",
       "currentCategories": [
@@ -1275,6 +1382,51 @@
       ],
       "verdict": "slang",
       "basis": "buzz=定番 / status=定番 / first_seen=2021年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "バチクソ",
+      "slug": "bachikuso",
+      "currentCategories": [
+        "emotion"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2018年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "映え",
+      "slug": "bae",
+      "currentCategories": [
+        "sns"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2017年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "映えスイーツ",
+      "slug": "baesuiitsu",
+      "currentCategories": [
+        "sns"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2017年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "バグる",
+      "slug": "baguru",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2017年頃 / pos=動詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -1508,6 +1660,17 @@
       "present": true
     },
     {
+      "word": "バスチー",
+      "slug": "basuchii",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2019年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "バター餅",
       "slug": "bataamochi",
       "currentCategories": [
@@ -1527,6 +1690,18 @@
       ],
       "verdict": "slang",
       "basis": "kind=合成語 / era=1991年 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "バトロワ",
+      "slug": "batorowa",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2018年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -1559,7 +1734,7 @@
         "sns"
       ],
       "verdict": "slang",
-      "basis": "source=lab.weiden-haus.com / first_seen=2010年代 / pos=動詞 / tags=SNS,定番,2010s",
+      "basis": "source=lab.weiden-haus.com / first_seen=2010年代 / pos=動詞 / tags=SNS",
       "recommendation": "keep",
       "present": true
     },
@@ -1699,6 +1874,19 @@
       "present": true
     },
     {
+      "word": "BSS",
+      "slug": "biiesuesu",
+      "currentCategories": [
+        "sns",
+        "emotion",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2018年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "BeReal",
       "slug": "biiriaru",
       "currentCategories": [
@@ -1729,7 +1917,7 @@
         "emotion"
       ],
       "verdict": "slang",
-      "basis": "source=lab.weiden-haus.com / first_seen=2019年頃 / pos=名詞 / tags=推し活,外見,2010s",
+      "basis": "source=lab.weiden-haus.com / first_seen=2019年頃 / pos=名詞 / tags=外見,推し活",
       "recommendation": "keep",
       "present": true
     },
@@ -1777,7 +1965,18 @@
         "aizuchi"
       ],
       "verdict": "slang",
-      "basis": "source=mdpr.jp / first_seen=2026年 / pos=フレーズ / tags=2026,SNS,大喜利",
+      "basis": "source=mdpr.jp / first_seen=2026年 / pos=フレーズ / tags=SNS",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "ビクロイ",
+      "slug": "bikuroi",
+      "currentCategories": [
+        "sns"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2018年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -1834,6 +2033,18 @@
       ],
       "verdict": "slang",
       "basis": "kind=和製英語、美容・ファッション用語、略語 / era=1986年 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "ボディメイク",
+      "slug": "bodimeiku",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2017年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -1900,7 +2111,7 @@
         "sns"
       ],
       "verdict": "slang",
-      "basis": "source=mdpr.jp / first_seen=2026年 / pos=名詞 / tags=2026,物品,略語",
+      "basis": "source=mdpr.jp / first_seen=2026年 / pos=名詞 / tags=SNS",
       "recommendation": "keep",
       "present": true
     },
@@ -1912,6 +2123,18 @@
       ],
       "verdict": "slang",
       "basis": "kind=－ / era=2000年 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "忘年会スルー",
+      "slug": "bounenkaisuruu",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2019年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -1945,6 +2168,30 @@
       ],
       "verdict": "slang",
       "basis": "kind=若者言葉 / era=2002年 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "VTuber",
+      "slug": "buichuubaa",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2017年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "Vlog",
+      "slug": "buirogu",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2018年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -2023,6 +2270,40 @@
       ],
       "verdict": "slang",
       "basis": "kind=略語、IT用語 / era=2004年 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "ブルベ",
+      "slug": "burube",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2018年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "ブルベ冬",
+      "slug": "burubefuyu",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2019年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "ブルベ夏",
+      "slug": "burubenatsu",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2019年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -2167,7 +2448,7 @@
         "sns"
       ],
       "verdict": "slang",
-      "basis": "source=lab.weiden-haus.com / first_seen=2025年頃 / pos=名詞 / tags=2026,AI,SNS",
+      "basis": "source=lab.weiden-haus.com / first_seen=2025年頃 / pos=名詞 / tags=SNS",
       "recommendation": "keep",
       "present": true
     },
@@ -2219,6 +2500,18 @@
       "present": true
     },
     {
+      "word": "治安が悪い",
+      "slug": "chiangawarui",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2018年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "チバリーヒルズ",
       "slug": "chibarii-hiruzu",
       "currentCategories": [
@@ -2226,6 +2519,18 @@
       ],
       "verdict": "slang",
       "basis": "kind=若者言葉、和製英語 / era=1990年 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "チー牛",
+      "slug": "chiigyuu",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2019年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -2254,6 +2559,18 @@
       "present": true
     },
     {
+      "word": "チーミング",
+      "slug": "chiimingu",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2018年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "チーム友達",
       "slug": "chiimutomodachi",
       "currentCategories": [
@@ -2262,6 +2579,29 @@
       ],
       "verdict": "slang",
       "basis": "buzz=死語・懐かし / status=死語 / first_seen=2024年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "チートデイ",
+      "slug": "chiitodei",
+      "currentCategories": [
+        "emotion"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2017年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "チーズハットグ",
+      "slug": "chiizuhattogu",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2019年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -2295,6 +2635,18 @@
       ],
       "verdict": "slang",
       "basis": "buzz=ちょい古 / status=定番 / first_seen=2023年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "チンチャ",
+      "slug": "chincha",
+      "currentCategories": [
+        "emotion",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2018年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -2373,7 +2725,7 @@
         "emotion"
       ],
       "verdict": "slang",
-      "basis": "source=lab.weiden-haus.com / first_seen=2019年頃 / pos=形容詞 / tags=定番,感情語,2010s",
+      "basis": "source=lab.weiden-haus.com / first_seen=2019年頃 / pos=形容詞 / tags=感情",
       "recommendation": "keep",
       "present": true
     },
@@ -2471,6 +2823,19 @@
       "present": true
     },
     {
+      "word": "チョコミン党",
+      "slug": "chokomintou",
+      "currentCategories": [
+        "sns",
+        "emotion",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2017年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "直美",
       "slug": "chokubi",
       "currentCategories": [
@@ -2489,6 +2854,30 @@
       ],
       "verdict": "slang",
       "basis": "kind=若者言葉 / era=2008年 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "チョットデキル",
+      "slug": "chottodekiru",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2017年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "腸活",
+      "slug": "choukatsu",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2018年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -2863,6 +3252,19 @@
       "present": true
     },
     {
+      "word": "〜でしかない",
+      "slug": "deshikanai",
+      "currentCategories": [
+        "sns",
+        "emotion",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2017年頃 / pos=フレーズ / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "〇〇でしぬう",
       "slug": "deshinuu",
       "currentCategories": [
@@ -2895,6 +3297,18 @@
       ],
       "verdict": "slang",
       "basis": "kind=－ / era=1997年 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "ディスコ",
+      "slug": "disuko",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2018年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -3002,6 +3416,18 @@
       "present": true
     },
     {
+      "word": "ドン勝",
+      "slug": "donkatsu",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2017年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "ドン横",
       "slug": "donyoko",
       "currentCategories": [
@@ -3055,7 +3481,7 @@
         "sns"
       ],
       "verdict": "slang",
-      "basis": "source=mdpr.jp / first_seen=2025年頃 / pos=名詞 / tags=2026,SNS,自嘲",
+      "basis": "source=mdpr.jp / first_seen=2025年頃 / pos=名詞 / tags=自嘲,SNS",
       "recommendation": "keep",
       "present": true
     },
@@ -3265,7 +3691,7 @@
         "emotion"
       ],
       "verdict": "slang",
-      "basis": "source=lab.weiden-haus.com / first_seen=2010年代後半 / pos=形容詞 / tags=定番,評価,2010s",
+      "basis": "source=lab.weiden-haus.com / first_seen=2010年代後半 / pos=形容詞 / tags=評価",
       "recommendation": "keep",
       "present": true
     },
@@ -3298,7 +3724,7 @@
         "sns"
       ],
       "verdict": "slang",
-      "basis": "source=lab.weiden-haus.com / first_seen=2025年 / pos=擬音語 / tags=2020s,ミーム",
+      "basis": "source=lab.weiden-haus.com / first_seen=2025年 / pos=擬音語 / tags=SNS",
       "recommendation": "keep",
       "present": true
     },
@@ -3337,6 +3763,19 @@
       "present": true
     },
     {
+      "word": "エケチェン",
+      "slug": "ekechen",
+      "currentCategories": [
+        "sns",
+        "emotion",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2018年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "駅ナカ",
       "slug": "ekinaka",
       "currentCategories": [
@@ -3365,7 +3804,32 @@
         "emotion"
       ],
       "verdict": "slang",
-      "basis": "source=lab.weiden-haus.com / first_seen=2016年頃 / pos=形容詞 / tags=定番,感情語,2010s",
+      "basis": "source=lab.weiden-haus.com / first_seen=2016年頃 / pos=形容詞 / tags=感情",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "エモみ",
+      "slug": "emomi",
+      "currentCategories": [
+        "sns",
+        "emotion"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2018年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "エモート",
+      "slug": "emooto",
+      "currentCategories": [
+        "sns",
+        "emotion",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2018年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -3439,6 +3903,18 @@
       "present": true
     },
     {
+      "word": "NPC",
+      "slug": "enupiishii",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2018年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "エペ",
       "slug": "epe",
       "currentCategories": [
@@ -3458,6 +3934,18 @@
       ],
       "verdict": "slang",
       "basis": "buzz=n/a / status=定番 / first_seen=2020年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "SDGs",
+      "slug": "esudiijiizu",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2018年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -3529,6 +4017,41 @@
       "present": true
     },
     {
+      "word": "ファンマ",
+      "slug": "fanma",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2018年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "フェイク",
+      "slug": "feiku",
+      "currentCategories": [
+        "sns",
+        "aizuchi"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2017年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "フェイクニュース",
+      "slug": "feikunyuusu",
+      "currentCategories": [
+        "sns"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2017年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "フェミ男",
       "slug": "femio",
       "currentCategories": [
@@ -3574,6 +4097,18 @@
       "present": true
     },
     {
+      "word": "フィード",
+      "slug": "fiido",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2017年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "フィジカルAI",
       "slug": "fijikaru-ai",
       "currentCategories": [
@@ -3596,6 +4131,32 @@
       "present": true
     },
     {
+      "word": "フィルム加工",
+      "slug": "firumukakou",
+      "currentCategories": [
+        "sns",
+        "emotion",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2018年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "フォトナ",
+      "slug": "fotona",
+      "currentCategories": [
+        "sns",
+        "emotion",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2018年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "フレネミー",
       "slug": "frenemy",
       "currentCategories": [
@@ -3603,7 +4164,7 @@
         "relation"
       ],
       "verdict": "slang",
-      "basis": "source=mdpr.jp / first_seen=2026年 / pos=名詞 / tags=2026,人間関係",
+      "basis": "source=mdpr.jp / first_seen=2026年 / pos=名詞 / tags=人間関係",
       "recommendation": "keep",
       "present": true
     },
@@ -3820,7 +4381,7 @@
         "emotion"
       ],
       "verdict": "slang",
-      "basis": "source=lab.weiden-haus.com / first_seen=2000年代 / pos=副詞 / tags=定番,副詞,2020s",
+      "basis": "source=lab.weiden-haus.com / first_seen=2000年代 / pos=副詞 / tags=感情",
       "recommendation": "keep",
       "present": true
     },
@@ -3832,6 +4393,17 @@
       ],
       "verdict": "slang",
       "basis": "buzz=定番 / status=定番 / first_seen=2021年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "ガチホ",
+      "slug": "gachiho",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2017年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -3880,6 +4452,17 @@
       "present": true
     },
     {
+      "word": "外気浴",
+      "slug": "gaikiyoku",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2019年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "外国人窃盗",
       "slug": "gaikokujinsettou",
       "currentCategories": [
@@ -3888,6 +4471,29 @@
       ],
       "verdict": "slang",
       "basis": "buzz=n/a / status=旬 / first_seen=2026年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "概念",
+      "slug": "gainen",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2017年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "概念コーデ",
+      "slug": "gainenkoode",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2019年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -4019,6 +4625,17 @@
       "present": true
     },
     {
+      "word": "顔面国宝",
+      "slug": "ganmenkokuhou",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2018年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "ガン見",
       "slug": "ganmi",
       "currentCategories": [
@@ -4118,6 +4735,19 @@
       "present": true
     },
     {
+      "word": "〜が過ぎる",
+      "slug": "gasugiru",
+      "currentCategories": [
+        "sns",
+        "emotion",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2017年頃 / pos=フレーズ / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "ガテン系",
       "slug": "gatenkei",
       "currentCategories": [
@@ -4205,6 +4835,29 @@
       ],
       "verdict": "slang",
       "basis": "buzz=定番 / status=定番 / first_seen=2023年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "限界〜",
+      "slug": "genkai",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2018年頃 / pos=フレーズ / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "限界大学生",
+      "slug": "genkaidaigakusei",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2019年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -4370,6 +5023,30 @@
       "present": true
     },
     {
+      "word": "ギルトフリー",
+      "slug": "girutofurii",
+      "currentCategories": [
+        "sns",
+        "emotion"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2018年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "ギスる",
+      "slug": "gisuru",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2017年頃 / pos=動詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "ギザ",
       "slug": "giza",
       "currentCategories": [
@@ -4399,6 +5076,17 @@
       ],
       "verdict": "slang",
       "basis": "kind=－ / era=1992年 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "ご飯論法",
+      "slug": "gohanronpou",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2018年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -4527,6 +5215,17 @@
       "present": true
     },
     {
+      "word": "グラススキン",
+      "slug": "gurasusukin",
+      "currentCategories": [
+        "sns"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2017年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "グリ下",
       "slug": "gurishita",
       "currentCategories": [
@@ -4535,6 +5234,19 @@
       ],
       "verdict": "slang",
       "basis": "buzz=定番 / status=定番 / first_seen=2021年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "逆張り",
+      "slug": "gyakubari",
+      "currentCategories": [
+        "sns",
+        "emotion",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2018年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -4562,6 +5274,18 @@
       "present": true
     },
     {
+      "word": "逆凸",
+      "slug": "gyakutotsu",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2019年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "ギャ男",
       "slug": "gyao",
       "currentCategories": [
@@ -4569,6 +5293,18 @@
       ],
       "verdict": "slang",
       "basis": "kind=若者言葉 / era=2003年 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "ギャラ飲み",
+      "slug": "gyaranomi",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2018年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -4616,7 +5352,7 @@
         "emotion"
       ],
       "verdict": "slang",
-      "basis": "source=lab.weiden-haus.com / first_seen=2025年後半 / pos=擬音語 / tags=2026,ときめき",
+      "basis": "source=lab.weiden-haus.com / first_seen=2025年後半 / pos=擬音語 / tags=感情",
       "recommendation": "keep",
       "present": true
     },
@@ -4709,6 +5445,18 @@
       ],
       "verdict": "slang",
       "basis": "buzz=毎日見る / status=定番 / first_seen=2021年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "ハイライト",
+      "slug": "hairaito",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2017年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -4892,6 +5640,17 @@
       "present": true
     },
     {
+      "word": "反社",
+      "slug": "hansha",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2019年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "ハピハロ",
       "slug": "hapiharo",
       "currentCategories": [
@@ -4900,6 +5659,17 @@
       ],
       "verdict": "slang",
       "basis": "buzz=毎日見る / status=定番 / first_seen=2015 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "ハラハラ",
+      "slug": "harahara",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2018年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -4968,6 +5738,18 @@
       ],
       "verdict": "slang",
       "basis": "buzz=定番 / status=定番 / first_seen=2019 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "初配信",
+      "slug": "hatsuhaishin",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2018年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -5045,6 +5827,19 @@
       "present": true
     },
     {
+      "word": "ヘラる",
+      "slug": "heraru",
+      "currentCategories": [
+        "sns",
+        "emotion",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2018年頃 / pos=動詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "ヘタレ・屁垂れ",
       "slug": "hetare",
       "currentCategories": [
@@ -5063,6 +5858,17 @@
       ],
       "verdict": "slang",
       "basis": "kind=－ / era=1985年 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "日傘男子",
+      "slug": "higasadanshi",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2019年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -5136,6 +5942,18 @@
       "present": true
     },
     {
+      "word": "姫カット",
+      "slug": "himekatto",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2019年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "避難指示",
       "slug": "hinanshiji",
       "currentCategories": [
@@ -5168,6 +5986,17 @@
       ],
       "verdict": "slang",
       "basis": "buzz=ちょい古 / status=定番 / first_seen=2023年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "人手不足倒産",
+      "slug": "hitodebusokutousan",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2018年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -5243,6 +6072,19 @@
       "present": true
     },
     {
+      "word": "ホカンス",
+      "slug": "hokansu",
+      "currentCategories": [
+        "sns",
+        "emotion",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2019年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "ホコ天",
       "slug": "hokoten",
       "currentCategories": [
@@ -5279,6 +6121,18 @@
       "present": true
     },
     {
+      "word": "ホス狂",
+      "slug": "hosuguru",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2018年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "ホタル族",
       "slug": "hotaruzoku",
       "currentCategories": [
@@ -5297,6 +6151,18 @@
       ],
       "verdict": "slang",
       "basis": "kind=－ / era=2003年 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "ホテルライク",
+      "slug": "hoteruraiku",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2018年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -5361,6 +6227,18 @@
       "present": true
     },
     {
+      "word": "表情管理",
+      "slug": "hyoujoukanri",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2018年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "イベサー",
       "slug": "ibesa",
       "currentCategories": [
@@ -5391,6 +6269,29 @@
       ],
       "verdict": "slang",
       "basis": "buzz=定番 / status=定番 / first_seen=2022年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "位置共有",
+      "slug": "ichikyouyuu",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2018年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "イエベ",
+      "slug": "iebe",
+      "currentCategories": [
+        "sns"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2018年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -5717,7 +6618,19 @@
         "relation"
       ],
       "verdict": "slang",
-      "basis": "source=lab.weiden-haus.com / first_seen=2017年頃 / pos=名詞 / tags=定番,性格,2010s",
+      "basis": "source=lab.weiden-haus.com / first_seen=2017年頃 / pos=名詞 / tags=人間関係",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "陰キャ特有の",
+      "slug": "inkyatokuyuuno",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2017年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -5729,6 +6642,30 @@
       ],
       "verdict": "slang",
       "basis": "buzz=n/a / status=定番 / first_seen=2019年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "陰の者",
+      "slug": "innomono",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2018年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "イッヌ",
+      "slug": "innu",
+      "currentCategories": [
+        "sns",
+        "emotion"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2017年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -5802,6 +6739,18 @@
       "present": true
     },
     {
+      "word": "インライ",
+      "slug": "inrai",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2017年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "因習村",
       "slug": "inshuu-mura",
       "currentCategories": [
@@ -5820,6 +6769,28 @@
       ],
       "verdict": "slang",
       "basis": "kind=ネットスラング / era=2004年 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "インスタ映え",
+      "slug": "insutabae",
+      "currentCategories": [
+        "sns"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2017年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "インスタ萎え",
+      "slug": "insutanae",
+      "currentCategories": [
+        "sns"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=死語 / first_seen=2018年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -5865,6 +6836,17 @@
       ],
       "verdict": "slang",
       "basis": "kind=略語 / era=平成時代 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "一生〜",
+      "slug": "isshou",
+      "currentCategories": [
+        "emotion"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2019年頃 / pos=フレーズ / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -5987,7 +6969,7 @@
         "relation"
       ],
       "verdict": "slang",
-      "basis": "source=lab.weiden-haus.com / first_seen=2025年頃 / pos=名詞 / tags=2020s,恋愛",
+      "basis": "source=lab.weiden-haus.com / first_seen=2025年頃 / pos=名詞 / tags=恋愛",
       "recommendation": "keep",
       "present": true
     },
@@ -5999,6 +6981,18 @@
       ],
       "verdict": "slang",
       "basis": "buzz=定番 / status=定番 / first_seen=1990年頃 / pos=方言 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "弱者男性",
+      "slug": "jakushadansei",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2019年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -6056,6 +7050,32 @@
       ],
       "verdict": "slang",
       "basis": "kind=－ / era=1997年 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "自分軸",
+      "slug": "jibunjiku",
+      "currentCategories": [
+        "sns",
+        "emotion",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2019年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "自分の機嫌は自分でとる",
+      "slug": "jibunnokigenhajibundetoru",
+      "currentCategories": [
+        "sns",
+        "emotion",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2018年頃 / pos=フレーズ / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -6214,6 +7234,17 @@
       "present": true
     },
     {
+      "word": "ジタハラ",
+      "slug": "jitahara",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2017年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "実力の暴力",
       "slug": "jitsuryokunobouryoku",
       "currentCategories": [
@@ -6233,7 +7264,7 @@
         "aizuchi"
       ],
       "verdict": "slang",
-      "basis": "source=lab.weiden-haus.com / first_seen=2020年代 / pos=動詞 / tags=定番,相づち,2010s",
+      "basis": "source=lab.weiden-haus.com / first_seen=2020年代 / pos=動詞 / tags=相づち",
       "recommendation": "keep",
       "present": true
     },
@@ -6271,6 +7302,19 @@
       ],
       "verdict": "slang",
       "basis": "kind=－ / era=2010年 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "情緒",
+      "slug": "joucho",
+      "currentCategories": [
+        "sns",
+        "emotion",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2018年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -6316,6 +7360,18 @@
       ],
       "verdict": "slang",
       "basis": "buzz=今バズり中 / status=旬 / first_seen=2026 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "純喫茶",
+      "slug": "junkissa",
+      "currentCategories": [
+        "emotion",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2018年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -6393,7 +7449,7 @@
         "relation"
       ],
       "verdict": "slang",
-      "basis": "source=lab.weiden-haus.com / first_seen=2023年 / pos=名詞 / tags=定番,恋愛,2020s",
+      "basis": "source=lab.weiden-haus.com / first_seen=2023年 / pos=名詞 / tags=恋愛",
       "recommendation": "keep",
       "present": true
     },
@@ -6418,6 +7474,17 @@
       ],
       "verdict": "slang",
       "basis": "kind=－ / era=1985年 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "カフェ活",
+      "slug": "kafekatsu",
+      "currentCategories": [
+        "emotion"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2018年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -6465,7 +7532,7 @@
         "sns"
       ],
       "verdict": "slang",
-      "basis": "source=lab.weiden-haus.com / first_seen=2020年代 / pos=名詞 / tags=SNS,定番,2020s",
+      "basis": "source=lab.weiden-haus.com / first_seen=2020年代 / pos=名詞 / tags=SNS",
       "recommendation": "keep",
       "present": true
     },
@@ -6633,7 +7700,7 @@
         "aizuchi"
       ],
       "verdict": "slang",
-      "basis": "source=mdpr.jp / first_seen=2026年 / pos=感動詞 / tags=2026,SNS",
+      "basis": "source=mdpr.jp / first_seen=2026年 / pos=感動詞 / tags=SNS",
       "recommendation": "keep",
       "present": true
     },
@@ -6645,6 +7712,17 @@
       ],
       "verdict": "slang",
       "basis": "kind=若者言葉 / era=2007年 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "髪質改善",
+      "slug": "kamishitsukaizen",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2019年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -6667,6 +7745,17 @@
       ],
       "verdict": "slang",
       "basis": "keep：kind=－ / era=昭和時代～，俗语动词",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "寒暖差疲労",
+      "slug": "kandansahirou",
+      "currentCategories": [
+        "sns"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2018年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -6705,6 +7794,101 @@
       "present": true
     },
     {
+      "word": "韓国ファッション",
+      "slug": "kankokufasshon",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2017年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "韓国顔",
+      "slug": "kankokugao",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2018年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "韓国ヘア",
+      "slug": "kankokuhea",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2018年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "韓国インテリア",
+      "slug": "kankokuinteria",
+      "currentCategories": [
+        "sns",
+        "emotion",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2019年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "韓国カフェ",
+      "slug": "kankokukafe",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2019年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "韓国コスメ",
+      "slug": "kankokukosume",
+      "currentCategories": [
+        "sns",
+        "emotion",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2017年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "韓国メイク",
+      "slug": "kankokumeiku",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2017年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "韓国っぽ",
+      "slug": "kankokuppo",
+      "currentCategories": [
+        "sns",
+        "emotion"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2018年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "韓国プリ",
       "slug": "kankokupuri",
       "currentCategories": [
@@ -6713,6 +7897,18 @@
       ],
       "verdict": "slang",
       "basis": "buzz=毎日見る / status=定番 / first_seen=2022年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "韓国スイーツ",
+      "slug": "kankokusuiitsu",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2019年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -6750,6 +7946,43 @@
       "present": true
     },
     {
+      "word": "完全に理解した",
+      "slug": "kanzennirikaishita",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2018年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "顔ファン",
+      "slug": "kaofan",
+      "currentCategories": [
+        "sns",
+        "emotion",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2018年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "顔がいい",
+      "slug": "kaogaii",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2017年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "顔ない",
       "slug": "kaonai",
       "currentCategories": [
@@ -6774,6 +8007,17 @@
       "present": true
     },
     {
+      "word": "顔タイプ",
+      "slug": "kaotaipu",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2018年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "カポー",
       "slug": "kapoo",
       "currentCategories": [
@@ -6793,6 +8037,18 @@
       ],
       "verdict": "slang",
       "basis": "buzz=定番 / status=定番 / first_seen=2023 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "カップルYouTuber",
+      "slug": "kappuruyuuchuubaa",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2018年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -6942,6 +8198,29 @@
       "present": true
     },
     {
+      "word": "カスタマーサクセス",
+      "slug": "kasutamaasakusesu",
+      "currentCategories": [
+        "sns"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2017年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "カスタム",
+      "slug": "kasutamu",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2018年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "片思いハート",
       "slug": "kataomoihaato",
       "currentCategories": [
@@ -7017,7 +8296,7 @@
         "emotion"
       ],
       "verdict": "slang",
-      "basis": "source=oshimedia.jp / first_seen=2020年代 / pos=形容詞 / tags=2020s,感情語",
+      "basis": "source=oshimedia.jp / first_seen=2020年代 / pos=形容詞 / tags=感情",
       "recommendation": "keep",
       "present": true
     },
@@ -7029,6 +8308,19 @@
       ],
       "verdict": "slang",
       "basis": "buzz=定番 / status=定番 / first_seen=2022年頃 / pos=形容詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "かわいいの暴力",
+      "slug": "kawaiinobouryoku",
+      "currentCategories": [
+        "sns",
+        "emotion",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2017年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -7104,6 +8396,63 @@
       "present": true
     },
     {
+      "word": "KP",
+      "slug": "keepii",
+      "currentCategories": [
+        "sns"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2018年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "軽減税率",
+      "slug": "keigenzeiritsu",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2019年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "警戒レベル",
+      "slug": "keikaireberu",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2019年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "計画運休",
+      "slug": "keikakuunkyuu",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2019年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "〇〇警察",
+      "slug": "keisatsu",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2018年頃 / pos=フレーズ / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "ケミる",
       "slug": "kemiru",
       "currentCategories": [
@@ -7171,6 +8520,18 @@
       "present": true
     },
     {
+      "word": "きちゃ",
+      "slug": "kicha",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2018年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "既読スルー",
       "slug": "kidoku-through",
       "currentCategories": [
@@ -7200,7 +8561,7 @@
         "aizuchi"
       ],
       "verdict": "slang",
-      "basis": "source=mdpr.jp / first_seen=2026年 / pos=慣用句 / tags=2026,ミーム",
+      "basis": "source=mdpr.jp / first_seen=2026年 / pos=慣用句 / tags=相づち",
       "recommendation": "keep",
       "present": true
     },
@@ -7212,6 +8573,17 @@
       ],
       "verdict": "slang",
       "basis": "buzz=今バズり中 / status=旬 / first_seen=2025 / pos=フレーズ / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "企業勢",
+      "slug": "kigyouzei",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2018年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -7234,6 +8606,17 @@
       ],
       "verdict": "slang",
       "basis": "kind=若者言葉 / era=1991年 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "危険な暑さ",
+      "slug": "kikennaatsusa",
+      "currentCategories": [
+        "aizuchi"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2018年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -7348,6 +8731,18 @@
       ],
       "verdict": "slang",
       "basis": "buzz=毎日見る / status=定番 / first_seen=2015 / pos=感動詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "記念配信",
+      "slug": "kinenhaishin",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2018年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -7596,6 +8991,51 @@
       "present": true
     },
     {
+      "word": "骨格ナチュラル",
+      "slug": "kokkakunachuraru",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2019年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "骨格診断",
+      "slug": "kokkakushindan",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2019年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "骨格ストレート",
+      "slug": "kokkakusutoreeto",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2019年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "骨格ウェーブ",
+      "slug": "kokkakuweebu",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2019年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "古古米",
       "slug": "kokokomai",
       "currentCategories": [
@@ -7721,6 +9161,29 @@
       "present": true
     },
     {
+      "word": "コンカフェ",
+      "slug": "konkafe",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2018年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "こん〇〇",
+      "slug": "konmarumaru",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2018年頃 / pos=フレーズ / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "コンロキャンセル界隈",
       "slug": "konro-kyanseru-kaiwai",
       "currentCategories": [
@@ -7764,6 +9227,17 @@
       ],
       "verdict": "slang",
       "basis": "buzz=n/a / status=定番 / first_seen=2025年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "コロペン",
+      "slug": "koropen",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2018年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -7923,6 +9397,17 @@
       ],
       "verdict": "slang",
       "basis": "kind=－ / era=1989年 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "高級食パン",
+      "slug": "koukyuushokupan",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2018年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -8161,7 +9646,7 @@
         "aizuchi"
       ],
       "verdict": "slang",
-      "basis": "source=lab.weiden-haus.com / first_seen=2010年代 / pos=名詞 / tags=定番,SNS,2010s",
+      "basis": "source=lab.weiden-haus.com / first_seen=2010年代 / pos=名詞 / tags=SNS",
       "recommendation": "keep",
       "present": true
     },
@@ -8186,6 +9671,18 @@
       ],
       "verdict": "slang",
       "basis": "buzz=n/a / status=定番 / first_seen=2019年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "クソデカ感情",
+      "slug": "kusodekakanjou",
+      "currentCategories": [
+        "emotion",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2018年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -8236,6 +9733,18 @@
       "present": true
     },
     {
+      "word": "キャンプ飯",
+      "slug": "kyanpumeshi",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2018年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "キャパい",
       "slug": "kyapai",
       "currentCategories": [
@@ -8270,6 +9779,17 @@
       "present": true
     },
     {
+      "word": "キャッシュレス",
+      "slug": "kyasshuresu",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2018年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "巨大地震注意",
       "slug": "kyodaijishinchuui",
       "currentCategories": [
@@ -8277,6 +9797,17 @@
       ],
       "verdict": "slang",
       "basis": "buzz=定番 / status=定番 / first_seen=2024年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "巨大地震警戒",
+      "slug": "kyodaijishinkeikai",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2019年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -8436,6 +9967,18 @@
       ],
       "verdict": "slang",
       "basis": "kind=カタカナ語 / era=1980年 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "マチアプ",
+      "slug": "machiapu",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2019年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -8645,6 +10188,17 @@
       "present": true
     },
     {
+      "word": "ママ",
+      "slug": "mama",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2018年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "ママドル",
       "slug": "mamadoru",
       "currentCategories": [
@@ -8675,6 +10229,18 @@
       ],
       "verdict": "slang",
       "basis": "buzz=ちょい古 / status=定番 / first_seen=2024年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "ママ活",
+      "slug": "mamakatsu",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2018年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -8770,6 +10336,17 @@
       "present": true
     },
     {
+      "word": "〇〇ファースト",
+      "slug": "marumarufaasuto",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2017年頃 / pos=フレーズ / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "〇〇ガチャ",
       "slug": "marumarugacha",
       "currentCategories": [
@@ -8806,6 +10383,17 @@
       "present": true
     },
     {
+      "word": "〇〇ロス",
+      "slug": "marumarurosu",
+      "currentCategories": [
+        "emotion"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2017年頃 / pos=フレーズ / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "〇〇診断",
       "slug": "marumarushindan",
       "currentCategories": [
@@ -8815,6 +10403,18 @@
       ],
       "verdict": "slang",
       "basis": "buzz=n/a / status=定番 / first_seen=2020年頃 / pos=フレーズ / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "マシュマロ",
+      "slug": "mashumaro",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2018年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -8914,7 +10514,7 @@
         "sns"
       ],
       "verdict": "slang",
-      "basis": "source=note.com / first_seen=2010年代 / pos=名詞 / tags=SNS,人間関係,2010s",
+      "basis": "source=note.com / first_seen=2010年代 / pos=名詞 / tags=SNS,人間関係",
       "recommendation": "keep",
       "present": true
     },
@@ -9032,6 +10632,17 @@
       "present": true
     },
     {
+      "word": "メイク男子",
+      "slug": "meikudanshi",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2018年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "迷惑系YouTuber",
       "slug": "meiwakukeiyuuchuubaa",
       "currentCategories": [
@@ -9083,7 +10694,7 @@
         "sns"
       ],
       "verdict": "slang",
-      "basis": "source=lab.weiden-haus.com / first_seen=2020年代 / pos=動詞 / tags=2020s,SNS",
+      "basis": "source=lab.weiden-haus.com / first_seen=2020年代 / pos=動詞 / tags=SNS",
       "recommendation": "keep",
       "present": true
     },
@@ -9105,7 +10716,18 @@
         "emotion"
       ],
       "verdict": "slang",
-      "basis": "source=lab.weiden-haus.com / first_seen=2020年頃 / pos=名詞 / tags=2020s,感情語",
+      "basis": "source=lab.weiden-haus.com / first_seen=2020年頃 / pos=名詞 / tags=感情",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "メン地下",
+      "slug": "menchika",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2018年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -9117,6 +10739,18 @@
       ],
       "verdict": "slang",
       "basis": "keep：kind=－ / era=1983年（江戸時代～），1980s 若者语",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "メン限",
+      "slug": "mengen",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2019年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -9153,6 +10787,18 @@
       ],
       "verdict": "slang",
       "basis": "buzz=毎日見る / status=定番 / first_seen=2026 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "メンシ",
+      "slug": "menshi",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2019年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -9197,7 +10843,7 @@
         "emotion"
       ],
       "verdict": "slang",
-      "basis": "source=lab.weiden-haus.com / first_seen=2023年頃 / pos=形容詞 / tags=2026,推し活,2020s",
+      "basis": "source=lab.weiden-haus.com / first_seen=2023年頃 / pos=形容詞 / tags=推し活",
       "recommendation": "keep",
       "present": true
     },
@@ -9298,7 +10944,7 @@
         "emotion"
       ],
       "verdict": "slang",
-      "basis": "source=mdpr.jp / first_seen=2026年 / pos=感動詞 / tags=2026,感情語",
+      "basis": "source=mdpr.jp / first_seen=2026年 / pos=感動詞 / tags=感情",
       "recommendation": "keep",
       "present": true
     },
@@ -9382,6 +11028,30 @@
       ],
       "verdict": "slang",
       "basis": "kind=－ / era=2013年 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "ミリしら",
+      "slug": "mirishira",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2018年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "未履修",
+      "slug": "mirishuu",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2018年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -9476,6 +11146,31 @@
       "present": true
     },
     {
+      "word": "モデ",
+      "slug": "mode",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2018年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "潜り",
+      "slug": "moguri",
+      "currentCategories": [
+        "sns",
+        "aizuchi",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2018年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "模型鉄",
       "slug": "mokeitetsu",
       "currentCategories": [
@@ -9555,13 +11250,25 @@
       "present": true
     },
     {
+      "word": "モーニングルーティン",
+      "slug": "mooninguruutin",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2018年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "盛れる",
       "slug": "moreru",
       "currentCategories": [
         "sns"
       ],
       "verdict": "slang",
-      "basis": "source=lab.weiden-haus.com / first_seen=2010年代 / pos=動詞 / tags=定番,SNS,2020s",
+      "basis": "source=lab.weiden-haus.com / first_seen=2010年代 / pos=動詞 / tags=SNS",
       "recommendation": "keep",
       "present": true
     },
@@ -9618,6 +11325,29 @@
       ],
       "verdict": "slang",
       "basis": "buzz=定番 / status=定番 / first_seen=2017 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "モヤる",
+      "slug": "moyaru",
+      "currentCategories": [
+        "emotion"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2018年頃 / pos=動詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "無限スクロール",
+      "slug": "mugensukurooru",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2018年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -9716,6 +11446,18 @@
       "present": true
     },
     {
+      "word": "投げ師",
+      "slug": "nageshi",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2019年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "名古屋ライド",
       "slug": "nagoyaraido",
       "currentCategories": [
@@ -9752,6 +11494,19 @@
       "present": true
     },
     {
+      "word": "ナイスパ",
+      "slug": "naisupa",
+      "currentCategories": [
+        "sns",
+        "aizuchi",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2019年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "泣いてる犬ミーム",
       "slug": "naiteruinumiimu",
       "currentCategories": [
@@ -9760,6 +11515,17 @@
       ],
       "verdict": "slang",
       "basis": "buzz=n/a / status=旬 / first_seen=2026年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "ナイトプール",
+      "slug": "naitopuuru",
+      "currentCategories": [
+        "sns"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2017年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -9844,6 +11610,17 @@
       "present": true
     },
     {
+      "word": "何も分からん",
+      "slug": "nanimowakaran",
+      "currentCategories": [
+        "sns"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2017年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "何を四天王",
       "slug": "nanioshitennou",
       "currentCategories": [
@@ -9897,6 +11674,19 @@
       ],
       "verdict": "slang",
       "basis": "kind=－ / era=2010年 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "〜なんよ",
+      "slug": "nanyo",
+      "currentCategories": [
+        "sns",
+        "emotion",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2018年頃 / pos=フレーズ / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -10160,6 +11950,17 @@
       "present": true
     },
     {
+      "word": "ねむみ",
+      "slug": "nemumi",
+      "currentCategories": [
+        "emotion"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2017年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "粘土加工",
       "slug": "nendokakou",
       "currentCategories": [
@@ -10169,6 +11970,19 @@
       ],
       "verdict": "slang",
       "basis": "buzz=死語・懐かし / status=死語 / first_seen=2022年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "年賀状じまい",
+      "slug": "nengajoujimai",
+      "currentCategories": [
+        "sns",
+        "aizuchi",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2018年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -10382,7 +12196,19 @@
         "sns"
       ],
       "verdict": "slang",
-      "basis": "source=lab.weiden-haus.com / first_seen=2010年代 / pos=名詞 / tags=SNS,恋愛,2010s",
+      "basis": "source=lab.weiden-haus.com / first_seen=2010年代 / pos=名詞 / tags=恋愛,SNS",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "匂わせ投稿",
+      "slug": "niowasetoukou",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2019年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -10431,6 +12257,18 @@
       "present": true
     },
     {
+      "word": "〜の概念",
+      "slug": "nogainen",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2018年頃 / pos=フレーズ / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "ノキ男",
       "slug": "nokio",
       "currentCategories": [
@@ -10438,6 +12276,19 @@
       ],
       "verdict": "slang",
       "basis": "kind=若者言葉 / era=2012年 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "ノマカメ",
+      "slug": "nomakame",
+      "currentCategories": [
+        "sns",
+        "emotion",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2018年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -10565,7 +12416,7 @@
         "emotion"
       ],
       "verdict": "slang",
-      "basis": "source=lab.weiden-haus.com / first_seen=2018年頃 / pos=名詞 / tags=定番,趣味,2010s",
+      "basis": "source=lab.weiden-haus.com / first_seen=2018年頃 / pos=名詞 / tags=感情",
       "recommendation": "keep",
       "present": true
     },
@@ -10593,6 +12444,17 @@
       "present": true
     },
     {
+      "word": "沼る",
+      "slug": "numaru",
+      "currentCategories": [
+        "sns"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2018年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "ヌン活",
       "slug": "nunkatsu",
       "currentCategories": [
@@ -10601,6 +12463,20 @@
       ],
       "verdict": "slang",
       "basis": "buzz=n/a / status=定番 / first_seen=2020年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "主さん",
+      "slug": "nushisan",
+      "currentCategories": [
+        "sns",
+        "emotion",
+        "aizuchi",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2019年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -10648,6 +12524,17 @@
       ],
       "verdict": "slang",
       "basis": "buzz=毎日見る / status=定番 / first_seen=2024 / pos=感動詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "ニュアンスカラー",
+      "slug": "nyuansukaraa",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2018年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -10750,6 +12637,18 @@
       ],
       "verdict": "slang",
       "basis": "kind=ネットスラング / era=平成時代 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "オフコラボ",
+      "slug": "ofukorabo",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2018年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -10873,6 +12772,19 @@
       "present": true
     },
     {
+      "word": "おじさん構文",
+      "slug": "ojisankoubun",
+      "currentCategories": [
+        "sns",
+        "aizuchi",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2018年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "オジタリアン",
       "slug": "ojitarian",
       "currentCategories": [
@@ -10914,6 +12826,31 @@
       ],
       "verdict": "slang",
       "basis": "kind=若者言葉 / era=昭和時代～ / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "置き配",
+      "slug": "okihai",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2019年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "お気持ち表明",
+      "slug": "okimochihyoumei",
+      "currentCategories": [
+        "sns",
+        "emotion",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2017年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -10997,6 +12934,18 @@
       "present": true
     },
     {
+      "word": "億り人",
+      "slug": "okuribito",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2017年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "億ション",
       "slug": "okushon",
       "currentCategories": [
@@ -11064,6 +13013,18 @@
       "present": true
     },
     {
+      "word": "オンボーディング",
+      "slug": "onboodingu",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2017年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "オンデマ",
       "slug": "ondema",
       "currentCategories": [
@@ -11072,6 +13033,17 @@
       ],
       "verdict": "slang",
       "basis": "buzz=n/a / status=定番 / first_seen=2020年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "音源",
+      "slug": "ongen",
+      "currentCategories": [
+        "sns"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2019年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -11145,6 +13117,28 @@
       "present": true
     },
     {
+      "word": "オーバーサイズ",
+      "slug": "oobaasaizu",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2017年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "オーバーツーリズム",
+      "slug": "oobaatsuurizumu",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2018年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "オール",
       "slug": "ooru",
       "currentCategories": [
@@ -11176,6 +13170,17 @@
       ],
       "verdict": "slang",
       "basis": "buzz=定番 / status=定番 / first_seen=2025年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "大迫半端ないって",
+      "slug": "oosakohanpanaitte",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=死語 / first_seen=2018年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -11320,7 +13325,18 @@
         "relation"
       ],
       "verdict": "slang",
-      "basis": "source=lab.weiden-haus.com / first_seen=2010年代 / pos=名詞 / tags=定番,推し活,2010s",
+      "basis": "source=lab.weiden-haus.com / first_seen=2010年代 / pos=名詞 / tags=推し活",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "推し貯金",
+      "slug": "oshichokin",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2019年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -11345,6 +13361,17 @@
       ],
       "verdict": "slang",
       "basis": "buzz=今バズり中 / status=旬 / first_seen=2021年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "推しマーク",
+      "slug": "oshimaaku",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2019年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -11536,6 +13563,18 @@
       "present": true
     },
     {
+      "word": "オタクに優しいギャル",
+      "slug": "otakuniyasashiigyaru",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2017年頃 / pos=フレーズ / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "おたんこなす",
       "slug": "otankonasu",
       "currentCategories": [
@@ -11554,6 +13593,18 @@
       ],
       "verdict": "slang",
       "basis": "kind=略語、若者言葉 / era=2005年 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "音ハメ",
+      "slug": "otohame",
+      "currentCategories": [
+        "sns",
+        "emotion"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2018年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -11644,6 +13695,19 @@
       ],
       "verdict": "slang",
       "basis": "kind=－ / era=1989年 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "おつ〇〇",
+      "slug": "otsumarumaru",
+      "currentCategories": [
+        "sns",
+        "aizuchi",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2018年頃 / pos=フレーズ / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -11831,6 +13895,18 @@
       "present": true
     },
     {
+      "word": "パーソナルカラー",
+      "slug": "paasonarukaraa",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2019年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "パチーノ",
       "slug": "pachiino",
       "currentCategories": [
@@ -11920,6 +13996,18 @@
       "present": true
     },
     {
+      "word": "パパ",
+      "slug": "papa",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2019年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "パッパラパー",
       "slug": "papparapaa",
       "currentCategories": [
@@ -11975,6 +14063,19 @@
       "present": true
     },
     {
+      "word": "パワーワード",
+      "slug": "pawaawaado",
+      "currentCategories": [
+        "sns",
+        "emotion",
+        "aizuchi"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2017年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "パワハラ",
       "slug": "pawahara",
       "currentCategories": [
@@ -12008,6 +14109,18 @@
       "present": true
     },
     {
+      "word": "〜ぴ",
+      "slug": "pi",
+      "currentCategories": [
+        "emotion",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2017年頃 / pos=フレーズ / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "ピッチ",
       "slug": "picchi",
       "currentCategories": [
@@ -12025,7 +14138,7 @@
         "emotion"
       ],
       "verdict": "slang",
-      "basis": "source=lab.weiden-haus.com / first_seen=2019年頃 / pos=感動詞 / tags=死語,感情語,2010s",
+      "basis": "source=lab.weiden-haus.com / first_seen=2019年頃 / pos=感動詞 / tags=感情",
       "recommendation": "keep",
       "present": true
     },
@@ -12070,7 +14183,7 @@
         "emotion"
       ],
       "verdict": "slang",
-      "basis": "source=oshimedia.jp / first_seen=2020年代 / pos=動詞 / tags=定番,感情語,2010s",
+      "basis": "source=oshimedia.jp / first_seen=2020年代 / pos=動詞 / tags=感情",
       "recommendation": "keep",
       "present": true
     },
@@ -12127,6 +14240,19 @@
       ],
       "verdict": "slang",
       "basis": "kind=若者言葉 / era=2012年 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "ポイ活",
+      "slug": "poikatsu",
+      "currentCategories": [
+        "sns",
+        "emotion",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2018年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -12195,6 +14321,29 @@
       ],
       "verdict": "slang",
       "basis": "buzz=定番 / status=定番 / first_seen=2024年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "プレミア公開",
+      "slug": "puremiakoukai",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2018年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "プレミアムフライデー",
+      "slug": "puremiamufuraidee",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=死語 / first_seen=2017年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -12326,6 +14475,30 @@
       "present": true
     },
     {
+      "word": "ライバー",
+      "slug": "raibaa",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2018年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "ラジオ配信",
+      "slug": "rajiohaishin",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2019年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "ランチ難民",
       "slug": "ranchinanmin",
       "currentCategories": [
@@ -12359,6 +14532,17 @@
       "present": true
     },
     {
+      "word": "ラントレ",
+      "slug": "rantore",
+      "currentCategories": [
+        "sns"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2018年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "ラスイチ",
       "slug": "rasuichi",
       "currentCategories": [
@@ -12388,7 +14572,7 @@
         "emotion"
       ],
       "verdict": "slang",
-      "basis": "source=lab.weiden-haus.com / first_seen=2019年頃 / pos=名詞 / tags=評価,SNS,2010s",
+      "basis": "source=lab.weiden-haus.com / first_seen=2019年頃 / pos=名詞 / tags=評価,SNS",
       "recommendation": "keep",
       "present": true
     },
@@ -12399,7 +14583,7 @@
         "sns"
       ],
       "verdict": "slang",
-      "basis": "source=mdpr.jp / first_seen=2026年 / pos=名詞 / tags=2026,SNS",
+      "basis": "source=mdpr.jp / first_seen=2026年 / pos=名詞 / tags=SNS",
       "recommendation": "keep",
       "present": true
     },
@@ -12436,6 +14620,17 @@
       ],
       "verdict": "slang",
       "basis": "buzz=n/a / status=旬 / first_seen=2026年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "令和",
+      "slug": "reiwa",
+      "currentCategories": [
+        "sns"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2019年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -12526,7 +14721,18 @@
         "relation"
       ],
       "verdict": "slang",
-      "basis": "source=oshimedia.jp / first_seen=2000年代後半 / pos=名詞 / tags=定番,属性,2000s",
+      "basis": "source=oshimedia.jp / first_seen=2000年代後半 / pos=名詞 / tags=人間関係",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "リアコ",
+      "slug": "riako",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2018年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -12574,6 +14780,18 @@
       ],
       "verdict": "slang",
       "basis": "buzz=毎日見る / status=定番 / first_seen=2026 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "リグマ",
+      "slug": "riguma",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2017年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -12654,6 +14872,18 @@
       ],
       "verdict": "slang",
       "basis": "buzz=n/a / status=死語 / first_seen=2020年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "リンクコーデ",
+      "slug": "rinkukoode",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2018年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -12797,6 +15027,20 @@
       "present": true
     },
     {
+      "word": "ロマンス詐欺",
+      "slug": "romansusagi",
+      "currentCategories": [
+        "sns",
+        "emotion",
+        "aizuchi",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2019年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "ロン毛",
       "slug": "ronge",
       "currentCategories": [
@@ -12864,6 +15108,29 @@
       "present": true
     },
     {
+      "word": "老後2000万円問題",
+      "slug": "rougonisenmanenmondai",
+      "currentCategories": [
+        "emotion",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2019年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "ロウリュ",
+      "slug": "rouryu",
+      "currentCategories": [
+        "sns"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2019年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "RT",
       "slug": "rt",
       "currentCategories": [
@@ -12900,6 +15167,19 @@
       "present": true
     },
     {
+      "word": "ルームツアー",
+      "slug": "ruumutsuaa",
+      "currentCategories": [
+        "sns",
+        "emotion",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2018年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "ルートさん・√3",
       "slug": "ruutosan",
       "currentCategories": [
@@ -12928,7 +15208,19 @@
         "aizuchi"
       ],
       "verdict": "slang",
-      "basis": "source=lab.weiden-haus.com / first_seen=2010年代 / pos=感動詞 / tags=定番,SNS,2020s",
+      "basis": "source=lab.weiden-haus.com / first_seen=2010年代 / pos=感動詞 / tags=SNS",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "量産型",
+      "slug": "ryousangata",
+      "currentCategories": [
+        "emotion",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2019年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -12979,6 +15271,18 @@
       "present": true
     },
     {
+      "word": "サブスク",
+      "slug": "sabusuku",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2018年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "貞子",
       "slug": "sadako",
       "currentCategories": [
@@ -13008,6 +15312,18 @@
       ],
       "verdict": "slang",
       "basis": "kind=若者言葉 / era=1990年 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "災害級の暑さ",
+      "slug": "saigaikyuunoatsusa",
+      "currentCategories": [
+        "sns",
+        "aizuchi"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2018年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -13073,6 +15389,18 @@
       "present": true
     },
     {
+      "word": "酒カス",
+      "slug": "sakekasu",
+      "currentCategories": [
+        "emotion",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2018年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "さくあり",
       "slug": "sakuari",
       "currentCategories": [
@@ -13081,6 +15409,39 @@
       ],
       "verdict": "slang",
       "basis": "kind=若者言葉、略語 / era=2001年 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "サマータイム",
+      "slug": "samaataimu",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2018年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "サ飯",
+      "slug": "sameshi",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2019年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "35億",
+      "slug": "sanjuugooku",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=死語 / first_seen=2017年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -13234,6 +15595,18 @@
       "present": true
     },
     {
+      "word": "性癖の煮凝り",
+      "slug": "seihekinonikogori",
+      "currentCategories": [
+        "emotion",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2018年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "生成AI",
       "slug": "seiseieeai",
       "currentCategories": [
@@ -13303,6 +15676,17 @@
       "present": true
     },
     {
+      "word": "センシティブ",
+      "slug": "senshitibu",
+      "currentCategories": [
+        "sns"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2018年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "選択ゲーム",
       "slug": "sentakugeemu",
       "currentCategories": [
@@ -13321,7 +15705,7 @@
         "relation"
       ],
       "verdict": "slang",
-      "basis": "source=zokugo-dict.com / first_seen=2017年頃 / pos=名詞 / tags=女子会,銭湯,若者言葉,2010s",
+      "basis": "source=zokugo-dict.com / first_seen=2017年頃 / pos=名詞 / tags=人間関係",
       "recommendation": "keep",
       "present": true
     },
@@ -13407,6 +15791,31 @@
       "present": true
     },
     {
+      "word": "セルフケア",
+      "slug": "serufukea",
+      "currentCategories": [
+        "sns",
+        "emotion",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2018年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "セルフラブ",
+      "slug": "serufurabu",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2019年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "セルフ写真館",
       "slug": "serufushashinkan",
       "currentCategories": [
@@ -13415,6 +15824,17 @@
       ],
       "verdict": "slang",
       "basis": "buzz=定番 / status=定番 / first_seen=2021年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "〜説ある",
+      "slug": "setsuaru",
+      "currentCategories": [
+        "sns"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2017年頃 / pos=フレーズ / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -13436,7 +15856,7 @@
         "aizuchi"
       ],
       "verdict": "slang",
-      "basis": "source=mdpr.jp / first_seen=2026年 / pos=感動詞 / tags=2026,相づち",
+      "basis": "source=mdpr.jp / first_seen=2026年 / pos=感動詞 / tags=相づち",
       "recommendation": "keep",
       "present": true
     },
@@ -13447,7 +15867,19 @@
         "emotion"
       ],
       "verdict": "slang",
-      "basis": "source=oshimedia.jp / first_seen=2020年代（意味変化） / pos=形容詞 / tags=評価,世代差,2020s",
+      "basis": "source=oshimedia.jp / first_seen=2020年代（意味変化） / pos=形容詞 / tags=評価,人間関係",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "シャドバン",
+      "slug": "shadoban",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2017年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -13604,6 +16036,17 @@
       "present": true
     },
     {
+      "word": "シースルーバング",
+      "slug": "shiisuruubangu",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2018年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "私人逮捕系",
       "slug": "shijintaihokei",
       "currentCategories": [
@@ -13663,6 +16106,44 @@
       "present": true
     },
     {
+      "word": "しんどみ",
+      "slug": "shindomi",
+      "currentCategories": [
+        "sns",
+        "emotion",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2017年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "親フレ",
+      "slug": "shinfure",
+      "currentCategories": [
+        "sns",
+        "emotion",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2019年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "新衣装",
+      "slug": "shinishou",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2019年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "新NISA",
       "slug": "shinniisa",
       "currentCategories": [
@@ -13687,6 +16168,18 @@
       "present": true
     },
     {
+      "word": "シンプルに",
+      "slug": "shinpuruni",
+      "currentCategories": [
+        "emotion",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2018年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "震災離婚",
       "slug": "shinsairikon",
       "currentCategories": [
@@ -13705,6 +16198,19 @@
       ],
       "verdict": "slang",
       "basis": "buzz=ちょい古 / status=定番 / first_seen=2024年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "知らんけど",
+      "slug": "shirankedo",
+      "currentCategories": [
+        "sns",
+        "emotion",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2019年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -13762,6 +16268,18 @@
       ],
       "verdict": "slang",
       "basis": "buzz=n/a / status=旬 / first_seen=2025年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "親しい友達",
+      "slug": "shitashiitomodachi",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2018年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -13886,6 +16404,17 @@
       "present": true
     },
     {
+      "word": "消費税減税",
+      "slug": "shouhizeigenzei",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2019年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "正直ベース",
       "slug": "shoujikibeesu",
       "currentCategories": [
@@ -13941,6 +16470,18 @@
       ],
       "verdict": "slang",
       "basis": "buzz=n/a / status=定番 / first_seen=2020年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "主人公感",
+      "slug": "shujinkoukan",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2019年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -14088,6 +16629,17 @@
       "present": true
     },
     {
+      "word": "そだねー",
+      "slug": "sodanee",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=死語 / first_seen=2018年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "ソフト老害",
       "slug": "sofutorougai",
       "currentCategories": [
@@ -14198,7 +16750,7 @@
         "aizuchi"
       ],
       "verdict": "slang",
-      "basis": "source=lab.weiden-haus.com / first_seen=2010年代 / pos=感動詞 / tags=定番,相づち,2010s",
+      "basis": "source=lab.weiden-haus.com / first_seen=2010年代 / pos=感動詞 / tags=相づち",
       "recommendation": "keep",
       "present": true
     },
@@ -14211,6 +16763,18 @@
       ],
       "verdict": "slang",
       "basis": "buzz=定番 / status=定番 / first_seen=2021年頃 / pos=フレーズ / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "ソロ活",
+      "slug": "sorokatsu",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2019年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -14301,7 +16865,7 @@
         "aizuchi"
       ],
       "verdict": "slang",
-      "basis": "source=mdpr.jp / first_seen=2026年 / pos=感動詞 / tags=2026,推し活",
+      "basis": "source=mdpr.jp / first_seen=2026年 / pos=感動詞 / tags=推し活",
       "recommendation": "keep",
       "present": true
     },
@@ -14335,6 +16899,18 @@
       ],
       "verdict": "slang",
       "basis": "buzz=今バズり中 / status=旬 / first_seen=2025年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "水光肌",
+      "slug": "suikouhada",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2018年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -14394,7 +16970,7 @@
         "relation"
       ],
       "verdict": "slang",
-      "basis": "source=mdpr.jp / first_seen=2026年 / pos=名詞 / tags=2026,恋愛",
+      "basis": "source=mdpr.jp / first_seen=2026年 / pos=名詞 / tags=恋愛",
       "recommendation": "keep",
       "present": true
     },
@@ -14405,7 +16981,19 @@
         "relation"
       ],
       "verdict": "slang",
-      "basis": "source=lab.weiden-haus.com / first_seen=2024年頃 / pos=名詞 / tags=2020s,恋愛",
+      "basis": "source=lab.weiden-haus.com / first_seen=2024年頃 / pos=名詞 / tags=恋愛",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "スクリーンタイム",
+      "slug": "sukuriintaimu",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2018年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -14488,6 +17076,31 @@
       ],
       "verdict": "slang",
       "basis": "buzz=定番 / status=定番 / first_seen=2010 / pos=慣用句 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "スパチャ",
+      "slug": "supacha",
+      "currentCategories": [
+        "sns",
+        "emotion",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2018年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "スパチャ読み",
+      "slug": "supachayomi",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2018年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -14651,6 +17264,18 @@
       "present": true
     },
     {
+      "word": "スタイルお化け",
+      "slug": "sutairuobake",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2017年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "ステマ",
       "slug": "sutema",
       "currentCategories": [
@@ -14674,6 +17299,18 @@
       "present": true
     },
     {
+      "word": "ストメン",
+      "slug": "sutomen",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2018年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "ストーカー妻",
       "slug": "sutookaa-tsuma",
       "currentCategories": [
@@ -14693,6 +17330,18 @@
       ],
       "verdict": "slang",
       "basis": "buzz=n/a / status=旬 / first_seen=2025年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "ストリーマー",
+      "slug": "sutoriimaa",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2019年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -14783,7 +17432,7 @@
         "emotion"
       ],
       "verdict": "slang",
-      "basis": "source=mdpr.jp / first_seen=2026年 / pos=動詞 / tags=2026,感情語",
+      "basis": "source=mdpr.jp / first_seen=2026年 / pos=動詞 / tags=感情",
       "recommendation": "keep",
       "present": true
     },
@@ -14794,7 +17443,7 @@
         "sns"
       ],
       "verdict": "slang",
-      "basis": "source=mdpr.jp / first_seen=2026年 / pos=名詞 / tags=2026,X,構文",
+      "basis": "source=mdpr.jp / first_seen=2026年 / pos=名詞 / tags=SNS",
       "recommendation": "keep",
       "present": true
     },
@@ -14846,6 +17495,42 @@
       "present": true
     },
     {
+      "word": "待機",
+      "slug": "taiki",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2018年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "待機所",
+      "slug": "taikijo",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2018年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "耐久配信",
+      "slug": "taikyuuhaishin",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2018年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "タイマン・対まん",
       "slug": "taiman",
       "currentCategories": [
@@ -14863,7 +17548,19 @@
         "sns"
       ],
       "verdict": "slang",
-      "basis": "source=lab.weiden-haus.com / first_seen=2022年 / pos=名詞 / tags=2020s,SNS,定番",
+      "basis": "source=lab.weiden-haus.com / first_seen=2022年 / pos=名詞 / tags=SNS",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "退職代行",
+      "slug": "taishokudaikou",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2018年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -14936,6 +17633,19 @@
       "present": true
     },
     {
+      "word": "他人軸",
+      "slug": "taninjiku",
+      "currentCategories": [
+        "sns",
+        "emotion",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2019年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "担任ガチャ",
       "slug": "tanningacha",
       "currentCategories": [
@@ -14982,6 +17692,17 @@
       "present": true
     },
     {
+      "word": "タピる",
+      "slug": "tapiru",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=死語 / first_seen=2018年頃 / pos=動詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "タレ弁",
       "slug": "tareben",
       "currentCategories": [
@@ -15016,6 +17737,29 @@
       "present": true
     },
     {
+      "word": "助かりました",
+      "slug": "tasukarimashita",
+      "currentCategories": [
+        "sns"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2019年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "助かる",
+      "slug": "tasukaru",
+      "currentCategories": [
+        "sns",
+        "emotion"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2019年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "縦型ショートドラマ",
       "slug": "tategata-shooto-dorama",
       "currentCategories": [
@@ -15023,6 +17767,18 @@
       ],
       "verdict": "slang",
       "basis": "buzz=毎日見る / status=定番 / first_seen=2023 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "縦型動画",
+      "slug": "tategatadouga",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2019年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -15177,6 +17933,18 @@
       "present": true
     },
     {
+      "word": "転生",
+      "slug": "tensei",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2019年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "天使界隈",
       "slug": "tenshikaiwai",
       "currentCategories": [
@@ -15287,7 +18055,7 @@
         "aizuchi"
       ],
       "verdict": "slang",
-      "basis": "source=lab.weiden-haus.com / first_seen=2000年代 / pos=副詞 / tags=定番,ギャル語,2020s",
+      "basis": "source=lab.weiden-haus.com / first_seen=2000年代 / pos=副詞 / tags=ギャル語",
       "recommendation": "keep",
       "present": true
     },
@@ -15336,6 +18104,17 @@
       ],
       "verdict": "slang",
       "basis": "buzz=n/a / status=定番 / first_seen=2020年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "トランジション",
+      "slug": "toranjishon",
+      "currentCategories": [
+        "sns"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2019年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -15397,6 +18176,18 @@
       "present": true
     },
     {
+      "word": "陶器肌",
+      "slug": "toukihada",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2018年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "トゥントゥントゥンサフール",
       "slug": "tountountounsafuuru",
       "currentCategories": [
@@ -15415,7 +18206,19 @@
         "emotion"
       ],
       "verdict": "slang",
-      "basis": "source=lab.weiden-haus.com / first_seen=2019年頃 / pos=形容詞 / tags=推し活,定番,2010s",
+      "basis": "source=lab.weiden-haus.com / first_seen=2019年頃 / pos=形容詞 / tags=推し活",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "ツイフェミ",
+      "slug": "tsuifemi",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2017年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -15793,6 +18596,19 @@
       "present": true
     },
     {
+      "word": "歌枠",
+      "slug": "utawaku",
+      "currentCategories": [
+        "sns",
+        "emotion",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2018年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "ウーロン茶",
       "slug": "uuroncha",
       "currentCategories": [
@@ -15846,6 +18662,18 @@
       ],
       "verdict": "slang",
       "basis": "buzz=n/a / status=定番 / first_seen=2020年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "ワークマン女子",
+      "slug": "waakumanjoshi",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2019年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -15915,7 +18743,7 @@
         "emotion"
       ],
       "verdict": "slang",
-      "basis": "source=lab.weiden-haus.com / first_seen=2010年代 / pos=名詞 / tags=2010s,定番,2020s",
+      "basis": "source=lab.weiden-haus.com / first_seen=2010年代 / pos=名詞 / tags=感情",
       "recommendation": "keep",
       "present": true
     },
@@ -15976,6 +18804,19 @@
       "present": true
     },
     {
+      "word": "1on1",
+      "slug": "wanonwan",
+      "currentCategories": [
+        "sns",
+        "emotion",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2017年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "ワンレンブス",
       "slug": "wanrenbusu",
       "currentCategories": [
@@ -15983,6 +18824,17 @@
       ],
       "verdict": "slang",
       "basis": "kind=若者言葉 / era=1988年 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "ワントーンコーデ",
+      "slug": "wantoonkoode",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2017年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -16051,7 +18903,7 @@
         "aizuchi"
       ],
       "verdict": "slang",
-      "basis": "source=mdpr.jp / first_seen=2026年 / pos=フレーズ / tags=2026,推し活,フレーズ",
+      "basis": "source=mdpr.jp / first_seen=2026年 / pos=フレーズ / tags=推し活",
       "recommendation": "keep",
       "present": true
     },
@@ -16199,6 +19051,29 @@
       ],
       "verdict": "slang",
       "basis": "buzz=毎日見る / status=定番 / first_seen=2025 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "闇バイト",
+      "slug": "yamibaito",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2019年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "闇営業",
+      "slug": "yamieigyou",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=死語 / first_seen=2019年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -16488,6 +19363,17 @@
       "present": true
     },
     {
+      "word": "よさみ",
+      "slug": "yosami",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2017年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "ヨシンモリ",
       "slug": "yoshinmori",
       "currentCategories": [
@@ -16506,7 +19392,19 @@
         "relation"
       ],
       "verdict": "slang",
-      "basis": "source=lab.weiden-haus.com / first_seen=2017年頃 / pos=名詞 / tags=定番,性格,2010s",
+      "basis": "source=lab.weiden-haus.com / first_seen=2017年頃 / pos=名詞 / tags=人間関係",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "陽の者",
+      "slug": "younomono",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2018年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -16624,6 +19522,19 @@
       "present": true
     },
     {
+      "word": "雑談枠",
+      "slug": "zatsudanwaku",
+      "currentCategories": [
+        "sns",
+        "emotion",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2018年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "ザウルス",
       "slug": "zaurusu",
       "currentCategories": [
@@ -16632,6 +19543,53 @@
       ],
       "verdict": "slang",
       "basis": "buzz=毎日見る / status=定番 / first_seen=2026 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "絶起",
+      "slug": "zekki",
+      "currentCategories": [
+        "sns",
+        "emotion"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2018年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "全肯定",
+      "slug": "zenkoutei",
+      "currentCategories": [
+        "emotion",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2018年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "ゼンリー",
+      "slug": "zenrii",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=死語 / first_seen=2018年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "前世",
+      "slug": "zense",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2019年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -16742,7 +19700,7 @@
         "emotion"
       ],
       "verdict": "work",
-      "basis": "scope=work / source=mdpr.jp / first_seen=2026年 / pos=フレーズ / tags=2026,TikTok,歌詞",
+      "basis": "scope=work / source=mdpr.jp / first_seen=2026年 / pos=フレーズ / tags=SNS",
       "recommendation": "mark",
       "present": true
     },
@@ -16855,7 +19813,7 @@
         "emotion"
       ],
       "verdict": "work",
-      "basis": "scope=work / source=mdpr.jp / first_seen=2026年（映画公開後） / pos=フレーズ / tags=2026,キャラ語",
+      "basis": "scope=work / source=mdpr.jp / first_seen=2026年（映画公開後） / pos=フレーズ / tags=感情",
       "recommendation": "mark",
       "present": true
     },

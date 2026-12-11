@@ -1,57 +1,53 @@
 {
-  "generatedAt": "2026-12-11T13:51:55.317Z",
-  "totalWords": 1451,
-  "totalEdges": 4353,
-  "maxIndegree": 10,
-  "maxTarget": "hisukoubun",
+  "generatedAt": "2026-12-11T13:58:34.111Z",
+  "totalWords": 1701,
+  "totalEdges": 5103,
+  "maxIndegree": 8,
+  "maxTarget": "hakanaionna",
   "topTargets": [
     {
+      "slug": "hakanaionna",
+      "count": 8
+    },
+    {
       "slug": "hisukoubun",
-      "count": 10
+      "count": 8
     },
     {
       "slug": "kaijidana",
-      "count": 10
-    },
-    {
-      "slug": "deshinuu",
-      "count": 9
-    },
-    {
-      "slug": "hakanaionna",
-      "count": 9
-    },
-    {
-      "slug": "hanakotoisshonihanawakunsagasou",
-      "count": 9
+      "count": 8
     },
     {
       "slug": "kawaiitasukaru",
-      "count": 9
-    },
-    {
-      "slug": "kojeyahhoo",
-      "count": 9
+      "count": 8
     },
     {
       "slug": "koubun",
-      "count": 9
+      "count": 8
+    },
+    {
+      "slug": "nushisan",
+      "count": 8
     },
     {
       "slug": "oiragaikushikaneena",
-      "count": 9
+      "count": 8
     },
     {
       "slug": "oiragaikushikaneena-2",
-      "count": 9
+      "count": 8
+    },
+    {
+      "slug": "romansusagi",
+      "count": 8
     },
     {
       "slug": "shafu",
-      "count": 9
+      "count": 8
     },
     {
-      "slug": "heiseijoji",
-      "count": 8
+      "slug": "ataoka",
+      "count": 7
     },
     {
       "slug": "atarimaekaiwai",
@@ -62,36 +58,40 @@
       "count": 7
     },
     {
+      "slug": "biiesuesu",
+      "count": 7
+    },
+    {
+      "slug": "bijuii",
+      "count": 7
+    },
+    {
+      "slug": "chattojiipiitii",
+      "count": 7
+    },
+    {
+      "slug": "chokomintou",
+      "count": 7
+    },
+    {
       "slug": "chuki",
+      "count": 7
+    },
+    {
+      "slug": "deshikanai",
       "count": 7
     },
     {
       "slug": "douumusukurooringu",
       "count": 7
-    },
-    {
-      "slug": "emubiitiiai",
-      "count": 7
-    },
-    {
-      "slug": "furokyanserukaiwai",
-      "count": 7
-    },
-    {
-      "slug": "gainennui",
-      "count": 7
-    },
-    {
-      "slug": "gengoka",
-      "count": 7
     }
   ],
   "byWordCount": {
-    "3": 1451
+    "3": 1701
   },
   "pickedKind": {
-    "semantic": 1455,
-    "era": 2895,
+    "semantic": 1881,
+    "era": 3219,
     "category": 3,
     "any": 0
   },
