@@ -39,9 +39,10 @@ const canonicalPath = wordPath(word.slug);
 const title = `「${word.word}」の意味は？中文意思・用法・例文 | 流行語ミニ辞典`;
 
 const examples = Array.isArray(word.examples) ? word.examples : [];
-const lineExample = examples[0] ?? null;
-// 例句が 1 件だけなら、同じ 1 件を掲示板の帖文として使う（文は足さない）。
-const forumExample = examples[1] ?? examples[0] ?? null;
+// LINE は最大 2 件をそのまま会話に、掲示板は第 1 件を帖文に使う（文は足さない）。
+const lineExamples = examples.slice(0, 2);
+const lineExample = lineExamples[0] ?? null;
+const forumExample = examples[0] ?? null;
 
 const tagPool = (word.tags ?? []).filter((tag) => !isEra(tag) && !isStatus(tag));
 const visibleTags = tagPool.slice(0, 3);
@@ -116,7 +117,7 @@ const jsonLd = [
       </div>
       {lineExample ? (
         <div class="example-stack">
-          <LineChat ja={lineExample.ja} zh={lineExample.zh} seed={word.slug} />
+          <LineChat messages={lineExamples} seed={word.slug} />
           <ForumThread ja={forumExample.ja} zh={forumExample.zh} seed={word.slug} />
         </div>
       ) : (

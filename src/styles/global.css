@@ -2676,11 +2676,6 @@ body {
   font-size: 0.72rem;
 }
 
-.line-avatar--me {
-  color: #6b4a12;
-  background: #f6e7c9;
-}
-
 .line-contact {
   font-size: 0.92rem;
   font-weight: 700;
@@ -2718,10 +2713,6 @@ body {
   margin-bottom: 0;
 }
 
-.line-row--out {
-  justify-content: flex-end;
-}
-
 .line-msg {
   display: flex;
   flex-direction: column;
@@ -2729,10 +2720,6 @@ body {
   gap: 4px;
   min-width: 0;
   max-width: 82%;
-}
-
-.line-msg--out {
-  align-items: flex-end;
 }
 
 .line-bubble {
@@ -2752,31 +2739,32 @@ body {
   box-shadow: 0 1px 1px rgba(51, 41, 43, 0.04);
 }
 
-.line-bubble--out {
-  color: #1d3327;
-  background: #d4f7c4;
-  border: 1px solid #b9e8a6;
-  border-radius: 14px 14px 4px 14px;
+.line-sub {
+  display: block;
+  max-width: 100%;
+  margin: 1px 0 0;
+  color: var(--muted);
+  font-size: 0.8em;
+  line-height: 1.65;
+  letter-spacing: 0.01em;
+  overflow-wrap: anywhere;
+}
+
+.line-sub-tag {
+  margin-right: 2px;
+  color: var(--muted);
 }
 
 .line-stamp {
   display: inline-flex;
   align-items: center;
   gap: 5px;
+  margin-top: 1px;
   padding-inline: 2px;
   color: #5f6b61;
   font-size: 0.6rem;
   letter-spacing: 0.02em;
   font-variant-numeric: tabular-nums;
-}
-
-.line-memo {
-  padding: 0 4px;
-  color: #5f5557;
-  border: 1px solid #d7ded7;
-  border-radius: 3px;
-  font-size: 0.58rem;
-  line-height: 1.5;
 }
 
 /* --- 掲示板 -------------------------------------------------------------- */

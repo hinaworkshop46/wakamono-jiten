@@ -1,9 +1,9 @@
 ---
 /**
- * LINE 風の例文カード。日文原句を相手の吹き出し、中文を「自分が残した訳メモ」として
- * 右側の吹き出しに置く。外部画像・JS なし、すべて CSS で描く。
+ * LINE 風の例文カード。日文原句を相手の吹き出し、その直下に灰色の中文訳注を置く。
+ * 外部画像・JS なし、すべて CSS で描く。messages は最大 2 件。
  */
-const { ja, zh, seed = 'word' } = Astro.props;
+const { messages = [], seed = 'word' } = Astro.props;
 
 const CONTACTS = ['みお', 'はる', 'ゆい', 'あおい', 'さくら', 'ひなた', 'りん', 'かえ'];
 
@@ -16,22 +16,25 @@ const contact = CONTACTS[hash % CONTACTS.length];
 const initial = Array.from(contact)[0];
 const hour = 19 + (hash % 4);
 const minute = (hash >> 5) % 60;
-const stamp = `${hour}:${String(minute).padStart(2, '0')}`;
-const replyHour = (hour + (minute > 57 ? 1 : 0)) % 24;
-const replyMinute = (minute + 3) % 60;
-const replyStamp = `${replyHour}:${String(replyMinute).padStart(2, '0')}`;
+const stamps = messages.map((_, index) => {
+  const total = hour * 60 + minute + index * 3;
+  const h = Math.floor(total / 60) % 24;
+  const m = total % 60;
+  return `${h}:${String(m).padStart(2, '0')}`;
+});
+const firstStamp = stamps[0] ?? '';
 ---
 
 <figure class="example-ui line-chat">
   <figcaption class="example-caption">
     <span class="example-index" aria-hidden="true">01</span>
     示例对话 · LINE
-    <span class="visually-hidden">（左侧是日文原句，右侧是我记下的中文译文）</span>
+    <span class="visually-hidden">（日文消息下方是灰色中文译注）</span>
   </figcaption>
 
   <div class="line-window">
     <div class="line-statusbar" aria-hidden="true">
-      <span>{stamp}</span>
+      <span>{firstStamp}</span>
       <span class="line-signal"><i></i><i></i><i></i></span>
     </div>
 
@@ -45,24 +48,20 @@ const replyStamp = `${replyHour}:${String(replyMinute).padStart(2, '0')}`;
     <div class="line-thread">
       <p class="line-day" aria-hidden="true">今日</p>
 
-      <div class="line-row line-row--in">
-        <span class="line-avatar line-avatar--sm" aria-hidden="true">{initial}</span>
-        <div class="line-msg">
-          <p class="line-bubble line-bubble--in" lang="ja">{ja}</p>
-          <span class="line-stamp" aria-hidden="true">{stamp}</span>
+      {messages.map((message, index) => (
+        <div class="line-row">
+          <span class="line-avatar line-avatar--sm" aria-hidden="true">{initial}</span>
+          <div class="line-msg">
+            <p class="line-bubble line-bubble--in" lang="ja">{message.ja}</p>
+            <span class="line-sub" lang="zh-CN">
+              <span class="line-sub-tag" aria-hidden="true">中：</span>
+              <span class="visually-hidden">译注：</span>
+              {message.zh}
+            </span>
+            <span class="line-stamp" aria-hidden="true">{stamps[index]}</span>
+          </div>
         </div>
-      </div>
-
-      <div class="line-row line-row--out">
-        <div class="line-msg line-msg--out">
-          <p class="line-bubble line-bubble--out">{zh}</p>
-          <span class="line-stamp" aria-hidden="true">
-            <span class="line-memo">我记的译</span>
-            {replyStamp} <span lang="ja">既読</span>
-          </span>
-        </div>
-        <span class="line-avatar line-avatar--sm line-avatar--me" aria-hidden="true">我</span>
-      </div>
+      ))}
     </div>
   </div>
 </figure>
