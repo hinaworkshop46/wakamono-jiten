@@ -1,10 +1,11 @@
 /* ==========================================================================
    日本流行語ミニ辞典 — global styles
-   Warm / soft / rounded 小红书向 visual language. Mobile first.
+   Monochrome editorial base; colour only on the 今日热词 card,
+   ranking numbers, LINE green and the 旬 status dot. Mobile first.
    Zero external requests, local fonts only, single stylesheet.
    Palette:
-     bg #FFF9F5 / surface #FFF / main #FF5C7A / butter #FFD166
-     mint #7BD3C5 / text #33292B / muted #776769 / border #F2E4E1
+     bg #FFF9F5 / surface #FFF / text #33292B / muted #776769
+     border #F2E4E1 / accent coral #FF5C7A
    ========================================================================== */
 
 :root {
@@ -81,10 +82,6 @@ html {
 body {
   margin: 0;
   background: var(--bg);
-  background-image:
-    radial-gradient(circle at 8% -4%, rgba(255, 209, 102, 0.2), transparent 26rem),
-    radial-gradient(circle at 96% 4%, rgba(123, 211, 197, 0.14), transparent 24rem);
-  background-repeat: no-repeat;
   color: var(--text);
   font-family: var(--font-sans);
   font-size: 16px;
@@ -101,24 +98,24 @@ svg {
 }
 
 a {
-  color: var(--coral-ink);
-  text-decoration-color: color-mix(in srgb, var(--coral-ink) 40%, transparent);
+  color: var(--text);
+  text-decoration-color: color-mix(in srgb, var(--text) 35%, transparent);
   text-underline-offset: 0.2em;
 }
 
 a:hover {
-  color: var(--coral-deep);
+  color: var(--text);
   text-decoration-color: currentColor;
 }
 
 :focus-visible {
-  outline: 3px solid color-mix(in srgb, var(--coral) 50%, transparent);
+  outline: 3px solid color-mix(in srgb, var(--text) 45%, transparent);
   outline-offset: 3px;
   border-radius: 6px;
 }
 
 ::selection {
-  background: var(--coral-soft);
+  background: var(--gray-soft);
   color: var(--text);
 }
 
@@ -158,7 +155,7 @@ hr {
   background: var(--surface);
   color: var(--text);
   padding: 0.7rem 1.1rem;
-  border: 2px solid var(--coral);
+  border: 2px solid var(--border-strong);
   border-radius: var(--radius-pill);
   text-decoration: none;
   box-shadow: var(--shadow);
@@ -218,8 +215,8 @@ main {
   width: 9px;
   height: 9px;
   border-radius: 50%;
-  background: var(--coral);
-  box-shadow: 0 0 0 4px var(--coral-tint);
+  background: var(--muted);
+  box-shadow: none;
 }
 
 .section-head .section-link {
@@ -232,15 +229,15 @@ main {
 }
 
 .section-kicker {
-  display: inline-flex;
-  align-items: center;
-  min-height: 32px;
-  padding: 0 12px;
-  border: 1px solid var(--border);
-  border-radius: var(--radius-pill);
-  background: var(--surface);
+  display: inline;
+  min-height: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: none;
   color: var(--muted);
-  font-size: 0.75rem;
+  font-size: 0.76rem;
+  letter-spacing: 0.04em;
   white-space: nowrap;
 }
 
@@ -339,8 +336,9 @@ main {
 }
 
 .site-nav a[aria-current="page"] {
-  color: var(--coral-ink);
-  background: var(--coral-tint);
+  color: var(--text);
+  background: none;
+  box-shadow: inset 0 -2px 0 currentColor;
   font-weight: 700;
 }
 
@@ -363,7 +361,7 @@ main {
   border-radius: var(--radius-pill);
   background: var(--surface);
   box-shadow: var(--shadow);
-  color: var(--coral-ink);
+  color: color-mix(in srgb, var(--muted) 70%, var(--text));
   font-size: 0.78rem;
   font-weight: 700;
   letter-spacing: 0.04em;
@@ -382,7 +380,7 @@ main {
 
 .hero-title-accent {
   display: block;
-  color: var(--coral-deep);
+  color: var(--text);
   position: relative;
   width: fit-content;
   max-width: 100%;
@@ -394,10 +392,10 @@ main {
   left: 0;
   right: 0;
   bottom: 0.02em;
-  height: 0.22em;
+  height: 0.12em;
   border-radius: var(--radius-pill);
-  background: var(--butter);
-  opacity: 0.55;
+  background: var(--border-strong);
+  opacity: 0.9;
   z-index: -1;
 }
 
@@ -448,8 +446,8 @@ main {
 }
 
 .search-row:focus-within {
-  border-color: var(--coral);
-  box-shadow: 0 0 0 4px rgba(255, 92, 122, 0.12), var(--shadow);
+  border-color: var(--muted);
+  box-shadow: 0 0 0 4px rgba(51, 41, 43, 0.08), var(--shadow);
 }
 
 .search input[type="search"] {
@@ -486,16 +484,16 @@ main {
   font-size: 0.92rem;
   font-weight: 700;
   color: #fff;
-  background: var(--coral-deep);
-  border: 1px solid var(--coral-deep);
+  background: var(--text);
+  border: 1px solid var(--text);
   border-radius: var(--radius-pill);
   cursor: pointer;
   transition: background-color 0.15s ease;
 }
 
 .search button:hover {
-  background: #d63a58;
-  border-color: #d63a58;
+  background: #1f181a;
+  border-color: #1f181a;
 }
 
 .search-hint {
@@ -596,17 +594,6 @@ main {
   color: var(--text);
 }
 
-.today-card::after {
-  content: "🎀";
-  position: absolute;
-  top: 16px;
-  right: 18px;
-  font-size: 1.5rem;
-  line-height: 1;
-  opacity: 0.9;
-  pointer-events: none;
-}
-
 .today-main,
 .today-side {
   display: flex;
@@ -619,13 +606,13 @@ main {
 .today-label {
   display: inline-flex;
   align-items: center;
-  padding: 4px 12px;
-  border-radius: var(--radius-pill);
-  background: var(--coral-tint);
+  padding: 0;
+  border-radius: 0;
+  background: none;
   color: var(--coral-ink);
-  font-size: 0.72rem;
+  font-size: 0.7rem;
   font-weight: 700;
-  letter-spacing: 0.06em;
+  letter-spacing: 0.14em;
 }
 
 .today-word {
@@ -703,50 +690,24 @@ main {
   transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
 }
 
-.category-card::before {
-  content: "";
-  position: absolute;
-  inset: 0 auto 0 0;
-  width: 5px;
-  background: var(--cat-color, var(--coral));
-}
-
-.category-card::after {
-  content: "";
-  position: absolute;
-  top: -30px;
-  right: -30px;
-  width: 96px;
-  height: 96px;
-  border-radius: 50%;
-  background: var(--cat-bg, var(--coral-tint));
-  opacity: 0.7;
-  pointer-events: none;
-  z-index: 0;
-}
-
-.category-card > * {
-  position: relative;
-  z-index: 1;
-}
-
 .category-card:hover {
   transform: translateY(-2px);
-  border-color: #ffd0d9;
+  border-color: var(--border-strong);
   box-shadow: var(--shadow-hover);
   color: var(--text);
 }
 
-.category-icon {
-  position: relative;
-  display: grid;
-  place-items: center;
-  width: 40px;
-  height: 40px;
-  margin-bottom: 4px;
-  border-radius: 14px;
-  background: var(--cat-bg, var(--coral-tint));
-  font-size: 1.05rem;
+.category-index {
+  display: block;
+  width: fit-content;
+  margin-bottom: 5px;
+  padding-bottom: 2px;
+  border-bottom: 1px solid var(--border-strong);
+  color: var(--muted);
+  font-family: var(--font-sans);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
 }
 
 .category-name {
@@ -812,7 +773,7 @@ main {
 
 .word-card:hover {
   transform: translateY(-2px);
-  border-color: #ffd0d9;
+  border-color: var(--border-strong);
   box-shadow: var(--shadow-hover);
   color: var(--text);
 }
@@ -839,8 +800,8 @@ main {
 
 .word-card-equivalent {
   font-size: 0.88rem;
-  color: var(--coral-ink);
-  font-weight: 700;
+  color: var(--text);
+  font-weight: 600;
 }
 
 .word-card-meaning {
@@ -920,7 +881,7 @@ main {
 .hot-grid .hot-link:hover,
 .hot-list .hot-link:hover {
   transform: translateY(-2px);
-  border-color: #ffd0d9;
+  border-color: var(--border-strong);
   box-shadow: var(--shadow-hover);
   color: var(--text);
 }
@@ -944,23 +905,18 @@ main {
 
 .hot-grid > li:nth-child(1) .hot-rank,
 .hot-list > li:nth-child(1) .hot-rank {
-  background: var(--coral-deep);
-  border-color: var(--coral-deep);
-  color: #fff;
+  background: none;
+  border-color: transparent;
+  color: var(--coral-deep);
 }
 
 .hot-grid > li:nth-child(2) .hot-rank,
-.hot-list > li:nth-child(2) .hot-rank {
-  background: var(--butter);
-  border-color: #f0be4d;
-  color: #7a5200;
-}
-
 .hot-grid > li:nth-child(3) .hot-rank,
+.hot-list > li:nth-child(2) .hot-rank,
 .hot-list > li:nth-child(3) .hot-rank {
-  background: var(--mint);
-  border-color: #69c4b7;
-  color: #146b5f;
+  background: none;
+  border-color: transparent;
+  color: var(--muted);
 }
 
 .hot-info {
@@ -1137,7 +1093,7 @@ main {
 }
 
 .breadcrumbs a:hover {
-  color: var(--coral-deep);
+  color: var(--text);
 }
 
 /* --------------------------------------------------------------------------
@@ -1153,14 +1109,15 @@ main {
   align-items: center;
   gap: 6px;
   margin: 0 0 10px;
-  padding: 4px 12px;
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-pill);
-  box-shadow: var(--shadow);
-  font-size: 0.75rem;
-  font-weight: 700;
-  color: var(--coral-ink);
+  padding: 0;
+  background: none;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  color: var(--muted);
 }
 
 .page-header h1 {
@@ -1206,9 +1163,7 @@ main {
 .word-header {
   margin-bottom: 6px;
   padding: 22px;
-  background:
-    radial-gradient(circle at 100% 0%, rgba(255, 209, 102, 0.28), transparent 11rem),
-    linear-gradient(135deg, #ffffff 0%, #fff8fa 100%);
+  background: none;
   border: 1px solid var(--border);
   border-radius: var(--radius-lg);
   box-shadow: var(--shadow);
@@ -1219,13 +1174,13 @@ main {
   align-items: center;
   gap: 6px;
   margin: 0;
-  padding: 4px 12px;
-  border-radius: var(--radius-pill);
-  background: var(--coral-tint);
-  color: var(--coral-ink);
-  font-size: 0.72rem;
-  font-weight: 700;
-  letter-spacing: 0.05em;
+  padding: 0;
+  border-radius: 0;
+  background: none;
+  color: var(--muted);
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
 }
 
 .word-eyebrow a {
@@ -1302,25 +1257,15 @@ main {
 .info-index {
   display: inline-grid;
   place-items: center;
-  width: 28px;
-  height: 28px;
-  border-radius: 10px;
-  background: var(--coral-tint);
-  color: var(--coral-ink);
+  width: auto;
+  height: auto;
+  border-radius: 0;
+  background: none;
+  color: var(--muted);
   font-family: var(--font-sans);
-  font-size: 0.7rem;
-  font-weight: 800;
-  letter-spacing: 0.02em;
-}
-
-.info-card:nth-child(2) .info-index {
-  background: var(--butter-soft);
-  color: #8a5f00;
-}
-
-.info-card:nth-child(3) .info-index {
-  background: var(--mint-soft);
-  color: #1f8a79;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
 }
 
 .info-main {
@@ -1334,7 +1279,7 @@ main {
   font-family: var(--font-round);
   font-size: 1.25rem;
   font-weight: 700;
-  color: var(--coral-deep);
+  color: var(--text);
   line-height: 1.6;
 }
 
@@ -1345,37 +1290,6 @@ main {
   color: var(--muted);
   font-size: 0.79rem;
   line-height: 1.7;
-}
-
-/* compact meta strip (replaces the old reading table) */
-
-.meta-strip {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 8px;
-  margin: 14px 0 0;
-  padding: 0;
-}
-
-.meta-strip > div {
-  display: flex;
-  align-items: baseline;
-  gap: 10px;
-  padding: 9px 14px;
-  background: var(--surface-alt);
-  border-radius: var(--radius-sm);
-}
-
-.meta-strip dt {
-  flex: 0 0 5.5rem;
-  color: var(--muted);
-  font-size: 0.75rem;
-}
-
-.meta-strip dd {
-  margin: 0;
-  min-width: 0;
-  font-size: 0.87rem;
 }
 
 /* word sections */
@@ -1399,8 +1313,8 @@ main {
   width: 8px;
   height: 8px;
   border-radius: 50%;
-  background: var(--coral);
-  box-shadow: 0 0 0 4px var(--coral-tint);
+  background: var(--muted);
+  box-shadow: none;
 }
 
 .word-section h3.subsection-title {
@@ -1436,9 +1350,15 @@ main {
 }
 
 .source-list a {
-  color: var(--coral-ink);
-  text-decoration: none;
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: var(--border-strong);
+  text-underline-offset: 0.18em;
   overflow-wrap: anywhere;
+}
+
+.source-list a:hover {
+  text-decoration-color: currentColor;
 }
 
 .source-list a::after {
@@ -1459,7 +1379,7 @@ main {
 .related-pills {
   display: flex;
   flex-wrap: wrap;
-  gap: 8px;
+  gap: 4px 16px;
   margin: 0;
   padding: 0;
   list-style: none;
@@ -1469,22 +1389,23 @@ main {
   display: inline-flex;
   align-items: baseline;
   gap: 6px;
-  min-height: 44px;
-  padding: 0 15px;
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-pill);
-  box-shadow: var(--shadow);
+  min-height: 0;
+  padding: 4px 0;
+  background: none;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
   color: var(--text);
-  text-decoration: none;
+  text-decoration: underline;
+  text-decoration-color: var(--border-strong);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.18em;
   font-size: 0.9rem;
-  transition: border-color 0.15s ease, color 0.15s ease, transform 0.15s ease;
 }
 
 .related-pill:hover {
-  transform: translateY(-1px);
-  border-color: var(--coral);
-  color: var(--coral-deep);
+  color: var(--text);
+  text-decoration-color: currentColor;
 }
 
 .related-pill .related-kana {
@@ -1547,9 +1468,7 @@ main {
   gap: 18px;
   margin-block: 48px 0;
   padding: 24px;
-  background:
-    radial-gradient(circle at 100% 0%, rgba(123, 211, 197, 0.28), transparent 12rem),
-    linear-gradient(135deg, #fff0f3 0%, #fff9f5 55%, #f0fbf8 100%);
+  background: var(--surface-alt);
   border: 1px solid var(--border);
   border-radius: var(--radius-lg);
   box-shadow: var(--shadow);
@@ -1561,13 +1480,14 @@ main {
   gap: 6px;
   width: fit-content;
   margin: 0;
-  padding: 3px 11px;
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-pill);
-  font-size: 0.72rem;
-  font-weight: 700;
-  color: var(--coral-ink);
+  padding: 0;
+  background: none;
+  border: 0;
+  border-radius: 0;
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  color: var(--muted);
 }
 
 .cta-band h2 {
@@ -1606,13 +1526,13 @@ main {
 }
 
 .btn-primary {
-  background: var(--coral-deep);
+  background: var(--text);
   color: #fff;
   box-shadow: var(--shadow);
 }
 
 .btn-primary:hover {
-  background: #d63a58;
+  background: #1f181a;
   color: #fff;
   box-shadow: var(--shadow-hover);
 }
@@ -1624,8 +1544,8 @@ main {
 }
 
 .btn-ghost:hover {
-  color: var(--coral-deep);
-  border-color: var(--coral);
+  color: var(--text);
+  border-color: var(--border-strong);
 }
 
 /* --------------------------------------------------------------------------
@@ -1683,9 +1603,7 @@ main {
 
 .about-intro {
   padding: 18px;
-  background:
-    radial-gradient(circle at 100% 0%, rgba(255, 209, 102, 0.3), transparent 9rem),
-    linear-gradient(135deg, #fff0f3, #fff9f5);
+  background: var(--surface-alt);
   border: 1px solid var(--border);
   border-radius: var(--radius);
   box-shadow: var(--shadow);
@@ -1695,7 +1613,7 @@ main {
 
 .about-intro strong {
   font-family: var(--font-round);
-  color: var(--coral-ink);
+  color: var(--text);
 }
 
 /* --------------------------------------------------------------------------
@@ -1712,7 +1630,7 @@ main {
   font-size: clamp(3rem, 14vw, 5rem);
   font-weight: 800;
   line-height: 1;
-  color: var(--coral-soft);
+  color: var(--border-strong);
   letter-spacing: 0.05em;
   text-shadow: 0 4px 0 #fff;
 }
@@ -1794,7 +1712,7 @@ main {
   padding: 18px;
   background: var(--surface);
   border: 1px solid var(--border);
-  border-top: 4px solid var(--cat-color, var(--coral));
+  border-top: 1px solid var(--border);
   border-radius: var(--radius);
   box-shadow: var(--shadow);
   text-decoration: none;
@@ -1804,8 +1722,8 @@ main {
 
 .era-card:hover {
   transform: translateY(-2px);
-  border-color: #ffd0d9;
-  border-top-color: var(--cat-color, var(--coral));
+  border-color: var(--border-strong);
+  border-top-color: var(--border-strong);
   box-shadow: var(--shadow-hover);
   color: var(--text);
 }
@@ -1813,13 +1731,13 @@ main {
 .era-label {
   display: inline-flex;
   align-items: center;
-  padding: 2px 10px;
-  border-radius: var(--radius-pill);
-  background: var(--cat-bg, var(--coral-tint));
-  color: var(--cat-color, var(--coral-ink));
+  padding: 0;
+  border-radius: 0;
+  background: none;
+  color: var(--muted);
   font-size: 0.7rem;
-  font-weight: 700;
-  letter-spacing: 0.08em;
+  font-weight: 600;
+  letter-spacing: 0.12em;
 }
 
 .era-name {
@@ -1899,8 +1817,8 @@ main {
 }
 
 .index-anchors a:hover {
-  border-color: var(--coral);
-  color: var(--coral-deep);
+  border-color: var(--border-strong);
+  color: var(--text);
 }
 
 .anchor-count {
@@ -1942,7 +1860,7 @@ main {
 
 .kana-entry-card:hover {
   transform: translateY(-2px);
-  border-color: #ffd0d9;
+  border-color: var(--border-strong);
   box-shadow: var(--shadow-hover);
   color: var(--text);
 }
@@ -1994,7 +1912,7 @@ main {
 .kana-entry-arrow {
   margin-top: auto;
   padding-top: 2px;
-  color: var(--coral-ink);
+  color: var(--muted);
   font-size: 0.78rem;
   font-weight: 700;
 }
@@ -2104,14 +2022,14 @@ main {
 }
 
 .era-nav-link:hover {
-  border-color: var(--coral);
-  color: var(--coral-deep);
+  border-color: var(--border-strong);
+  color: var(--text);
 }
 
 .era-nav-link.current {
-  border-color: var(--coral);
-  color: var(--coral-ink);
-  background: var(--coral-tint);
+  border-color: var(--text);
+  color: var(--text);
+  background: none;
   font-weight: 700;
 }
 
@@ -2176,10 +2094,6 @@ main {
 
   .info-card:first-child {
     grid-column: 1 / -1;
-  }
-
-  .meta-strip {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
   .today-card {
@@ -2331,12 +2245,10 @@ main {
 body {
   background-image:
     radial-gradient(rgba(120, 90, 80, 0.05) 0.5px, transparent 0.6px),
-    radial-gradient(rgba(120, 90, 80, 0.035) 0.5px, transparent 0.6px),
-    radial-gradient(circle at 8% -4%, rgba(255, 209, 102, 0.16), transparent 26rem),
-    radial-gradient(circle at 96% 4%, rgba(123, 211, 197, 0.12), transparent 24rem);
-  background-size: 3px 3px, 7px 7px, auto, auto;
-  background-position: 0 0, 2px 3px, 0 0, 0 0;
-  background-repeat: repeat, repeat, no-repeat, no-repeat;
+    radial-gradient(rgba(120, 90, 80, 0.035) 0.5px, transparent 0.6px);
+  background-size: 3px 3px, 7px 7px;
+  background-position: 0 0, 2px 3px;
+  background-repeat: repeat, repeat;
 }
 
 /* eyebrow：去掉药丸底，改成小号字 + 珊瑚圆点 */
@@ -2372,7 +2284,7 @@ body {
   width: 5px;
   height: 5px;
   border-radius: 50%;
-  background: var(--coral);
+  background: var(--muted);
 }
 
 .word-eyebrow a {
@@ -2382,7 +2294,7 @@ body {
 }
 
 .word-eyebrow a:hover {
-  color: var(--coral-deep);
+  color: var(--text);
   border-bottom-color: currentColor;
 }
 
@@ -2456,7 +2368,7 @@ body {
 }
 
 .meta-link:hover {
-  color: var(--coral-deep);
+  color: var(--text);
   text-decoration-color: currentColor;
 }
 
@@ -2516,38 +2428,79 @@ body {
   color: var(--text);
 }
 
-/* 词条信息表：不用浅色块，用细分隔线 */
-.meta-strip {
-  gap: 0;
-  margin-top: 18px;
+/* 词条信息：与 header 呼应的紧凑灰字行 */
+.word-facts {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 3px 10px;
+  margin: 16px 0 0;
+  padding: 10px 0 0;
   border-top: 1px solid var(--border);
+  color: var(--muted);
+  font-size: 0.78rem;
+  line-height: 1.7;
 }
 
-.meta-strip > div {
-  padding: 8px 0;
-  background: none;
-  border-radius: 0;
-  border-bottom: 1px solid var(--border);
+.word-facts > div {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 6px;
+  min-width: 0;
+}
+
+.word-facts > div + div::before {
+  content: "·";
+  margin-right: 4px;
+  color: var(--border-strong);
+}
+
+.word-facts dt {
+  color: var(--muted);
+  font-size: 0.72rem;
+  letter-spacing: 0.06em;
+  white-space: nowrap;
+}
+
+.word-facts dd {
+  margin: 0;
+  min-width: 0;
+  color: var(--text);
+}
+
+.word-facts a {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: var(--border-strong);
+  text-underline-offset: 0.18em;
+}
+
+.word-facts a:hover {
+  text-decoration-color: currentColor;
+}
+
+.word-facts-note {
+  color: var(--muted);
+  font-size: 0.72rem;
 }
 
 /* 卡片阴影由下方 :root 之外的 --shadow 变量统一收轻；这里只补 hover 边界 */
 .word-card:hover,
 .hot-grid .hot-link:hover,
 .hot-list .hot-link:hover,
-.today-card:hover,
 .category-card:hover,
 .era-card:hover,
 .kana-entry-card:hover {
+  border-color: var(--border-strong);
+}
+
+.today-card:hover {
   border-color: color-mix(in srgb, var(--coral) 30%, var(--border));
 }
 
 /* 今日热词：只保留一条细珊瑚边框，去掉蝴蝶结 */
 .today-card {
   border-color: color-mix(in srgb, var(--coral) 26%, var(--border));
-}
-
-.today-card::after {
-  content: none;
 }
 
 .today-label {
@@ -2675,8 +2628,17 @@ body {
 
 /* --- LINE ---------------------------------------------------------------- */
 
+.line-window::-webkit-scrollbar {
+  display: none;
+  width: 0;
+  height: 0;
+}
+
 .line-window {
   overflow: hidden;
+  overflow: clip;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
   color: #2a2520;
   background: #eef2ee;
   border: 1px solid #dfe5df;
@@ -2862,10 +2824,19 @@ body {
 
 /* --- 掲示板 -------------------------------------------------------------- */
 
+.forum-window::-webkit-scrollbar {
+  display: none;
+  width: 0;
+  height: 0;
+}
+
 .forum-window {
   --forum-mono: "Osaka-Mono", "Hiragino Kaku Gothic ProN", "MS Gothic",
     "Noto Sans Mono CJK JP", "Courier New", monospace;
   overflow: hidden;
+  overflow: clip;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
   color: #2a2520;
   background: #f7f1e3;
   border: 1px solid #e2d7c0;
@@ -3352,4 +3323,33 @@ a.kana-neighbor:hover {
     min-height: 32px;
     font-size: 0.68rem;
   }
+}
+
+@media (max-width: 679px) {
+  .example-stack {
+    padding-inline: 10px;
+  }
+}
+
+/* 分页 / 五十音跳转：保留状态差异，但不用彩色底块 */
+.pager-btn:hover,
+a.pager-page:hover,
+a.row-index-page:hover,
+a.kana-neighbor:hover,
+.kana-jump-link:hover,
+.row-entry-card .kana-entry-head:hover {
+  border-color: var(--border-strong);
+  color: var(--text);
+}
+
+.pager-page.current,
+.row-index-page.current,
+.kana-jump-link.current {
+  background: var(--surface-alt);
+  border-color: var(--text);
+  color: var(--text);
+}
+
+.kana-section-link {
+  color: var(--text);
 }

@@ -173,11 +173,7 @@ const jsonLd = [
       </section>
     </div>
 
-    <dl class="meta-strip" aria-label="词条信息">
-      <div>
-        <dt>词性</dt>
-        <dd>{word.pos}</dd>
-      </div>
+    <dl class="word-facts" aria-label="词条信息">
       <div>
         <dt>分类</dt>
         <dd><a href={withBase(categoryPath(category.slug))}>{category.nameZh}</a></dd>
@@ -186,12 +182,16 @@ const jsonLd = [
         <dt>年代</dt>
         <dd>
           <a href={withBase(eraPath(word.era))}>{era.name}</a>
-          <span class="small muted">（{word.first_seen}）</span>
+          <span class="word-facts-note">（{word.first_seen}）</span>
         </dd>
       </div>
       <div>
         <dt>五十音行</dt>
         <dd><a href={withBase(kanaPath(word.kanaRow))} lang="ja">{kanaRow.label}</a></dd>
+      </div>
+      <div>
+        <dt>词性</dt>
+        <dd>{word.pos}</dd>
       </div>
     </dl>
 
