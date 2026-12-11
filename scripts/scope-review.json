@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-11T14:29:40.448Z",
+  "generatedAt": "2026-12-11T14:35:02.807Z",
   "criteria": "slang=若者/俗語/ネット/SNS/JK/年度流行語/ミーム；work/person=作品/人物并标 scope；general=普通词/惯用句/社会用语，不收",
-  "total": 2228,
-  "currentTotal": 2201,
+  "total": 2478,
+  "currentTotal": 2451,
   "counts": {
-    "slang": 2183,
+    "slang": 2433,
     "work": 14,
     "person": 4,
     "general": 27
@@ -414,6 +414,17 @@
       "present": true
     },
     {
+      "word": "ry",
+      "slug": "aaruwai",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=ネットスラング / era=平成時代 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "アー写",
       "slug": "aasha",
       "currentCategories": [
@@ -637,6 +648,17 @@
       "present": true
     },
     {
+      "word": "あい",
+      "slug": "ai",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=若者言葉 / era=平成時代～ / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "AIくさい",
       "slug": "ai-kusai",
       "currentCategories": [
@@ -644,6 +666,17 @@
       ],
       "verdict": "slang",
       "basis": "buzz=毎日見る / status=定番 / first_seen=2024 / pos=形容詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "アイボラ",
+      "slug": "aibora",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=略語、IT用語 / era=平成時代～ / source=zokugo-dict.com",
       "recommendation": "keep",
       "present": true
     },
@@ -734,6 +767,18 @@
       ],
       "verdict": "slang",
       "basis": "kind=略語 / era=2001年 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "垢バレ",
+      "slug": "akabare",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2014年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -858,6 +903,17 @@
       ],
       "verdict": "slang",
       "basis": "kind=－ / era=1998年 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "アク禁",
+      "slug": "akukin",
+      "currentCategories": [
+        "sns"
+      ],
+      "verdict": "slang",
+      "basis": "kind=略語、ネットスラング / era=平成時代 / source=zokugo-dict.com",
       "recommendation": "keep",
       "present": true
     },
@@ -1151,6 +1207,17 @@
       ],
       "verdict": "slang",
       "basis": "kind=不良・ヤクザ用語 / era=1981年 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "アピる",
+      "slug": "apiru",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=若者言葉、コギャル語・ギャル関連、略語 / era=平成時代 / source=zokugo-dict.com",
       "recommendation": "keep",
       "present": true
     },
@@ -1539,6 +1606,17 @@
       ],
       "verdict": "slang",
       "basis": "buzz=n/a / status=定番 / first_seen=2016年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "バブリー",
+      "slug": "baburii",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=お金に関する用語・俗語 / era=平成時代 / source=zokugo-dict.com",
       "recommendation": "keep",
       "present": true
     },
@@ -2366,6 +2444,17 @@
       "present": true
     },
     {
+      "word": "ビンゴ",
+      "slug": "bingo",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=－ / era=平成時代 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "ビニ弁",
       "slug": "biniben",
       "currentCategories": [
@@ -2373,6 +2462,17 @@
       ],
       "verdict": "slang",
       "basis": "kind=若者言葉 / era=2006年 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "ビニコン",
+      "slug": "binikon",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=若者言葉 / era=平成時代 / source=zokugo-dict.com",
       "recommendation": "keep",
       "present": true
     },
@@ -2477,6 +2577,17 @@
       ],
       "verdict": "slang",
       "basis": "buzz=n/a / status=定番 / first_seen=2015年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "ボイドル",
+      "slug": "boidoru",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=略語、ネットスラング / era=平成時代 / source=zokugo-dict.com",
       "recommendation": "keep",
       "present": true
     },
@@ -2650,6 +2761,17 @@
       "present": true
     },
     {
+      "word": "VG",
+      "slug": "buijii",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=若者言葉、アルファベット略語 / era=平成時代 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "Vlog",
       "slug": "buirogu",
       "currentCategories": [
@@ -2658,6 +2780,17 @@
       ],
       "verdict": "slang",
       "basis": "buzz=n/a / status=定番 / first_seen=2018年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "Vシネマ",
+      "slug": "buishinema",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=－ / era=平成時代～ / source=zokugo-dict.com",
       "recommendation": "keep",
       "present": true
     },
@@ -2696,6 +2829,17 @@
       "present": true
     },
     {
+      "word": "ブラッドムーン",
+      "slug": "buraddomuun",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2014年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "ブラックフライデー",
       "slug": "burakkufuraidee",
       "currentCategories": [
@@ -2703,6 +2847,17 @@
       ],
       "verdict": "slang",
       "basis": "buzz=n/a / status=定番 / first_seen=2016年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "ブランチ",
+      "slug": "buranchi",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=カタカナ英語 / era=平成時代～ / source=zokugo-dict.com",
       "recommendation": "keep",
       "present": true
     },
@@ -2804,6 +2959,17 @@
       ],
       "verdict": "slang",
       "basis": "buzz=n/a / status=定番 / first_seen=2020年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "ブルー",
+      "slug": "buruu",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=若者言葉 / era=平成時代 / source=zokugo-dict.com",
       "recommendation": "keep",
       "present": true
     },
@@ -2945,6 +3111,17 @@
       "present": true
     },
     {
+      "word": "チャカレ・チャカノ",
+      "slug": "chakare",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=若者言葉 / era=平成時代 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "チャケバ",
       "slug": "chakeba",
       "currentCategories": [
@@ -3022,6 +3199,17 @@
       "present": true
     },
     {
+      "word": "チャラ男",
+      "slug": "charao",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=若者言葉 / era=平成時代 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "チャラリーマン",
       "slug": "charariiman",
       "currentCategories": [
@@ -3040,6 +3228,28 @@
       ],
       "verdict": "slang",
       "basis": "kind=合成語 / era=2003年 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "チャリる",
+      "slug": "chariru",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=若者言葉 / era=平成時代 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "チャット",
+      "slug": "chatto",
+      "currentCategories": [
+        "sns"
+      ],
+      "verdict": "slang",
+      "basis": "kind=IT用語（カタカナ英語） / era=平成時代 / source=zokugo-dict.com",
       "recommendation": "keep",
       "present": true
     },
@@ -3208,6 +3418,17 @@
       "present": true
     },
     {
+      "word": "チキン",
+      "slug": "chikin",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=カタカナ英語・若者言葉 / era=平成時代～ / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "チキンレース",
       "slug": "chikin-reesu",
       "currentCategories": [
@@ -3226,6 +3447,18 @@
       ],
       "verdict": "slang",
       "basis": "kind=若者言葉 / era=2004年 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "チッケム",
+      "slug": "chikkemu",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2014年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -3340,6 +3573,17 @@
       ],
       "verdict": "slang",
       "basis": "source=lab.weiden-haus.com / first_seen=2019年頃 / pos=形容詞 / tags=感情",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "池沼",
+      "slug": "chishou",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=－ / era=平成時代 / source=zokugo-dict.com",
       "recommendation": "keep",
       "present": true
     },
@@ -3483,6 +3727,17 @@
       "present": true
     },
     {
+      "word": "ちょっぱや",
+      "slug": "choppaya",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=若者言葉 / era=平成時代 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "チョリース",
       "slug": "chori-su",
       "currentCategories": [
@@ -3558,6 +3813,17 @@
       ],
       "verdict": "slang",
       "basis": "buzz=定番 / status=定番 / first_seen=2022 / pos=感動詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "チョズク",
+      "slug": "chozuku",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=若者言葉、コギャル語・ギャル関連、略語 / era=平成時代 / source=zokugo-dict.com",
       "recommendation": "keep",
       "present": true
     },
@@ -3666,6 +3932,17 @@
       "present": true
     },
     {
+      "word": "駐取り",
+      "slug": "chuutori",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=－ / era=平成時代 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "サー人",
       "slug": "cirjin",
       "currentCategories": [
@@ -3699,6 +3976,17 @@
       "present": true
     },
     {
+      "word": "ダァ、ダー",
+      "slug": "daa",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=－ / era=平成時代 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "ダークパターン",
       "slug": "daaku-pataan",
       "currentCategories": [
@@ -3706,6 +3994,17 @@
       ],
       "verdict": "slang",
       "basis": "buzz=定番 / status=定番 / first_seen=2010 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "ダビる",
+      "slug": "dabiru",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=若者言葉 / era=平成時代 / source=zokugo-dict.com",
       "recommendation": "keep",
       "present": true
     },
@@ -3751,6 +4050,17 @@
       ],
       "verdict": "slang",
       "basis": "buzz=n/a / status=定番 / first_seen=2015年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "第二新卒",
+      "slug": "dainishinsotsu",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=－ / era=平成時代 / source=zokugo-dict.com",
       "recommendation": "keep",
       "present": true
     },
@@ -3801,6 +4111,28 @@
       "present": true
     },
     {
+      "word": "ダメ出し",
+      "slug": "damedashi",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=業界用語～若者言葉 / era=平成時代～ / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "ダメもと",
+      "slug": "damemoto",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=－ / era=平成時代 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "ダメンズ",
       "slug": "damenzu",
       "currentCategories": [
@@ -3808,6 +4140,28 @@
       ],
       "verdict": "slang",
       "basis": "kind=－ / era=2006年 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "ダメよ〜ダメダメ",
+      "slug": "dameyodamedame",
+      "currentCategories": [
+        "emotion"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=死語 / first_seen=2014年頃 / pos=フレーズ / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "旦那",
+      "slug": "danna",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=若者言葉 / era=平成時代 / source=zokugo-dict.com",
       "recommendation": "keep",
       "present": true
     },
@@ -3991,6 +4345,17 @@
       "present": true
     },
     {
+      "word": "デムパ・電波系",
+      "slug": "denpakei",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=若者言葉 / era=平成時代 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "電車男",
       "slug": "denshaotoko",
       "currentCategories": [
@@ -4054,6 +4419,17 @@
       ],
       "verdict": "slang",
       "basis": "kind=－ / era=2000年 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "デリる",
+      "slug": "deriru",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=若者言葉 / era=平成時代 / source=zokugo-dict.com",
       "recommendation": "keep",
       "present": true
     },
@@ -4166,6 +4542,17 @@
       "present": true
     },
     {
+      "word": "ドN",
+      "slug": "doenu",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=－ / era=平成時代 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "ドッグイヤー",
       "slug": "doggu-iyaa",
       "currentCategories": [
@@ -4257,6 +4644,17 @@
       "present": true
     },
     {
+      "word": "DQN・ドキュン",
+      "slug": "dokyun",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=2ちゃん用語～ネットスラング / era=平成時代～ / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "ドメ男",
       "slug": "domeo",
       "currentCategories": [
@@ -4264,6 +4662,17 @@
       ],
       "verdict": "slang",
       "basis": "kind=－ / era=1990年 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "ドン引き",
+      "slug": "donbiki",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=－ / era=平成時代 / source=zokugo-dict.com",
       "recommendation": "keep",
       "present": true
     },
@@ -4469,6 +4878,18 @@
       "present": true
     },
     {
+      "word": "同担歓迎",
+      "slug": "doutankangei",
+      "currentCategories": [
+        "emotion",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2014年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "ドゥームスクローリング",
       "slug": "douumusukurooringu",
       "currentCategories": [
@@ -4606,6 +5027,17 @@
       ],
       "verdict": "slang",
       "basis": "kind=美容・ファッション用語 / era=2006年 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "エゴい",
+      "slug": "egoi",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=若者言葉 / era=平成時代 / source=zokugo-dict.com",
       "recommendation": "keep",
       "present": true
     },
@@ -4758,6 +5190,17 @@
       "present": true
     },
     {
+      "word": "Xスポーツ[X sports]",
+      "slug": "ekkususupootsu",
+      "currentCategories": [
+        "sns"
+      ],
+      "verdict": "slang",
+      "basis": "kind=略語 / era=平成時代～ / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "エコ買い",
       "slug": "ekogai",
       "currentCategories": [
@@ -4830,6 +5273,17 @@
       "present": true
     },
     {
+      "word": "MM",
+      "slug": "emuemu",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=アルファベット略語、若者言葉 / era=平成時代 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "MK5",
       "slug": "emukei-faibu",
       "currentCategories": [
@@ -4837,6 +5291,17 @@
       ],
       "verdict": "slang",
       "basis": "kind=コギャル語・ギャル関連、アルファベット略語 / era=1995年 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "MT",
+      "slug": "emuti",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=アルファベット略語、若者言葉 / era=平成時代 / source=zokugo-dict.com",
       "recommendation": "keep",
       "present": true
     },
@@ -5058,6 +5523,17 @@
       "present": true
     },
     {
+      "word": "フェチ",
+      "slug": "fechi",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=略語 / era=平成時代 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "フェイク",
       "slug": "feiku",
       "currentCategories": [
@@ -5100,6 +5576,18 @@
       ],
       "verdict": "slang",
       "basis": "buzz=毎日見る / status=定番 / first_seen=2026 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "フィギュア",
+      "slug": "figyua",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=カタカナ英語 / era=平成時代 / source=zokugo-dict.com",
       "recommendation": "keep",
       "present": true
     },
@@ -5194,6 +5682,17 @@
       ],
       "verdict": "slang",
       "basis": "source=mdpr.jp / first_seen=2026年 / pos=名詞 / tags=人間関係",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "腐女子",
+      "slug": "fujoshi",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=若者言葉 / era=平成時代 / source=zokugo-dict.com",
       "recommendation": "keep",
       "present": true
     },
@@ -5470,6 +5969,18 @@
       ],
       "verdict": "slang",
       "basis": "kind=－ / era=2002年 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "双子コーデ",
+      "slug": "futagokoode",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2014年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -5854,6 +6365,17 @@
       "present": true
     },
     {
+      "word": "ガンブロン",
+      "slug": "ganburon",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=若者言葉、コギャル語・ギャル関連 / era=平成時代 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "ガンダッシュ",
       "slug": "gandash",
       "currentCategories": [
@@ -5933,6 +6455,17 @@
       "present": true
     },
     {
+      "word": "ガノタ",
+      "slug": "ganota",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=若者言葉 / era=平成時代 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "ガオる",
       "slug": "gaoru",
       "currentCategories": [
@@ -5977,6 +6510,17 @@
       "present": true
     },
     {
+      "word": "ガリる",
+      "slug": "gariru",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=若者言葉 / era=平成時代～ / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "ギャル男",
       "slug": "garuo",
       "currentCategories": [
@@ -6006,6 +6550,17 @@
       ],
       "verdict": "slang",
       "basis": "buzz=定番 / status=定番 / first_seen=2022年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "ガッシュ",
+      "slug": "gasshu",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=若者言葉 / era=平成時代 / source=zokugo-dict.com",
       "recommendation": "keep",
       "present": true
     },
@@ -6371,6 +6926,17 @@
       "present": true
     },
     {
+      "word": "ギッシュ",
+      "slug": "gisshu",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=若者言葉 / era=平成時代 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "ギスる",
       "slug": "gisuru",
       "currentCategories": [
@@ -6412,6 +6978,17 @@
       ],
       "verdict": "slang",
       "basis": "kind=－ / era=1992年 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "午後二",
+      "slug": "gogoni",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=－ / era=平成時代～ / source=zokugo-dict.com",
       "recommendation": "keep",
       "present": true
     },
@@ -6487,6 +7064,17 @@
       "present": true
     },
     {
+      "word": "5時ダッシュ",
+      "slug": "gojidasshu",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=－ / era=平成時代 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "5時から男",
       "slug": "gojikaraotoko",
       "currentCategories": [
@@ -6530,6 +7118,19 @@
       ],
       "verdict": "slang",
       "basis": "buzz=n/a / status=定番 / first_seen=2024年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "ごめんご",
+      "slug": "gomengo",
+      "currentCategories": [
+        "sns",
+        "emotion",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2014年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -6589,6 +7190,17 @@
       "present": true
     },
     {
+      "word": "ググる",
+      "slug": "guguru",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=ネットスラング / era=平成時代～ / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "グラドル",
       "slug": "guradoru",
       "currentCategories": [
@@ -6634,6 +7246,18 @@
       "present": true
     },
     {
+      "word": "グルラ",
+      "slug": "gurura",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2014年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "グル通",
       "slug": "gurutsuu",
       "currentCategories": [
@@ -6642,6 +7266,31 @@
       ],
       "verdict": "slang",
       "basis": "buzz=n/a / status=定番 / first_seen=2015年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "ぐうかわ",
+      "slug": "guukawa",
+      "currentCategories": [
+        "sns",
+        "emotion",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=死語 / first_seen=2014年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "ぐう聖",
+      "slug": "guusei",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=死語 / first_seen=2014年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -6678,6 +7327,28 @@
       ],
       "verdict": "slang",
       "basis": "kind=－ / era=1996年 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "逆パンダ",
+      "slug": "gyakupanda",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=若者言葉 / era=平成時代 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "逆玉",
+      "slug": "gyakutama",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=－ / era=平成時代 / source=zokugo-dict.com",
       "recommendation": "keep",
       "present": true
     },
@@ -6881,6 +7552,18 @@
       "present": true
     },
     {
+      "word": "はえ〜",
+      "slug": "haee",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2014年頃 / pos=フレーズ / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "ハイブリッド勤務",
       "slug": "haiburiddokinmu",
       "currentCategories": [
@@ -7007,6 +7690,17 @@
       ],
       "verdict": "slang",
       "basis": "kind=若者言葉 / era=1982年 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "ハメマラ",
+      "slug": "hamemara",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=－ / era=平成時代 / source=zokugo-dict.com",
       "recommendation": "keep",
       "present": true
     },
@@ -7290,6 +7984,29 @@
       "present": true
     },
     {
+      "word": "ハズイ",
+      "slug": "hazui",
+      "currentCategories": [
+        "emotion"
+      ],
+      "verdict": "slang",
+      "basis": "kind=若者言葉、略語 / era=平成時代 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "ヘアアレ",
+      "slug": "heaare",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2014年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "平成ギャル",
       "slug": "heiseigyaru",
       "currentCategories": [
@@ -7337,6 +8054,17 @@
       ],
       "verdict": "slang",
       "basis": "buzz=n/a / status=旬 / first_seen=2025年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "平和ぼけ",
+      "slug": "heiwaboke",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=－ / era=平成時代 / source=zokugo-dict.com",
       "recommendation": "keep",
       "present": true
     },
@@ -7686,6 +8414,17 @@
       "present": true
     },
     {
+      "word": "ほぼほぼ",
+      "slug": "hobohobo",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2014年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "保育園落ちた日本死ね",
       "slug": "hoikuenochitanipponshine",
       "currentCategories": [
@@ -7742,6 +8481,18 @@
       ],
       "verdict": "slang",
       "basis": "keep：kind=略語 / era=昭和時代～（1983年），1980s 街头文化",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "ホムマ",
+      "slug": "homuma",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2014年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -7929,6 +8680,17 @@
       ],
       "verdict": "slang",
       "basis": "buzz=n/a / status=定番 / first_seen=2018年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "いばく",
+      "slug": "ibaku",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=若者言葉 / era=平成時代 / source=zokugo-dict.com",
       "recommendation": "keep",
       "present": true
     },
@@ -8356,6 +9118,28 @@
       "present": true
     },
     {
+      "word": "イモり",
+      "slug": "imori",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=若者言葉 / era=平成時代～ / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "イモる",
+      "slug": "imoru",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=若者言葉 / era=平成時代 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "イーモッシュ",
       "slug": "imosh",
       "currentCategories": [
@@ -8675,6 +9459,17 @@
       "present": true
     },
     {
+      "word": "イオミフ",
+      "slug": "iomifu",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=若者言葉、略語 / era=平成時代～ / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "一般ピープル",
       "slug": "ippanpiipuru",
       "currentCategories": [
@@ -8682,6 +9477,17 @@
       ],
       "verdict": "slang",
       "basis": "kind=若者言葉 / era=昭和時代～ / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "イッピ",
+      "slug": "ippi",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=若者言葉・略語 / era=平成時代 / source=zokugo-dict.com",
       "recommendation": "keep",
       "present": true
     },
@@ -8705,6 +9511,18 @@
       ],
       "verdict": "slang",
       "basis": "buzz=毎日見る / status=定番 / first_seen=2010年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "意識低い系",
+      "slug": "ishikihikuikei",
+      "currentCategories": [
+        "emotion",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2014年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -8738,6 +9556,17 @@
       ],
       "verdict": "slang",
       "basis": "kind=KY語 / era=2005年 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "痛バ",
+      "slug": "itaba",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2014年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -8844,6 +9673,17 @@
       "present": true
     },
     {
+      "word": "いやげもの",
+      "slug": "iyagemono",
+      "currentCategories": [
+        "emotion"
+      ],
+      "verdict": "slang",
+      "basis": "kind=若者言葉 / era=平成時代 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "イヤリングカラー",
       "slug": "iyaringukaraa",
       "currentCategories": [
@@ -8851,6 +9691,17 @@
       ],
       "verdict": "slang",
       "basis": "buzz=n/a / status=定番 / first_seen=2020年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "ジャイアニズム",
+      "slug": "jaianizumu",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=－ / era=平成時代 / source=zokugo-dict.com",
       "recommendation": "keep",
       "present": true
     },
@@ -8957,6 +9808,17 @@
       "present": true
     },
     {
+      "word": "自弁",
+      "slug": "jiben",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=略語 / era=平成時代 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "ジベタリアン",
       "slug": "jibetarian",
       "currentCategories": [
@@ -9031,6 +9893,17 @@
       "present": true
     },
     {
+      "word": "GHQ",
+      "slug": "jiieichikyuu",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=若者言葉、アルファベット略語、コギャル語・ギャル関連 / era=平成時代 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "GX",
       "slug": "jiiekkusu",
       "currentCategories": [
@@ -9039,6 +9912,17 @@
       ],
       "verdict": "slang",
       "basis": "buzz=定番 / status=定番 / first_seen=2022年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "自過剰・自過嬢",
+      "slug": "jikajou",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=－ / era=平成時代 / source=zokugo-dict.com",
       "recommendation": "keep",
       "present": true
     },
@@ -9076,6 +9960,28 @@
       ],
       "verdict": "slang",
       "basis": "buzz=n/a / status=定番 / first_seen=2016年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "自己満",
+      "slug": "jikoman",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=略語、若者言葉 / era=平成時代 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "ジミーズ",
+      "slug": "jimiizu",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=若者言葉 / era=平成時代 / source=zokugo-dict.com",
       "recommendation": "keep",
       "present": true
     },
@@ -9245,6 +10151,17 @@
       "present": true
     },
     {
+      "word": "自称進学校",
+      "slug": "jishoushingakukou",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2014年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "自粛警察",
       "slug": "jishukukeisatsu",
       "currentCategories": [
@@ -9253,6 +10170,17 @@
       ],
       "verdict": "slang",
       "basis": "buzz=n/a / status=死語 / first_seen=2020年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "実質賃金",
+      "slug": "jisshitsuchingin",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2014年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -9299,6 +10227,28 @@
       ],
       "verdict": "slang",
       "basis": "source=lab.weiden-haus.com / first_seen=2020年代 / pos=動詞 / tags=相づち",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "事前収録",
+      "slug": "jizenshuuroku",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2014年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "ジョブ",
+      "slug": "jobu",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=若者言葉 / era=平成時代 / source=zokugo-dict.com",
       "recommendation": "keep",
       "present": true
     },
@@ -9539,6 +10489,17 @@
       "present": true
     },
     {
+      "word": "住民税非課税世帯",
+      "slug": "juuminzeihikazeisetai",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2014年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "ジョモい",
       "slug": "jyomoi",
       "currentCategories": [
@@ -9681,6 +10642,17 @@
       ],
       "verdict": "slang",
       "basis": "kind=－ / era=2003年 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "過激派",
+      "slug": "kagekiha",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2014年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -9884,6 +10856,18 @@
       "present": true
     },
     {
+      "word": "確定演出",
+      "slug": "kakuteienshutsu",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2014年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "家教",
       "slug": "kakyou",
       "currentCategories": [
@@ -9918,6 +10902,17 @@
       "present": true
     },
     {
+      "word": "カメコ",
+      "slug": "kameko",
+      "currentCategories": [
+        "sns"
+      ],
+      "verdict": "slang",
+      "basis": "kind=若者言葉、略語 / era=平成時代～ / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "仮面就職",
       "slug": "kamen-shuushoku",
       "currentCategories": [
@@ -9925,6 +10920,17 @@
       ],
       "verdict": "slang",
       "basis": "kind=－ / era=1999年 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "仮面浪人",
+      "slug": "kamenrounin",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=若者言葉 / era=平成時代 / source=zokugo-dict.com",
       "recommendation": "keep",
       "present": true
     },
@@ -9940,6 +10946,17 @@
       "present": true
     },
     {
+      "word": "亀レス",
+      "slug": "kameresu",
+      "currentCategories": [
+        "aizuchi"
+      ],
+      "verdict": "slang",
+      "basis": "kind=ネットスラング / era=平成時代 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "カメる・亀る",
       "slug": "kameru",
       "currentCategories": [
@@ -9947,6 +10964,17 @@
       ],
       "verdict": "slang",
       "basis": "kind=若者言葉 / era=2008年 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "神エクセル",
+      "slug": "kamiekuseru",
+      "currentCategories": [
+        "sns"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2014年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -9970,6 +10998,17 @@
       ],
       "verdict": "slang",
       "basis": "buzz=n/a / status=定番 / first_seen=2015年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "カミカミ",
+      "slug": "kamikami",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=若者言葉 / era=平成時代 / source=zokugo-dict.com",
       "recommendation": "keep",
       "present": true
     },
@@ -10036,6 +11075,17 @@
       ],
       "verdict": "slang",
       "basis": "kind=－ / era=2002年 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "かんち入ってる",
+      "slug": "kanchihaitteru",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=若者言葉 / era=平成時代 / source=zokugo-dict.com",
       "recommendation": "keep",
       "present": true
     },
@@ -10250,6 +11300,17 @@
       "present": true
     },
     {
+      "word": "完凸",
+      "slug": "kantotsu",
+      "currentCategories": [
+        "sns"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2014年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "完全に理解した",
       "slug": "kanzennirikaishita",
       "currentCategories": [
@@ -10319,6 +11380,17 @@
       ],
       "verdict": "slang",
       "basis": "buzz=死語・懐かし / status=死語 / first_seen=2022年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "カオス",
+      "slug": "kaosu",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=若者言葉 / era=平成時代 / source=zokugo-dict.com",
       "recommendation": "keep",
       "present": true
     },
@@ -10435,6 +11507,17 @@
       "present": true
     },
     {
+      "word": "からまつげ",
+      "slug": "karamatsuge",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=若者言葉 / era=平成時代 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "空メール",
       "slug": "karameeru",
       "currentCategories": [
@@ -10479,6 +11562,18 @@
       ],
       "verdict": "slang",
       "basis": "buzz=n/a / status=死語 / first_seen=2017年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "カレプリ・彼プリ",
+      "slug": "karepuri",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=若者言葉、コギャル語・ギャル関連 / era=平成時代 / source=zokugo-dict.com",
       "recommendation": "keep",
       "present": true
     },
@@ -10656,6 +11751,17 @@
       "present": true
     },
     {
+      "word": "カツラー",
+      "slug": "katsuraa",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=美容・ファッション用語 / era=平成時代 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "カウコン",
       "slug": "kaukon",
       "currentCategories": [
@@ -10742,6 +11848,17 @@
       "present": true
     },
     {
+      "word": "風キャン",
+      "slug": "kazekyan",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=－ / era=平成時代 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "家族じまい",
       "slug": "kazoku-jimai",
       "currentCategories": [
@@ -10809,6 +11926,17 @@
       "present": true
     },
     {
+      "word": "KWSK",
+      "slug": "keidaburyuuesukei",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=アルファベット略語（KY語） / era=平成時代 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "軽減税率",
       "slug": "keigenzeiritsu",
       "currentCategories": [
@@ -10816,6 +11944,18 @@
       ],
       "verdict": "slang",
       "basis": "buzz=n/a / status=定番 / first_seen=2019年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "掲示板 [BBS]",
+      "slug": "keijiban",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=IT用語 / era=平成時代 / source=zokugo-dict.com",
       "recommendation": "keep",
       "present": true
     },
@@ -10855,6 +11995,19 @@
       "present": true
     },
     {
+      "word": "軽率に",
+      "slug": "keisotsuni",
+      "currentCategories": [
+        "sns",
+        "emotion",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2014年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "系統",
       "slug": "keitou",
       "currentCategories": [
@@ -10886,6 +12039,17 @@
       ],
       "verdict": "slang",
       "basis": "kind=－ / era=2004年 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "ケミ",
+      "slug": "kemi",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2014年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -11083,6 +12247,17 @@
       "present": true
     },
     {
+      "word": "基本オーケー",
+      "slug": "kihonookee",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=－ / era=平成時代 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "キープ君",
       "slug": "kiipukun",
       "currentCategories": [
@@ -11101,6 +12276,17 @@
       ],
       "verdict": "slang",
       "basis": "buzz=n/a / status=定番 / first_seen=2015年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "鬼女",
+      "slug": "kijo",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=ネットスラング / era=平成時代 / source=zokugo-dict.com",
       "recommendation": "keep",
       "present": true
     },
@@ -11148,6 +12334,17 @@
       ],
       "verdict": "slang",
       "basis": "buzz=ちょい古 / status=定番 / first_seen=2024年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "きまい",
+      "slug": "kimai",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=若者言葉 / era=平成時代 / source=zokugo-dict.com",
       "recommendation": "keep",
       "present": true
     },
@@ -11242,6 +12439,17 @@
       "present": true
     },
     {
+      "word": "キムタコ",
+      "slug": "kimutako",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=若者言葉 / era=平成時代 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "記念配信",
       "slug": "kinenhaishin",
       "currentCategories": [
@@ -11265,6 +12473,17 @@
       "present": true
     },
     {
+      "word": "菌活",
+      "slug": "kinkatsu",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2014年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "緊急安全確保",
       "slug": "kinkyuuanzenkakuho",
       "currentCategories": [
@@ -11284,6 +12503,28 @@
       ],
       "verdict": "slang",
       "basis": "buzz=定番 / status=定番 / first_seen=2025年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "金融系",
+      "slug": "kinyuukei",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=若者言葉 / era=平成時代～ / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "キラー",
+      "slug": "kiraa",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=－ / era=平成時代 / source=zokugo-dict.com",
       "recommendation": "keep",
       "present": true
     },
@@ -11344,6 +12585,17 @@
       "present": true
     },
     {
+      "word": "キリ番",
+      "slug": "kiriban",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=若者言葉 / era=平成時代 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "キリン・KIRIN",
       "slug": "kirin",
       "currentCategories": [
@@ -11399,6 +12651,17 @@
       ],
       "verdict": "slang",
       "basis": "buzz=n/a / status=定番 / first_seen=2015年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "キショウザ",
+      "slug": "kishouza",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=若者言葉 / era=平成時代 / source=zokugo-dict.com",
       "recommendation": "keep",
       "present": true
     },
@@ -11507,6 +12770,17 @@
       "present": true
     },
     {
+      "word": "コギャル語",
+      "slug": "kogyarugo",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=若者言葉、コギャル語・ギャル関連 / era=平成時代 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "恋人未満",
       "slug": "koibito-miman",
       "currentCategories": [
@@ -11596,6 +12870,17 @@
       ],
       "verdict": "slang",
       "basis": "buzz=定番 / status=定番 / first_seen=2025年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "酷い",
+      "slug": "kokui",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=若者言葉 / era=平成時代 / source=zokugo-dict.com",
       "recommendation": "keep",
       "present": true
     },
@@ -11702,6 +12987,17 @@
       "present": true
     },
     {
+      "word": "コミュ強",
+      "slug": "komyukyou",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2014年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "コミュノ",
       "slug": "komyuno",
       "currentCategories": [
@@ -11721,6 +13017,18 @@
       ],
       "verdict": "slang",
       "basis": "kind=－ / era=2012年 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "こなれ感",
+      "slug": "konarekan",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2014年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -11793,6 +13101,17 @@
       "present": true
     },
     {
+      "word": "コーデ",
+      "slug": "koode",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=美容・ファッション用語、略語 / era=平成時代～ / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "コールドムーン",
       "slug": "koorudomuun",
       "currentCategories": [
@@ -11800,6 +13119,39 @@
       ],
       "verdict": "slang",
       "basis": "buzz=n/a / status=定番 / first_seen=2015年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "コピペ",
+      "slug": "kopipe",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=IT用語（スラング）・略語 / era=平成時代 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "コラ",
+      "slug": "kora",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=略語[2] / era=明治時代～[1]・平成時代～[2] / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "コラボ",
+      "slug": "korabo",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=略語 / era=平成時代 / source=zokugo-dict.com",
       "recommendation": "keep",
       "present": true
     },
@@ -11894,6 +13246,17 @@
       "present": true
     },
     {
+      "word": "コスパ",
+      "slug": "kosupa",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=若者言葉 / era=意味により異なる（いずれも平成～） / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "コスプレ",
       "slug": "kosupure",
       "currentCategories": [
@@ -11939,6 +13302,17 @@
       "present": true
     },
     {
+      "word": "コテハン",
+      "slug": "kotehan",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=ネットスラング / era=平成時代 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "ことよろ",
       "slug": "kotoyoro",
       "currentCategories": [
@@ -11958,6 +13332,18 @@
       ],
       "verdict": "slang",
       "basis": "kind=－ / era=1998年 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "固ツイ",
+      "slug": "kotsui",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2014年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -11998,6 +13384,17 @@
       "present": true
     },
     {
+      "word": "公園ジプシー",
+      "slug": "kouenjipushii",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=－ / era=平成時代～ / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "後発地震注意情報",
       "slug": "kouhatsujishinchuuijouhou",
       "currentCategories": [
@@ -12005,6 +13402,17 @@
       ],
       "verdict": "slang",
       "basis": "buzz=定番 / status=定番 / first_seen=2025年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "恒常",
+      "slug": "koujou",
+      "currentCategories": [
+        "sns"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2014年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -12063,6 +13471,18 @@
       ],
       "verdict": "slang",
       "basis": "buzz=n/a / status=定番 / first_seen=2016年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "公式が最大手",
+      "slug": "koushikigasaioote",
+      "currentCategories": [
+        "aizuchi",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2014年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -12262,6 +13682,17 @@
       "present": true
     },
     {
+      "word": "クリパ",
+      "slug": "kuripa",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=略語、若者言葉 / era=平成時代～ / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "クリスマス中止のお知らせ",
       "slug": "kurisumasuchuushinoshirase",
       "currentCategories": [
@@ -12304,6 +13735,28 @@
       ],
       "verdict": "slang",
       "basis": "buzz=n/a / status=定番 / first_seen=2026年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "踝",
+      "slug": "kurubushi",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=若者言葉、美容・ファッション用語 / era=平成時代 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "クルクル族",
+      "slug": "kurukuruzoku",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=若者言葉 / era=平成時代 / source=zokugo-dict.com",
       "recommendation": "keep",
       "present": true
     },
@@ -12448,6 +13901,17 @@
       "present": true
     },
     {
+      "word": "キャンギャル",
+      "slug": "kyangyaru",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=若者言葉 / era=平成時代 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "キャンプ飯",
       "slug": "kyanpumeshi",
       "currentCategories": [
@@ -12569,6 +14033,18 @@
       ],
       "verdict": "slang",
       "basis": "kind=若者言葉 / era=2005年 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "供給",
+      "slug": "kyoukyuu",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2014年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -12899,6 +14375,18 @@
       "present": true
     },
     {
+      "word": "マイルドヤンキー",
+      "slug": "mairudoyankii",
+      "currentCategories": [
+        "emotion",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2014年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "mytype",
       "slug": "maitaipu",
       "currentCategories": [
@@ -12964,6 +14452,17 @@
       ],
       "verdict": "slang",
       "basis": "buzz=n/a / status=死語 / first_seen=2015年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "マジレス",
+      "slug": "majiresu",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=若者言葉、ネットスラング / era=平成時代 / source=zokugo-dict.com",
       "recommendation": "keep",
       "present": true
     },
@@ -13114,6 +14613,17 @@
       "present": true
     },
     {
+      "word": "ママ友",
+      "slug": "mamatomo",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=－ / era=平成時代 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "マミる",
       "slug": "mamiru",
       "currentCategories": [
@@ -13133,6 +14643,17 @@
       ],
       "verdict": "slang",
       "basis": "buzz=n/a / status=定番 / first_seen=2016年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "マン喫・まん喫",
+      "slug": "mankitsu",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=若者言葉、略語 / era=平成時代 / source=zokugo-dict.com",
       "recommendation": "keep",
       "present": true
     },
@@ -13472,6 +14993,29 @@
       "present": true
     },
     {
+      "word": "マウント女子",
+      "slug": "mauntojoshi",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2014年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "マウントを取る",
+      "slug": "mauntootoru",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2014年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "マヨラー",
       "slug": "mayoraa",
       "currentCategories": [
@@ -13715,6 +15259,17 @@
       ],
       "verdict": "slang",
       "basis": "kind=－ / era=1980年 （1970年代） / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "メンヘラ",
+      "slug": "menhera",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=－ / era=平成時代～ / source=zokugo-dict.com",
       "recommendation": "keep",
       "present": true
     },
@@ -14067,6 +15622,17 @@
       "present": true
     },
     {
+      "word": "ミッキー",
+      "slug": "mikkii",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=若者言葉 / era=平成時代 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "耳がダンボ",
       "slug": "mimigadanbo",
       "currentCategories": [
@@ -14295,6 +15861,17 @@
       "present": true
     },
     {
+      "word": "モチケン",
+      "slug": "mochiken",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=若者言葉 / era=平成時代 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "モデ",
       "slug": "mode",
       "currentCategories": [
@@ -14489,6 +16066,17 @@
       "present": true
     },
     {
+      "word": "モテ期",
+      "slug": "moteki",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=－ / era=平成時代 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "もうええでしょう",
       "slug": "moueedeshou",
       "currentCategories": [
@@ -14591,6 +16179,17 @@
       "present": true
     },
     {
+      "word": "むりくり",
+      "slug": "murikuri",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=－ / era=平成時代～ / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "無理すぎる",
       "slug": "murisugiru",
       "currentCategories": [
@@ -14600,6 +16199,28 @@
       ],
       "verdict": "slang",
       "basis": "buzz=n/a / status=定番 / first_seen=2017年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "無視る",
+      "slug": "mushiru",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=若者言葉、略語 / era=平成時代 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "むっつり",
+      "slug": "muttsuri",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=若者言葉 / era=平成時代～ / source=zokugo-dict.com",
       "recommendation": "keep",
       "present": true
     },
@@ -14718,6 +16339,17 @@
       ],
       "verdict": "slang",
       "basis": "buzz=n/a / status=定番 / first_seen=2019年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "和ましい",
+      "slug": "nagomashii",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=－ / era=平成時代 / source=zokugo-dict.com",
       "recommendation": "keep",
       "present": true
     },
@@ -14956,6 +16588,17 @@
       "present": true
     },
     {
+      "word": "南岸低気圧",
+      "slug": "nanganteikiatsu",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2014年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "何わろてんねん",
       "slug": "nani-warotennen",
       "currentCategories": [
@@ -15071,6 +16714,17 @@
       "present": true
     },
     {
+      "word": "鳴りドン",
+      "slug": "naridon",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=－ / era=不明（平成時代～？） / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "成田破局",
       "slug": "naritahakyoku",
       "currentCategories": [
@@ -15089,6 +16743,40 @@
       ],
       "verdict": "slang",
       "basis": "kind=－ / era=1990年 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "なりヤン",
+      "slug": "nariyan",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=若者言葉 / era=平成時代 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "なろう系",
+      "slug": "naroukei",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2014年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "ナル",
+      "slug": "naru",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=若者言葉 / era=平成時代 / source=zokugo-dict.com",
       "recommendation": "keep",
       "present": true
     },
@@ -15208,6 +16896,17 @@
       "present": true
     },
     {
+      "word": "ナヨい",
+      "slug": "nayoi",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=若者言葉 / era=平成時代 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "謎本",
       "slug": "nazobon",
       "currentCategories": [
@@ -15263,6 +16962,17 @@
       "present": true
     },
     {
+      "word": "ねぼる",
+      "slug": "neboru",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=若者言葉 / era=平成時代 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "熱中症警戒アラート",
       "slug": "necchuushoukeikaiaraato",
       "currentCategories": [
@@ -15296,6 +17006,18 @@
       "present": true
     },
     {
+      "word": "ネフレ",
+      "slug": "nefure",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=若者言葉、ネットスラング、略語 / era=平成時代 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "ネガティブルー",
       "slug": "negatiburuu",
       "currentCategories": [
@@ -15307,6 +17029,17 @@
       "present": true
     },
     {
+      "word": "ネカフェ",
+      "slug": "nekafe",
+      "currentCategories": [
+        "sns"
+      ],
+      "verdict": "slang",
+      "basis": "kind=若者言葉・略語 / era=平成時代 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "ネカマ",
       "slug": "nekama",
       "currentCategories": [
@@ -15314,6 +17047,18 @@
       ],
       "verdict": "slang",
       "basis": "kind=若者言葉・合成語、ネットスラング、略語 / era=1998年 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "ネキ",
+      "slug": "neki",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2014年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -15458,6 +17203,17 @@
       "present": true
     },
     {
+      "word": "ネタバレ",
+      "slug": "netabare",
+      "currentCategories": [
+        "sns"
+      ],
+      "verdict": "slang",
+      "basis": "kind=－ / era=平成時代 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "寝飛ばす",
       "slug": "netobasu",
       "currentCategories": [
@@ -15477,6 +17233,29 @@
       ],
       "verdict": "slang",
       "basis": "buzz=n/a / status=定番 / first_seen=2016年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "ネトゲ",
+      "slug": "netoge",
+      "currentCategories": [
+        "sns"
+      ],
+      "verdict": "slang",
+      "basis": "kind=ネットスラング、略語 / era=平成時代 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "ネトモ",
+      "slug": "netomo",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=若者言葉 / era=平成時代 / source=zokugo-dict.com",
       "recommendation": "keep",
       "present": true
     },
@@ -15569,6 +17348,17 @@
       ],
       "verdict": "slang",
       "basis": "buzz=毎日見る / status=定番 / first_seen=2026 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "ニーソ",
+      "slug": "niiso",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=美容・ファッション用語、コギャル語・ギャル関連、略語 / era=平成時代 / source=zokugo-dict.com",
       "recommendation": "keep",
       "present": true
     },
@@ -15821,6 +17611,17 @@
       "present": true
     },
     {
+      "word": "飲みサー",
+      "slug": "nomisaa",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=略語、若者言葉 / era=平成時代 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "ノンデリ",
       "slug": "nonderi",
       "currentCategories": [
@@ -15886,6 +17687,28 @@
       ],
       "verdict": "slang",
       "basis": "kind=若者言葉 / era=1995年 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "野良",
+      "slug": "nora",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=若者言葉 / era=平成時代 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "ノリスケ",
+      "slug": "norisuke",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=若者言葉 / era=平成時代 / source=zokugo-dict.com",
       "recommendation": "keep",
       "present": true
     },
@@ -15962,6 +17785,17 @@
       "present": true
     },
     {
+      "word": "抜け感",
+      "slug": "nukekan",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2014年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "沼",
       "slug": "numa",
       "currentCategories": [
@@ -16027,6 +17861,17 @@
       ],
       "verdict": "slang",
       "basis": "buzz=n/a / status=定番 / first_seen=2020年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "濡れ落ち葉離婚",
+      "slug": "nureochibarikon",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=－ / era=平成時代 / source=zokugo-dict.com",
       "recommendation": "keep",
       "present": true
     },
@@ -16580,6 +18425,17 @@
       "present": true
     },
     {
+      "word": "お持ち帰り",
+      "slug": "omochikaeri",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=－ / era=平成時代 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "おな中・オナ中・同中",
       "slug": "onachuu",
       "currentCategories": [
@@ -16705,6 +18561,29 @@
       "present": true
     },
     {
+      "word": "鬼LINE",
+      "slug": "onirain",
+      "currentCategories": [
+        "sns"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2014年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "鬼リピ",
+      "slug": "oniripi",
+      "currentCategories": [
+        "sns",
+        "aizuchi"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2014年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "鬼詰め",
       "slug": "onizume",
       "currentCategories": [
@@ -16747,6 +18626,17 @@
       ],
       "verdict": "slang",
       "basis": "kind=美容・ファッション用語 / era=1996年 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "オーバーニー",
+      "slug": "oobaanii",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=美容・ファッション用語、略語 / era=平成時代 / source=zokugo-dict.com",
       "recommendation": "keep",
       "present": true
     },
@@ -16808,6 +18698,17 @@
       "present": true
     },
     {
+      "word": "オールマーク",
+      "slug": "oorumaaku",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=和製英語・略語 / era=平成時代 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "大迫半端ないって",
       "slug": "oosakohanpanaitte",
       "currentCategories": [
@@ -16863,6 +18764,17 @@
       "present": true
     },
     {
+      "word": "折電",
+      "slug": "oriden",
+      "currentCategories": [
+        "aizuchi"
+      ],
+      "verdict": "slang",
+      "basis": "kind=若者言葉 / era=平成時代 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "オリ画",
       "slug": "origa",
       "currentCategories": [
@@ -16870,6 +18782,28 @@
       ],
       "verdict": "slang",
       "basis": "kind=若者言葉、IT用語（スラング）、略語 / era=2005年 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "オリキ",
+      "slug": "oriki",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=若者言葉 / era=平成時代～ / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "オリ婚・オ離婚",
+      "slug": "orikon",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=－ / era=平成時代 / source=zokugo-dict.com",
       "recommendation": "keep",
       "present": true
     },
@@ -16892,6 +18826,17 @@
       ],
       "verdict": "slang",
       "basis": "buzz=毎日見る / status=定番 / first_seen=2020 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "オルカラ",
+      "slug": "orukara",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=若者言葉 / era=平成時代 / source=zokugo-dict.com",
       "recommendation": "keep",
       "present": true
     },
@@ -17109,6 +19054,17 @@
       ],
       "verdict": "slang",
       "basis": "buzz=n/a / status=定番 / first_seen=2019年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "推し増し",
+      "slug": "oshimashi",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2014年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -17608,6 +19564,17 @@
       "present": true
     },
     {
+      "word": "親ブロック",
+      "slug": "oyaburokku",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2014年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "親ガチャ",
       "slug": "oyagacha",
       "currentCategories": [
@@ -17650,6 +19617,17 @@
       ],
       "verdict": "slang",
       "basis": "kind=－ / era=2000年 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "オヤ汁",
+      "slug": "oyajiru",
+      "currentCategories": [
+        "emotion"
+      ],
+      "verdict": "slang",
+      "basis": "kind=若者言葉 / era=平成時代 / source=zokugo-dict.com",
       "recommendation": "keep",
       "present": true
     },
@@ -17957,6 +19935,28 @@
       "present": true
     },
     {
+      "word": "パタハラ",
+      "slug": "patahara",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2014年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "パッツン",
+      "slug": "pattsun",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=若者言葉、美容・ファッション用語 / era=平成時代 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "パワーワード",
       "slug": "pawaawaado",
       "currentCategories": [
@@ -18034,6 +20034,17 @@
       ],
       "verdict": "slang",
       "basis": "buzz=n/a / status=定番 / first_seen=2016年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "ペラ",
+      "slug": "pera",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=若者言葉 / era=平成時代 / source=zokugo-dict.com",
       "recommendation": "keep",
       "present": true
     },
@@ -18181,6 +20192,17 @@
       ],
       "verdict": "slang",
       "basis": "kind=－ / era=1995年 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "ポチる",
+      "slug": "pochiru",
+      "currentCategories": [
+        "sns"
+      ],
+      "verdict": "slang",
+      "basis": "kind=ネットスラング / era=平成時代 / source=zokugo-dict.com",
       "recommendation": "keep",
       "present": true
     },
@@ -18448,6 +20470,30 @@
       "present": true
     },
     {
+      "word": "ラブ傘・ラブラブ傘",
+      "slug": "rabukasa",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=若者言葉 / era=平成時代 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "ラブメール・ラブメ",
+      "slug": "rabumeeru",
+      "currentCategories": [
+        "sns",
+        "emotion",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=若者言葉 / era=平成時代 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "ラブタイプ診断",
       "slug": "rabutaipushindan",
       "currentCategories": [
@@ -18457,6 +20503,28 @@
       ],
       "verdict": "slang",
       "basis": "buzz=n/a / status=旬 / first_seen=2025年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "ラチる・拉致る",
+      "slug": "rachiru",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=若者言葉 / era=平成時代 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "ラ・フランス",
+      "slug": "rafuransu",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=若者言葉 / era=平成時代 / source=zokugo-dict.com",
       "recommendation": "keep",
       "present": true
     },
@@ -18689,6 +20757,17 @@
       "present": true
     },
     {
+      "word": "レジェンド",
+      "slug": "rejendo",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2014年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "恋愛画",
       "slug": "renaiga",
       "currentCategories": [
@@ -18779,6 +20858,17 @@
       "present": true
     },
     {
+      "word": "リアカレ・リアカノ",
+      "slug": "riakare",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=－ / era=平成時代 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "リアコ",
       "slug": "riako",
       "currentCategories": [
@@ -18797,6 +20887,29 @@
       ],
       "verdict": "slang",
       "basis": "buzz=n/a / status=定番 / first_seen=2021年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "リアタイ",
+      "slug": "riatai",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2014年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "リア友",
+      "slug": "riatomo",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=ネットスラング、略語 / era=平成時代 / source=zokugo-dict.com",
       "recommendation": "keep",
       "present": true
     },
@@ -18994,6 +21107,17 @@
       ],
       "verdict": "slang",
       "basis": "kind=略語 / era=1996年 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "リスケ",
+      "slug": "risuke",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=ビジネス用語、カタカナ英語 / era=平成時代 / source=zokugo-dict.com",
       "recommendation": "keep",
       "present": true
     },
@@ -19415,6 +21539,19 @@
       "present": true
     },
     {
+      "word": "サブチャン",
+      "slug": "sabuchan",
+      "currentCategories": [
+        "sns",
+        "emotion",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2014年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "サブスク",
       "slug": "sabusuku",
       "currentCategories": [
@@ -19479,6 +21616,17 @@
       ],
       "verdict": "slang",
       "basis": "buzz=n/a / status=定番 / first_seen=2016年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "最&高",
+      "slug": "saiandokou",
+      "currentCategories": [
+        "sns"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2014年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -19615,6 +21763,17 @@
       "present": true
     },
     {
+      "word": "サクる",
+      "slug": "sakuru",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=若者言葉、略語 / era=平成時代～ / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "サマータイム",
       "slug": "samaataimu",
       "currentCategories": [
@@ -19645,6 +21804,18 @@
       ],
       "verdict": "slang",
       "basis": "buzz=n/a / status=定番 / first_seen=2019年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "サムネ詐欺",
+      "slug": "samunesagi",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2014年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -19780,6 +21951,18 @@
       ],
       "verdict": "slang",
       "basis": "buzz=n/a / status=定番 / first_seen=2016年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "サ終",
+      "slug": "sashuu",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2014年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -20015,6 +22198,17 @@
       "present": true
     },
     {
+      "word": "線状降水帯",
+      "slug": "senjoukousuitai",
+      "currentCategories": [
+        "aizuchi"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2014年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "繊細さん",
       "slug": "sensaisan",
       "currentCategories": [
@@ -20176,6 +22370,18 @@
       ],
       "verdict": "slang",
       "basis": "buzz=定番 / status=定番 / first_seen=2021年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "セルカ",
+      "slug": "seruka",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2014年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -20384,6 +22590,41 @@
       "present": true
     },
     {
+      "word": "渋谷ハロウィン",
+      "slug": "shibuyaharowin",
+      "currentCategories": [
+        "aizuchi",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2014年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "シチュボ",
+      "slug": "shichubo",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2014年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "シドい",
+      "slug": "shidoi",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=若者言葉 / era=平成時代 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "しがみつき社員",
       "slug": "shigamitsukishain",
       "currentCategories": [
@@ -20502,6 +22743,17 @@
       "present": true
     },
     {
+      "word": "シカッティング",
+      "slug": "shikattingu",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=若者言葉、和製英語 / era=平成時代 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "式場離婚",
       "slug": "shikijou-rikon",
       "currentCategories": [
@@ -20597,6 +22849,17 @@
       "present": true
     },
     {
+      "word": "シネコン",
+      "slug": "shinekon",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=略語 / era=平成時代 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "親フレ",
       "slug": "shinfure",
       "currentCategories": [
@@ -20606,6 +22869,17 @@
       ],
       "verdict": "slang",
       "basis": "buzz=n/a / status=定番 / first_seen=2019年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "シングルベル",
+      "slug": "shinguruberu",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=和製英語、若者言葉 / era=平成時代～ / source=zokugo-dict.com",
       "recommendation": "keep",
       "present": true
     },
@@ -20703,6 +22977,19 @@
       "present": true
     },
     {
+      "word": "塩対応",
+      "slug": "shiotaiou",
+      "currentCategories": [
+        "sns",
+        "emotion",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2014年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "知らんけど",
       "slug": "shirankedo",
       "currentCategories": [
@@ -20792,6 +23079,17 @@
       ],
       "verdict": "slang",
       "basis": "buzz=n/a / status=定番 / first_seen=2015年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "下から目線",
+      "slug": "shitakaramesen",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=－ / era=平成～ / source=zokugo-dict.com",
       "recommendation": "keep",
       "present": true
     },
@@ -21107,6 +23405,17 @@
       ],
       "verdict": "slang",
       "basis": "buzz=n/a / status=定番 / first_seen=2020年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "集団的自衛権",
+      "slug": "shuudantekijieiken",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=死語 / first_seen=2014年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -21534,6 +23843,17 @@
       "present": true
     },
     {
+      "word": "素話",
+      "slug": "subana",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=若者言葉 / era=平成時代 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "スッチー",
       "slug": "succhii",
       "currentCategories": [
@@ -21648,6 +23968,18 @@
       "present": true
     },
     {
+      "word": "好きバレ",
+      "slug": "sukibare",
+      "currentCategories": [
+        "emotion",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2014年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "スキマバイト",
       "slug": "sukimabaito",
       "currentCategories": [
@@ -21716,6 +24048,19 @@
       ],
       "verdict": "slang",
       "basis": "buzz=n/a / status=定番 / first_seen=2015年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "スクイーズ",
+      "slug": "sukuiizu",
+      "currentCategories": [
+        "sns",
+        "emotion",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2014年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -21800,6 +24145,17 @@
       ],
       "verdict": "slang",
       "basis": "buzz=n/a / status=定番 / first_seen=2024年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "スネーク",
+      "slug": "suneeku",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=インターネットスラング / era=平成時代 / source=zokugo-dict.com",
       "recommendation": "keep",
       "present": true
     },
@@ -22068,6 +24424,17 @@
       "present": true
     },
     {
+      "word": "スルー",
+      "slug": "suruu",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=若者言葉 / era=平成時代 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "寿司テロ",
       "slug": "sushitero",
       "currentCategories": [
@@ -22184,6 +24551,17 @@
       "present": true
     },
     {
+      "word": "ストミュー",
+      "slug": "sutomyuu",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=若者言葉、略語 / era=平成時代 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "ストーカー妻",
       "slug": "sutookaa-tsuma",
       "currentCategories": [
@@ -22263,6 +24641,28 @@
       ],
       "verdict": "slang",
       "basis": "buzz=毎日見る / status=定番 / first_seen=2022年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "スーパーコンパニオン",
+      "slug": "suupaakonpanion",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=和製英語（？） / era=平成時代～ / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "スーパー銭湯",
+      "slug": "suupaasentou",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=－ / era=平成時代～ / source=zokugo-dict.com",
       "recommendation": "keep",
       "present": true
     },
@@ -22364,6 +24764,18 @@
       ],
       "verdict": "slang",
       "basis": "source=mdpr.jp / first_seen=2026年 / pos=名詞 / tags=SNS",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "タグ付け",
+      "slug": "taguzuke",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2014年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -22599,6 +25011,17 @@
       "present": true
     },
     {
+      "word": "魂",
+      "slug": "tamashii",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=ジャニーズ用語 / era=平成時代 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "タムる",
       "slug": "tamuru",
       "currentCategories": [
@@ -22606,6 +25029,17 @@
       ],
       "verdict": "slang",
       "basis": "kind=若者言葉 / era=2002年 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "単チラ",
+      "slug": "tanchira",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=TV・ラジオ・出版関連の用語、略語 / era=平成時代 / source=zokugo-dict.com",
       "recommendation": "keep",
       "present": true
     },
@@ -22630,6 +25064,17 @@
       ],
       "verdict": "slang",
       "basis": "buzz=n/a / status=定番 / first_seen=2020年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "タンパ",
+      "slug": "tanpa",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=略語 / era=平成時代 / source=zokugo-dict.com",
       "recommendation": "keep",
       "present": true
     },
@@ -22827,6 +25272,28 @@
       "present": true
     },
     {
+      "word": "定価譲渡",
+      "slug": "teikajouto",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2014年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "定期",
+      "slug": "teiki",
+      "currentCategories": [
+        "sns"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2014年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "丁寧な暮らし",
       "slug": "teineinakurashi",
       "currentCategories": [
@@ -22834,6 +25301,17 @@
       ],
       "verdict": "slang",
       "basis": "buzz=n/a / status=定番 / first_seen=2015年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "てか",
+      "slug": "teka",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=若者言葉 / era=平成時代 / source=zokugo-dict.com",
       "recommendation": "keep",
       "present": true
     },
@@ -22847,6 +25325,28 @@
       ],
       "verdict": "slang",
       "basis": "buzz=n/a / status=定番 / first_seen=2024年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "テクい",
+      "slug": "tekui",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=若者言葉 / era=平成時代 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "テクる",
+      "slug": "tekuru",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=若者言葉 / era=平成時代 / source=zokugo-dict.com",
       "recommendation": "keep",
       "present": true
     },
@@ -22939,6 +25439,17 @@
       ],
       "verdict": "slang",
       "basis": "buzz=n/a / status=定番 / first_seen=2026年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "テンパる",
+      "slug": "tenparu",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=若者言葉 / era=平成時代 / source=zokugo-dict.com",
       "recommendation": "keep",
       "present": true
     },
@@ -23208,6 +25719,17 @@
       "present": true
     },
     {
+      "word": "トレンディドラマ",
+      "slug": "torendidorama",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=TV・ラジオ・出版関連の用語 / era=平成時代～ / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "トリビア",
       "slug": "toribia",
       "currentCategories": [
@@ -23252,6 +25774,17 @@
       ],
       "verdict": "slang",
       "basis": "buzz=毎日見る / status=定番 / first_seen=2021年頃 / pos=動詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "凸る",
+      "slug": "totsuru",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=若者言葉 / era=平成時代 / source=zokugo-dict.com",
       "recommendation": "keep",
       "present": true
     },
@@ -23397,6 +25930,20 @@
       "present": true
     },
     {
+      "word": "繋がりたい",
+      "slug": "tsunagaritai",
+      "currentCategories": [
+        "sns",
+        "emotion",
+        "aizuchi",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2014年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "ツンデレ",
       "slug": "tsundere",
       "currentCategories": [
@@ -23437,6 +25984,18 @@
       ],
       "verdict": "slang",
       "basis": "buzz=n/a / status=定番 / first_seen=2016年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "釣りサムネ",
+      "slug": "tsurisamune",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2014年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -23700,6 +26259,17 @@
       "present": true
     },
     {
+      "word": "運極",
+      "slug": "unkyoku",
+      "currentCategories": [
+        "sns"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2014年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "うおw",
       "slug": "uow",
       "currentCategories": [
@@ -23763,6 +26333,17 @@
       ],
       "verdict": "slang",
       "basis": "buzz=定番 / status=定番 / first_seen=2024年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "裏オリキ",
+      "slug": "uraoriki",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=若者言葉 / era=平成時代～ / source=zokugo-dict.com",
       "recommendation": "keep",
       "present": true
     },
@@ -24000,6 +26581,17 @@
       "present": true
     },
     {
+      "word": "ヴィトラー",
+      "slug": "vitoraa",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=美容・ファッション用語 / era=平成時代 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "ワーケーション",
       "slug": "waakeeshon",
       "currentCategories": [
@@ -24054,6 +26646,18 @@
       ],
       "verdict": "slang",
       "basis": "kind=若者言葉 / era=1985年 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "ワイら",
+      "slug": "waira",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2014年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -24197,6 +26801,18 @@
       "present": true
     },
     {
+      "word": "ワンオペ",
+      "slug": "wanope",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2014年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "ワンレンブス",
       "slug": "wanrenbusu",
       "currentCategories": [
@@ -24215,6 +26831,18 @@
       ],
       "verdict": "slang",
       "basis": "buzz=n/a / status=定番 / first_seen=2017年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "わら",
+      "slug": "wara",
+      "currentCategories": [
+        "sns",
+        "emotion"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2014年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -24402,6 +27030,17 @@
       "present": true
     },
     {
+      "word": "ヤフる",
+      "slug": "yafuru",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=ネットスラング / era=平成時代 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "ヤギ男",
       "slug": "yagio",
       "currentCategories": [
@@ -24431,6 +27070,17 @@
       ],
       "verdict": "slang",
       "basis": "kind=不良・ヤクザ用語 / era=1989年 [2] / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "焼き場",
+      "slug": "yakiba",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=－ / era=平成時代 / source=zokugo-dict.com",
       "recommendation": "keep",
       "present": true
     },
@@ -24498,6 +27148,19 @@
       ],
       "verdict": "slang",
       "basis": "buzz=毎日見る / status=定番 / first_seen=2025 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "病み垢",
+      "slug": "yamiaka",
+      "currentCategories": [
+        "sns",
+        "emotion",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2014年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },
@@ -24604,6 +27267,17 @@
       "present": true
     },
     {
+      "word": "ヤニる・脂る",
+      "slug": "yaniru",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=－ / era=平成時代 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "ヤンキー座り",
       "slug": "yanki-suwari",
       "currentCategories": [
@@ -24637,6 +27311,17 @@
       "present": true
     },
     {
+      "word": "ヤンサラ",
+      "slug": "yansara",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=若者言葉 / era=平成時代 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "ヤン車",
       "slug": "yansha",
       "currentCategories": [
@@ -24655,6 +27340,17 @@
       ],
       "verdict": "slang",
       "basis": "kind=カタカナ英語 / era=1984年 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "ヤラカシ",
+      "slug": "yarakashi",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=若者言葉 / era=平成時代～ / source=zokugo-dict.com",
       "recommendation": "keep",
       "present": true
     },
@@ -24727,6 +27423,17 @@
       "present": true
     },
     {
+      "word": "ヤリサー",
+      "slug": "yarisaa",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=若者言葉 / era=平成時代 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "ヤル",
       "slug": "yaru",
       "currentCategories": [
@@ -24747,6 +27454,17 @@
       ],
       "verdict": "slang",
       "basis": "buzz=n/a / status=定番 / first_seen=2016年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "香具師",
+      "slug": "yashi",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=若者言葉 / era=平成時代 / source=zokugo-dict.com",
       "recommendation": "keep",
       "present": true
     },
@@ -24856,6 +27574,29 @@
       "present": true
     },
     {
+      "word": "横レス",
+      "slug": "yokoresu",
+      "currentCategories": [
+        "sns",
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=若者言葉、ネットスラング / era=平成時代 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "嫁",
+      "slug": "yome",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=若者言葉 / era=平成時代 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "4年ぶり",
       "slug": "yonenburi",
       "currentCategories": [
@@ -24932,6 +27673,17 @@
       ],
       "verdict": "slang",
       "basis": "buzz=n/a / status=定番 / first_seen=2017年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "良さそ気",
+      "slug": "yosasoge",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=若者言葉 / era=平成時代 / source=zokugo-dict.com",
       "recommendation": "keep",
       "present": true
     },
@@ -25111,6 +27863,17 @@
       "present": true
     },
     {
+      "word": "郵便ポスト",
+      "slug": "yuubinposuto",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=若者言葉 / era=平成時代 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "YouTuber",
       "slug": "yuuchuubaa",
       "currentCategories": [
@@ -25186,6 +27949,28 @@
       ],
       "verdict": "slang",
       "basis": "buzz=n/a / status=定番 / first_seen=2020年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "雑魚い",
+      "slug": "zakoi",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=－ / era=平成時代 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "雑魚る",
+      "slug": "zakoru",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=－ / era=平成時代 / source=zokugo-dict.com",
       "recommendation": "keep",
       "present": true
     },
@@ -25336,6 +28121,17 @@
       "present": true
     },
     {
+      "word": "全クリ",
+      "slug": "zenkuri",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "kind=略語、若者言葉 / era=平成時代 / source=zokugo-dict.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
       "word": "ゼンリー",
       "slug": "zenrii",
       "currentCategories": [
@@ -25366,6 +28162,17 @@
       ],
       "verdict": "slang",
       "basis": "buzz=n/a / status=定番 / first_seen=2020年頃 / pos=名詞 / source=haradaeigo.com",
+      "recommendation": "keep",
+      "present": true
+    },
+    {
+      "word": "絶食系",
+      "slug": "zesshokukei",
+      "currentCategories": [
+        "relation"
+      ],
+      "verdict": "slang",
+      "basis": "buzz=n/a / status=定番 / first_seen=2014年頃 / pos=名詞 / source=haradaeigo.com",
       "recommendation": "keep",
       "present": true
     },

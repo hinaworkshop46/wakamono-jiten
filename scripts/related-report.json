@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-11T14:29:40.268Z",
-  "totalWords": 2201,
-  "totalEdges": 6603,
+  "generatedAt": "2026-12-11T14:34:44.615Z",
+  "totalWords": 2451,
+  "totalEdges": 7353,
   "maxIndegree": 8,
   "maxTarget": "hisukoubun",
   "topTargets": [
@@ -87,11 +87,11 @@
     }
   ],
   "byWordCount": {
-    "3": 2201
+    "3": 2451
   },
   "pickedKind": {
-    "semantic": 1818,
-    "era": 4782,
+    "semantic": 1915,
+    "era": 5435,
     "category": 3,
     "any": 0
   },
