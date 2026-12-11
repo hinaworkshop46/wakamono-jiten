@@ -1,0 +1,52 @@
+---
+import '../styles/global.css';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import JsonLd from '../components/JsonLd.astro';
+import { absoluteUrl, withBase, SITE_NAME, SITE_TAGLINE } from '../lib/site.js';
+
+const {
+  title,
+  description = SITE_TAGLINE,
+  canonicalPath,
+  current = '',
+  robots = 'index, follow',
+  ogType = 'website',
+  jsonLd = [],
+} = Astro.props;
+
+const canonical = canonicalPath ? absoluteUrl(canonicalPath) : null;
+---
+
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <meta name="robots" content={robots} />
+    {canonical && <link rel="canonical" href={canonical} />}
+    <link rel="icon" href={withBase('/favicon.svg')} type="image/svg+xml" />
+    <meta name="theme-color" content="#fbfaf7" />
+    <meta name="generator" content={Astro.generator} />
+
+    <meta property="og:type" content={ogType} />
+    <meta property="og:site_name" content={SITE_NAME} />
+    <meta property="og:locale" content="zh_CN" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    {canonical && <meta property="og:url" content={canonical} />}
+    <meta name="twitter:card" content="summary" />
+
+    {jsonLd.map((item) => <JsonLd data={item} />)}
+  </head>
+  <body>
+    <a class="skip-link" href="#main">跳到正文</a>
+    <Header current={current} />
+    <main id="main" class="container">
+      <slot />
+    </main>
+    <Footer />
+  </body>
+</html>

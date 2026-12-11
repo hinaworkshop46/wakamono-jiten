@@ -1,0 +1,29 @@
+---
+import { withBase, SITE_NAME, SITE_NAME_ZH } from '../lib/site.js';
+
+const { current = '' } = Astro.props;
+
+const links = [
+  { key: 'home', label: '首页', href: withBase('/') },
+  { key: '2026', label: '2026', href: withBase('/2026/') },
+  { key: 'category', label: '分类', href: withBase('/#categories') },
+  { key: 'about', label: 'About', href: withBase('/about/') },
+];
+---
+
+<header class="site-header">
+  <div class="container">
+    <a class="brand" href={withBase('/')}>
+      <span class="brand-name" lang="ja">{SITE_NAME}</span>
+      <span class="brand-zh">{SITE_NAME_ZH}</span>
+    </a>
+    <nav class="site-nav" aria-label="主导航">
+      {links.map((link) => (
+        <a
+          href={link.href}
+          aria-current={current === link.key ? 'page' : undefined}
+        >{link.label}</a>
+      ))}
+    </nav>
+  </div>
+</header>

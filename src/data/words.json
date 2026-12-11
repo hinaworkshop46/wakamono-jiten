@@ -1,0 +1,1308 @@
+[
+  {
+    "slug": "dopagaki",
+    "word": "ドパガキ",
+    "kana": "どぱがき",
+    "romaji": "dopagaki",
+    "pos": "名詞",
+    "categories": [
+      "sns"
+    ],
+    "meaning_zh": "「ドーパミン中毒のガキ」的缩写。指习惯了短视频、手游这类即时刺激，对需要慢慢来的事静不下心的年轻人；也常被大人拿来调侃自己。",
+    "meaning_ja": "ドーパミン中毒のガキの略。手軽に刺激を得られるコンテンツに夢中になり、より強い刺激を求めてしまう若年層を揶揄する言葉。",
+    "zh_equivalent": "多巴胺小鬼 / 刷视频上瘾的人",
+    "nuance": "说别人是揶揄，自称是自嘲，两种都常见。2025 年末在 X 上扩散，2026 年入选モデルプレス流行語大賞。不算脏话，但当面说对方「ガキ」仍然带刺。",
+    "examples": [
+      {
+        "ja": "俺、完全にドパガキだわ。気づいたら3時間ショート動画見てた。",
+        "zh": "我完全是多巴胺小鬼了，回过神来已经刷了三小时短视频。"
+      },
+      {
+        "ja": "動画を2倍速で見るの、ドパガキの典型らしいよ。",
+        "zh": "据说开 2 倍速看视频，就是多巴胺小鬼的典型特征。"
+      }
+    ],
+    "first_seen": "2025年頃",
+    "sources": [
+      {
+        "title": "モデルプレス流行語大賞2026（全30語）",
+        "url": "https://mdpr.jp/news/detail/4882097"
+      }
+    ],
+    "related": [
+      "chappie",
+      "bazuru",
+      "meroi"
+    ],
+    "tags": [
+      "2026",
+      "SNS",
+      "自嘲"
+    ]
+  },
+  {
+    "slug": "frenemy",
+    "word": "フレネミー",
+    "kana": "ふれねみー",
+    "romaji": "furenemii",
+    "pos": "名詞",
+    "categories": [
+      "sns",
+      "relation"
+    ],
+    "meaning_zh": "friend（朋友）＋enemy（敌人）的造词，指表面上像朋友、实际把你当对手或在背后使坏的人。",
+    "meaning_ja": "友だちのふりをした敵。「フレンド」と「エネミー」を組み合わせた造語。",
+    "zh_equivalent": "塑料姐妹 / 表面朋友",
+    "nuance": "用来形容学校、职场里那种「相处很客气但总让你不舒服」的关系。当面说等于撕破脸。2026 年上半期起在 SNS 扩散，入选年度流行語大賞。",
+    "examples": [
+      {
+        "ja": "あの子、めっちゃフレネミーじゃん。",
+        "zh": "那人不就是典型的塑料姐妹吗。"
+      },
+      {
+        "ja": "フレネミーに気づいてから、人間関係の見え方が変わった。",
+        "zh": "意识到身边有塑料朋友之后，我看人际关系的方式都变了。"
+      }
+    ],
+    "first_seen": "2026年",
+    "sources": [
+      {
+        "title": "モデルプレス流行語大賞2026（全30語）",
+        "url": "https://mdpr.jp/news/detail/4882097"
+      }
+    ],
+    "related": [
+      "sukinahitofilter",
+      "maunto"
+    ],
+    "tags": [
+      "2026",
+      "人間関係"
+    ]
+  },
+  {
+    "slug": "metsu",
+    "word": "〇〇で滅",
+    "kana": "めつ",
+    "romaji": "metsu",
+    "pos": "感情表現（造語）",
+    "categories": [
+      "emotion"
+    ],
+    "meaning_zh": "把「滅」当成「死」的替代词，表示喜欢或感动到极点、自己像要消失了。来源是 M!LK 的歌曲「好きすぎて滅！」，2026 年经电视和 SNS 扩散到各年龄层。",
+    "meaning_ja": "好きが限界を超えて自分が消えそうな状態。M!LKの楽曲「好きすぎて滅！」から広がった。",
+    "zh_equivalent": "喜欢到原地升天",
+    "nuance": "旬の感情语，粉丝语境里最自然；成年人硬用会显得刻意，正式场合不用。",
+    "examples": [
+      {
+        "ja": "新衣装が好きすぎて滅。",
+        "zh": "新服装我太喜欢了，喜欢到要原地升天。"
+      },
+      {
+        "ja": "その曲、聴くたびに滅する。",
+        "zh": "那首歌我每次听都要原地升天。"
+      }
+    ],
+    "first_seen": "2026年",
+    "sources": [
+      {
+        "title": "モデルプレス流行語大賞2026（全30語）",
+        "url": "https://mdpr.jp/news/detail/4882097"
+      }
+    ],
+    "related": [
+      "gyun",
+      "meroi",
+      "toutoi"
+    ],
+    "tags": [
+      "2026",
+      "感情語"
+    ]
+  },
+  {
+    "slug": "gyun",
+    "word": "ギュン",
+    "kana": "ぎゅん",
+    "romaji": "gyun",
+    "pos": "擬音語",
+    "categories": [
+      "emotion"
+    ],
+    "meaning_zh": "「キュン」的强化版，形容心脏被猛地攥住一样的强烈心动。浊音让力度更重，2025 年下半年开始扩散，2026 年取代「キュンです」成为当红心动词。",
+    "meaning_ja": "キュンを超えて心臓をつかまれるほどのときめき。キュンの濁音強化版。",
+    "zh_equivalent": "心动暴击 / 心脏被攥了一下",
+    "nuance": "多用于推し活和恋爱话题，比「キュン」更重、更夸张；对普通同事的善意说「ギュン」会有点过。",
+    "examples": [
+      {
+        "ja": "伏し目の写真でギュンきた。",
+        "zh": "那张低着眼的照片，直接心动暴击。"
+      }
+    ],
+    "first_seen": "2025年後半",
+    "sources": [
+      {
+        "title": "若者言葉一覧2026（若者の研究所）",
+        "url": "https://lab.weiden-haus.com/column/wakamono-kotoba-2026/"
+      }
+    ],
+    "related": [
+      "meroi",
+      "metsu",
+      "biju"
+    ],
+    "tags": [
+      "2026",
+      "ときめき"
+    ]
+  },
+  {
+    "slug": "meroi",
+    "word": "メロい",
+    "kana": "めろい",
+    "romaji": "meroi",
+    "pos": "形容詞",
+    "categories": [
+      "emotion"
+    ],
+    "meaning_zh": "「メロメロ」（被迷得神魂颠倒）的形容词化，形容某人或某物有魅力到让人着迷，不分男女。",
+    "meaning_ja": "メロメロになるほど魅力的。",
+    "zh_equivalent": "好嗑 / 甜到化 / 太有魅力了",
+    "nuance": "推し、恋人、宠物都能用；说自己对某物「メロい」很自然，对上司用不合适。2026 年渋谷トレンドリサーチ调查里位列年轻人流行语第一。",
+    "examples": [
+      {
+        "ja": "新曲のダンス、メロすぎた。",
+        "zh": "新歌的舞蹈，太有魅力了。"
+      }
+    ],
+    "first_seen": "2023年頃",
+    "sources": [
+      {
+        "title": "若者言葉一覧2026（若者の研究所）",
+        "url": "https://lab.weiden-haus.com/column/wakamono-kotoba-2026/"
+      },
+      {
+        "title": "若者言葉一覧2026（ジャンル別）",
+        "url": "https://lab.weiden-haus.com/column/wakamono-kotoba-list-2026/"
+      }
+    ],
+    "related": [
+      "gyun",
+      "biju",
+      "metsu"
+    ],
+    "tags": [
+      "2026",
+      "推し活"
+    ]
+  },
+  {
+    "slug": "biju",
+    "word": "ビジュ",
+    "kana": "びじゅ",
+    "romaji": "biju",
+    "pos": "名詞",
+    "categories": [
+      "emotion"
+    ],
+    "meaning_zh": "「ビジュアル」的缩写，指长相、颜值。加「いい」就是好看，「ビジュ爆発」是最高级的说法。",
+    "meaning_ja": "見た目、ビジュアル。",
+    "zh_equivalent": "颜值 / 神颜",
+    "nuance": "从偶像粉丝用语扩散到一般年轻人；评价外貌时是正面词，但不要用来评价长辈或上司的外貌。",
+    "examples": [
+      {
+        "ja": "今日の推し、ビジュ過去いち。",
+        "zh": "今天的推，颜值是历史最佳。"
+      }
+    ],
+    "first_seen": "2019年頃",
+    "sources": [
+      {
+        "title": "若者言葉一覧2026（若者の研究所）",
+        "url": "https://lab.weiden-haus.com/column/wakamono-kotoba-2026/"
+      }
+    ],
+    "related": [
+      "meroi",
+      "oshi",
+      "metsu"
+    ],
+    "tags": [
+      "推し活",
+      "外見"
+    ]
+  },
+  {
+    "slug": "rebechi",
+    "word": "レベチ",
+    "kana": "れべち",
+    "romaji": "rebechi",
+    "pos": "名詞・形容動詞",
+    "categories": [
+      "emotion"
+    ],
+    "meaning_zh": "「レベルが違う」（水平差一个档次）的缩写，形容某人的能力、颜值或作品好到和周围不在一个层级。",
+    "meaning_ja": "レベル違いの略。",
+    "zh_equivalent": "降维打击 / 完全不在一个 level",
+    "nuance": "称赞用，但「あの子はレベチ」隐含比较，容易让在场的第三人尴尬；对上级不用。",
+    "examples": [
+      {
+        "ja": "あの子の画力、レベチ。",
+        "zh": "那人的画功，完全是降维打击。"
+      }
+    ],
+    "first_seen": "2019年頃",
+    "sources": [
+      {
+        "title": "若者言葉一覧2026（若者の研究所）",
+        "url": "https://lab.weiden-haus.com/column/wakamono-kotoba-2026/"
+      }
+    ],
+    "related": [
+      "egui",
+      "biju"
+    ],
+    "tags": [
+      "評価",
+      "SNS"
+    ]
+  },
+  {
+    "slug": "chappie",
+    "word": "チャッピー",
+    "kana": "ちゃっぴー",
+    "romaji": "chappii",
+    "pos": "名詞（固有名詞の愛称）",
+    "categories": [
+      "sns"
+    ],
+    "meaning_zh": "ChatGPT 的昵称。年轻人像叫朋友一样叫它，反映 AI 已经从工具变成日常对话对象。",
+    "meaning_ja": "ChatGPTの愛称。AIを友だち扱いする感覚の象徴。",
+    "zh_equivalent": "把 ChatGPT 叫成「小 G」",
+    "nuance": "口语和 SNS 用；论文、正式场合当然还是写 ChatGPT。老师听到会说「ちゃんと ChatGPT って書きなさい」。",
+    "examples": [
+      {
+        "ja": "レポートの構成、チャッピーに相談した。",
+        "zh": "报告的框架，我找 ChatGPT 聊过了。"
+      }
+    ],
+    "first_seen": "2025年頃",
+    "sources": [
+      {
+        "title": "若者言葉一覧2026（若者の研究所）",
+        "url": "https://lab.weiden-haus.com/column/wakamono-kotoba-2026/"
+      }
+    ],
+    "related": [
+      "dopagaki",
+      "bazuru"
+    ],
+    "tags": [
+      "2026",
+      "AI",
+      "SNS"
+    ]
+  },
+  {
+    "slug": "kamigatou",
+    "word": "神がとう",
+    "kana": "かみがとう",
+    "romaji": "kamigatou",
+    "pos": "感動詞（造語）",
+    "categories": [
+      "aizuchi"
+    ],
+    "meaning_zh": "「神」＋「ありがとう」的造词，表达「神级的感谢」，用于推し的供給、超出预期的服务等场合。",
+    "meaning_ja": "「神」と「ありがとう」を組み合わせた造語。最大級の感謝を伝える。",
+    "zh_equivalent": "神级感谢 / 谢谢神仙",
+    "nuance": "X 上常用，轻松夸张；对真人上司用会显得轻浮。",
+    "examples": [
+      {
+        "ja": "神対応、神がとう。",
+        "zh": "这服务太神了，神级感谢。"
+      }
+    ],
+    "first_seen": "2026年",
+    "sources": [
+      {
+        "title": "モデルプレス流行語大賞2026（全30語）",
+        "url": "https://mdpr.jp/news/detail/4882097"
+      }
+    ],
+    "related": [
+      "soui",
+      "seyayona"
+    ],
+    "tags": [
+      "2026",
+      "SNS"
+    ]
+  },
+  {
+    "slug": "seyayona",
+    "word": "せやよな",
+    "kana": "せやよな",
+    "romaji": "seyayona",
+    "pos": "感動詞",
+    "categories": [
+      "aizuchi"
+    ],
+    "meaning_zh": "「そうだよね」的方言说法（三重弁），被 Mrs. GREEN APPLE 的大森元貴在演唱会上用成固定相槌后走红，语气比标准语更软。",
+    "meaning_ja": "三重弁で「そうだよね」。Mrs. GREEN APPLEの大森元貴がライブで使ったことで広まった相づち。",
+    "zh_equivalent": "就是说嘛（拖长音）",
+    "nuance": "对平辈、粉丝之间用；对方不是粉丝可能听不懂，但不会冒犯。",
+    "examples": [
+      {
+        "ja": "「あの曲やばかったよね」→「せやよな」",
+        "zh": "「那首歌太炸了吧」→「就是说嘛」"
+      }
+    ],
+    "first_seen": "2026年",
+    "sources": [
+      {
+        "title": "モデルプレス流行語大賞2026（全30語）",
+        "url": "https://mdpr.jp/news/detail/4882097"
+      }
+    ],
+    "related": [
+      "sorena",
+      "soui"
+    ],
+    "tags": [
+      "2026",
+      "相づち"
+    ]
+  },
+  {
+    "slug": "soui",
+    "word": "総意！",
+    "kana": "そうい",
+    "romaji": "soui",
+    "pos": "感動詞",
+    "categories": [
+      "aizuchi"
+    ],
+    "meaning_zh": "本意是「全体意见」。CANDY TUNE 的歌曲「総意♡So Free」里有「〇〇かわいい？」「総意！」的呼应，于是变成「全员一致同意」的梗，用来给推し的可爱盖章。",
+    "meaning_ja": "全員の意見。CANDY TUNEの楽曲のコールから、推しのかわいさへの同意を表す言葉として広がった。",
+    "zh_equivalent": "全票通过 / 一致同意",
+    "nuance": "粉丝圈内部的默契梗，圈外用要解释一句。",
+    "examples": [
+      {
+        "ja": "「今日の推し、かわいい？」→「総意！」",
+        "zh": "「今天的推可爱吗？」→「全票通过！」"
+      }
+    ],
+    "first_seen": "2026年",
+    "sources": [
+      {
+        "title": "モデルプレス流行語大賞2026（全30語）",
+        "url": "https://mdpr.jp/news/detail/4882097"
+      }
+    ],
+    "related": [
+      "kamigatou",
+      "oshi"
+    ],
+    "tags": [
+      "2026",
+      "推し活"
+    ]
+  },
+  {
+    "slug": "tagiru",
+    "word": "たぎる",
+    "kana": "たぎる",
+    "romaji": "tagiru",
+    "pos": "動詞",
+    "categories": [
+      "emotion"
+    ],
+    "meaning_zh": "原意是「（水）沸腾、情绪翻滚」，2026 年被演员綾野剛在综艺里用成「情绪高涨、燃起来了」的意思，随后在 Snow Man 粉丝间扩散。",
+    "meaning_ja": "本来は「滾る」。気持ちが高まる、アガるという意味でバラエティ番組から広がった。",
+    "zh_equivalent": "燃起来了 / 情绪上头",
+    "nuance": "多用于看比赛、演出、打游戏时；书面语里仍是「沸腾」的意思，注意语境。",
+    "examples": [
+      {
+        "ja": "この曲のサビ、たぎるわ。",
+        "zh": "这首歌的副歌，燃起来了。"
+      }
+    ],
+    "first_seen": "2026年",
+    "sources": [
+      {
+        "title": "モデルプレス流行語大賞2026（全30語）",
+        "url": "https://mdpr.jp/news/detail/4882097"
+      }
+    ],
+    "related": [
+      "metsu",
+      "gyun"
+    ],
+    "tags": [
+      "2026",
+      "感情語"
+    ]
+  },
+  {
+    "slug": "nantokanare",
+    "word": "なんとかなれーッ",
+    "kana": "なんとかなれー",
+    "romaji": "nantokanare",
+    "pos": "決まり文句",
+    "categories": [
+      "emotion"
+    ],
+    "meaning_zh": "漫画「ちいかわ」里ハチワレ的台词，剧场版「人魚の島のひみつ」上映后再次走红，用作给自己打气：总会好起来的。",
+    "meaning_ja": "ちいかわのハチワレのセリフ。ピンチのときに自分を奮い立たせる言葉。",
+    "zh_equivalent": "总会好起来的——！",
+    "nuance": "自嘲、打气都能用；语气要拉长，带一点拼命感，认真安慰别人时反而显得轻。",
+    "examples": [
+      {
+        "ja": "締切間に合わないけど、なんとかなれーッ！",
+        "zh": "截稿赶不上了，但总会好起来的——！"
+      }
+    ],
+    "first_seen": "2026年（映画公開後）",
+    "sources": [
+      {
+        "title": "モデルプレス流行語大賞2026（全30語）",
+        "url": "https://mdpr.jp/news/detail/4882097"
+      }
+    ],
+    "related": [
+      "kigakikunenee",
+      "tagiru"
+    ],
+    "tags": [
+      "2026",
+      "キャラ語"
+    ]
+  },
+  {
+    "slug": "reishou",
+    "word": "冷笑",
+    "kana": "れいしょう",
+    "romaji": "reishou",
+    "pos": "名詞・動詞",
+    "categories": [
+      "sns"
+    ],
+    "meaning_zh": "「冷笑」本来是书面汉语词，2026 年在 X 上被用成「冷笑系」「冷笑界隈」，指一歩退开、冷眼看着世间热潮、顺手嘲讽两句的态度。",
+    "meaning_ja": "一歩引いた目線で物事を冷ややかに見下したり茶化したりすること。",
+    "zh_equivalent": "冷眼旁观 / 阴阳怪气地看戏",
+    "nuance": "带一点自嘲和距离感；用来形容别人时可能是批评，说自己是姿态。",
+    "examples": [
+      {
+        "ja": "あの騒ぎ、冷笑しながら見てた。",
+        "zh": "那场闹剧，我冷眼看着。"
+      }
+    ],
+    "first_seen": "2026年",
+    "sources": [
+      {
+        "title": "モデルプレス流行語大賞2026（全30語）",
+        "url": "https://mdpr.jp/news/detail/4882097"
+      }
+    ],
+    "related": [
+      "frenemy",
+      "kaiwai"
+    ],
+    "tags": [
+      "2026",
+      "SNS"
+    ]
+  },
+  {
+    "slug": "sukinahitofilter",
+    "word": "好きな人フィルター",
+    "kana": "すきなひとふぃるたー",
+    "romaji": "sukinahitofirutaa",
+    "pos": "名詞",
+    "categories": [
+      "sns",
+      "relation"
+    ],
+    "meaning_zh": "「喜欢的人滤镜」，指恋爱时自动美化对方的一切。出处是 TBS 剧「Tシャツが乾くまで」里中島歩的一句台词。",
+    "meaning_ja": "恋は盲目の状態。TBSドラマ「Tシャツが乾くまで」のセリフから広まった。",
+    "zh_equivalent": "情人眼里出西施（滤镜）",
+    "nuance": "吐槽朋友恋爱脑时用，语气要轻；对当事人直说会扎心。",
+    "examples": [
+      {
+        "ja": "それ、完全に好きな人フィルターかかってるよ。",
+        "zh": "那完全是开了喜欢的人滤镜吧。"
+      }
+    ],
+    "first_seen": "2026年",
+    "sources": [
+      {
+        "title": "モデルプレス流行語大賞2026（全30語）",
+        "url": "https://mdpr.jp/news/detail/4882097"
+      }
+    ],
+    "related": [
+      "kaeruka",
+      "frenemy"
+    ],
+    "tags": [
+      "2026",
+      "恋愛"
+    ]
+  },
+  {
+    "slug": "kigakikunenee",
+    "word": "気が利くねぇ",
+    "kana": "きがきくねぇ",
+    "romaji": "kigakikunenee",
+    "pos": "慣用句（ミーム）",
+    "categories": [
+      "aizuchi"
+    ],
+    "meaning_zh": "字面是「真体贴啊」，来自美容外科医生高須幹弥喝珍珠奶茶时的一句感叹。因为语气和表情太有记忆点被做成梗，用来回应别人的小照顾，或喝奶茶时单纯玩梗。",
+    "meaning_ja": "美容外科医・高須幹弥がタピオカを飲んだ際の一言。切り抜きがミーム化した。",
+    "zh_equivalent": "「真贴心啊」（梗）",
+    "nuance": "纯网络梗，知道出处才好玩；对不熟的人用会冷场。",
+    "examples": [
+      {
+        "ja": "（タピオカを差し出されて）気が利くねぇ。",
+        "zh": "（接过珍珠奶茶）真贴心啊。"
+      }
+    ],
+    "first_seen": "2026年",
+    "sources": [
+      {
+        "title": "モデルプレス流行語大賞2026（全30語）",
+        "url": "https://mdpr.jp/news/detail/4882097"
+      }
+    ],
+    "related": [
+      "nantokanare",
+      "jiwaru"
+    ],
+    "tags": [
+      "2026",
+      "ミーム"
+    ]
+  },
+  {
+    "slug": "egui",
+    "word": "エグい",
+    "kana": "えぐい",
+    "romaji": "egui",
+    "pos": "形容詞",
+    "categories": [
+      "emotion"
+    ],
+    "meaning_zh": "①（称赞）厉害得离谱、强到夸张；②（贬义）太过分、太狠。2020 年代主要当最高级褒义词用。",
+    "meaning_ja": "度を超えてすごい／ひどい。本来はネガティブな形容詞だが、称賛に転用される。",
+    "zh_equivalent": "太顶了 / 离谱（褒贬两用）",
+    "nuance": "朋友之间用最自然，正式场合和书面语不用；语气比「すごい」重一档。",
+    "examples": [
+      {
+        "ja": "新作のクオリティ、エグくない？",
+        "zh": "新作的质量，是不是太顶了？"
+      }
+    ],
+    "first_seen": "2010年代後半",
+    "sources": [
+      {
+        "title": "若者言葉一覧2026（若者の研究所）",
+        "url": "https://lab.weiden-haus.com/column/wakamono-kotoba-2026/"
+      }
+    ],
+    "related": [
+      "rebechi",
+      "sorena",
+      "kusa"
+    ],
+    "tags": [
+      "定番",
+      "評価"
+    ]
+  },
+  {
+    "slug": "emoi",
+    "word": "エモい",
+    "kana": "えもい",
+    "romaji": "emoi",
+    "pos": "形容詞",
+    "categories": [
+      "emotion"
+    ],
+    "meaning_zh": "把「emotional」和音乐里的「emo」混在一起造的形容词，形容一种说不清的、带着怀念和一点心酸的感动。",
+    "meaning_ja": "切なさや懐かしさが混ざった、言葉にできない心の動き。",
+    "zh_equivalent": "好有感觉 / 氛围感拉满",
+    "nuance": "2016 年进入新语流行语榜，十年后仍是感情类核心词；说风景、音乐、旧照片都自然。",
+    "examples": [
+      {
+        "ja": "この曲、夜に聴くとエモい。",
+        "zh": "这首歌晚上听，好有感觉。"
+      }
+    ],
+    "first_seen": "2016年頃",
+    "sources": [
+      {
+        "title": "若者言葉一覧2026（ジャンル別）",
+        "url": "https://lab.weiden-haus.com/column/wakamono-kotoba-list-2026/"
+      },
+      {
+        "title": "若者言葉一覧2026（若者の研究所）",
+        "url": "https://lab.weiden-haus.com/column/wakamono-kotoba-2026/"
+      }
+    ],
+    "related": [
+      "toutoi",
+      "numa",
+      "chirui"
+    ],
+    "tags": [
+      "定番",
+      "感情語"
+    ]
+  },
+  {
+    "slug": "toutoi",
+    "word": "尊い",
+    "kana": "とうとい",
+    "romaji": "toutoi",
+    "pos": "形容詞",
+    "categories": [
+      "emotion"
+    ],
+    "meaning_zh": "本意是「尊贵」，在推し文化里变成「好到让人想拜」的感叹，用来夸偶像、作品，甚至陌生人的善举。",
+    "meaning_ja": "拝みたくなるほど素晴らしい。仏教語が推し文化でよみがえった例。",
+    "zh_equivalent": "太尊了 / 值得供起来",
+    "nuance": "粉丝圈最常用；对现实中的朋友用会有点夸张，但不会冒犯。",
+    "examples": [
+      {
+        "ja": "この表情、尊い……。",
+        "zh": "这个表情，太尊了……"
+      }
+    ],
+    "first_seen": "2019年頃",
+    "sources": [
+      {
+        "title": "若者言葉一覧2026（ジャンル別）",
+        "url": "https://lab.weiden-haus.com/column/wakamono-kotoba-list-2026/"
+      }
+    ],
+    "related": [
+      "oshi",
+      "emoi",
+      "metsu"
+    ],
+    "tags": [
+      "推し活",
+      "定番"
+    ]
+  },
+  {
+    "slug": "numa",
+    "word": "沼",
+    "kana": "ぬま",
+    "romaji": "numa",
+    "pos": "名詞",
+    "categories": [
+      "emotion"
+    ],
+    "meaning_zh": "本意「泥沼」，指某个让人越陷越深、拔不出来的兴趣领域。「沼る」是动词，「沼落ち」是掉进坑里。",
+    "meaning_ja": "抜け出せないほどハマった状態やジャンル。",
+    "zh_equivalent": "坑 / 入坑",
+    "nuance": "自嘲式沉迷，任何爱好都能用，不带贬义；「コスメ沼」「ゲーム沼」前面加领域就行。",
+    "examples": [
+      {
+        "ja": "最近コスメ沼に落ちた。",
+        "zh": "最近掉进化妆品坑了。"
+      }
+    ],
+    "first_seen": "2018年頃",
+    "sources": [
+      {
+        "title": "若者言葉一覧2026（ジャンル別）",
+        "url": "https://lab.weiden-haus.com/column/wakamono-kotoba-list-2026/"
+      }
+    ],
+    "related": [
+      "oshi",
+      "emoi"
+    ],
+    "tags": [
+      "定番",
+      "趣味"
+    ]
+  },
+  {
+    "slug": "sorena",
+    "word": "それな",
+    "kana": "それな",
+    "romaji": "sorena",
+    "pos": "感動詞",
+    "categories": [
+      "aizuchi"
+    ],
+    "meaning_zh": "强烈同意的相槌，相当于「就是说啊」「太对了」，用于对方说出了你心里那句话的时候。",
+    "meaning_ja": "深い同意を表すあいづち。「それだよね」が縮まったもの。",
+    "zh_equivalent": "就是说啊 / 太对了",
+    "nuance": "对平辈、朋友用，对上司不用；属于已经定着、不会显得硬装年轻的安全词。",
+    "examples": [
+      {
+        "ja": "「あの店、混みすぎて入れなかった」→「それな」",
+        "zh": "「那家店人太多进不去」→「就是说啊」"
+      }
+    ],
+    "first_seen": "2010年代",
+    "sources": [
+      {
+        "title": "若者言葉一覧2026（若者の研究所）",
+        "url": "https://lab.weiden-haus.com/column/wakamono-kotoba-2026/"
+      },
+      {
+        "title": "若者言葉一覧2026（ジャンル別）",
+        "url": "https://lab.weiden-haus.com/column/wakamono-kotoba-list-2026/"
+      }
+    ],
+    "related": [
+      "kusa",
+      "jiwaru"
+    ],
+    "tags": [
+      "定番",
+      "相づち"
+    ]
+  },
+  {
+    "slug": "kusa",
+    "word": "草",
+    "kana": "くさ",
+    "romaji": "kusa",
+    "pos": "名詞・感動詞",
+    "categories": [
+      "aizuchi"
+    ],
+    "meaning_zh": "「笑」的网络写法。来源是「ｗ」（warau 的首字母）连排起来像草丛，于是用「草」表示好笑。",
+    "meaning_ja": "笑いを表すネットスラング。ｗが草に見えたことから。",
+    "zh_equivalent": "草 / 笑死",
+    "nuance": "SNS、聊天里最常用；「草」单字、「草生える」都可以。正式场合不用。",
+    "examples": [
+      {
+        "ja": "その返信の速さ、草。",
+        "zh": "这回复速度，笑死。"
+      }
+    ],
+    "first_seen": "2010年代",
+    "sources": [
+      {
+        "title": "若者言葉一覧2026（若者の研究所）",
+        "url": "https://lab.weiden-haus.com/column/wakamono-kotoba-2026/"
+      },
+      {
+        "title": "若者言葉一覧2026（ジャンル別）",
+        "url": "https://lab.weiden-haus.com/column/wakamono-kotoba-list-2026/"
+      }
+    ],
+    "related": [
+      "sorena",
+      "jiwaru",
+      "bazuru"
+    ],
+    "tags": [
+      "定番",
+      "SNS"
+    ]
+  },
+  {
+    "slug": "pien",
+    "word": "ぴえん",
+    "kana": "ぴえん",
+    "romaji": "pien",
+    "pos": "感動詞",
+    "categories": [
+      "emotion"
+    ],
+    "meaning_zh": "模仿哭泣声的可爱说法，表示难过、遗憾、想哭，但用可爱的方式说出来。",
+    "meaning_ja": "泣き声をまねたかわいい表現。悲しい、残念という気持ちをやわらかく伝える。",
+    "zh_equivalent": "呜呜 / 哭唧唧",
+    "nuance": "2020 年大流行，如今在日本年轻人眼里已是「死语」，成年人用会显得硬装年轻；做资料时仍值得知道。",
+    "examples": [
+      {
+        "ja": "テスト落ちた、ぴえん。",
+        "zh": "考试挂了，呜呜。"
+      }
+    ],
+    "first_seen": "2019年頃",
+    "sources": [
+      {
+        "title": "若者言葉一覧2026（若者の研究所）",
+        "url": "https://lab.weiden-haus.com/column/wakamono-kotoba-2026/"
+      }
+    ],
+    "related": [
+      "kusa",
+      "emoi"
+    ],
+    "tags": [
+      "死語",
+      "感情語"
+    ]
+  },
+  {
+    "slug": "oshi",
+    "word": "推し",
+    "kana": "おし",
+    "romaji": "oshi",
+    "pos": "名詞",
+    "categories": [
+      "relation"
+    ],
+    "meaning_zh": "原意「推荐」，现在指自己最支持的偶像、角色或艺人；「推し活」是为此花的时间和钱。",
+    "meaning_ja": "一番応援している人やキャラクター。",
+    "zh_equivalent": "我推 / 本命",
+    "nuance": "已经完全日常化，公司里也能说；不分性别，也不限于真人。",
+    "examples": [
+      {
+        "ja": "週末は推しのライブ。",
+        "zh": "周末去看我推的演唱会。"
+      }
+    ],
+    "first_seen": "2010年代",
+    "sources": [
+      {
+        "title": "若者言葉一覧2026（ジャンル別）",
+        "url": "https://lab.weiden-haus.com/column/wakamono-kotoba-list-2026/"
+      }
+    ],
+    "related": [
+      "toutoi",
+      "biju",
+      "soui"
+    ],
+    "tags": [
+      "定番",
+      "推し活"
+    ]
+  },
+  {
+    "slug": "youkya",
+    "word": "陽キャ",
+    "kana": "ようきゃ",
+    "romaji": "youkya",
+    "pos": "名詞",
+    "categories": [
+      "relation"
+    ],
+    "meaning_zh": "「陽気なキャラクター」的缩写，指性格外向、在人群里游刃有余的人。",
+    "meaning_ja": "明るく社交的な性格の人。",
+    "zh_equivalent": "社牛 / 阳光开朗型",
+    "nuance": "带一点标签化；自称是自嘲，给别人贴标签要小心。",
+    "examples": [
+      {
+        "ja": "彼、完全に陽キャだよね。",
+        "zh": "他完全是社牛吧。"
+      }
+    ],
+    "first_seen": "2017年頃",
+    "sources": [
+      {
+        "title": "若者言葉一覧2026（若者の研究所）",
+        "url": "https://lab.weiden-haus.com/column/wakamono-kotoba-2026/"
+      }
+    ],
+    "related": [
+      "inkya",
+      "riajuu"
+    ],
+    "tags": [
+      "定番",
+      "性格"
+    ]
+  },
+  {
+    "slug": "inkya",
+    "word": "陰キャ",
+    "kana": "いんきゃ",
+    "romaji": "inkya",
+    "pos": "名詞",
+    "categories": [
+      "relation"
+    ],
+    "meaning_zh": "「陰気なキャラクター」的缩写，指不擅长社交、更喜欢独处的人。",
+    "meaning_ja": "暗くて社交的でない性格の人。",
+    "zh_equivalent": "社恐 / 阴角",
+    "nuance": "自称很常见，用来指别人容易伤人，不要当面用。",
+    "examples": [
+      {
+        "ja": "陰キャなので、飲み会は遠慮します。",
+        "zh": "我是社恐，聚会就不去了。"
+      }
+    ],
+    "first_seen": "2017年頃",
+    "sources": [
+      {
+        "title": "若者言葉一覧2026（若者の研究所）",
+        "url": "https://lab.weiden-haus.com/column/wakamono-kotoba-2026/"
+      }
+    ],
+    "related": [
+      "youkya",
+      "riajuu"
+    ],
+    "tags": [
+      "定番",
+      "性格"
+    ]
+  },
+  {
+    "slug": "riajuu",
+    "word": "リア充",
+    "kana": "りあじゅう",
+    "romaji": "riajuu",
+    "pos": "名詞",
+    "categories": [
+      "relation"
+    ],
+    "meaning_zh": "「リアル（現実）が充実している人」的缩写，指现实生活（恋爱、朋友、收入）都很充实的人。",
+    "meaning_ja": "現実の生活が充実している人。",
+    "zh_equivalent": "现充",
+    "nuance": "2000 年代网络语，现在年轻人用得少了，但词典和综艺里仍常见；说别人「リア充」带一点自嘲式嫉妒。",
+    "examples": [
+      {
+        "ja": "リア充の友達と休日が合わない。",
+        "zh": "和现充朋友的休息日对不上。"
+      }
+    ],
+    "first_seen": "2000年代後半",
+    "sources": [
+      {
+        "title": "若者言葉一覧【2026年最新版】（推し活メディア）",
+        "url": "https://oshimedia.jp/?p=7947"
+      }
+    ],
+    "related": [
+      "youkya",
+      "inkya"
+    ],
+    "tags": [
+      "定番",
+      "属性"
+    ]
+  },
+  {
+    "slug": "kaeruka",
+    "word": "蛙化現象",
+    "kana": "かえるかげんしょう",
+    "romaji": "kaerukagenshou",
+    "pos": "名詞",
+    "categories": [
+      "relation"
+    ],
+    "meaning_zh": "指对方一个很小的举动（比如小跑、喝水的方式）就让自己的喜欢瞬间冷掉。心理学用语被年轻人转用后爆红。",
+    "meaning_ja": "相手の些細な言動で気持ちが冷めること。心理学用語が転用された。",
+    "zh_equivalent": "下头（瞬间）",
+    "nuance": "2023 年大流行，现在已是「死语边缘」；用来解释自己突然下头很贴切，用来评价别人则有点失礼。",
+    "examples": [
+      {
+        "ja": "小走りする姿を見て、蛙化した。",
+        "zh": "看到他小跑的样子，我瞬间下头了。"
+      }
+    ],
+    "first_seen": "2023年",
+    "sources": [
+      {
+        "title": "若者言葉一覧2026（若者の研究所）",
+        "url": "https://lab.weiden-haus.com/column/wakamono-kotoba-2026/"
+      },
+      {
+        "title": "若者言葉一覧2026（ジャンル別）",
+        "url": "https://lab.weiden-haus.com/column/wakamono-kotoba-list-2026/"
+      }
+    ],
+    "related": [
+      "sukinahitofilter",
+      "meroi"
+    ],
+    "tags": [
+      "定番",
+      "恋愛"
+    ]
+  },
+  {
+    "slug": "nioiwa",
+    "word": "匂わせ",
+    "kana": "におわせ",
+    "romaji": "nioiwa",
+    "pos": "名詞",
+    "categories": [
+      "sns"
+    ],
+    "meaning_zh": "指不明说，只用照片、地点、时间间接暗示恋情或关系。",
+    "meaning_ja": "交際や関係を間接的にほのめかす投稿。",
+    "zh_equivalent": "暗戳戳秀 / 暗示",
+    "nuance": "带批评色彩；说别人「匂わせ」等于在质疑对方炒作。",
+    "examples": [
+      {
+        "ja": "あのストーリー、匂わせっぽい。",
+        "zh": "那条限时动态，像在暗戳戳秀。"
+      }
+    ],
+    "first_seen": "2010年代",
+    "sources": [
+      {
+        "title": "若者言葉一覧2026（若者の研究所）",
+        "url": "https://lab.weiden-haus.com/column/wakamono-kotoba-2026/"
+      }
+    ],
+    "related": [
+      "sukinahitofilter",
+      "bazuru"
+    ],
+    "tags": [
+      "SNS",
+      "恋愛"
+    ]
+  },
+  {
+    "slug": "bazuru",
+    "word": "バズる",
+    "kana": "ばずる",
+    "romaji": "bazuru",
+    "pos": "動詞",
+    "categories": [
+      "sns"
+    ],
+    "meaning_zh": "来自英文 buzz，指话题在 SNS 上突然爆火、被大量转发。",
+    "meaning_ja": "SNSで話題が急速に広がること。",
+    "zh_equivalent": "爆火 / 出圈",
+    "nuance": "商业场合也用；「バズった」是常用过去式。",
+    "examples": [
+      {
+        "ja": "あの動画、一晩でバズった。",
+        "zh": "那个视频一晚上就爆了。"
+      }
+    ],
+    "first_seen": "2010年代",
+    "sources": [
+      {
+        "title": "若者言葉一覧2026（ジャンル別）",
+        "url": "https://lab.weiden-haus.com/column/wakamono-kotoba-list-2026/"
+      }
+    ],
+    "related": [
+      "kusa",
+      "dopagaki"
+    ],
+    "tags": [
+      "SNS",
+      "定番"
+    ]
+  },
+  {
+    "slug": "maunto",
+    "word": "マウント",
+    "kana": "まうんと",
+    "romaji": "maunto",
+    "pos": "名詞・動詞",
+    "categories": [
+      "sns"
+    ],
+    "meaning_zh": "「マウントを取る」的省略，指通过炫耀、比较来压人一头、建立优越感。",
+    "meaning_ja": "優位に立とうと見せつけること。",
+    "zh_equivalent": "秀优越 / 上价值压人",
+    "nuance": "批评性用法；说某人「マウント」通常是负面评价。",
+    "examples": [
+      {
+        "ja": "その話、マウント取られてる感じがする。",
+        "zh": "你这话，感觉在秀优越。"
+      }
+    ],
+    "first_seen": "2010年代",
+    "sources": [
+      {
+        "title": "若者用語解説 第2弾（若者の研究所）",
+        "url": "https://note.com/weiden_haus_lab/n/nd46114bc55a2"
+      }
+    ],
+    "related": [
+      "reishou",
+      "frenemy"
+    ],
+    "tags": [
+      "SNS",
+      "人間関係"
+    ]
+  },
+  {
+    "slug": "kaiwai",
+    "word": "界隈",
+    "kana": "かいわい",
+    "romaji": "kaiwai",
+    "pos": "名詞",
+    "categories": [
+      "sns"
+    ],
+    "meaning_zh": "本意「附近、一带」，现在指有共同兴趣或属性的一群人，比如「量産型界隈」「風呂キャンセル界隈」。",
+    "meaning_ja": "趣味や属性のゆるいくくり。",
+    "zh_equivalent": "XX 圈 / 圈子",
+    "nuance": "中性词，可自嘲也可描述；2024 年进入新语流行语大奖前十。",
+    "examples": [
+      {
+        "ja": "量産型界隈では常識らしい。",
+        "zh": "据说在量产型（穿搭）圈里这是常识。"
+      }
+    ],
+    "first_seen": "2020年代",
+    "sources": [
+      {
+        "title": "若者言葉一覧2026（若者の研究所）",
+        "url": "https://lab.weiden-haus.com/column/wakamono-kotoba-2026/"
+      }
+    ],
+    "related": [
+      "oshi",
+      "kusa"
+    ],
+    "tags": [
+      "SNS",
+      "定番"
+    ]
+  },
+  {
+    "slug": "chirui",
+    "word": "チルい",
+    "kana": "ちるい",
+    "romaji": "chirui",
+    "pos": "形容詞",
+    "categories": [
+      "emotion"
+    ],
+    "meaning_zh": "来自英文 chill，形容放松、舒服、不紧绷的状态或氛围。",
+    "meaning_ja": "リラックスしていて心地よい様子。",
+    "zh_equivalent": "chill / 松弛感",
+    "nuance": "说音乐、空间、人的状态都行，比「リラックス」更口语。",
+    "examples": [
+      {
+        "ja": "このカフェ、チルい。",
+        "zh": "这家咖啡店，很 chill。"
+      }
+    ],
+    "first_seen": "2019年頃",
+    "sources": [
+      {
+        "title": "若者言葉一覧2026（若者の研究所）",
+        "url": "https://lab.weiden-haus.com/column/wakamono-kotoba-2026/"
+      }
+    ],
+    "related": [
+      "emoi",
+      "kusa"
+    ],
+    "tags": [
+      "定番",
+      "感情語"
+    ]
+  },
+  {
+    "slug": "jiwaru",
+    "word": "じわる",
+    "kana": "じわる",
+    "romaji": "jiwaru",
+    "pos": "動詞",
+    "categories": [
+      "aizuchi"
+    ],
+    "meaning_zh": "「じわじわくる」的缩写，指当时没笑，过一会儿越想越好笑。",
+    "meaning_ja": "あとからじわじわ笑えてくること。",
+    "zh_equivalent": "后劲好笑 / 越品越好笑",
+    "nuance": "聊天、SNS 用；形容照片、发言、表情包都行。",
+    "examples": [
+      {
+        "ja": "この写真、じわる。",
+        "zh": "这张照片，后劲好好笑。"
+      }
+    ],
+    "first_seen": "2020年代",
+    "sources": [
+      {
+        "title": "若者言葉一覧2026（若者の研究所）",
+        "url": "https://lab.weiden-haus.com/column/wakamono-kotoba-2026/"
+      }
+    ],
+    "related": [
+      "kusa",
+      "sorena"
+    ],
+    "tags": [
+      "定番",
+      "相づち"
+    ]
+  },
+  {
+    "slug": "pikiru",
+    "word": "ピキる",
+    "kana": "ぴきる",
+    "romaji": "pikiru",
+    "pos": "動詞",
+    "categories": [
+      "emotion"
+    ],
+    "meaning_zh": "来自「ピキッ」，形容太阳穴青筋一跳、血压上来的瞬间，也就是被惹毛、要发火。",
+    "meaning_ja": "イラッとしてキレそうになること。",
+    "zh_equivalent": "破防 / 血压上来了",
+    "nuance": "自嘲或吐槽都行；对当事人说「ピキってる」等于火上浇油。",
+    "examples": [
+      {
+        "ja": "煽られてさすがにピキった。",
+        "zh": "被那样挑衅，血压确实上来了。"
+      }
+    ],
+    "first_seen": "2020年代",
+    "sources": [
+      {
+        "title": "若者言葉一覧【2026年最新版】（推し活メディア）",
+        "url": "https://oshimedia.jp/?p=7947"
+      }
+    ],
+    "related": [
+      "kusa",
+      "maunto"
+    ],
+    "tags": [
+      "定番",
+      "感情語"
+    ]
+  },
+  {
+    "slug": "shabai",
+    "word": "しゃばい",
+    "kana": "しゃばい",
+    "romaji": "shabai",
+    "pos": "形容詞",
+    "categories": [
+      "emotion"
+    ],
+    "meaning_zh": "形容「土、没品、没劲」。注意：上一代人用来指「弱、没骨气」，年轻一代的意思已经变了。",
+    "meaning_ja": "しょうもない、ダサい。上の世代は「弱い・根性なし」の意味で使う。",
+    "zh_equivalent": "土 / 没劲 / 掉价",
+    "nuance": "同词不同代际含义，家庭里用容易误会；年轻人之间是轻批评。",
+    "examples": [
+      {
+        "ja": "その服、ちょっとしゃばくない？",
+        "zh": "那身衣服，是不是有点土？"
+      }
+    ],
+    "first_seen": "2020年代（意味変化）",
+    "sources": [
+      {
+        "title": "若者言葉一覧【2026年最新版】（推し活メディア）",
+        "url": "https://oshimedia.jp/?p=7947"
+      }
+    ],
+    "related": [
+      "pikiru",
+      "kusa"
+    ],
+    "tags": [
+      "評価",
+      "世代差"
+    ]
+  }
+]

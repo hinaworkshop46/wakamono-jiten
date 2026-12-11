@@ -1,0 +1,26 @@
+---
+import { withBase } from '../lib/site.js';
+import { primaryCategory, wordPath } from '../lib/words.js';
+
+const { word } = Astro.props;
+const category = primaryCategory(word);
+---
+
+<li>
+  <a
+    class="word-card"
+    href={withBase(wordPath(word.slug))}
+    style={`--cat-color:${category.color};--cat-bg:${category.bg}`}
+  >
+    <span class="word-card-head">
+      <span class="word-card-word" lang="ja">{word.word}</span>
+      <span class="word-card-kana" lang="ja">{word.kana}</span>
+    </span>
+    <span class="word-card-equivalent">{word.zh_equivalent}</span>
+    <span class="word-card-meaning">{word.meaning_zh}</span>
+    <span class="word-card-foot">
+      <span class="cat-chip">{category.name}</span>
+      <span class="tag-chip">{word.pos}</span>
+    </span>
+  </a>
+</li>

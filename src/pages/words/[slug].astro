@@ -1,0 +1,202 @@
+---
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { absoluteUrl, BUILD_DATE, withBase } from '../../lib/site.js';
+import {
+  categoryPath,
+  getWord,
+  metaDescription,
+  primaryCategory,
+  relatedWords,
+  sameCategoryWords,
+  shortDefinition,
+  wordPath,
+  words,
+} from '../../lib/words.js';
+
+export function getStaticPaths() {
+  return words.map((word) => ({
+    params: { slug: word.slug },
+    props: { word },
+  }));
+}
+
+const { word } = Astro.props;
+const category = primaryCategory(word);
+const related = relatedWords(word);
+const sameCategory = sameCategoryWords(word, 6);
+const canonicalPath = wordPath(word.slug);
+const title = `「${word.word}」の意味は？中文意思・用法・例文 | 流行語ミニ辞典`;
+
+const breadcrumbItems = [
+  { label: '首页', path: '/' },
+  { label: category.name, path: categoryPath(category.slug) },
+  { label: word.word },
+];
+
+const jsonLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: '首页', item: absoluteUrl('/') },
+      {
+        '@type': 'ListItem',
+        position: 2,
+        name: category.name,
+        item: absoluteUrl(categoryPath(category.slug)),
+      },
+      {
+        '@type': 'ListItem',
+        position: 3,
+        name: word.word,
+        item: absoluteUrl(canonicalPath),
+      },
+    ],
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'DefinedTerm',
+    name: word.word,
+    alternateName: [word.kana, word.romaji],
+    description: word.meaning_zh,
+    inDefinedTermSet: {
+      '@type': 'DefinedTermSet',
+      name: '日本流行語ミニ辞典',
+      url: absoluteUrl('/'),
+    },
+    url: absoluteUrl(canonicalPath),
+    inLanguage: ['ja', 'zh-CN'],
+  },
+];
+---
+
+<BaseLayout
+  title={title}
+  description={metaDescription(word)}
+  canonicalPath={canonicalPath}
+  current=""
+  jsonLd={jsonLd}
+>
+  <article>
+    <Breadcrumbs items={breadcrumbItems} />
+
+    <header class="word-header">
+      <h1>
+        <span lang="ja">{word.word}</span>
+        <span class="word-kana" lang="ja">{word.kana}</span>
+      </h1>
+      <p class="word-definition">{shortDefinition(word.meaning_zh)}</p>
+      <div class="word-meta-row">
+        <a
+          class="cat-chip"
+          href={withBase(categoryPath(category.slug))}
+          style={`--cat-color:${category.color};--cat-bg:${category.bg}`}
+          lang="ja"
+        >{category.name}</a>
+        <span class="tag-chip">{word.pos}</span>
+        {word.tags.map((tag) => <span class="tag-chip">{tag}</span>)}
+      </div>
+    </header>
+
+    <section class="word-section" aria-labelledby="reading-title">
+      <h2 id="reading-title">读音与词性</h2>
+      <dl class="reading-grid">
+        <dt>假名</dt>
+        <dd lang="ja">{word.kana}</dd>
+        <dt>罗马字</dt>
+        <dd><span lang="ja">{word.romaji}</span></dd>
+        <dt>词性</dt>
+        <dd>{word.pos}</dd>
+        <dt>分类</dt>
+        <dd lang="ja">{category.name}</dd>
+      </dl>
+    </section>
+
+    <section class="word-section" aria-labelledby="meaning-title">
+      <h2 id="meaning-title">中文意思</h2>
+      <div class="meaning-zh">
+        <p>{word.meaning_zh}</p>
+      </div>
+      <p class="small muted">
+        <span lang="ja">日文释义：{word.meaning_ja}</span>
+      </p>
+    </section>
+
+    <section class="word-section" aria-labelledby="equivalent-title">
+      <h2 id="equivalent-title">中文网络语对照</h2>
+      <p class="equivalent-box">{word.zh_equivalent}</p>
+      <p class="source-note">中文网络语只是近似对照，语气和使用场合并不完全等同。</p>
+    </section>
+
+    <section class="word-section" aria-labelledby="nuance-title">
+      <h2 id="nuance-title">语感 / 使用注意</h2>
+      <p class="nuance-text">{word.nuance}</p>
+    </section>
+
+    <section class="word-section" aria-labelledby="examples-title">
+      <h2 id="examples-title">例文</h2>
+      <ol class="example-list">
+        {word.examples.map((example) => (
+          <li class="example">
+            <p class="example-ja" lang="ja">{example.ja}</p>
+            <p class="example-zh">{example.zh}</p>
+          </li>
+        ))}
+      </ol>
+    </section>
+
+    <section class="word-section" aria-labelledby="sources-title">
+      <h2 id="sources-title">初出与出处</h2>
+      <p><strong>初出：</strong>{word.first_seen}</p>
+      <ol class="source-list">
+        {word.sources.map((source) => (
+          <li>
+            <a
+              href={source.url}
+              target="_blank"
+              rel="nofollow noopener"
+            >{source.title}<span class="visually-hidden">（在新窗口打开）</span></a>
+          </li>
+        ))}
+      </ol>
+      <p class="source-note">出处链接指向原始报道或资料，另开窗口打开；释义与语感为本站整理，请以原文为准。</p>
+    </section>
+
+    <section class="word-section" aria-labelledby="related-title">
+      <h2 id="related-title">相关词</h2>
+      {related.length > 0 ? (
+        <ul class="related-word-grid">
+          {related.map((item) => (
+            <li>
+              <a href={withBase(wordPath(item.slug))}>
+                <span lang="ja">{item.word}</span>
+                <span class="related-kana" lang="ja">{item.kana}</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      ) : (
+        <p class="muted small">暂无关联词条。</p>
+      )}
+
+      {sameCategory.length > 0 && (
+        <>
+          <h3 class="subsection-title">同分类词条</h3>
+          <ul class="related-word-grid">
+            {sameCategory.map((item) => (
+              <li>
+                <a href={withBase(wordPath(item.slug))}>
+                  <span lang="ja">{item.word}</span>
+                  <span class="related-kana" lang="ja">{item.kana}</span>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </>
+      )}
+    </section>
+
+    <p class="page-updated">最后更新：{BUILD_DATE}</p>
+  </article>
+</BaseLayout>

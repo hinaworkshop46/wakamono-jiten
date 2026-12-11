@@ -1,0 +1,23 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { withBase } from '../lib/site.js';
+---
+
+<BaseLayout
+  title="页面不存在｜日本流行語ミニ辞典"
+  description="找不到这个页面。可以回到首页，或从 2026 新词与分类入口继续浏览。"
+  robots="noindex, follow"
+  current=""
+>
+  <section class="not-found">
+    <p class="code">404</p>
+    <h1>页面不存在</h1>
+    <p>链接可能已经失效，或者地址打错了。</p>
+    <div class="not-found-links">
+      <a href={withBase('/')}>回到首页</a>
+      <a href={withBase('/2026/')}>2026 新词</a>
+      <a href={withBase('/#categories')}>按分类浏览</a>
+      <a href={withBase('/about/')}>关于本站</a>
+    </div>
+  </section>
+</BaseLayout>

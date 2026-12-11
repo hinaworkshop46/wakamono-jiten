@@ -1,0 +1,135 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import SearchBox from '../components/SearchBox.astro';
+import WordCard from '../components/WordCard.astro';
+import { CATEGORIES } from '../lib/categories.js';
+import {
+  absoluteUrl,
+  SITE_NAME,
+  SITE_NAME_ZH,
+  SITE_TAGLINE,
+  withBase,
+} from '../lib/site.js';
+import {
+  categoryCounts,
+  categoryPath,
+  primaryCategory,
+  words,
+  words2026,
+} from '../lib/words.js';
+
+const counts = categoryCounts();
+const newWords = words2026();
+
+const jsonLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'WebSite',
+    name: SITE_NAME,
+    alternateName: SITE_NAME_ZH,
+    description: SITE_TAGLINE,
+    url: absoluteUrl('/'),
+    inLanguage: ['zh-CN', 'ja'],
+  },
+];
+---
+
+<BaseLayout
+  title={`${SITE_NAME}｜为中文读者编写的日本流行语辞典`}
+  description={SITE_TAGLINE}
+  canonicalPath="/"
+  current="home"
+  jsonLd={jsonLd}
+>
+  <section class="hero">
+    <h1 lang="ja">{SITE_NAME}</h1>
+    <p class="hero-zh">{SITE_NAME_ZH}</p>
+    <p class="tagline">{SITE_TAGLINE}</p>
+    <SearchBox />
+    <p class="intro">
+      日本年轻人每年都在造新词，中文资料大多只有「年度榜单」一篇长文。这里把每个词拆成独立词条，方便查、方便搜，也标明它出自哪里、现在还算不算「旬」。
+    </p>
+  </section>
+
+  <section class="section" id="categories" aria-labelledby="categories-title">
+    <div class="section-head">
+      <h2 id="categories-title">分类</h2>
+      <a class="section-link" href={withBase('/2026/')}>2026 新词 →</a>
+    </div>
+    <ul class="category-grid">
+      {CATEGORIES.map((category) => (
+        <li>
+          <a
+            class="category-card"
+            href={withBase(categoryPath(category.slug))}
+            style={`--cat-color:${category.color};--cat-bg:${category.bg}`}
+          >
+            <span class="category-name" lang="ja">{category.name}</span>
+            <span class="category-count">{counts[category.slug]} 个词条</span>
+            <span class="category-desc">{category.description}</span>
+          </a>
+        </li>
+      ))}
+    </ul>
+  </section>
+
+  <section class="section" id="new-2026" aria-labelledby="new-title">
+    <div class="section-head">
+      <h2 id="new-title">2026 新词</h2>
+      <a class="section-link" href={withBase('/2026/')}>查看年度页 →</a>
+    </div>
+    {newWords.length > 0 ? (
+      <ul class="word-grid">
+        {newWords.map((word) => <WordCard word={word} />)}
+      </ul>
+    ) : (
+      <p class="muted small">2026 新词正在整理中，稍后补充。</p>
+    )}
+  </section>
+
+  <section class="section" id="all-words" aria-labelledby="all-title">
+    <div class="section-head">
+      <h2 id="all-title">全部词条</h2>
+      <span class="small muted">共 {words.length} 条</span>
+    </div>
+    <div class="table-wrap">
+      <table class="word-table">
+        <caption>按五十音顺排列。点词条名查看读音、中文意思、语感与出处。</caption>
+        <thead>
+          <tr>
+            <th scope="col">词条</th>
+            <th scope="col">读音</th>
+            <th scope="col">词性</th>
+            <th scope="col">分类</th>
+            <th scope="col">中文网络语对照</th>
+            <th scope="col">初出</th>
+          </tr>
+        </thead>
+        <tbody>
+          {words.map((word) => {
+            const category = primaryCategory(word);
+            return (
+              <tr>
+                <td class="cell-word">
+                  <a href={withBase(`/words/${word.slug}/`)} lang="ja">{word.word}</a>
+                </td>
+                <td class="cell-kana" lang="ja">{word.kana}</td>
+                <td>{word.pos}</td>
+                <td>
+                  <a
+                    class="cat-chip"
+                    href={withBase(categoryPath(category.slug))}
+                    style={`--cat-color:${category.color};--cat-bg:${category.bg}`}
+                    lang="ja"
+                  >{category.name}</a>
+                </td>
+                <td class="cell-meaning">{word.zh_equivalent}</td>
+                <td>{word.first_seen}</td>
+              </tr>
+            );
+          })}
+        </tbody>
+      </table>
+    </div>
+  </section>
+</BaseLayout>
