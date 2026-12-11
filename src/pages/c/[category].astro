@@ -16,7 +16,7 @@ export function getStaticPaths() {
 const { category } = Astro.props;
 const entries = wordsByCategory(category.slug);
 const title = `${category.name}の流行語一覧｜日本流行語ミニ辞典`;
-const description = `${category.name} 分类下的日本流行语词条，共 ${entries.length} 个。附日文原词、假名、罗马字、中文意思与例文。`;
+const description = `${category.nameZh}（${category.name}）分类下的日本流行语词条，共 ${entries.length} 个。附日文原词、假名、罗马字、中文意思与例文。`;
 
 const jsonLd = [
   {
@@ -43,12 +43,16 @@ const jsonLd = [
   jsonLd={jsonLd}
 >
   <Breadcrumbs
-    items={[{ label: '首页', path: '/' }, { label: category.name }]}
+    items={[{ label: '首页', path: '/' }, { label: category.nameZh }]}
   />
 
   <header class="page-header">
-    <h1 lang="ja">{category.name}</h1>
-    <p class="page-lead">{category.description}下面按五十音顺列出这一类词条。</p>
+    <p class="page-eyebrow">{category.emoji} 分类</p>
+    <h1>
+      {category.nameZh}
+      <span class="h1-sub" lang="ja">{category.name}</span>
+    </h1>
+    <p class="page-lead">{category.vibe}。下面按五十音顺列出这一类词条。</p>
     <p class="page-count">共 {entries.length} 个词条</p>
   </header>
 

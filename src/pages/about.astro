@@ -3,6 +3,8 @@ import Breadcrumbs from '../components/Breadcrumbs.astro';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { absoluteUrl, BUILD_DATE, SITE_NAME, withBase } from '../lib/site.js';
 import { words } from '../lib/words.js';
+import { CATEGORIES } from '../lib/categories.js';
+import { ERAS } from '../lib/eras.js';
 
 const jsonLd = [
   {
@@ -26,34 +28,41 @@ const jsonLd = [
   <Breadcrumbs items={[{ label: '首页', path: '/' }, { label: '关于本站' }]} />
 
   <header class="page-header">
+    <p class="page-eyebrow">🎀 About</p>
     <h1>关于本站</h1>
     <p class="page-lead">
-      {SITE_NAME}（日本流行语小辞典）是面向中文读者的日本流行语辞典，目前收录 {words.length} 个词条。
+      {SITE_NAME}（日本流行语小辞典）是面向中文读者的日本流行语速查站，目前收录 {words.length} 个词条。
     </p>
   </header>
 
   <div class="prose">
-    <h2>这个站做什么</h2>
-    <p>
-      日本年轻人每年都在造新词，中文资料大多只有「年度榜单」一篇长文。这里把每个词拆成独立词条，方便查、方便搜，也标明它出自哪里、现在还算不算「旬」。
-    </p>
-    <p>
-      每个词条都包含日文原词、假名读音、罗马字、词性、中文意思、中文网络语对照、语感与使用注意、例文、初出时间和出处链接。
-    </p>
-    <p>
-      词条页顶部有两个徽标：初出年代（1990s / 2000s / 2010s / 2020s / 2026）和现在的使用状态（旬 / 定番 / 死語）。
+    <p class="about-intro">
+      <strong>这不是学术词典。</strong>
+      我们没有把日文释义机翻一遍，而是写清四件事：什么意思、中文怎么说、什么时候用、会不会翻车。
     </p>
 
-    <h2>词条怎么读</h2>
+    <h2>这个站怎么用</h2>
+    <p>
+      刷日推、追生肉、逛原宿，看到不懂的词就丢进首页搜索框。支持日文原词、假名、罗马字和中文意思，搜索在浏览器本地完成，三秒出结果。
+    </p>
+    <p>
+      如果只是想随便逛逛，可以从「今日热词」开始，也可以看
+      <a href={withBase('/hot/')}>热度榜</a>、
+      <a href={withBase('/words/')}>全部词条</a>，或者按分类和年代翻。
+    </p>
+
+    <h2>一个词条里有什么</h2>
     <dl>
-      <dt>中文意思</dt>
-      <dd>面向中文读者的释义，说明这个词指什么、怎么用。</dd>
-      <dt>中文网络语对照</dt>
+      <dt>什么意思</dt>
+      <dd>面向中文读者的释义，说明这个词指什么、怎么用；下面附一行日文原释义。</dd>
+      <dt>中文网感说法</dt>
       <dd>意思相近的中文网络语，只是近似对照，语气和使用场合并不完全等同。</dd>
-      <dt>语感 / 使用注意</dt>
+      <dt>什么时候用</dt>
       <dd>对谁用、什么场合用、会不会冒犯、是否已经过时。</dd>
+      <dt>例文</dt>
+      <dd>日文一句、中文一句，做成对话气泡，方便直接截图存下来。</dd>
       <dt>年代</dt>
-      <dd>词条初出的年代档：1990s、2000s、2010s、2020s、2026。用于年代页和首页「最新收录」排序。</dd>
+      <dd>词条初出的年代档：1990s、2000s、2010s、2020s、2026。</dd>
       <dt>旬 / 定番 / 死語</dt>
       <dd>「旬」表示现在还在用，「定番」表示长期稳定，「死語」表示已经过时。这是编写时点的判断，会随时间变化。</dd>
       <dt>初出与出处</dt>
@@ -62,8 +71,19 @@ const jsonLd = [
 
     <h2>分类与浏览方式</h2>
     <p>
-      全站固定 4 个分类：感情・評価、あいづち・返し、SNS・ネット、関係・属性。除此之外还有初出年代（1990s–2026）和 status（旬 / 定番 / 死語）两个维度。全部词条可按五十音行在
+      全站固定 {CATEGORIES.length} 个分类：
+      {CATEGORIES.map((category, index) => (
+        <>
+          {index > 0 && '、'}
+          <a href={withBase(`/c/${category.slug}/`)}>{category.nameZh}</a>
+        </>
+      ))}。除此之外还有初出年代（{ERAS[0].label}–2026）和 status（旬 / 定番 / 死語）两个维度。全部词条可按五十音行在
       <a href={withBase('/words/')}>全部词条页</a> 浏览，也可以从分类页、年代页和五十音行页进入。
+    </p>
+
+    <h2>热度榜的口径</h2>
+    <p>
+      榜单是「编辑热度，不是搜索量」。我们综合小红书讨论样本、日本年度榜单与词龄来排，只代表编辑部关注度，不代表实际搜索量、销量或官方排名。
     </p>
 
     <h2>数据与局限</h2>

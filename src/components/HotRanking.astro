@@ -1,6 +1,6 @@
 ---
 import { withBase } from '../lib/site.js';
-import { primaryStatus, shortDefinition, wordPath } from '../lib/words.js';
+import { primaryCategory, primaryStatus, shortDefinition, wordPath } from '../lib/words.js';
 
 const {
   id,
@@ -29,6 +29,7 @@ const ListTag = ranked ? 'ol' : 'ul';
     <ListTag class={listClass}>
       {entries.map((word, index) => {
         const status = primaryStatus(word);
+        const category = primaryCategory(word);
         return (
           <li class="hot-item">
             <a class="hot-link" href={withBase(wordPath(word.slug))}>
@@ -46,6 +47,10 @@ const ListTag = ranked ? 'ol' : 'ul';
                     title={status.description}
                   >{status.label}</span>
                   <span class="era-chip" title={`初出：${word.first_seen}`}>{word.era}</span>
+                  <span
+                    class="cat-chip"
+                    style={`--cat-color:${category.color};--cat-bg:${category.bg}`}
+                  >{category.nameZh}</span>
                 </span>
               </span>
             </a>
