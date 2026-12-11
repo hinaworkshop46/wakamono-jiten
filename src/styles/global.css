@@ -2268,10 +2268,6 @@ main {
     flex: 0 0 auto;
   }
 
-  .brand-zh {
-    display: none;
-  }
-
   .site-nav {
     flex-wrap: nowrap;
     overflow-x: auto;
