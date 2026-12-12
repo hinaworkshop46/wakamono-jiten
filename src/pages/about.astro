@@ -4,17 +4,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import { absoluteUrl, BUILD_DATE, SITE_NAME, SITE_NAME_ZH } from '../lib/site.js';
 import { words } from '../lib/words.js';
 
-const dialogueCount = words.filter((word) => Array.isArray(word.dialogue) && word.dialogue.length > 0).length;
 const era1990sCount = words.filter((word) => word.era === '1990s').length;
-const zokugoSourceCount = words.filter((word) =>
-  (word.sources ?? []).some((source) => String(source.url).includes('zokugo-dict.com'))
-).length;
-const haradaSourceCount = words.filter((word) =>
-  (word.sources ?? []).some((source) => String(source.url).includes('haradaeigo.com'))
-).length;
-const awardMatchCount = words.filter((word) =>
-  (word.sources ?? []).some((source) => /^新語・流行語大賞/.test(source.title ?? ''))
-).length;
 
 const jsonLd = [
   {
@@ -30,7 +20,7 @@ const jsonLd = [
 
 <BaseLayout
   title="关于本站｜编辑方针与数据说明｜若者言葉ミニ辞典"
-  description="若者言葉ミニ辞典的编辑方针、词库来源、准入规则、字段说明、对话写法、榜单口径与已知限制。"
+  description="若者言葉ミニ辞典的编辑方针、准入规则、字段说明、榜单口径与已知限制。"
   canonicalPath="/about/"
   current="about"
   jsonLd={jsonLd}
@@ -50,55 +40,7 @@ const jsonLd = [
       日本年轻人用语的中文读者。
     </p>
 
-    <h2>2. 词库从哪来</h2>
-    <div class="table-wrap">
-      <table class="about-table">
-        <thead>
-          <tr><th>来源</th><th>来源规模</th><th>用途</th></tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td><a href="http://zokugo-dict.com/" target="_blank" rel="noopener">日本語俗語辞書（zokugo-dict.com）</a></td>
-            <td>2,401 词</td>
-            <td>主来源，含一言定義・解説・【年代】【種類】；2000–2017 区间为主</td>
-          </tr>
-          <tr>
-            <td><a href="https://haradaeigo.com/" target="_blank" rel="noopener">原田英語 スラング・新語辞典（haradaeigo.com）</a></td>
-            <td>3,778 词条</td>
-            <td>主来源，覆盖 2010s–2026，含 JK語・ネットスラング・推し活</td>
-          </tr>
-          <tr>
-            <td><a href="https://www.jiyu.co.jp/singo/" target="_blank" rel="noopener">新語・流行語大賞（1984–1999 年度受賞語・トップテン）</a></td>
-            <td>1984–1999 年度名单（约 100 词）</td>
-            <td>补 1980s 后半与 1990s；词库中匹配 {awardMatchCount} 词，作第二来源</td>
-          </tr>
-          <tr>
-            <td><a href="https://mdpr.jp/" target="_blank" rel="noopener">モデルプレス 流行語大賞 年度榜单</a></td>
-            <td>2026 年度词条</td>
-            <td>年度新词与入选理由</td>
-          </tr>
-          <tr>
-            <td><a href="https://shibuya-trendresearch.jp/" target="_blank" rel="noopener">渋谷トレンドリサーチ（shibuya-trendresearch.jp）</a></td>
-            <td>年度调查</td>
-            <td>若者言葉的鲜度判断（旬 / 定着 / 死語）</td>
-          </tr>
-          <tr>
-            <td><a href="https://lab.weiden-haus.com/" target="_blank" rel="noopener">若者の研究所（lab.weiden-haus.com）</a></td>
-            <td>年度调查</td>
-            <td>若者言葉的鲜度判断（旬 / 定着 / 死語）</td>
-          </tr>
-        </tbody>
-      </table>
-    </div>
-    <p>
-      表中 2,401 / 3,778 是来源站规模；词库中实际带对应域名 <code>sources[]</code> 的词条分别为
-      {zokugoSourceCount.toLocaleString('en-US')} / {haradaSourceCount.toLocaleString('en-US')}。
-    </p>
-    <p>
-      每条词条都带 <code>sources[]</code>，至少 2 个来源，且至少 1 个是词条级页面；不接受只用榜单/列表页当唯一依据。
-    </p>
-
-    <h2>3. 什么收、什么不收</h2>
+    <h2>2. 什么收、什么不收</h2>
     <ul>
       <li><strong>收：</strong>若者言葉・俗語・ネット用語・SNS語・JK語・年度流行語・ミーム。</li>
       <li><strong>不收：</strong>一般名詞・一般動詞・慣用句・社会用語。例：サッカー、団塊の世代、猫を被る、相方、赤点、学祭（这些已从词库移除）。</li>
@@ -114,7 +56,7 @@ const jsonLd = [
       <li>边界说明：2018–2025 是公开语料最薄的区间，靠年度榜单补；1980 年以前的词不收。</li>
     </ul>
 
-    <h2>4. 词条里的字段是什么意思</h2>
+    <h2>3. 词条里的字段是什么意思</h2>
     <div class="table-wrap">
       <table class="about-table">
         <thead>
@@ -153,32 +95,13 @@ const jsonLd = [
       </table>
     </div>
 
-    <h2>5. 对话是怎么写出来的</h2>
-    <p>
-      {words.length} 条里 <strong>{dialogueCount} 条</strong>有 <code>dialogue</code> 字段（2–4 轮），优先给有真实使用场景的高频词。
-      热词层里有对话场景的 437 条已全部覆盖。
-    </p>
-    <p>写法是编辑按词义逐条手写，<strong>不是模板批量替换</strong>。硬性规则（已写成脚本校验）：</p>
-    <ol>
-      <li>同一句日文不得出现在 2 个及以上词条（跨词条去重，直接挡掉模板）。</li>
-      <li>同一词条内不得出现重复句。</li>
-      <li>目标词至少自然出现在 1 轮里。</li>
-      <li>不得编造事实、新闻、具体人名或品牌。</li>
-      <li><code>risk_level</code> 为注意 / 失礼的词，对话里的用法不得违背自己的 <code>risk_note</code>。</li>
-    </ol>
-    <p>
-      没写对话的词条（约 84%）用 2 条短例句代替，这是<strong>设计</strong>不是欠账：说明性词、只在标题里出现的词，
-      编出来的对话一定是假的，所以不写。掲示板（论坛体）那块用第 1 条例句当帖文，下面的回应只用「それな」「わかる」这类真实会出现的反应，
-      不编信息性内容。
-    </p>
-
-    <h2>6. 热度榜怎么排的</h2>
+    <h2>4. 热度榜怎么排的</h2>
     <p>
       热词榜分 <code>latest</code> 与 <code>popular</code>：<code>latest</code> 按最近入库时间与小红书讨论度，
       <code>popular</code> 按站内标签覆盖与日常使用频率。<strong>这是编辑热度，不是搜索量、销量或官方排名</strong>，榜单每月更新一次。
     </p>
 
-    <h2>7. 数据更新与校验</h2>
+    <h2>5. 数据更新与校验</h2>
     <ul>
       <li>季度（1 / 4 / 7 / 10 月）补新词；每月更新榜单；每周检查全部来源链接健康度。</li>
       <li>每批新词必须过 <code>validate</code>（结构 / 年代 / 罗马字 / 来源 / 例句 / 对话去重）+ QA + 10% 人工抽样，全部通过才合并。</li>
@@ -186,7 +109,7 @@ const jsonLd = [
       <li>来源链接非 200 时会进巡检清单并替换；数据不删，只换源。</li>
     </ul>
 
-    <h2>8. 已知限制</h2>
+    <h2>6. 已知限制</h2>
     <ul>
       <li>中文释义与语感为本站整理，<strong>以日语原文为准</strong>。</li>
       <li><code>inferred</code> 年代存在 ±1 个年代的误差。</li>
@@ -194,7 +117,7 @@ const jsonLd = [
       <li>来源站改版可能造成链接失效，靠周检修。</li>
     </ul>
 
-    <h2>9. 隐私</h2>
+    <h2>7. 隐私</h2>
     <p>
       无统计脚本、无 Cookie、无第三方请求（字体与图标全部本地）；搜索在浏览器内完成，查询不会上传。
     </p>

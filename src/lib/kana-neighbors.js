@@ -12,13 +12,12 @@ const sortedWords = [...words].sort((a, b) => {
   return a.slug < b.slug ? -1 : a.slug > b.slug ? 1 : 0;
 });
 
-/** 同じ五十音行の中だけで、五十音順の前後 1 件を返す。 */
+/** 五十音順の全体索引で前後 1 件を返す。 */
 export function kanaNeighbors(entry) {
-  const peers = sortedWords.filter((candidate) => candidate.kanaRow === entry.kanaRow);
-  const index = peers.findIndex((candidate) => candidate.slug === entry.slug);
+  const index = sortedWords.findIndex((candidate) => candidate.slug === entry.slug);
   if (index === -1) return { previous: null, next: null };
   return {
-    previous: peers[index - 1] ?? null,
-    next: peers[index + 1] ?? null,
+    previous: sortedWords[index - 1] ?? null,
+    next: sortedWords[index + 1] ?? null,
   };
 }
