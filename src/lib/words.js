@@ -70,6 +70,10 @@ export function wordsByKanaRow(slug) {
   return words.filter((entry) => entry.kanaRow === slug);
 }
 
+export function wordsByStatus(slug) {
+  return words.filter((entry) => entry.status === slug);
+}
+
 export function wordsByTag(slug) {
   const tag = getTag(slug);
   if (!tag) return [];

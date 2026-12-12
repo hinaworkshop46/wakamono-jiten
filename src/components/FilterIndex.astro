@@ -3,12 +3,14 @@ import { CATEGORIES } from '../lib/categories.js';
 import { ERAS, eraPath } from '../lib/eras.js';
 import { KANA_ROWS, kanaPath } from '../lib/kana.js';
 import { withBase } from '../lib/site.js';
+import { STATUSES, statusPath } from '../lib/status.js';
 import { TAGS, tagPath } from '../lib/tags.js';
 import {
   categoryCounts,
   categoryPath,
   eraCounts,
   kanaRowCounts,
+  statusCounts,
   tagCounts,
   words,
 } from '../lib/words.js';
@@ -21,6 +23,8 @@ const categories = categoryCounts();
 const eras = eraCounts();
 const kana = kanaRowCounts();
 const tags = tagCounts();
+const statuses = statusCounts();
+const statusOptions = STATUSES.filter((status) => (statuses[status.slug] ?? 0) > 0);
 const kanaRows = KANA_ROWS.filter((row) => (kana[row.slug] ?? 0) > 0);
 const eraOptions = include2026 ? ERAS : ERAS.filter((era) => era.slug !== '2026');
 const isActive = (type, slug) => activeType === type && activeSlug === slug;
@@ -50,6 +54,26 @@ const isActive = (type, slug) => activeType === type && activeSlug === slug;
             >
               <span>{category.nameZh}</span>
               <span class="filter-count">{categories[category.slug]}</span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </details>
+
+    <details class="filter-group" open={activeType === 'status'}>
+      <summary>
+        <span class="filter-title">状态</span>
+        <span class="filter-group-meta">{statusOptions.length}</span>
+      </summary>
+      <ul class="filter-options">
+        {statusOptions.map((status) => (
+          <li>
+            <a
+              class:list={['filter-option', { 'is-active': isActive('status', status.slug) }]}
+              href={withBase(statusPath(status.alias))}
+            >
+              <span lang="ja">{status.label}</span>
+              <span class="filter-count">{statuses[status.slug]}</span>
             </a>
           </li>
         ))}
