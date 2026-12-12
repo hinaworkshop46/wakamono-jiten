@@ -14,6 +14,7 @@ function normalize(text, word) {
 }
 
 const errors = [];
+let fragmentCount = 0;
 const exampleOwners = new Map();
 const legacyDialogue = new Map();
 const batchDialogue = new Map();
@@ -33,6 +34,7 @@ for (const word of words) {
   }
 
   for (const [index, turn] of (word.dialogue ?? []).entries()) {
+    if (String(turn.ja ?? '').includes('、、')) errors.push(`double comma: ${word.slug} dialogue.${index} :: ${turn.ja}`);
     const key = normalize(turn.ja, word);
     if (!key) continue;
     const owner = `${word.slug} dialogue.${index}`;
@@ -47,6 +49,7 @@ for (const word of words) {
   }
 
   if (!flags.hiddenNuance) {
+    if (/^在.{1,12}里用/.test(String(word.nuance ?? ''))) errors.push(`nuance template: ${word.slug} :: ${word.nuance}`);
     const key = String(word.nuance ?? '').trim();
     if (key) {
       const owners = nuanceOwners.get(key) ?? [];
