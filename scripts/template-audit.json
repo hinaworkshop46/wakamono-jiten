@@ -17,15 +17,15 @@
       "example-duplicate-5": 5
     },
     "nuances": {
-      "nuance-duplicate": 132,
-      "nuance-anyone-light": 279,
-      "nuance-friends-avoid-formal": 28,
+      "nuance-duplicate": 128,
+      "nuance-anyone-light": 225,
+      "nuance-friends-avoid-formal": 26,
       "nuance-dead-generic": 698
     },
     "hiddenExamples": 1031,
-    "hiddenNuance": 1137,
+    "hiddenNuance": 1077,
     "meaningDuplicates": 0,
-    "entries": 3195,
+    "entries": 3135,
     "dialogueIssues": 0,
     "dialogueFragments": 294
   },
@@ -5780,15 +5780,15 @@
     },
     "osusumenoru": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "osusumeran": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "otakukoubun": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "kasuhara": {
       "hiddenExamples": false,
@@ -5932,7 +5932,7 @@
     },
     "ongen": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "gaikiyoku": {
       "hiddenExamples": false,
@@ -6036,11 +6036,11 @@
     },
     "oshimaaku": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "oshichokin": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "akasupa": {
       "hiddenExamples": false,
@@ -6060,7 +6060,7 @@
     },
     "okihai": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "tensei": {
       "hiddenExamples": false,
@@ -6112,7 +6112,7 @@
     },
     "nogainen": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "keisatsu": {
       "hiddenExamples": false,
@@ -6176,7 +6176,7 @@
     },
     "oobaatsuurizumu": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "ojisankoubun": {
       "hiddenExamples": false,
@@ -6184,11 +6184,11 @@
     },
     "otsumarumaru": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "ofukorabo": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "kasutamu": {
       "hiddenExamples": false,
@@ -6308,11 +6308,11 @@
     },
     "nyuansukaraa": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "nomakame": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "bachikuso": {
       "hiddenExamples": false,
@@ -6432,7 +6432,7 @@
     },
     "otohame": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "utawaku": {
       "hiddenExamples": false,
@@ -6524,7 +6524,7 @@
     },
     "numaru": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "joucho": {
       "hiddenExamples": false,
@@ -6576,7 +6576,7 @@
     },
     "oosakohanpanaitte": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "choukatsu": {
       "hiddenExamples": false,
@@ -6668,19 +6668,19 @@
     },
     "oobaasaizu": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "otakuniyasashiigyaru": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "onboodingu": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "okimochihyoumei": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "kasutamaasakusesu": {
       "hiddenExamples": false,
@@ -6808,7 +6808,7 @@
     },
     "okuribito": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "nanimowakaran": {
       "hiddenExamples": false,
@@ -6912,7 +6912,7 @@
     },
     "oseru": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "suiminfusai": {
       "hiddenExamples": false,
@@ -7256,7 +7256,7 @@
     },
     "numaochi": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "jouhouryougaooi": {
       "hiddenExamples": false,
@@ -7276,11 +7276,11 @@
     },
     "oshigoto": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "oshiiro": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "sesshu": {
       "hiddenExamples": false,
@@ -7424,19 +7424,19 @@
     },
     "ouchideeto": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "oyakaku": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "orupen": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "owahara": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "kajuarumendan": {
       "hiddenExamples": false,
@@ -7660,7 +7660,7 @@
     },
     "nuiba": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "haabesutomuun": {
       "hiddenExamples": false,
@@ -7864,7 +7864,7 @@
     },
     "onkatsu": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "shitabure": {
       "hiddenExamples": false,
@@ -7904,7 +7904,7 @@
     },
     "onizume": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "kyuujoushou": {
       "hiddenExamples": false,
@@ -8020,15 +8020,15 @@
     },
     "oshihaoserutokiniose": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "oshiaka": {
       "hiddenExamples": true,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "oshikaburi": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "joubutsu": {
       "hiddenExamples": false,
@@ -8072,7 +8072,7 @@
     },
     "oirain": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "itakyaku": {
       "hiddenExamples": false,
@@ -8080,7 +8080,7 @@
     },
     "otoutokeidanshi": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "tenjou": {
       "hiddenExamples": false,
@@ -8184,7 +8184,7 @@
     },
     "notami": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "hajisshitsumuryou": {
       "hiddenExamples": false,
@@ -8216,11 +8216,11 @@
     },
     "otakatsu": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "obondama": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "kaapujoshi": {
       "hiddenExamples": false,
@@ -8988,11 +8988,11 @@
     },
     "onirain": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "oniripi": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "kyoukyuu": {
       "hiddenExamples": false,
@@ -9064,11 +9064,11 @@
     },
     "oyaburokku": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "oshimashi": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "zesshokukei": {
       "hiddenExamples": false,
@@ -9108,7 +9108,7 @@
     },
     "nukekan": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "yamiaka": {
       "hiddenExamples": false,
@@ -9876,11 +9876,11 @@
     },
     "otasaanohime": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "oruchan": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "gachizei": {
       "hiddenExamples": false,
@@ -10064,7 +10064,7 @@
     },
     "ooametokubetsukeihou": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "tokubetsukeihou": {
       "hiddenExamples": false,
@@ -10156,19 +10156,19 @@
     },
     "osoro": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "otaaka": {
       "hiddenExamples": true,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "otasotsu": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "ofusho": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "dekori": {
       "hiddenExamples": true,
@@ -11628,15 +11628,15 @@
     },
     "oruta": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "onni": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "ofuse": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "gakuchika": {
       "hiddenExamples": false,
@@ -11772,7 +11772,7 @@
     },
     "nuna": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "netatsui": {
       "hiddenExamples": false,
@@ -11780,7 +11780,7 @@
     },
     "nomado": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "haisupe": {
       "hiddenExamples": false,
@@ -12088,7 +12088,7 @@
     },
     "norumashouken": {
       "hiddenExamples": true,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "fankabunushi": {
       "hiddenExamples": true,
@@ -12136,11 +12136,11 @@
     },
     "ofisupo": {
       "hiddenExamples": true,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "oyajijoshikai": {
       "hiddenExamples": true,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "kajuarugifuto": {
       "hiddenExamples": true,
@@ -17020,24 +17020,6 @@
       "replaced": false
     },
     {
-      "slug": "osusumenoru",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
-      "replaced": false
-    },
-    {
-      "slug": "osusumeran",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
-      "replaced": false
-    },
-    {
-      "slug": "otakukoubun",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
-      "replaced": false
-    },
-    {
       "slug": "kodooji",
       "field": "nuance",
       "template": "nuance-duplicate",
@@ -17134,12 +17116,6 @@
       "replaced": false
     },
     {
-      "slug": "ongen",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
-      "replaced": false
-    },
-    {
       "slug": "genkaidaigakusei",
       "field": "examples.0",
       "template": "example-duplicate-4",
@@ -17188,27 +17164,9 @@
       "replaced": false
     },
     {
-      "slug": "oshimaaku",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
-      "replaced": false
-    },
-    {
-      "slug": "oshichokin",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
-      "replaced": false
-    },
-    {
       "slug": "zense",
       "field": "nuance",
       "template": "nuance-friends-avoid-formal",
-      "replaced": false
-    },
-    {
-      "slug": "okihai",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
       "replaced": false
     },
     {
@@ -17236,33 +17194,9 @@
       "replaced": false
     },
     {
-      "slug": "nogainen",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
-      "replaced": false
-    },
-    {
       "slug": "anfe",
       "field": "nuance",
       "template": "nuance-duplicate",
-      "replaced": false
-    },
-    {
-      "slug": "oobaatsuurizumu",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
-      "replaced": false
-    },
-    {
-      "slug": "otsumarumaru",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
-      "replaced": false
-    },
-    {
-      "slug": "ofukorabo",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
       "replaced": false
     },
     {
@@ -17332,18 +17266,6 @@
       "replaced": false
     },
     {
-      "slug": "nyuansukaraa",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
-      "replaced": false
-    },
-    {
-      "slug": "nomakame",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
-      "replaced": false
-    },
-    {
       "slug": "bachikuso",
       "field": "nuance",
       "template": "nuance-duplicate",
@@ -17386,12 +17308,6 @@
       "replaced": false
     },
     {
-      "slug": "otohame",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
-      "replaced": false
-    },
-    {
       "slug": "saigaikyuunoatsusa",
       "field": "nuance",
       "template": "nuance-anyone-light",
@@ -17407,12 +17323,6 @@
       "slug": "sakekasu",
       "field": "nuance",
       "template": "nuance-friends-avoid-formal",
-      "replaced": false
-    },
-    {
-      "slug": "numaru",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
       "replaced": false
     },
     {
@@ -17470,12 +17380,6 @@
       "replaced": false
     },
     {
-      "slug": "oosakohanpanaitte",
-      "field": "nuance",
-      "template": "nuance-duplicate",
-      "replaced": false
-    },
-    {
       "slug": "toukihada",
       "field": "nuance",
       "template": "nuance-anyone-light",
@@ -17527,30 +17431,6 @@
       "slug": "ataoka",
       "field": "nuance",
       "template": "nuance-duplicate",
-      "replaced": false
-    },
-    {
-      "slug": "oobaasaizu",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
-      "replaced": false
-    },
-    {
-      "slug": "otakuniyasashiigyaru",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
-      "replaced": false
-    },
-    {
-      "slug": "onboodingu",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
-      "replaced": false
-    },
-    {
-      "slug": "okimochihyoumei",
-      "field": "nuance",
-      "template": "nuance-friends-avoid-formal",
       "replaced": false
     },
     {
@@ -17608,12 +17488,6 @@
       "replaced": false
     },
     {
-      "slug": "okuribito",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
-      "replaced": false
-    },
-    {
       "slug": "yubihaato",
       "field": "nuance",
       "template": "nuance-anyone-light",
@@ -17651,12 +17525,6 @@
     },
     {
       "slug": "shinritekianzensei",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
-      "replaced": false
-    },
-    {
-      "slug": "oseru",
       "field": "nuance",
       "template": "nuance-anyone-light",
       "replaced": false
@@ -17854,24 +17722,6 @@
       "replaced": false
     },
     {
-      "slug": "numaochi",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
-      "replaced": false
-    },
-    {
-      "slug": "oshigoto",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
-      "replaced": false
-    },
-    {
-      "slug": "oshiiro",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
-      "replaced": false
-    },
-    {
       "slug": "sesshu",
       "field": "nuance",
       "template": "nuance-anyone-light",
@@ -17921,30 +17771,6 @@
     },
     {
       "slug": "urufumuun",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
-      "replaced": false
-    },
-    {
-      "slug": "ouchideeto",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
-      "replaced": false
-    },
-    {
-      "slug": "oyakaku",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
-      "replaced": false
-    },
-    {
-      "slug": "orupen",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
-      "replaced": false
-    },
-    {
-      "slug": "owahara",
       "field": "nuance",
       "template": "nuance-anyone-light",
       "replaced": false
@@ -18136,12 +17962,6 @@
       "replaced": false
     },
     {
-      "slug": "nuiba",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
-      "replaced": false
-    },
-    {
       "slug": "payoku",
       "field": "nuance",
       "template": "nuance-duplicate",
@@ -18262,12 +18082,6 @@
       "replaced": false
     },
     {
-      "slug": "onkatsu",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
-      "replaced": false
-    },
-    {
       "slug": "shitabure",
       "field": "nuance",
       "template": "nuance-anyone-light",
@@ -18275,12 +18089,6 @@
     },
     {
       "slug": "utauma",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
-      "replaced": false
-    },
-    {
-      "slug": "onizume",
       "field": "nuance",
       "template": "nuance-anyone-light",
       "replaced": false
@@ -18346,27 +18154,9 @@
       "replaced": false
     },
     {
-      "slug": "oshihaoserutokiniose",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
-      "replaced": false
-    },
-    {
       "slug": "oshiaka",
       "field": "examples.0",
       "template": "example-duplicate-2",
-      "replaced": false
-    },
-    {
-      "slug": "oshiaka",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
-      "replaced": false
-    },
-    {
-      "slug": "oshikaburi",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
       "replaced": false
     },
     {
@@ -18407,18 +18197,6 @@
     },
     {
       "slug": "teineinakurashi",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
-      "replaced": false
-    },
-    {
-      "slug": "oirain",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
-      "replaced": false
-    },
-    {
-      "slug": "otoutokeidanshi",
       "field": "nuance",
       "template": "nuance-anyone-light",
       "replaced": false
@@ -18466,25 +18244,7 @@
       "replaced": false
     },
     {
-      "slug": "notami",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
-      "replaced": false
-    },
-    {
       "slug": "yuuchuubaa",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
-      "replaced": false
-    },
-    {
-      "slug": "otakatsu",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
-      "replaced": false
-    },
-    {
-      "slug": "obondama",
       "field": "nuance",
       "template": "nuance-anyone-light",
       "replaced": false
@@ -21208,18 +20968,6 @@
       "replaced": false
     },
     {
-      "slug": "onirain",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
-      "replaced": false
-    },
-    {
-      "slug": "oniripi",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
-      "replaced": false
-    },
-    {
       "slug": "tsunagaritai",
       "field": "nuance",
       "template": "nuance-anyone-light",
@@ -21256,18 +21004,6 @@
       "replaced": false
     },
     {
-      "slug": "oyaburokku",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
-      "replaced": false
-    },
-    {
-      "slug": "oshimashi",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
-      "replaced": false
-    },
-    {
       "slug": "zesshokukei",
       "field": "nuance",
       "template": "nuance-anyone-light",
@@ -21293,12 +21029,6 @@
     },
     {
       "slug": "teiki",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
-      "replaced": false
-    },
-    {
-      "slug": "nukekan",
       "field": "nuance",
       "template": "nuance-anyone-light",
       "replaced": false
@@ -24526,18 +24256,6 @@
       "replaced": false
     },
     {
-      "slug": "otasaanohime",
-      "field": "nuance",
-      "template": "nuance-friends-avoid-formal",
-      "replaced": false
-    },
-    {
-      "slug": "oruchan",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
-      "replaced": false
-    },
-    {
       "slug": "sangatsu",
       "field": "nuance",
       "template": "nuance-friends-avoid-formal",
@@ -24658,12 +24376,6 @@
       "replaced": false
     },
     {
-      "slug": "ooametokubetsukeihou",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
-      "replaced": false
-    },
-    {
       "slug": "tokubetsukeihou",
       "field": "nuance",
       "template": "nuance-anyone-light",
@@ -24706,33 +24418,9 @@
       "replaced": false
     },
     {
-      "slug": "osoro",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
-      "replaced": false
-    },
-    {
       "slug": "otaaka",
       "field": "examples.1",
       "template": "example-duplicate-2",
-      "replaced": false
-    },
-    {
-      "slug": "otaaka",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
-      "replaced": false
-    },
-    {
-      "slug": "otasotsu",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
-      "replaced": false
-    },
-    {
-      "slug": "ofusho",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
       "replaced": false
     },
     {
@@ -31138,24 +30826,6 @@
       "replaced": false
     },
     {
-      "slug": "oruta",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
-      "replaced": false
-    },
-    {
-      "slug": "onni",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
-      "replaced": false
-    },
-    {
-      "slug": "ofuse",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
-      "replaced": false
-    },
-    {
       "slug": "kusoeimu",
       "field": "nuance",
       "template": "nuance-duplicate",
@@ -31223,18 +30893,6 @@
     },
     {
       "slug": "torendoiri",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
-      "replaced": false
-    },
-    {
-      "slug": "nuna",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
-      "replaced": false
-    },
-    {
-      "slug": "nomado",
       "field": "nuance",
       "template": "nuance-anyone-light",
       "replaced": false
@@ -32344,12 +32002,6 @@
       "replaced": false
     },
     {
-      "slug": "norumashouken",
-      "field": "nuance",
-      "template": "nuance-duplicate",
-      "replaced": false
-    },
-    {
       "slug": "fankabunushi",
       "field": "examples.0",
       "template": "example-now-still-used",
@@ -32512,12 +32164,6 @@
       "replaced": false
     },
     {
-      "slug": "ofisupo",
-      "field": "nuance",
-      "template": "nuance-duplicate",
-      "replaced": false
-    },
-    {
       "slug": "oyajijoshikai",
       "field": "examples.0",
       "template": "example-now-still-used",
@@ -32527,12 +32173,6 @@
       "slug": "oyajijoshikai",
       "field": "examples.1",
       "template": "example-call-resistance",
-      "replaced": false
-    },
-    {
-      "slug": "oyajijoshikai",
-      "field": "nuance",
-      "template": "nuance-duplicate",
       "replaced": false
     },
     {
