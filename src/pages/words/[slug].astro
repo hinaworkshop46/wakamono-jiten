@@ -34,16 +34,44 @@ const status = primaryStatus(word);
 const canonicalPath = wordPath(word.slug);
 const title = `「${word.word}」の意味は？中文意思・用法・例文 | 若者言葉ミニ辞典`;
 const firstSeen = String(word.first_seen ?? '').trim();
-const eraText = firstSeen && firstSeen !== word.era ? `${word.era}（${firstSeen}）` : word.era;
 const eraAriaLabel = firstSeen ? `首次流行年代，初出 ${firstSeen}` : '首次流行年代';
 
 const examples = Array.isArray(word.examples) ? word.examples : [];
-// LINE は最大 2 件をそのまま会話に、掲示板は第 1 件を帖文に使う（文は足さない）。
-const lineExamples = examples.slice(0, 2);
-const lineExample = lineExamples[0] ?? null;
-const forumExample = examples[0] ?? null;
 const dialogue = Array.isArray(word.dialogue) ? word.dialogue : [];
-const hasDialogue = dialogue.length > 0;
+const validDialogue = dialogue.filter(
+  (turn) =>
+    turn &&
+    (turn.from === 'other' || turn.from === 'me') &&
+    typeof turn.ja === 'string' &&
+    turn.ja.trim() !== '' &&
+    typeof turn.zh === 'string' &&
+    turn.zh.trim() !== ''
+);
+
+// LINE と掲示板で同じ台詞を二度見せないよう、長い dialogue は前半/後半に分ける。
+const splitDialogue = validDialogue.length >= 3;
+const lineDialogue = splitDialogue ? validDialogue.slice(0, -2) : validDialogue;
+const lineMessages = validDialogue.length === 0 ? examples.slice(1, 2) : [];
+const forumPost = splitDialogue
+  ? validDialogue[validDialogue.length - 2]
+  : validDialogue.length === 0
+    ? examples[0] ?? null
+    : examples.find(
+        (example) =>
+          example &&
+          example.ja &&
+          example.zh &&
+          !validDialogue.some((turn) => turn.ja === example.ja)
+      ) ?? null;
+const forumReplies = splitDialogue ? validDialogue.slice(-1) : [];
+const hasExampleBlock = lineDialogue.length > 0 || lineMessages.length > 0 || Boolean(forumPost);
+const firstSeenKey = firstSeen.replace(/年$/, '');
+const firstSeenSame = firstSeen === word.era || firstSeenKey === word.era;
+const eraNote = firstSeen && !firstSeenSame
+  ? firstSeen.includes('（')
+    ? ` 初出 ${firstSeen}`
+    : `（${firstSeen}）`
+  : '';
 
 const tagPool = (word.tags ?? []).filter((tag) => !isEra(tag) && !isStatus(tag));
 const visibleTags = tagPool.slice(0, 3);
@@ -104,7 +132,17 @@ const jsonLd = [
     <Breadcrumbs items={breadcrumbItems} />
 
     <header class="word-header">
-      <h1 lang="ja">{word.word}</h1>
+      <div class="word-title-row">
+        <h1 lang="ja">{word.word}</h1>
+        <span
+          class="meta-status word-status"
+          data-status={status.slug}
+          title={`现在的位置：${status.description}`}
+        >
+          <span class="meta-status-dot" aria-hidden="true"></span>{status.label}
+          <span class="visually-hidden">（{status.description}）</span>
+        </span>
+      </div>
       <p class="word-reading">
         <span lang="ja">{word.kana}</span>
         <span class="dot" aria-hidden="true">·</span>
@@ -119,7 +157,11 @@ const jsonLd = [
       <div>
         <dt>年代</dt>
         <dd>
-          <a href={withBase(eraPath(word.era))}>{era.name}</a>
+          <a
+            href={withBase(eraPath(word.era))}
+            title={firstSeen ? `初出：${firstSeen}` : undefined}
+            aria-label={eraAriaLabel}
+          >{era.name}</a>{eraNote && <span class="word-facts-note">{eraNote}</span>}
         </dd>
       </div>
       <div>
@@ -130,41 +172,19 @@ const jsonLd = [
         <dt>词性</dt>
         <dd>{word.pos}</dd>
       </div>
+      <div>
+        <dt>标签</dt>
+        <dd>
+          {visibleTags.length > 0 ? visibleTags.join('、') : '—'}
+          {hiddenTags.length > 0 && (
+            <span class="meta-more" title={`其他标签：${hiddenTags.join('、')}`}>
+              {' '}+{hiddenTags.length}
+              <span class="visually-hidden">（其余标签：{hiddenTags.join('、')}）</span>
+            </span>
+          )}
+        </dd>
+      </div>
     </dl>
-
-    <div class="word-meta-row meta-line">
-      <span
-        class="meta-status"
-        data-status={status.slug}
-        title={`现在的位置：${status.description}`}
-      >
-        <span class="meta-status-dot" aria-hidden="true"></span>{status.label}
-        <span class="visually-hidden">（{status.description}）</span>
-      </span>
-      <span class="meta-sep" aria-hidden="true">·</span>
-      <a
-        class="meta-link"
-        href={withBase(eraPath(word.era))}
-        title={firstSeen ? `初出：${firstSeen}` : undefined}
-        aria-label={eraAriaLabel}
-      >{eraText}</a>
-      <span class="meta-sep" aria-hidden="true">·</span>
-      <a class="meta-link" href={withBase(categoryPath(category.slug))}>{category.nameZh}</a>
-      <span class="meta-sep" aria-hidden="true">·</span>
-      <span class="meta-plain">{word.pos}</span>
-      {visibleTags.map((tag) => (
-        <>
-          <span class="meta-sep" aria-hidden="true">·</span>
-          <span class="meta-plain">{tag}</span>
-        </>
-      ))}
-      {hiddenTags.length > 0 && (
-        <span class="meta-more" title={`其他标签：${hiddenTags.join('、')}`}>
-          +{hiddenTags.length}
-          <span class="visually-hidden">（其余标签：{hiddenTags.join('、')}）</span>
-        </span>
-      )}
-    </div>
 
     </header>
 
@@ -172,11 +192,13 @@ const jsonLd = [
       <div class="section-head">
         <h2 id="examples-title">先看怎么用</h2>
       </div>
-      {lineExample || hasDialogue ? (
+      {hasExampleBlock ? (
         <div class="example-stack">
-          <LineChat messages={lineExamples} dialogue={dialogue} seed={word.slug} />
-          {forumExample && (
-            <ForumThread ja={forumExample.ja} zh={forumExample.zh} seed={word.slug} />
+          {(lineDialogue.length > 0 || lineMessages.length > 0) && (
+            <LineChat messages={lineMessages} dialogue={lineDialogue} seed={word.slug} />
+          )}
+          {forumPost && (
+            <ForumThread post={forumPost} replies={forumReplies} seed={word.slug} />
           )}
         </div>
       ) : (
