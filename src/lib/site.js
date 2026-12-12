@@ -6,9 +6,10 @@
 const rawSiteUrl = process.env.SITE_URL || 'https://hinaworkshop46.github.io';
 export const SITE_URL = rawSiteUrl.replace(/\/+$/, '');
 
-const rawBasePath = process.env.BASE_PATH ?? '/wakamono-jiten';
-export const BASE_PATH =
-  rawBasePath.trim() === '' ? '' : '/' + rawBasePath.replace(/^\/+|\/+$/g, '');
+const cleanedBasePath = (process.env.BASE_PATH ?? '/wakamono-jiten')
+  .trim()
+  .replace(/^\/+|\/+$/g, '');
+export const BASE_PATH = cleanedBasePath === '' ? '' : '/' + cleanedBasePath;
 
 /** サイト内パス（先頭 / 付き、base 無し）を受け取り、base を前置したパスを返す。 */
 export function withBase(path = '/') {
