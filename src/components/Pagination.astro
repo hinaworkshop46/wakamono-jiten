@@ -6,7 +6,7 @@ import { pagerItems } from '../lib/pagination.js';
 const { current = 1, total = 0, hrefFor, ariaLabel = '分页', summary = '' } = Astro.props;
 
 const items = pagerItems(current, total);
-const skipped = items.includes(null)
+const skipped = current === 1 && items.includes(null)
   ? Array.from({ length: total }, (_, i) => i + 1).filter((page) => !items.includes(page))
   : [];
 const previousPath = current > 1 && hrefFor ? hrefFor(current - 1) : null;

@@ -66,7 +66,7 @@
     ],
     "risk_level": "注意",
     "risk_note": "自嘲可以，说别人是骂人",
-    "short_definition_zh": "调侃习惯了短视频、手游等即时刺激，做事没耐心的人。",
+    "short_definition_zh": "调侃习惯了短视频、手游等即时刺激，做事没耐心的年轻人。",
     "usage_warning_zh": "自称常带自嘲，当面这样叫别人可能失礼。"
   },
   {
@@ -1019,7 +1019,7 @@
     ],
     "risk_level": "安全",
     "risk_note": "夸/贬两义；看语气",
-    "short_definition_zh": "夸人时是“强得离谱”，批评时是“太狠了、太过分了”。",
+    "short_definition_zh": "夸人或事物时是“厉害得离谱”，批评时是“太狠了、太过分了”。",
     "usage_warning_zh": "褒贬要看语气和上下文，正式场合慎用。"
   },
   {
@@ -1079,7 +1079,7 @@
     "risk_level": "安全",
     "risk_note": "黄昏、旧照片、离别场景最自然，对别人的不幸说「エモい」很失礼。",
     "dialogue_rewrite_batch": "2026-12-13",
-    "short_definition_zh": "形容某个瞬间特别打动人，让人感慨或怀旧。"
+    "short_definition_zh": "形容一种说不清的感动，常带着怀念和一点心酸。"
   },
   {
     "slug": "toutoi",
@@ -9294,7 +9294,7 @@
     ],
     "sourceUrl": "http://zokugo-dict.com/02i/ikahodo.htm",
     "eraConfidence": "exact",
-    "short_definition_zh": "用来接别人吐槽“哪有那么夸张”的搞笑回应。"
+    "short_definition_zh": "听到「どんだけー」时，俏皮地反问一句“到底多少啊”来接梗。"
   },
   {
     "slug": "oppapie",
@@ -9339,7 +9339,7 @@
     ],
     "sourceUrl": "http://zokugo-dict.com/05o/oppapie.htm",
     "eraConfidence": "exact",
-    "short_definition_zh": "搞笑艺人小岛よしお的招牌吆喝声。"
+    "short_definition_zh": "搞笑艺人小島よしお用来助兴的口号，没有特别的含义。"
   },
   {
     "slug": "otomen",
@@ -15508,7 +15508,7 @@
     "risk_note": "在儿歌梗的场合甩出「チキンバナナ」，对没孩子的人玩会只剩噪音。",
     "rewrite_batch": "2026-12-12",
     "dialogue_rewrite_batch": "2026-12-13",
-    "short_definition_zh": "一首反复唱着“鸡肉”和“香蕉”的热门舞曲。"
+    "short_definition_zh": "一首反复唱着“chicken”和“banana”的热门舞曲。"
   },
   {
     "slug": "doramakuin",
@@ -15575,7 +15575,7 @@
     ],
     "risk_note": "语感偏轻，但仍要看对象；对不熟的人别用。",
     "rewrite_batch": "2026-12-12",
-    "short_definition_zh": "指市川苦楽在《少年ジャンプ＋》连载的漫画。"
+    "short_definition_zh": "市川苦楽在《少年ジャンプ＋》连载过的漫画。"
   },
   {
     "slug": "reishoukaiwai",
@@ -15725,7 +15725,7 @@
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%82%84%E3%81%8D%E3%81%86",
     "buzz": "定番",
     "eraConfidence": "exact",
-    "short_definition_zh": "在网上故意把“棒球”写成不标准的读音来玩梗。"
+    "short_definition_zh": "网上故意把「野球」（棒球）写成「やきう」来玩梗。"
   },
   {
     "slug": "yes-tokyo",
@@ -15790,7 +15790,7 @@
     ],
     "risk_level": "安全",
     "risk_note": "粉丝间；对不熟的人别用",
-    "short_definition_zh": "日本艺人团体 EBiDAN 的十五周年纪念曲。"
+    "short_definition_zh": "指 EBiDAN 的十五周年纪念单曲《Yes! 東京》。"
   },
   {
     "slug": "paapurukigyou",
@@ -28690,7 +28690,7 @@
     ],
     "sourceUrl": "http://zokugo-dict.com/11sa/sagyouotoko.htm",
     "eraConfidence": "exact",
-    "short_definition_zh": "用五个日语读音概括理想男性外貌的旧说法。"
+    "short_definition_zh": "旧时用「さ、し、す、せ、そ」开头的五个词概括理想男性的外表。"
   },
   {
     "slug": "sageman",
@@ -29267,7 +29267,7 @@
     ],
     "sourceUrl": "http://zokugo-dict.com/12si/sinora.htm",
     "eraConfidence": "exact",
-    "short_definition_zh": "指篠原友惠的粉丝或模仿她穿搭的人。"
+    "short_definition_zh": "指篠原ともえ的粉丝，或模仿她穿搭、说话方式的女性。"
   },
   {
     "slug": "shibu-kaji",
@@ -29445,7 +29445,7 @@
     ],
     "sourceUrl": "http://zokugo-dict.com/12si/jimogi.htm",
     "eraConfidence": "exact",
-    "short_definition_zh": "在家附近出门时穿的便服。"
+    "short_definition_zh": "出门在家附近走走时穿的便服。"
   },
   {
     "slug": "shaka-pan",
@@ -47100,7 +47100,7 @@
         "zh": "笑出声的，回头要被叫去谈话。"
       }
     ],
-    "short_definition_zh": "形容好笑到根本忍不住。"
+    "short_definition_zh": "表示“这也太好笑了，根本忍不住”。"
   },
   {
     "slug": "soifure",
@@ -66253,7 +66253,7 @@
       "仕事"
     ],
     "added_in": "wave3",
-    "short_definition_zh": "形容既认真工作又懂得享受生活的人。"
+    "short_definition_zh": "指工作起来很投入，玩起来也很尽兴的人。"
   },
   {
     "slug": "anmarizoku",
@@ -96992,7 +96992,7 @@
     "scope": "slang",
     "nuance_form": 3,
     "nuance_batch_19": "2026-12-13",
-    "short_definition_zh": "指故意选择比身材大一号或几号的宽松穿搭。"
+    "short_definition_zh": "指特意穿比自己平常尺码大的衣服，营造宽松感。"
   },
   {
     "slug": "otakuniyasashiigyaru",
@@ -98477,7 +98477,7 @@
     "scope": "slang",
     "nuance_form": 5,
     "nuance_batch_20": "2026-12-13",
-    "short_definition_zh": "提倡月末周五提早下班去消费的活动。"
+    "short_definition_zh": "提倡在每月最后一个周五早点下班、外出消费的活动。"
   },
   {
     "slug": "bodimeiku",
@@ -100544,7 +100544,7 @@
     "scope": "slang",
     "nuance_form": 1,
     "nuance_batch_23": "2026-12-13",
-    "short_definition_zh": "夸喜欢的角色好到让自己激动得受不了。"
+    "short_definition_zh": "夸张地说自己喜欢的偶像或角色太棒了，简直让人激动得要命。"
   },
   {
     "slug": "nagesen",
@@ -101786,7 +101786,7 @@
     "scope": "slang",
     "nuance_form": 8,
     "nuance_batch_20": "2026-12-13",
-    "short_definition_zh": "既是热门歌曲名，也指把压缩包和密码分两封邮件发送的做法。"
+    "short_definition_zh": "既是热门歌曲名，也指把加密压缩包和密码分两封邮件发送的做法。"
   },
   {
     "slug": "azamaru",
@@ -106329,7 +106329,7 @@
     "scope": "slang",
     "nuance_form": 3,
     "nuance_batch_22": "2026-12-13",
-    "short_definition_zh": "吃东西时发出的声音，也指以这种声音为卖点的音视频。"
+    "short_definition_zh": "咀嚼食物时发出的声音，常见于 ASMR 视频。"
   },
   {
     "slug": "sugitemuri",
@@ -114173,7 +114173,7 @@
     "scope": "slang",
     "nuance_form": 3,
     "nuance_batch_12": "2026-12-13",
-    "short_definition_zh": "指二手服装，尤其是有年代感的旧衣。"
+    "short_definition_zh": "指别人穿过的二手衣服。"
   },
   {
     "slug": "atodori",
@@ -127943,7 +127943,7 @@
         "zh": "无法反驳才最难受。"
       }
     ],
-    "short_definition_zh": "形容嫌麻烦、生活里很多事都凑合着来的女性。"
+    "short_definition_zh": "形容嫌麻烦、很多事都凑合着过的女性。"
   },
   {
     "slug": "ganbaruzoi",
@@ -156815,7 +156815,7 @@
         "zh": "我这个阿修罗像迷肯定一早就去兴福寺！"
       }
     ],
-    "short_definition_zh": "指喜欢阿修罗像的女性佛像爱好者。"
+    "short_definition_zh": "指特别喜欢阿修罗像的女性。"
   },
   {
     "slug": "arakan",
