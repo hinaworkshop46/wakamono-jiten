@@ -7,7 +7,6 @@ import { absoluteUrl, BUILD_DATE, withBase } from '../../lib/site.js';
 import { eraPath, isEra } from '../../lib/eras.js';
 import { kanaPath } from '../../lib/kana.js';
 import { isStatus } from '../../lib/status.js';
-import { wordNeighbors } from '../../lib/neighbors.js';
 import {
   categoryPath,
   metaDescription,
@@ -15,7 +14,6 @@ import {
   primaryEra,
   primaryKanaRow,
   primaryStatus,
-  relatedWords,
   shortDefinition,
   wordPath,
   words,
@@ -33,8 +31,6 @@ const category = primaryCategory(word);
 const era = primaryEra(word);
 const kanaRow = primaryKanaRow(word);
 const status = primaryStatus(word);
-const related = relatedWords(word);
-const neighbors = wordNeighbors(word);
 const canonicalPath = wordPath(word.slug);
 const title = `「${word.word}」の意味は？中文意思・用法・例文 | 若者言葉ミニ辞典`;
 const firstSeen = String(word.first_seen ?? '').trim();
@@ -92,6 +88,7 @@ const jsonLd = [
     },
     url: absoluteUrl(canonicalPath),
     inLanguage: ['ja', 'zh-CN'],
+    citation: (word.sources ?? []).map((source) => source.url),
   },
 ];
 ---
@@ -114,52 +111,6 @@ const jsonLd = [
         <span class="romaji">{word.romaji}</span>
       </p>
       <p class="word-definition">{shortDefinition(word.meaning_zh)}</p>
-    </header>
-
-    <section class="word-section word-section--examples" aria-labelledby="examples-title">
-      <div class="section-head">
-        <h2 id="examples-title">先看怎么用</h2>
-      </div>
-      {lineExample || hasDialogue ? (
-        <div class="example-stack">
-          <LineChat messages={lineExamples} dialogue={dialogue} seed={word.slug} />
-          {forumExample && (
-            <ForumThread ja={forumExample.ja} zh={forumExample.zh} seed={word.slug} />
-          )}
-        </div>
-      ) : (
-        <p class="muted small">这个词条还没有例句。</p>
-      )}
-    </section>
-
-    <div class="info-grid">
-      <section class="info-card" aria-labelledby="meaning-title">
-        <h2 id="meaning-title">
-          <span class="info-index" aria-hidden="true">01</span>
-          什么意思
-        </h2>
-        <p class="info-main">{word.meaning_zh}</p>
-        <p class="info-note" lang="ja">日文释义：{word.meaning_ja}</p>
-      </section>
-
-      <section class="info-card" aria-labelledby="equivalent-title">
-        <h2 id="equivalent-title">
-          <span class="info-index" aria-hidden="true">02</span>
-          中文网感说法
-        </h2>
-        <p class="info-main info-equivalent">{word.zh_equivalent}</p>
-        <p class="info-note">近似对照，语气和使用场合不一定完全一样。</p>
-      </section>
-
-      <section class="info-card" aria-labelledby="nuance-title">
-        <h2 id="nuance-title">
-          <span class="info-index" aria-hidden="true">03</span>
-          什么时候用
-        </h2>
-        <p class="info-main">{word.nuance}</p>
-      </section>
-    </div>
-
     <dl class="word-facts" aria-label="词条信息">
       <div>
         <dt>分类</dt>
@@ -215,100 +166,51 @@ const jsonLd = [
       )}
     </div>
 
-    <section class="word-section" aria-labelledby="sources-title">
-      <h2 id="sources-title">出处</h2>
-      <ol class="source-list">
-        {word.sources.map((source) => (
-          <li>
-            <a
-              href={source.url}
-              target="_blank"
-              rel="nofollow noopener"
-            >{source.title}<span class="visually-hidden">（在新窗口打开）</span></a>
-          </li>
-        ))}
-      </ol>
-      <p class="source-note">释义与语感为本站整理，以原文为准。</p>
-    </section>
+    </header>
 
-    <section class="word-section" aria-labelledby="related-title">
-      <h2 id="related-title">相关词</h2>
-      {related.length > 0 ? (
-        <ul class="related-pills">
-          {related.map((item) => (
-            <li>
-              <a class="related-pill" href={withBase(wordPath(item.slug))}>
-                <span lang="ja">{item.word}</span>
-                <span class="related-kana" lang="ja">{item.kana}</span>
-              </a>
-            </li>
-          ))}
-        </ul>
-      ) : (
-        <p class="muted small">暂无关联词条。</p>
-      )}
-
-    </section>
-
-    <section class="word-section" aria-labelledby="neighbors-title">
-      <h2 id="neighbors-title">顺藤摸瓜</h2>
-
-      {neighbors.category.length > 0 && (
-        <div class="neighbor-group">
-          <h3 class="subsection-title">同类别 3 条</h3>
-          <ul class="related-pills">
-            {neighbors.category.map((item) => (
-              <li>
-                <a class="related-pill" href={withBase(wordPath(item.slug))}>
-                  <span lang="ja">{item.word}</span>
-                  <span class="related-kana" lang="ja">{item.kana}</span>
-                </a>
-              </li>
-            ))}
-          </ul>
-        </div>
-      )}
-
-      {neighbors.era.length > 0 && (
-        <div class="neighbor-group">
-          <h3 class="subsection-title">同年代 3 条</h3>
-          <ul class="related-pills">
-            {neighbors.era.map((item) => (
-              <li>
-                <a class="related-pill" href={withBase(wordPath(item.slug))}>
-                  <span lang="ja">{item.word}</span>
-                  <span class="related-kana" lang="ja">{item.kana}</span>
-                </a>
-              </li>
-            ))}
-          </ul>
-        </div>
-      )}
-
-      <div class="neighbor-group">
-        <h3 class="subsection-title">五十音前后</h3>
-        <div class="kana-neighbors">
-          {neighbors.previous ? (
-            <a class="kana-neighbor" href={withBase(wordPath(neighbors.previous.slug))} rel="prev">
-              <span class="kana-neighbor-label">← 前一个</span>
-              <span class="kana-neighbor-word" lang="ja">{neighbors.previous.word}</span>
-              <span class="kana-neighbor-kana" lang="ja">{neighbors.previous.kana}</span>
-            </a>
-          ) : (
-            <span class="kana-neighbor is-empty">已经是第一个词</span>
-          )}
-          {neighbors.next ? (
-            <a class="kana-neighbor" href={withBase(wordPath(neighbors.next.slug))} rel="next">
-              <span class="kana-neighbor-label">下一个 →</span>
-              <span class="kana-neighbor-word" lang="ja">{neighbors.next.word}</span>
-              <span class="kana-neighbor-kana" lang="ja">{neighbors.next.kana}</span>
-            </a>
-          ) : (
-            <span class="kana-neighbor is-empty">已经是最后一个词</span>
-          )}
-        </div>
+    <section class="word-section word-section--examples" aria-labelledby="examples-title">
+      <div class="section-head">
+        <h2 id="examples-title">先看怎么用</h2>
       </div>
+      {lineExample || hasDialogue ? (
+        <div class="example-stack">
+          <LineChat messages={lineExamples} dialogue={dialogue} seed={word.slug} />
+          {forumExample && (
+            <ForumThread ja={forumExample.ja} zh={forumExample.zh} seed={word.slug} />
+          )}
+        </div>
+      ) : (
+        <p class="muted small">这个词条还没有例句。</p>
+      )}
     </section>
+
+    <div class="info-grid">
+      <section class="info-card" aria-labelledby="meaning-title">
+        <h2 id="meaning-title">
+          <span class="info-index" aria-hidden="true">01</span>
+          什么意思
+        </h2>
+        <p class="info-main">{word.meaning_zh}</p>
+        <p class="info-note" lang="ja">日文释义：{word.meaning_ja}</p>
+      </section>
+
+      <section class="info-card" aria-labelledby="equivalent-title">
+        <h2 id="equivalent-title">
+          <span class="info-index" aria-hidden="true">02</span>
+          中文网感说法
+        </h2>
+        <p class="info-main info-equivalent">{word.zh_equivalent}</p>
+        <p class="info-note">近似对照，语气和使用场合不一定完全一样。</p>
+      </section>
+
+      <section class="info-card" aria-labelledby="nuance-title">
+        <h2 id="nuance-title">
+          <span class="info-index" aria-hidden="true">03</span>
+          什么时候用
+        </h2>
+        <p class="info-main">{word.nuance}</p>
+      </section>
+    </div>
 
     <p class="page-updated">最后更新：{BUILD_DATE}</p>
   </article>

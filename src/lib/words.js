@@ -138,10 +138,6 @@ export function categoryPath(slug) {
   return `/c/${slug}/`;
 }
 
-export function relatedWords(entry) {
-  return (entry.related ?? []).map(getWord).filter(Boolean);
-}
-
 /**
  * 同分類の語を 3〜6 件返す（related と自分自身は除外）。
  * 同分類が足りない場合は 0 件のこともある。
