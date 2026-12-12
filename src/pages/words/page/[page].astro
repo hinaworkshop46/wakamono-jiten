@@ -67,6 +67,8 @@ const jsonLd = [
     ]}
   />
 
+  <a class="list-jump" href="#word-list">跳到词条列表</a>
+
   <header class="page-header">
     <p class="page-eyebrow">全量索引 · 第 {page} 页</p>
     <h1>全部词条<span class="h1-sub">第 {page} / {wordPageTotal} 页</span></h1>
@@ -77,9 +79,9 @@ const jsonLd = [
 
   <SearchBox />
 
-  <FilterIndex include2026 />
+  <FilterIndex />
 
-  <section class="word-list" aria-labelledby="word-list-title">
+  <section class="word-list" id="word-list" aria-labelledby="word-list-title">
     <div class="section-head">
       <h2 id="word-list-title">词条列表</h2>
       <span class="section-kicker">{rangeLabel} · {rangeText} / {meta.total}</span>

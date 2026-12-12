@@ -17,7 +17,7 @@ import {
 
 // 一覧ページ共通の静的フィルタ。JS なしで既存の一覧ページへ飛ぶ。
 // activeType / activeSlug を渡すと、その項目を灰階＋珊瑚で選択状態にする。
-const { activeType = '', activeSlug = '', include2026 = false } = Astro.props;
+const { activeType = '', activeSlug = '' } = Astro.props;
 
 const categories = categoryCounts();
 const eras = eraCounts();
@@ -26,7 +26,7 @@ const tags = tagCounts();
 const statuses = statusCounts();
 const statusOptions = STATUSES.filter((status) => (statuses[status.slug] ?? 0) > 0);
 const kanaRows = KANA_ROWS.filter((row) => (kana[row.slug] ?? 0) > 0);
-const eraOptions = include2026 ? ERAS : ERAS.filter((era) => era.slug !== '2026');
+const eraOptions = ERAS;
 const isActive = (type, slug) => activeType === type && activeSlug === slug;
 ---
 
@@ -140,4 +140,6 @@ const isActive = (type, slug) => activeType === type && activeSlug === slug;
       </ul>
     </details>
   </div>
+
+  <a class="filter-more" href={withBase('/era/')}>按年代浏览全部年代 →</a>
 </nav>
