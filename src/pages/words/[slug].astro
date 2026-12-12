@@ -6,6 +6,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import { absoluteUrl, BUILD_DATE, withBase } from '../../lib/site.js';
 import { eraPath, isEra } from '../../lib/eras.js';
 import { kanaPath } from '../../lib/kana.js';
+import { kanaNeighbors } from '../../lib/kana-neighbors.js';
 import { isStatus } from '../../lib/status.js';
 import {
   categoryPath,
@@ -31,6 +32,7 @@ const category = primaryCategory(word);
 const era = primaryEra(word);
 const kanaRow = primaryKanaRow(word);
 const status = primaryStatus(word);
+const kanaPrevNext = kanaNeighbors(word);
 const canonicalPath = wordPath(word.slug);
 const title = `「${word.word}」の意味は？中文意思・用法・例文 | 若者言葉ミニ辞典`;
 const firstSeen = String(word.first_seen ?? '').trim();
@@ -228,6 +230,29 @@ const jsonLd = [
         <p class="info-main">{word.nuance}</p>
       </section>
     </div>
+
+    {(kanaPrevNext.previous || kanaPrevNext.next) && (
+      <nav class="kana-neighbors" aria-label="五十音前后">
+        {kanaPrevNext.previous && (
+          <a
+            class="kana-neighbor"
+            href={withBase(wordPath(kanaPrevNext.previous.slug))}
+            aria-label={`前の言葉：${kanaPrevNext.previous.word}（${kanaPrevNext.previous.kana}）`}
+          >
+            ← 前の言葉：<span lang="ja">{kanaPrevNext.previous.word}</span>
+          </a>
+        )}
+        {kanaPrevNext.next && (
+          <a
+            class="kana-neighbor"
+            href={withBase(wordPath(kanaPrevNext.next.slug))}
+            aria-label={`次の言葉：${kanaPrevNext.next.word}（${kanaPrevNext.next.kana}）`}
+          >
+            次の言葉：<span lang="ja">{kanaPrevNext.next.word}</span> →
+          </a>
+        )}
+      </nav>
+    )}
 
     <p class="page-updated">最后更新：{BUILD_DATE}</p>
   </article>

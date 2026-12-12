@@ -2525,6 +2525,38 @@ body {
   font-size: 0.72rem;
 }
 
+.kana-neighbors {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 6px 20px;
+  margin: 28px 0 8px;
+  padding-top: 14px;
+  border-top: 1px solid var(--border);
+  color: var(--muted);
+  font-size: 0.78rem;
+  line-height: 1.7;
+}
+
+.kana-neighbor {
+  color: var(--muted);
+  text-decoration: none;
+}
+
+.kana-neighbor:hover {
+  color: var(--text);
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+
+.kana-neighbor span[lang="ja"] {
+  color: var(--text);
+}
+
+.kana-neighbor:last-child:not(:first-child) {
+  margin-left: auto;
+}
+
 /* 卡片阴影由下方 :root 之外的 --shadow 变量统一收轻；这里只补 hover 边界 */
 .word-card:hover,
 .hot-grid .hot-link:hover,
