@@ -1702,6 +1702,13 @@ body > footer {
   font-size: 0.88rem;
 }
 
+.feedback-note {
+  margin: -2px 0 0;
+  color: var(--faint);
+  font-size: 0.78rem;
+  line-height: 1.5;
+}
+
 .feedback-page {
   margin: 0;
   padding: 6px 9px;

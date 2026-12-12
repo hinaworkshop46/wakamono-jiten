@@ -9,7 +9,7 @@
   class="feedback-dialog"
   data-feedback-dialog
   aria-labelledby="feedback-title"
-  aria-describedby="feedback-desc feedback-page"
+  aria-describedby="feedback-desc feedback-page feedback-note"
 >
   <form class="feedback-form" method="dialog" data-feedback-form>
     <h2 class="feedback-title" id="feedback-title">问题反馈</h2>
@@ -43,6 +43,8 @@
         placeholder="邮箱 / SNS，留空也能提交"
       />
     </div>
+
+    <p class="feedback-note" id="feedback-note">发送后会打开你的邮件客户端</p>
 
     <div class="feedback-actions">
       <button class="feedback-cancel" type="button" data-feedback-cancel>取消</button>
@@ -93,6 +95,7 @@
 
       const url = buildFeedbackUrl({
         pageUrl: window.location.href,
+        pageTitle: document.title,
         message: message.value,
         contact: contact instanceof HTMLInputElement ? contact.value : '',
       });
