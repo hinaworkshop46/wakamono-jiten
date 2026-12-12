@@ -22,7 +22,11 @@
     "meaningDuplicates": 0,
     "entries": 2058,
     "dialogueIssues": 0,
-    "dialogueFragments": 0
+    "dialogueFragments": 0,
+    "dialogueRelevance": {
+      "total": 620,
+      "fail": 8
+    }
   },
   "bySlug": {
     "dopagaki": {
