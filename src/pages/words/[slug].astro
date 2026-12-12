@@ -37,6 +37,9 @@ const related = relatedWords(word);
 const neighbors = wordNeighbors(word);
 const canonicalPath = wordPath(word.slug);
 const title = `「${word.word}」の意味は？中文意思・用法・例文 | 若者言葉ミニ辞典`;
+const firstSeen = String(word.first_seen ?? '').trim();
+const eraText = firstSeen && firstSeen !== word.era ? `${word.era}（${firstSeen}）` : word.era;
+const eraAriaLabel = firstSeen ? `首次流行年代，初出 ${firstSeen}` : '首次流行年代';
 
 const examples = Array.isArray(word.examples) ? word.examples : [];
 // LINE は最大 2 件をそのまま会話に、掲示板は第 1 件を帖文に使う（文は足さない）。
@@ -166,7 +169,6 @@ const jsonLd = [
         <dt>年代</dt>
         <dd>
           <a href={withBase(eraPath(word.era))}>{era.name}</a>
-          <span class="word-facts-note">（{word.first_seen}）</span>
         </dd>
       </div>
       <div>
@@ -189,9 +191,12 @@ const jsonLd = [
         <span class="visually-hidden">（{status.description}）</span>
       </span>
       <span class="meta-sep" aria-hidden="true">·</span>
-      <a class="meta-link" href={withBase(eraPath(word.era))} title={`初出：${word.first_seen}`}>
-        {word.era}
-      </a>
+      <a
+        class="meta-link"
+        href={withBase(eraPath(word.era))}
+        title={firstSeen ? `初出：${firstSeen}` : undefined}
+        aria-label={eraAriaLabel}
+      >{eraText}</a>
       <span class="meta-sep" aria-hidden="true">·</span>
       <a class="meta-link" href={withBase(categoryPath(category.slug))}>{category.nameZh}</a>
       <span class="meta-sep" aria-hidden="true">·</span>
@@ -211,8 +216,7 @@ const jsonLd = [
     </div>
 
     <section class="word-section" aria-labelledby="sources-title">
-      <h2 id="sources-title">初出与出处</h2>
-      <p class="source-first"><strong>初出：</strong>{word.first_seen}</p>
+      <h2 id="sources-title">出处</h2>
       <ol class="source-list">
         {word.sources.map((source) => (
           <li>
@@ -224,6 +228,7 @@ const jsonLd = [
           </li>
         ))}
       </ol>
+      <p class="source-note">释义与语感为本站整理，以原文为准。</p>
     </section>
 
     <section class="word-section" aria-labelledby="related-title">
