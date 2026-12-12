@@ -70,12 +70,20 @@ if (errors.length > 0) {
 }
 
 
-for (const batchField of ['nuance_batch_6', 'nuance_batch_7', 'nuance_batch_8', 'nuance_batch_9', 'nuance_batch_10', 'nuance_batch_11', 'nuance_batch_12', 'nuance_batch_13', 'nuance_batch_14', 'nuance_batch_15', 'nuance_batch_16', 'nuance_batch_17', 'nuance_batch_18', 'nuance_batch_19', 'nuance_batch_20', 'nuance_batch_21', 'nuance_batch_22', 'nuance_batch_23']) {
+for (const batchField of ['nuance_batch_6', 'nuance_batch_7', 'nuance_batch_8', 'nuance_batch_9', 'nuance_batch_10', 'nuance_batch_11', 'nuance_batch_12', 'nuance_batch_13', 'nuance_batch_14', 'nuance_batch_15', 'nuance_batch_16', 'nuance_batch_17', 'nuance_batch_18', 'nuance_batch_19', 'nuance_batch_20', 'nuance_batch_21', 'nuance_batch_22', 'nuance_batch_23', 'nuance_batch_24']) {
   const nuanceBatch = words.filter((word) => word[batchField]);
   const formulaCount = nuanceBatch.filter((word) => /很.{0,10}，(对|跟).{0,12}会/.test(String(word.nuance ?? ''))).length;
   if (formulaCount > 15) errors.push(`${batchField} formula pattern: ${formulaCount} > 15`);
   const formCounts = {};
-  for (const word of nuanceBatch) formCounts[word.nuance_form] = (formCounts[word.nuance_form] ?? 0) + 1;
+  for (const word of nuanceBatch) {
+    // 老词批用短句形态，不参与八形态计数，只查 15-40 字长度。
+    if (!word.nuance_form) {
+      const length = String(word.nuance ?? '').length;
+      if (length < 15 || length > 40) errors.push(`${batchField} short sentence length ${length}: ${word.slug}`);
+      continue;
+    }
+    formCounts[word.nuance_form] = (formCounts[word.nuance_form] ?? 0) + 1;
+  }
   for (const [form, count] of Object.entries(formCounts)) if (count > 10) errors.push(`${batchField} form ${form}: ${count} > 10`);
 }
 console.log(`template validation passed: ${exampleOwners.size} visible examples, ${legacyDialogue.size} legacy dialogue lines, ${batchDialogue.size} new batch lines, ${nuanceOwners.size} visible nuances`);
