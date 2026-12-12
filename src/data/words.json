@@ -26158,7 +26158,24 @@
       "karaagyangu"
     ],
     "sourceUrl": "http://zokugo-dict.com/05o/oirakurikon.htm",
-    "eraConfidence": "exact"
+    "eraConfidence": "exact",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "祖父母、老いらく離婚するって",
+        "zh": "我爷爷奶奶说要离婚。"
+      },
+      {
+        "from": "me",
+        "ja": "50年連れ添って今？",
+        "zh": "都过了五十年了，现在？"
+      },
+      {
+        "from": "other",
+        "ja": "おばあちゃん主導らしい",
+        "zh": "听说是奶奶主导的。"
+      }
+    ]
   },
   {
     "slug": "ooru",
@@ -35650,7 +35667,24 @@
       "fibaru"
     ],
     "tags": [],
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "3限フケる？",
+        "zh": "第三节课翘不翘？"
+      },
+      {
+        "from": "me",
+        "ja": "出席足りないから無理",
+        "zh": "出勤不够，翘不了。"
+      },
+      {
+        "from": "other",
+        "ja": "じゃあ1人で抜ける",
+        "zh": "那我一个人溜了。"
+      }
+    ]
   },
   {
     "slug": "butaru",
@@ -36481,7 +36515,24 @@
       "oishii"
     ],
     "tags": [],
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "彼、ええかっこしいすぎ",
+        "zh": "他太爱逞强了。"
+      },
+      {
+        "from": "me",
+        "ja": "払うふりだけして財布出さない",
+        "zh": "就装个要付钱的样子，钱包都不掏。"
+      },
+      {
+        "from": "other",
+        "ja": "一番ダメなやつ",
+        "zh": "最差劲的那种。"
+      }
+    ]
   },
   {
     "slug": "okkake",
@@ -36792,7 +36843,24 @@
     ],
     "tags": [],
     "added_in": "wave3",
-    "nuance_batch_32": "2026-12-13"
+    "nuance_batch_32": "2026-12-13",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "あの子、男子の前だけはまちっ子になる",
+        "zh": "那女孩只在男生面前装乖。"
+      },
+      {
+        "from": "me",
+        "ja": "女子の前では普通なのにね",
+        "zh": "在女生面前明明挺正常的。"
+      },
+      {
+        "from": "other",
+        "ja": "切り替え早すぎ",
+        "zh": "切换得太快了。"
+      }
+    ]
   },
   {
     "slug": "maicchingu",
@@ -40351,7 +40419,24 @@
     "tags": [
       "人間関係"
     ],
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "先輩、割り込み婚したらしいよ",
+        "zh": "听说前辈插队结婚了。"
+      },
+      {
+        "from": "me",
+        "ja": "式には呼ばれなかったね",
+        "zh": "婚礼都没叫我们。"
+      },
+      {
+        "from": "other",
+        "ja": "呼べるわけないでしょ",
+        "zh": "那种场合怎么可能叫。"
+      }
+    ]
   },
   {
     "slug": "puchiiede",
@@ -40767,7 +40852,19 @@
     ],
     "tags": [],
     "added_in": "wave3",
-    "nuance_batch_32": "2026-12-13"
+    "nuance_batch_32": "2026-12-13",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "朝スポ始めたんだ",
+        "zh": "我开始晨练了。"
+      },
+      {
+        "from": "me",
+        "ja": "三日でやめる気しかしない",
+        "zh": "感觉三天就得放弃。"
+      }
+    ]
   },
   {
     "slug": "ekinaka",
@@ -41124,7 +41221,24 @@
       "chougunjou"
     ],
     "tags": [],
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "あの店、シロガネーゼばかり",
+        "zh": "那家店全是白金台贵妇。"
+      },
+      {
+        "from": "me",
+        "ja": "入りにくい雰囲気あるよね",
+        "zh": "确实有种进不去的感觉。"
+      },
+      {
+        "from": "other",
+        "ja": "昼からワイン開けてた",
+        "zh": "中午就开葡萄酒了。"
+      }
+    ]
   },
   {
     "slug": "sokubakkii",
@@ -41751,7 +41865,24 @@
       "ギャル語",
       "人間関係"
     ],
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "隣のママ、ママギャルだね",
+        "zh": "隔壁那位妈妈是辣妹妈妈啊。"
+      },
+      {
+        "from": "me",
+        "ja": "子どもが同じクラスなのに",
+        "zh": "她孩子跟我家同一个班呢。"
+      },
+      {
+        "from": "other",
+        "ja": "迎えの車がバカでかい",
+        "zh": "来接孩子的车大得离谱。"
+      }
+    ]
   },
   {
     "slug": "messe",
@@ -42281,7 +42412,24 @@
     "tags": [
       "人間関係"
     ],
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "ちょボラだけして帰るね",
+        "zh": "我就顺手做点公益然后回去。"
+      },
+      {
+        "from": "me",
+        "ja": "ゴミ拾いのほう？",
+        "zh": "捡垃圾那个？"
+      },
+      {
+        "from": "other",
+        "ja": "駅前の清掃、30分だけ",
+        "zh": "车站前清扫，就半小时。"
+      }
+    ]
   },
   {
     "slug": "tsunagaaru",
@@ -42394,7 +42542,24 @@
       "人間関係"
     ],
     "added_in": "wave3",
-    "nuance_batch_32": "2026-12-13"
+    "nuance_batch_32": "2026-12-13",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "姉、ノンパラ宣言してる",
+        "zh": "我姐宣布要当独立单身女了。"
+      },
+      {
+        "from": "me",
+        "ja": "親はなんて？",
+        "zh": "爸妈怎么说？"
+      },
+      {
+        "from": "other",
+        "ja": "もう諦めてる",
+        "zh": "已经放弃了。"
+      }
+    ]
   },
   {
     "slug": "hacchakeruhacchake",
@@ -42507,7 +42672,24 @@
     "tags": [
       "ファッション"
     ],
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "そのスカート、埴輪スタイルじゃん",
+        "zh": "你这条裙子是埴轮造型啊。"
+      },
+      {
+        "from": "me",
+        "ja": "バレた？",
+        "zh": "被发现了？"
+      },
+      {
+        "from": "other",
+        "ja": "下にジャージ見えてる",
+        "zh": "下面运动裤都露出来了。"
+      }
+    ]
   },
   {
     "slug": "bangyabangyaru",
@@ -43006,7 +43188,24 @@
       "外見"
     ],
     "added_in": "wave3",
-    "nuance_batch_32": "2026-12-13"
+    "nuance_batch_32": "2026-12-13",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "彼、完全にユニクラーだよね",
+        "zh": "他完全是优衣库穿搭党了。"
+      },
+      {
+        "from": "me",
+        "ja": "全身ユニクロなのに様になってる",
+        "zh": "从头到脚优衣库，居然还挺好看。"
+      },
+      {
+        "from": "other",
+        "ja": "それが一番ムカつく",
+        "zh": "这才最气人。"
+      }
+    ]
   },
   {
     "slug": "rabuado",
@@ -43118,7 +43317,24 @@
     "tags": [
       "人間関係"
     ],
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "彼のオレオレトーク、止まらないね",
+        "zh": "他那种自我中心的聊天，根本停不下来。"
+      },
+      {
+        "from": "me",
+        "ja": "こっちの話は一回も出てこない",
+        "zh": "我的话一次都没被接。"
+      },
+      {
+        "from": "other",
+        "ja": "よく付き合ってられるね",
+        "zh": "你还真能陪他聊。"
+      }
+    ]
   },
   {
     "slug": "kakomon",
@@ -43484,7 +43700,19 @@
     ],
     "tags": [],
     "added_in": "wave3",
-    "nuance_batch_32": "2026-12-13"
+    "nuance_batch_32": "2026-12-13",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "このケーキ、フィニる？",
+        "zh": "这蛋糕你收尾？"
+      },
+      {
+        "from": "me",
+        "ja": "一口ちょうだい",
+        "zh": "先给我一口。"
+      }
+    ]
   },
   {
     "slug": "fushigichan",
@@ -44585,7 +44813,24 @@
       "daa"
     ],
     "tags": [],
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "まつげ、ひじきまつげになってるよ",
+        "zh": "你睫毛糊成一团海带了。"
+      },
+      {
+        "from": "me",
+        "ja": "鏡見て直してくる",
+        "zh": "我去照镜子弄一下。"
+      },
+      {
+        "from": "other",
+        "ja": "教室出る前に言ってよ",
+        "zh": "出教室前就该告诉我啊。"
+      }
+    ]
   },
   {
     "slug": "furikomesagi",
@@ -118750,7 +118995,24 @@
     ],
     "added_in": "wave7",
     "scope": "slang",
-    "nuance_batch_24": "2026-12-13"
+    "nuance_batch_24": "2026-12-13",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "そのアキバ系ファッション、わざと？",
+        "zh": "你这秋叶原系穿搭是故意的？"
+      },
+      {
+        "from": "me",
+        "ja": "わざとじゃない、普通の服",
+        "zh": "不是故意的，这就是普通衣服。"
+      },
+      {
+        "from": "other",
+        "ja": "リュック、大きすぎ",
+        "zh": "背包也太大了吧。"
+      }
+    ]
   },
   {
     "slug": "adeejo",
@@ -119044,7 +119306,24 @@
     "added_in": "wave7",
     "pos_sub": "略語",
     "scope": "slang",
-    "nuance_batch_32": "2026-12-13"
+    "nuance_batch_32": "2026-12-13",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "その件、まだ決まってないよね？",
+        "zh": "那事还没定吧？"
+      },
+      {
+        "from": "me",
+        "ja": "チャケバ、先週の会議で決まったよ",
+        "zh": "说实话，上周开会就定了。"
+      },
+      {
+        "from": "other",
+        "ja": "え、聞いてない",
+        "zh": "诶，我怎么不知道。"
+      }
+    ]
   },
   {
     "slug": "chougunjou",
@@ -122885,7 +123164,24 @@
     "tags": [],
     "added_in": "wave7",
     "scope": "slang",
-    "nuance_batch_25": "2026-12-13"
+    "nuance_batch_25": "2026-12-13",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "駅モニ、まだやってる？",
+        "zh": "车站早餐还在做吗？"
+      },
+      {
+        "from": "me",
+        "ja": "あの店もう閉店したよ",
+        "zh": "那家店已经关了。"
+      },
+      {
+        "from": "other",
+        "ja": "ショック、楽しみにしてたのに",
+        "zh": "太打击了，我还挺期待的。"
+      }
+    ]
   },
   {
     "slug": "ekogai",
@@ -125328,7 +125624,19 @@
     "tags": [],
     "added_in": "wave7",
     "scope": "slang",
-    "nuance_batch_24": "2026-12-13"
+    "nuance_batch_24": "2026-12-13",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "今日もビニ弁？",
+        "zh": "今天又是便利店便当？"
+      },
+      {
+        "from": "me",
+        "ja": "金曜まで待てない",
+        "zh": "撑不到周五了。"
+      }
+    ]
   },
   {
     "slug": "biniru",
@@ -130384,7 +130692,19 @@
     "added_in": "wave8",
     "scope": "slang",
     "pos_sub": "略語",
-    "nuance_batch_28": "2026-12-13"
+    "nuance_batch_28": "2026-12-13",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "オーバーニー、まだ売ってるんだ",
+        "zh": "过膝袜现在还有卖啊。"
+      },
+      {
+        "from": "me",
+        "ja": "冬はこれがないと無理",
+        "zh": "冬天没它真扛不住。"
+      }
+    ]
   },
   {
     "slug": "oorumaaku",
@@ -135368,7 +135688,24 @@
     "added_in": "wave8",
     "scope": "slang",
     "pos_sub": "略語",
-    "nuance_batch_25": "2026-12-13"
+    "nuance_batch_25": "2026-12-13",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "チョズクなってない？",
+        "zh": "你是不是有点飘了？"
+      },
+      {
+        "from": "me",
+        "ja": "まだ何も勝ってないよ",
+        "zh": "我一局都还没赢。"
+      },
+      {
+        "from": "other",
+        "ja": "顔がもう勝った顔",
+        "zh": "可你脸上已经写着赢了。"
+      }
+    ]
   },
   {
     "slug": "choppaya",
@@ -139031,7 +139368,24 @@
     ],
     "added_in": "wave8",
     "scope": "slang",
-    "nuance_batch_32": "2026-12-13"
+    "nuance_batch_32": "2026-12-13",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "会議中に横レスすんのやめて",
+        "zh": "开会的时候别插话。"
+      },
+      {
+        "from": "me",
+        "ja": "聞こえてないふりしてたのに",
+        "zh": "我还装作没听见呢。"
+      },
+      {
+        "from": "other",
+        "ja": "全員に聞こえてる",
+        "zh": "全会议室都听见了。"
+      }
+    ]
   },
   {
     "slug": "yosasoge",
@@ -145258,7 +145612,24 @@
     ],
     "added_in": "wave9",
     "scope": "slang",
-    "nuance_batch_29": "2026-12-13"
+    "nuance_batch_29": "2026-12-13",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "古い携帯に友情画が残ってた",
+        "zh": "旧手机里还留着友情待机图。"
+      },
+      {
+        "from": "me",
+        "ja": "送ってくれたの誰？",
+        "zh": "谁发给你的？"
+      },
+      {
+        "from": "other",
+        "ja": "誰だったか忘れた",
+        "zh": "忘了是谁了。"
+      }
+    ]
   },
   {
     "slug": "yosanotteru",
@@ -146563,7 +146934,24 @@
     ],
     "added_in": "wave9",
     "scope": "slang",
-    "nuance_batch_27": "2026-12-13"
+    "nuance_batch_27": "2026-12-13",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "高校のときコム持ちだった",
+        "zh": "高中时我用 WILLCOM。"
+      },
+      {
+        "from": "me",
+        "ja": "無料通話で朝まで話してた",
+        "zh": "免费通话聊到天亮。"
+      },
+      {
+        "from": "other",
+        "ja": "電池が先に死んでた",
+        "zh": "电池先撑不住了。"
+      }
+    ]
   },
   {
     "slug": "sante",
@@ -148609,7 +148997,19 @@
     ],
     "added_in": "wave9",
     "scope": "slang",
-    "nuance_batch_28": "2026-12-13"
+    "nuance_batch_28": "2026-12-13",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "ピン写で送ってきて",
+        "zh": "发张一个人的照片过来。"
+      },
+      {
+        "from": "me",
+        "ja": "1人で撮るの恥ずかしい",
+        "zh": "一个人拍好尴尬。"
+      }
+    ]
   },
   {
     "slug": "pinpuri",
@@ -150167,7 +150567,24 @@
     ],
     "added_in": "wave9",
     "scope": "slang",
-    "nuance_batch_25": "2026-12-13"
+    "nuance_batch_25": "2026-12-13",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "スマホ、またデコったの？",
+        "zh": "手机又装饰了？"
+      },
+      {
+        "from": "me",
+        "ja": "デコラーだから仕方ない",
+        "zh": "我是装饰狂，没办法。"
+      },
+      {
+        "from": "other",
+        "ja": "キラキラすぎてちょっと引く",
+        "zh": "闪得有点吓人。"
+      }
+    ]
   },
   {
     "slug": "depaben",
@@ -154119,7 +154536,24 @@
     ],
     "added_in": "wave10b",
     "scope": "slang",
-    "nuance_batch_30": "2026-12-13"
+    "nuance_batch_30": "2026-12-13",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "この弁当、3週間前のだわ",
+        "zh": "这便当是三周前的吧。"
+      },
+      {
+        "from": "me",
+        "ja": "アッチョンプリケ、こっち来ないでよ",
+        "zh": "我的妈，别往我这儿放。"
+      },
+      {
+        "from": "other",
+        "ja": "もう捨てた",
+        "zh": "已经扔了。"
+      }
+    ]
   },
   {
     "slug": "ateuma",
@@ -155278,7 +155712,24 @@
     "added_in": "wave10b",
     "scope": "slang",
     "pos_sub": "略語",
-    "nuance_batch_30": "2026-12-13"
+    "nuance_batch_30": "2026-12-13",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "父、まだカーキチ続けてる",
+        "zh": "我爸还在当车狂呢。"
+      },
+      {
+        "from": "me",
+        "ja": "いくつになっても車なんだ",
+        "zh": "多大年纪都离不开车。"
+      },
+      {
+        "from": "other",
+        "ja": "ガレージに3台ある",
+        "zh": "车库里停着三辆。"
+      }
+    ]
   },
   {
     "slug": "gaaruhanto",
@@ -155327,7 +155778,24 @@
     ],
     "tags": [],
     "added_in": "wave10b",
-    "nuance_batch_30": "2026-12-13"
+    "nuance_batch_30": "2026-12-13",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "先輩、合コンでガールハント始めたよ",
+        "zh": "前辈在联谊上开始猎艳了。"
+      },
+      {
+        "from": "me",
+        "ja": "あの年で引くわ",
+        "zh": "那把年纪了，真够恶的。"
+      },
+      {
+        "from": "other",
+        "ja": "女子全員スマホ見てた",
+        "zh": "女生全在低头看手机。"
+      }
+    ]
   },
   {
     "slug": "gaitare",
@@ -155380,7 +155848,19 @@
     "added_in": "wave10b",
     "scope": "slang",
     "pos_sub": "略語",
-    "nuance_batch_30": "2026-12-13"
+    "nuance_batch_30": "2026-12-13",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "この番組、外タレばっかり",
+        "zh": "这节目全是外国艺人。"
+      },
+      {
+        "from": "me",
+        "ja": "しかも毎回同じ人",
+        "zh": "而且每次都是同几个。"
+      }
+    ]
   },
   {
     "slug": "gata",
@@ -156051,7 +156531,24 @@
     ],
     "tags": [],
     "added_in": "wave10b",
-    "nuance_batch_32": "2026-12-13"
+    "nuance_batch_32": "2026-12-13",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "古い写真見たら、父が愚連隊っぽかった",
+        "zh": "翻老照片，我爸当年像个小混混。"
+      },
+      {
+        "from": "me",
+        "ja": "それ見せて",
+        "zh": "给我看看。"
+      },
+      {
+        "from": "other",
+        "ja": "アルバム、母が隠した",
+        "zh": "相册被我妈藏起来了。"
+      }
+    ]
   },
   {
     "slug": "gurokkii",
@@ -156423,7 +156920,24 @@
     ],
     "tags": [],
     "added_in": "wave10b",
-    "nuance_batch_30": "2026-12-13"
+    "nuance_batch_30": "2026-12-13",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "一次会で潰れて、ゲロ袋もらった",
+        "zh": "第一场就喝趴了，还领了个呕吐袋。"
+      },
+      {
+        "from": "me",
+        "ja": "それで二次会来たの？",
+        "zh": "然后你还来第二场？"
+      },
+      {
+        "from": "other",
+        "ja": "全然覚えてない",
+        "zh": "完全不记得了。"
+      }
+    ]
   },
   {
     "slug": "gouhai",
@@ -157717,7 +158231,24 @@
     ],
     "tags": [],
     "added_in": "wave10b",
-    "nuance_batch_30": "2026-12-13"
+    "nuance_batch_30": "2026-12-13",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "昔のメール見返したら、大丈Vって書いてた",
+        "zh": "翻以前的短信，写着「大丈V」。"
+      },
+      {
+        "from": "me",
+        "ja": "恥ずかしすぎて消したい",
+        "zh": "太羞耻了，好想删掉。"
+      },
+      {
+        "from": "other",
+        "ja": "消さないで、ネタになる",
+        "zh": "别删，留着当梗。"
+      }
+    ]
   },
   {
     "slug": "taiban",
@@ -157986,7 +158517,24 @@
     ],
     "tags": [],
     "added_in": "wave10b",
-    "nuance_batch_30": "2026-12-13"
+    "nuance_batch_30": "2026-12-13",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "チケット、ダフ屋から買うのやめなよ",
+        "zh": "票别从黄牛那儿买啊。"
+      },
+      {
+        "from": "me",
+        "ja": "定価で買えなかったんだもん",
+        "zh": "原价根本买不到嘛。"
+      },
+      {
+        "from": "other",
+        "ja": "ぼったくられても知らないからね",
+        "zh": "被宰了可别来找我哭。"
+      }
+    ]
   },
   {
     "slug": "tamao",
@@ -158387,7 +158935,24 @@
     "added_in": "wave10b",
     "scope": "slang",
     "pos_sub": "略語",
-    "nuance_batch_30": "2026-12-13"
+    "nuance_batch_30": "2026-12-13",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "高校のダンパ、覚えてる？",
+        "zh": "高中的舞会你还记得吗？"
+      },
+      {
+        "from": "me",
+        "ja": "体育館でやったやつ",
+        "zh": "在体育馆办的那次？"
+      },
+      {
+        "from": "other",
+        "ja": "そのあと誰も誘ってくれなかった",
+        "zh": "结果散场后谁都没被邀请。"
+      }
+    ]
   },
   {
     "slug": "chiimama",
@@ -158689,7 +159254,19 @@
     ],
     "tags": [],
     "added_in": "wave10b",
-    "nuance_batch_30": "2026-12-13"
+    "nuance_batch_30": "2026-12-13",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "駅前にデコチャリ停まってた",
+        "zh": "车站前停着一辆装饰自行车。"
+      },
+      {
+        "from": "me",
+        "ja": "まだ走ってるの、あれ",
+        "zh": "那玩意儿现在还在路上跑？"
+      }
+    ]
   },
   {
     "slug": "dema",
@@ -160199,7 +160776,24 @@
     ],
     "tags": [],
     "added_in": "wave10b",
-    "nuance_batch_30": "2026-12-13"
+    "nuance_batch_30": "2026-12-13",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "そのバタ臭いポーズやめて",
+        "zh": "别摆那种洋不洋土不土的姿势。"
+      },
+      {
+        "from": "me",
+        "ja": "かっこつけたつもりなんだけど",
+        "zh": "我还以为挺帅的。"
+      },
+      {
+        "from": "other",
+        "ja": "余計ダサい",
+        "zh": "更土了。"
+      }
+    ]
   },
   {
     "slug": "bakkushan",
@@ -160942,7 +161536,24 @@
     ],
     "tags": [],
     "added_in": "wave10b",
-    "nuance_batch_30": "2026-12-13"
+    "nuance_batch_30": "2026-12-13",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "うちの妹、フラッパーで通ってる",
+        "zh": "我妹在那一带是出了名的野丫头。"
+      },
+      {
+        "from": "me",
+        "ja": "通ってるって、どこで？",
+        "zh": "出名？在哪出名？"
+      },
+      {
+        "from": "other",
+        "ja": "地元の商店街",
+        "zh": "老家那条商店街。"
+      }
+    ]
   },
   {
     "slug": "buruukaraa",
@@ -161747,7 +162358,19 @@
     "added_in": "wave10b",
     "scope": "slang",
     "pos_sub": "略語",
-    "nuance_batch_30": "2026-12-13"
+    "nuance_batch_30": "2026-12-13",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "夏の満員電車、むさい人多すぎ",
+        "zh": "夏天满员电车里，邋遢的人太多了。"
+      },
+      {
+        "from": "me",
+        "ja": "香水つけられるよりマシ",
+        "zh": "总比被人喷一身香水强。"
+      }
+    ]
   },
   {
     "slug": "muchimuchipurin",
@@ -167442,7 +168065,24 @@
     ],
     "tags": [],
     "added_in": "wave13",
-    "nuance_batch_32": "2026-12-13"
+    "nuance_batch_32": "2026-12-13",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "東京の大学来たのに、まだだ埼玉って言われる",
+        "zh": "都来东京上大学了，还被人叫「土埼玉」。"
+      },
+      {
+        "from": "me",
+        "ja": "私もこの前言われた",
+        "zh": "我前几天也被这么说过。"
+      },
+      {
+        "from": "other",
+        "ja": "被害者同士じゃん",
+        "zh": "咱俩都是受害者啊。"
+      }
+    ]
   },
   {
     "slug": "ikkiikki",
