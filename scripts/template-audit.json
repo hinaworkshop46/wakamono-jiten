@@ -26,8 +26,8 @@
     "hiddenNuance": 1985,
     "meaningDuplicates": 0,
     "entries": 4043,
-    "dialogueIssues": 111,
-    "dialogueFragments": 299
+    "dialogueIssues": 71,
+    "dialogueFragments": 290
   },
   "bySlug": {
     "dopagaki": {
@@ -12445,246 +12445,6 @@
   },
   "dialogueIssues": [
     {
-      "slug": "shabai",
-      "word": "しゃばい",
-      "targetCount": 2,
-      "bothStart": false
-    },
-    {
-      "slug": "ikemen",
-      "word": "イケメン",
-      "targetCount": 2,
-      "bothStart": true
-    },
-    {
-      "slug": "gal-mama",
-      "word": "ギャルママ",
-      "targetCount": 2,
-      "bothStart": true
-    },
-    {
-      "slug": "kosupure",
-      "word": "コスプレ",
-      "targetCount": 2,
-      "bothStart": true
-    },
-    {
-      "slug": "itai",
-      "word": "痛い",
-      "targetCount": 2,
-      "bothStart": false
-    },
-    {
-      "slug": "garuo",
-      "word": "ギャル男",
-      "targetCount": 2,
-      "bothStart": true
-    },
-    {
-      "slug": "haniwa-look",
-      "word": "埴輪ルック",
-      "targetCount": 2,
-      "bothStart": true
-    },
-    {
-      "slug": "otai",
-      "word": "オタい",
-      "targetCount": 2,
-      "bothStart": false
-    },
-    {
-      "slug": "ganmise",
-      "word": "ガン見せ",
-      "targetCount": 2,
-      "bothStart": true
-    },
-    {
-      "slug": "amakarakei",
-      "word": "甘辛系",
-      "targetCount": 2,
-      "bothStart": true
-    },
-    {
-      "slug": "enjyou",
-      "word": "炎上",
-      "targetCount": 2,
-      "bothStart": true
-    },
-    {
-      "slug": "uratomo",
-      "word": "裏友",
-      "targetCount": 2,
-      "bothStart": true
-    },
-    {
-      "slug": "oranyan",
-      "word": "オラニャン",
-      "targetCount": 2,
-      "bothStart": true
-    },
-    {
-      "slug": "itasha",
-      "word": "痛車",
-      "targetCount": 2,
-      "bothStart": true
-    },
-    {
-      "slug": "age-jyou",
-      "word": "アゲ嬢",
-      "targetCount": 2,
-      "bothStart": true
-    },
-    {
-      "slug": "gdgd",
-      "word": "gdgd",
-      "targetCount": 2,
-      "bothStart": false
-    },
-    {
-      "slug": "upari",
-      "word": "うぱり",
-      "targetCount": 2,
-      "bothStart": false
-    },
-    {
-      "slug": "upotu",
-      "word": "うぽつ",
-      "targetCount": 2,
-      "bothStart": false
-    },
-    {
-      "slug": "ohaari",
-      "word": "おはあり",
-      "targetCount": 2,
-      "bothStart": true
-    },
-    {
-      "slug": "oyaari",
-      "word": "おやあり",
-      "targetCount": 2,
-      "bothStart": true
-    },
-    {
-      "slug": "burari",
-      "word": "ブラリ",
-      "targetCount": 2,
-      "bothStart": true
-    },
-    {
-      "slug": "agepoyo",
-      "word": "アゲぽよ",
-      "targetCount": 2,
-      "bothStart": false
-    },
-    {
-      "slug": "encyotu",
-      "word": "えんちょつ",
-      "targetCount": 2,
-      "bothStart": false
-    },
-    {
-      "slug": "garakee",
-      "word": "ガラケー",
-      "targetCount": 2,
-      "bothStart": true
-    },
-    {
-      "slug": "osi-men",
-      "word": "推しメン",
-      "targetCount": 2,
-      "bothStart": true
-    },
-    {
-      "slug": "turatan",
-      "word": "つらたん",
-      "targetCount": 2,
-      "bothStart": true
-    },
-    {
-      "slug": "usoko",
-      "word": "うそこ",
-      "targetCount": 2,
-      "bothStart": false
-    },
-    {
-      "slug": "oshigura",
-      "word": "推しグラ",
-      "targetCount": 2,
-      "bothStart": true
-    },
-    {
-      "slug": "sotsupuri",
-      "word": "卒プリ",
-      "targetCount": 2,
-      "bothStart": true
-    },
-    {
-      "slug": "kowa",
-      "word": "こわ",
-      "targetCount": 2,
-      "bothStart": true
-    },
-    {
-      "slug": "wisshukoa",
-      "word": "ウィッシュコア",
-      "targetCount": 2,
-      "bothStart": true
-    },
-    {
-      "slug": "otokokorogashi",
-      "word": "男転がし",
-      "targetCount": 2,
-      "bothStart": true
-    },
-    {
-      "slug": "shigoowa",
-      "word": "しごおわ",
-      "targetCount": 2,
-      "bothStart": true
-    },
-    {
-      "slug": "oshipi",
-      "word": "推しぴ",
-      "targetCount": 2,
-      "bothStart": true
-    },
-    {
-      "slug": "futonkikku",
-      "word": "布団キック",
-      "targetCount": 2,
-      "bothStart": true
-    },
-    {
-      "slug": "amerikago",
-      "word": "アメリカ語",
-      "targetCount": 2,
-      "bothStart": true
-    },
-    {
-      "slug": "osato",
-      "word": "お砂糖",
-      "targetCount": 2,
-      "bothStart": true
-    },
-    {
-      "slug": "hokaima",
-      "word": "ほかいま",
-      "targetCount": 2,
-      "bothStart": true
-    },
-    {
-      "slug": "yoichomaru",
-      "word": "よいちょまる",
-      "targetCount": 2,
-      "bothStart": true
-    },
-    {
-      "slug": "nyasu",
-      "word": "にゃす",
-      "targetCount": 3,
-      "bothStart": false
-    },
-    {
       "slug": "nani-warotennen",
       "word": "何わろてんねん",
       "targetCount": 2,
@@ -13223,74 +12983,54 @@
       "ja": "エッホエッホ、急げ"
     },
     {
-      "slug": "ikemen",
-      "field": "dialogue.0",
-      "ja": "イケメン、褒めすぎ"
-    },
-    {
-      "slug": "ikemen",
+      "slug": "itai",
       "field": "dialogue.1",
-      "ja": "イケメン、性格も大事"
+      "ja": "自覚ないのが一番厄介"
     },
     {
-      "slug": "gal-mama",
+      "slug": "haniwa-look",
       "field": "dialogue.1",
-      "ja": "ギャルママ、送り迎え"
-    },
-    {
-      "slug": "kosupure",
-      "field": "dialogue.1",
-      "ja": "コスプレ、衣装から"
-    },
-    {
-      "slug": "garuo",
-      "field": "dialogue.1",
-      "ja": "ギャル男、渋谷"
-    },
-    {
-      "slug": "ganmise",
-      "field": "dialogue.1",
-      "ja": "ガン見せ、度胸"
-    },
-    {
-      "slug": "uratomo",
-      "field": "dialogue.1",
-      "ja": "裏友、チャットだけ"
-    },
-    {
-      "slug": "oranyan",
-      "field": "dialogue.0",
-      "ja": "オラニャン、ギャップ"
+      "ja": "暖かいけど、見た目は完全に遺跡"
     },
     {
       "slug": "oranyan",
       "field": "dialogue.1",
-      "ja": "オラニャン、彼氏"
+      "ja": "ギャップ狙いの時点で計算高すぎ"
+    },
+    {
+      "slug": "itasha",
+      "field": "dialogue.1",
+      "ja": "目立ちすぎて、逆に停めづらそう"
     },
     {
       "slug": "age-jyou",
+      "field": "dialogue.0",
+      "ja": "アゲ嬢って、盛り髪のイメージ"
+    },
+    {
+      "slug": "gdgd",
       "field": "dialogue.1",
-      "ja": "アゲ嬢、盛り髪"
+      "ja": "明日やり直しになるの、勘弁してくれ"
+    },
+    {
+      "slug": "upari",
+      "field": "dialogue.0",
+      "ja": "神動画、うぱり"
     },
     {
       "slug": "upotu",
       "field": "dialogue.0",
-      "ja": "長時間配信うぽつ"
+      "ja": "長時間配信、うぽつ"
     },
     {
       "slug": "ohaari",
       "field": "dialogue.0",
-      "ja": "おはあり、今日も元気"
+      "ja": "おはあり、今日も元気そうで"
     },
     {
       "slug": "ohaari",
       "field": "dialogue.1",
-      "ja": "おはあり、行ってきます"
-    },
-    {
-      "slug": "oyaari",
-      "field": "dialogue.1",
-      "ja": "おやあり、また明日"
+      "ja": "行ってきますって返すの、もはや儀式"
     },
     {
       "slug": "gandash",
@@ -13318,19 +13058,14 @@
       "ja": "ツイートだけで人気"
     },
     {
-      "slug": "burari",
-      "field": "dialogue.0",
-      "ja": "ブラリしてたら駅前"
-    },
-    {
-      "slug": "encyotu",
-      "field": "dialogue.0",
-      "ja": "配信延長、えんちょつ"
-    },
-    {
       "slug": "zannenkei",
       "field": "dialogue.0",
       "ja": "残念系イケメン、タイプ"
+    },
+    {
+      "slug": "osi-men",
+      "field": "dialogue.1",
+      "ja": "浮気って言うなよ、推しは推し"
     },
     {
       "slug": "sewaniku",
@@ -13378,11 +13113,6 @@
       "ja": "財布だけ持って"
     },
     {
-      "slug": "turatan",
-      "field": "dialogue.2",
-      "ja": "つらいの可愛い版"
-    },
-    {
       "slug": "bakuretsu",
       "field": "dialogue.1",
       "ja": "言っとけばノリで済む"
@@ -13416,6 +13146,11 @@
       "slug": "shirotoshitsumon",
       "field": "dialogue.0",
       "ja": "素人質問で恐縮ですが"
+    },
+    {
+      "slug": "oshigura",
+      "field": "dialogue.1",
+      "ja": "グラビア風に見せるの上手すぎ"
     },
     {
       "slug": "choe",
@@ -13478,11 +13213,6 @@
       "ja": "タイプはスタダ顔"
     },
     {
-      "slug": "wisshukoa",
-      "field": "dialogue.2",
-      "ja": "星と願いの世界観"
-    },
-    {
       "slug": "makaronshiriaru",
       "field": "dialogue.1",
       "ja": "牛乳かけるの、最後の晩餐みたいで好き"
@@ -13541,11 +13271,6 @@
       "slug": "suridi-furutsu-aisu",
       "field": "dialogue.1",
       "ja": "断面まで果物なの、冷凍庫で溶けたら怖いけど"
-    },
-    {
-      "slug": "futonkikku",
-      "field": "dialogue.2",
-      "ja": "恥ずかしい思い出"
     },
     {
       "slug": "aibousou",
@@ -13643,14 +13368,9 @@
       "ja": "青切符で済んでよかったな、点数は痛いけど"
     },
     {
-      "slug": "osato",
-      "field": "dialogue.2",
-      "ja": "メタバースの恋人"
-    },
-    {
       "slug": "hokaima",
-      "field": "dialogue.2",
-      "ja": "ほかほかただいま"
+      "field": "dialogue.0",
+      "ja": "ほかいま、また夜更かし"
     },
     {
       "slug": "fijikaru-ai",
@@ -13676,11 +13396,6 @@
       "slug": "bari-kimazui",
       "field": "dialogue.1",
       "ja": "ばり気まずいから話題変えよう"
-    },
-    {
-      "slug": "nyasu",
-      "field": "dialogue.0",
-      "ja": "了解にゃす、今日はもう寝るにゃす"
     },
     {
       "slug": "kazoku-jimai",
