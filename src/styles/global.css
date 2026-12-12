@@ -2665,15 +2665,16 @@ body {
 }
 
 /* --------------------------------------------------------------------------
-   examples-ui — LINE / 掲示板 风格例句
+   examples-ui — LINE 风格例句
    纯 CSS、无 JS、无外部图片与字体；figure + figcaption 提供示例语义
    -------------------------------------------------------------------------- */
 
 .example-stack {
   display: grid;
+  width: 100%;
   gap: 22px;
-  max-width: 600px;
-  margin-inline: auto;
+  max-width: 100%;
+  margin-inline: 0;
 }
 
 .example-ui {
@@ -2707,6 +2708,8 @@ body {
 }
 
 .line-window {
+  width: 100%;
+  max-width: 100%;
   overflow: hidden;
   overflow: clip;
   scrollbar-width: none;
@@ -2845,6 +2848,10 @@ body {
   align-items: flex-end;
 }
 
+.line-row:not(.line-row--me) .line-msg {
+  max-width: 76%;
+}
+
 .line-sender {
   margin-bottom: -1px;
   color: #5f6b61;
@@ -2905,113 +2912,6 @@ body {
   font-variant-numeric: tabular-nums;
 }
 
-/* --- 掲示板 -------------------------------------------------------------- */
-
-.forum-window::-webkit-scrollbar {
-  display: none;
-  width: 0;
-  height: 0;
-}
-
-.forum-window {
-  --forum-mono: "Osaka-Mono", "Hiragino Kaku Gothic ProN", "MS Gothic",
-    "Noto Sans Mono CJK JP", "Courier New", monospace;
-  overflow: hidden;
-  overflow: clip;
-  scrollbar-width: none;
-  -ms-overflow-style: none;
-  color: #2a2520;
-  background: #f7f1e3;
-  border: 1px solid #e2d7c0;
-  border-radius: 4px;
-  box-shadow: 0 1px 2px rgba(51, 41, 43, 0.05);
-}
-
-.forum-titlebar {
-  display: flex;
-  justify-content: space-between;
-  gap: 10px;
-  padding: 6px 10px;
-  color: #6b6259;
-  background: #efe6d2;
-  border-bottom: 1px solid #e2d7c0;
-  font-family: var(--forum-mono);
-  font-size: 0.64rem;
-  letter-spacing: 0.06em;
-}
-
-.forum-list {
-  display: block;
-  margin: 0;
-  padding: 0;
-  list-style: none;
-}
-
-.forum-post {
-  padding: 10px 12px 11px;
-}
-
-.forum-post + .forum-post {
-  border-top: 1px solid #e8dcc4;
-}
-
-.forum-head {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  gap: 2px 7px;
-  margin: 0 0 4px;
-  color: #6b6259;
-  font-family: var(--forum-mono);
-  font-size: 0.66rem;
-  line-height: 1.6;
-  letter-spacing: 0.01em;
-  overflow-wrap: anywhere;
-}
-
-.forum-no {
-  color: #4a4038;
-  font-weight: 700;
-}
-
-.forum-date {
-  font-variant-numeric: tabular-nums;
-}
-
-.forum-id {
-  opacity: 0.9;
-}
-
-.forum-body {
-  margin: 0;
-  color: #2a2520;
-  font-family: var(--forum-mono);
-  font-size: 0.9rem;
-  line-height: 1.75;
-  overflow-wrap: anywhere;
-}
-
-.forum-zh {
-  margin: 6px 0 0;
-  color: #6b6259;
-  font-size: 0.76rem;
-  line-height: 1.6;
-}
-
-.forum-post--reply .forum-body {
-  color: #4a4038;
-}
-
-.forum-reaction {
-  font-size: 0.88rem;
-}
-
-.forum-quote {
-  margin-right: 6px;
-  color: #6b6259;
-  font-size: 0.78em;
-}
-
 @media (min-width: 680px) {
   .line-msg {
     max-width: 72%;
@@ -3021,9 +2921,6 @@ body {
     font-size: 0.95rem;
   }
 
-  .forum-body {
-    font-size: 0.94rem;
-  }
 }
 /* --------------------------------------------------------------------------
    Scale additions: pagination / row index / neighbor links
