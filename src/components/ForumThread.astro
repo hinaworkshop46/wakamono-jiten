@@ -1,13 +1,16 @@
 ---
 /**
- * 掲示板（5ch 風）の例文カード。帖文＝日文原句、灰色の一行＝中文注釈、
- * その下に短い反応だけを 2 件置く。捏造した情報は足さない。
+ * 掲示板（5ch 風）の例文カード。
+ * 帖文と跟帖は words.json の dialogue / examples から渡された実データのみ。
+ * 反応をランダム生成しない。跟帖が無ければ帖文だけを表示する。
  */
 import { BUILD_DATE } from '../lib/site.js';
 
-const { ja, zh, seed = 'word' } = Astro.props;
+const { post = null, replies = [], seed = 'word' } = Astro.props;
 
-const REACTIONS = ['それな', 'わかる', 'たしかに', '草'];
+const items = [post, ...replies].filter(
+  (item) => item && typeof item.ja === 'string' && item.ja.trim() !== ''
+);
 
 function toBase(n, length = 8) {
   const alphabet = 'ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnopqrstuvwxyz23456789';
@@ -36,71 +39,54 @@ const baseMinute = 5 + (hash % 45);
 const baseSecond = (hash >> 5) % 60;
 const baseCenti = (hash >> 9) % 100;
 
-function stamp(offsetMinutes, secondOffset) {
-  const totalMinutes = 21 * 60 + baseMinute + offsetMinutes;
+function stamp(index) {
+  const totalMinutes = 21 * 60 + baseMinute + index * 2;
   const hour = Math.floor(totalMinutes / 60) % 24;
   const minute = totalMinutes % 60;
-  const second = (baseSecond + secondOffset) % 60;
-  const centi = String((baseCenti + secondOffset * 7) % 100).padStart(2, '0');
+  const second = (baseSecond + index * 17) % 60;
+  const centi = String((baseCenti + index * 23) % 100).padStart(2, '0');
   return `${dateLabel} ${String(hour).padStart(2, '0')}:${String(minute).padStart(
     2,
     '0'
   )}:${String(second).padStart(2, '0')}.${centi}`;
 }
 
-const idOne = toBase(hash || 20261211);
-const idTwo = toBase((hash ^ 0x9e3779b9) >>> 0, 8);
-const idThree = toBase((hash + 0x85ebca6b) >>> 0, 8);
-
-const reactionOne = REACTIONS[hash % REACTIONS.length];
-const offset = 1 + ((hash >> 11) % (REACTIONS.length - 1));
-const reactionTwo = REACTIONS[(hash + offset) % REACTIONS.length];
+function idFor(index) {
+  return toBase((hash + index * 0x9e3779b9) >>> 0 || 20261211);
+}
 ---
 
-<figure class="example-ui forum-thread">
-  <figcaption class="example-caption">
-    <span class="example-index" aria-hidden="true">02</span>
-    示例对话 · <span lang="ja">掲示板</span>
-    <span class="visually-hidden">（帖文是日文原句，灰色小字是中文注释，下面是两条短回应）</span>
-  </figcaption>
+{items.length > 0 && (
+  <figure class="example-ui forum-thread">
+    <figcaption class="example-caption">
+      <span class="example-index" aria-hidden="true">02</span>
+      示例对话 · <span lang="ja">掲示板</span>
+      <span class="visually-hidden">（帖文与跟帖都来自词条例句；灰色小字是中文注释）</span>
+    </figcaption>
 
-  <div class="forum-window">
-    <div class="forum-titlebar" aria-hidden="true">
-      <span lang="ja">掲示板</span>
-      <span>レス 3</span>
+    <div class="forum-window">
+      <div class="forum-titlebar" aria-hidden="true">
+        <span lang="ja">掲示板</span>
+        <span>レス {items.length}</span>
+      </div>
+
+      <ol class="forum-list">
+        {items.map((item, index) => (
+          <li class:list={['forum-post', { 'forum-post--reply': index > 0 }]}>
+            <p class="forum-head" aria-hidden="true">
+              <span class="forum-no">{index + 1}</span>
+              <span class="forum-name" lang="ja">名前：名無しさん＠おーぷり</span>
+              <span class="forum-date" lang="ja">{stamp(index)}</span>
+              <span class="forum-id">ID:{idFor(index)}</span>
+            </p>
+            <p class:list={['forum-body', { 'forum-reaction': index > 0 }]} lang="ja">
+              {index > 0 && <span class="forum-quote" aria-hidden="true">&gt;&gt;1</span>}
+              {item.ja}
+            </p>
+            {item.zh && <p class="forum-zh">※中文：{item.zh}</p>}
+          </li>
+        ))}
+      </ol>
     </div>
-
-    <ol class="forum-list">
-      <li class="forum-post">
-        <p class="forum-head" aria-hidden="true">
-          <span class="forum-no">1</span>
-          <span class="forum-name" lang="ja">名前：名無しさん＠おーぷり</span>
-          <span class="forum-date" lang="ja">{stamp(0, 0)}</span>
-          <span class="forum-id">ID:{idOne}</span>
-        </p>
-        <p class="forum-body" lang="ja">{ja}</p>
-        <p class="forum-zh">※中文：{zh}</p>
-      </li>
-
-      <li class="forum-post forum-post--reply">
-        <p class="forum-head" aria-hidden="true">
-          <span class="forum-no">2</span>
-          <span class="forum-name" lang="ja">名前：名無しさん＠おーぷり</span>
-          <span class="forum-date" lang="ja">{stamp(1, 17)}</span>
-          <span class="forum-id">ID:{idTwo}</span>
-        </p>
-        <p class="forum-body forum-reaction" lang="ja">{reactionOne}</p>
-      </li>
-
-      <li class="forum-post forum-post--reply">
-        <p class="forum-head" aria-hidden="true">
-          <span class="forum-no">3</span>
-          <span class="forum-name" lang="ja">名前：名無しさん＠おーぷり</span>
-          <span class="forum-date" lang="ja">{stamp(2, 41)}</span>
-          <span class="forum-id">ID:{idThree}</span>
-        </p>
-        <p class="forum-body forum-reaction" lang="ja">{reactionTwo}</p>
-      </li>
-    </ol>
-  </div>
-</figure>
+  </figure>
+)}
