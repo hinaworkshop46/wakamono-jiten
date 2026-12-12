@@ -26,6 +26,22 @@ const NUANCE_PATTERNS = [
   { id: 'nuance-friends-avoid-formal', text: '朋友之间可用，对上级或正式场合避免。' },
 ];
 
+// 口语省略在 LINE 里是真实感，不算碎片。以下收尾是自然省略：
+// かも / そうで（元気そうで）/ んで・いで（关西方言句尾）/ のに（不满收尾）/ 子ども（名词自带も）。
+const NATURAL_DIALOGUE_TAIL = /(かも|そうで|んで|いで|のに|子ども)$/;
+// 明确语义完整、只是用了破折号或省略的说法，单列白名单。
+const NATURAL_DIALOGUE_LINES = new Set(['他人の炎上、良かった-この距離で', '自分で']);
+
+function isDialogueFragment(text) {
+  const ja = String(text ?? '').trim();
+  if (!ja || ja.length <= 6) return false;
+  if (/[。？!！]$/.test(ja)) return false;
+  if (/(よ|ね|だ|だよ|だな|か|の|わ|ぞ|ぜ|ろ|な|た|る|い|っ)$/.test(ja)) return false;
+  if (NATURAL_DIALOGUE_TAIL.test(ja) || NATURAL_DIALOGUE_LINES.has(ja)) return false;
+  // 句尾停在格助词 / て形 / 条件形：谓语被截断，读不出完整意思。
+  return /(で|に|は|も|を|へ|や|の|まで|ば)$/.test(ja);
+}
+
 function normalize(text, word) {
   let value = String(text ?? '');
   const targets = [word.word, word.kana, word.romaji].filter(Boolean).sort((a, b) => b.length - a.length);
@@ -71,7 +87,9 @@ for (const word of words) {
     }
     for (const [index, turn] of word.dialogue.entries()) {
       const ja = String(turn.ja ?? '');
-      if (ja.length > 6 && !/[。？!！]$/.test(ja) && !/(よ|ね|だ|だよ|だな|か|の|わ|ぞ|ぜ|ろ|な|た|る|い|っ)$/.test(ja)) {
+      // 碎片 = 语义真断裂：句尾停在格助词/て形/条件形，谓语没说完。
+      // 只缺句末标点不算（LINE 口语本来就不加「。」）。
+      if (isDialogueFragment(ja)) {
         dialogueFragments.push({ slug, field: `dialogue.${index}`, ja });
       }
     }
