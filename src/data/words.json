@@ -39589,7 +39589,24 @@
     "tags": [
       "人間関係"
     ],
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "先輩、今日こそおごってよ",
+        "zh": "前辈，今天就你请吧"
+      },
+      {
+        "from": "me",
+        "ja": "ルートさんって呼ぶな",
+        "zh": "别一口一个铁公鸡"
+      },
+      {
+        "from": "other",
+        "ja": "じゃあおごって",
+        "zh": "那你请啊"
+      }
+    ]
   },
   {
     "slug": "rongeru",
@@ -46208,7 +46225,24 @@
     "tags": [
       "人間関係"
     ],
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "週末なにしてるの",
+        "zh": "周末都干嘛呢"
+      },
+      {
+        "from": "me",
+        "ja": "スネップに専念してる",
+        "zh": "专心当无业游民"
+      },
+      {
+        "from": "other",
+        "ja": "就職は？",
+        "zh": "那工作呢？"
+      }
+    ]
   },
   {
     "slug": "mirenjoshi",
@@ -118650,7 +118684,24 @@
     ],
     "added_in": "wave7",
     "scope": "slang",
-    "nuance_batch_24": "2026-12-13"
+    "nuance_batch_24": "2026-12-13",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "今日、やけに色っぽいね",
+        "zh": "今天怎么这么有女人味"
+      },
+      {
+        "from": "me",
+        "ja": "アデージョだから",
+        "zh": "因为我是熟女路线"
+      },
+      {
+        "from": "other",
+        "ja": "その自信、分けてほしい",
+        "zh": "这份自信分我一点"
+      }
+    ]
   },
   {
     "slug": "adeosu",
@@ -118702,7 +118753,24 @@
     ],
     "added_in": "wave7",
     "scope": "slang",
-    "nuance_batch_24": "2026-12-13"
+    "nuance_batch_24": "2026-12-13",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "あの先輩、仕事してるように見えない",
+        "zh": "那位前辈看着不像在上班"
+      },
+      {
+        "from": "me",
+        "ja": "アデオスだからな",
+        "zh": "人家是被人养着的熟男"
+      },
+      {
+        "from": "other",
+        "ja": "誰に養われてるの",
+        "zh": "谁养着他啊"
+      }
+    ]
   },
   {
     "slug": "osare",
@@ -121749,7 +121817,19 @@
     "added_in": "wave7",
     "pos_sub": "略語",
     "scope": "slang",
-    "nuance_batch_25": "2026-12-13"
+    "nuance_batch_25": "2026-12-13",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "新作、まだ発売前だよね",
+        "zh": "新作还没发售吧"
+      },
+      {
+        "from": "me",
+        "ja": "フラゲした",
+        "zh": "提前搞到手了"
+      }
+    ]
   },
   {
     "slug": "furisotsu",
@@ -123634,7 +123714,24 @@
     "tags": [],
     "added_in": "wave7",
     "scope": "slang",
-    "nuance_batch_26": "2026-12-13"
+    "nuance_batch_26": "2026-12-13",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "新しい部長、女性だって",
+        "zh": "听说新部长是女的"
+      },
+      {
+        "from": "me",
+        "ja": "ジュヴァーナって感じ",
+        "zh": "一看就是麻布十番那种职场女强人"
+      },
+      {
+        "from": "other",
+        "ja": "まだ会ってもいないでしょ",
+        "zh": "你还没见过人家吧"
+      }
+    ]
   },
   {
     "slug": "shumifushi",
@@ -131164,7 +131261,24 @@
     "added_in": "wave8",
     "scope": "slang",
     "era_basis": "機器内で撮った写真がその場でシールになるもので、1990年代中盤からゲームセンターの人気アイテムとなる） http://zokugo-dict.com/06ka/karepuri.htm",
-    "nuance_batch_31": "2026-12-13"
+    "nuance_batch_31": "2026-12-13",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "このプリ、誰と撮ったの",
+        "zh": "这张大头贴跟谁拍的"
+      },
+      {
+        "from": "me",
+        "ja": "カレプリ、見る？",
+        "zh": "跟男友拍的，要看吗"
+      },
+      {
+        "from": "other",
+        "ja": "見なくていい",
+        "zh": "不用了"
+      }
+    ]
   },
   {
     "slug": "kanchihaitteru",
@@ -134808,7 +134922,24 @@
     "tags": [],
     "added_in": "wave8",
     "scope": "slang",
-    "nuance_batch_25": "2026-12-13"
+    "nuance_batch_25": "2026-12-13",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "あの人、ナンパばっかり",
+        "zh": "那人整天搭讪"
+      },
+      {
+        "from": "me",
+        "ja": "チャラ男でしょ",
+        "zh": "就是个花哨轻浮男"
+      },
+      {
+        "from": "other",
+        "ja": "でもモテるんだよな",
+        "zh": "可人家就是受欢迎"
+      }
+    ]
   },
   {
     "slug": "chariru",
@@ -135567,7 +135698,24 @@
     "tags": [],
     "added_in": "wave8",
     "scope": "slang",
-    "nuance_batch_29": "2026-12-13"
+    "nuance_batch_29": "2026-12-13",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "最近のドラマ、見てる？",
+        "zh": "最近的剧你在看吗"
+      },
+      {
+        "from": "me",
+        "ja": "トレンディドラマばかり",
+        "zh": "光看都市爱情剧"
+      },
+      {
+        "from": "other",
+        "ja": "今どき？",
+        "zh": "现在还看这个？"
+      }
+    ]
   },
   {
     "slug": "donbiki",
@@ -136718,7 +136866,24 @@
     "tags": [],
     "added_in": "wave8",
     "scope": "slang",
-    "nuance_batch_24": "2026-12-13"
+    "nuance_batch_24": "2026-12-13",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "給料日前なのに寿司？",
+        "zh": "还没发工资就吃寿司？"
+      },
+      {
+        "from": "me",
+        "ja": "バブリーにいこう",
+        "zh": "那就奢侈一把"
+      },
+      {
+        "from": "other",
+        "ja": "明日から水だけ飲んでろ",
+        "zh": "明天起你就喝白水吧"
+      }
+    ]
   },
   {
     "slug": "hamemara",
@@ -137510,7 +137675,24 @@
     ],
     "added_in": "wave8",
     "scope": "slang",
-    "nuance_batch_27": "2026-12-13"
+    "nuance_batch_27": "2026-12-13",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "その返信、真面目すぎない？",
+        "zh": "你这回复是不是太认真了"
+      },
+      {
+        "from": "me",
+        "ja": "マジレスしちゃった",
+        "zh": "一不小心认真回了"
+      },
+      {
+        "from": "other",
+        "ja": "空気読んでよ",
+        "zh": "看看气氛啊"
+      }
+    ]
   },
   {
     "slug": "mamatomo",
@@ -138002,7 +138184,24 @@
     "tags": [],
     "added_in": "wave8",
     "scope": "slang",
-    "nuance_batch_27": "2026-12-13"
+    "nuance_batch_27": "2026-12-13",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "最近、合コンで声かけられるんだ",
+        "zh": "最近联谊总有人来搭话"
+      },
+      {
+        "from": "me",
+        "ja": "モテ期、来てるね",
+        "zh": "受欢迎期到了啊"
+      },
+      {
+        "from": "other",
+        "ja": "三十路で？",
+        "zh": "三十岁了才来？"
+      }
+    ]
   },
   {
     "slug": "yakiba",
@@ -138821,7 +139020,19 @@
     "tags": [],
     "added_in": "wave8",
     "scope": "slang",
-    "nuance_batch_28": "2026-12-13"
+    "nuance_batch_28": "2026-12-13",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "俺、いなくても回るよね",
+        "zh": "我是不是不在也一样转"
+      },
+      {
+        "from": "me",
+        "ja": "ラ・フランスかよ",
+        "zh": "你还真是根废柴啊"
+      }
+    ]
   },
   {
     "slug": "riakare",
@@ -138999,7 +139210,24 @@
     "tags": [],
     "added_in": "wave8",
     "scope": "slang",
-    "nuance_batch_28": "2026-12-13"
+    "nuance_batch_28": "2026-12-13",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "明日の打ち合わせ、15時でいい？",
+        "zh": "明天会议改到15点行吗"
+      },
+      {
+        "from": "me",
+        "ja": "リスケしたいんだけど",
+        "zh": "我这边想改个期"
+      },
+      {
+        "from": "other",
+        "ja": "今それ言う？",
+        "zh": "你现在才说？"
+      }
+    ]
   },
   {
     "slug": "midokusuruu",
@@ -144446,7 +144674,24 @@
     "added_in": "wave9",
     "scope": "slang",
     "pos_sub": "略語",
-    "nuance_batch_26": "2026-12-13"
+    "nuance_batch_26": "2026-12-13",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "その服、先週も着てたよね",
+        "zh": "这衣服上周也穿了吧"
+      },
+      {
+        "from": "me",
+        "ja": "ヘビロテだから",
+        "zh": "高频穿着单品嘛"
+      },
+      {
+        "from": "other",
+        "ja": "洗ってる？",
+        "zh": "洗过吗"
+      }
+    ]
   },
   {
     "slug": "meeruzangyou",
@@ -145476,7 +145721,19 @@
     "tags": [],
     "added_in": "wave9",
     "scope": "slang",
-    "nuance_batch_27": "2026-12-13"
+    "nuance_batch_27": "2026-12-13",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "新入社員、すぐ覚えてもらえたね",
+        "zh": "新员工一下就被人记住了"
+      },
+      {
+        "from": "me",
+        "ja": "キャラ立ちしてるから",
+        "zh": "因为人设鲜明"
+      }
+    ]
   },
   {
     "slug": "keibii",
@@ -146498,7 +146755,24 @@
     ],
     "added_in": "wave9",
     "scope": "slang",
-    "nuance_batch_26": "2026-12-13"
+    "nuance_batch_26": "2026-12-13",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "今日も一歩も外に出てない",
+        "zh": "今天又一步没出门"
+      },
+      {
+        "from": "me",
+        "ja": "自宅警備員、本日も異常なし",
+        "zh": "自宅警备员，今日也无异常"
+      },
+      {
+        "from": "other",
+        "ja": "その報告、いらない",
+        "zh": "这个汇报不需要"
+      }
+    ]
   },
   {
     "slug": "juunigatsubyou",
@@ -147625,7 +147899,24 @@
     "tags": [],
     "added_in": "wave9",
     "scope": "slang",
-    "nuance_batch_28": "2026-12-13"
+    "nuance_batch_28": "2026-12-13",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "ジムの先輩、勉強は全然らしい",
+        "zh": "健身房那前辈好像完全不学习"
+      },
+      {
+        "from": "me",
+        "ja": "脳筋でいいじゃん",
+        "zh": "肌肉脑也挺好啊"
+      },
+      {
+        "from": "other",
+        "ja": "本人は気にしてた",
+        "zh": "他本人还挺在意的"
+      }
+    ]
   },
   {
     "slug": "bamen",
@@ -148896,7 +149187,24 @@
     "tags": [],
     "added_in": "wave9",
     "scope": "slang",
-    "nuance_batch_24": "2026-12-13"
+    "nuance_batch_24": "2026-12-13",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "背、低いね",
+        "zh": "你个子真矮"
+      },
+      {
+        "from": "me",
+        "ja": "アリージョって言うな",
+        "zh": "别叫我小蚂蚁"
+      },
+      {
+        "from": "other",
+        "ja": "言ってないけど",
+        "zh": "我没说啊"
+      }
+    ]
   },
   {
     "slug": "usanpo",
@@ -150288,7 +150596,24 @@
     "tags": [],
     "added_in": "wave9",
     "scope": "slang",
-    "nuance_batch_28": "2026-12-13"
+    "nuance_batch_28": "2026-12-13",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "次の面接、社長直々だって",
+        "zh": "下次面试是社长亲自来"
+      },
+      {
+        "from": "me",
+        "ja": "ラスボスじゃん",
+        "zh": "这不最终boss吗"
+      },
+      {
+        "from": "other",
+        "ja": "胃が痛い",
+        "zh": "胃疼"
+      }
+    ]
   },
   {
     "slug": "rikurabu",
@@ -151036,7 +151361,24 @@
     "tags": [],
     "added_in": "wave9",
     "scope": "slang",
-    "nuance_batch_26": "2026-12-13"
+    "nuance_batch_26": "2026-12-13",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "友達が女装デビューした",
+        "zh": "我朋友女装出道了"
+      },
+      {
+        "from": "me",
+        "ja": "ジョソコってやつ？",
+        "zh": "就是所谓的女装子？"
+      },
+      {
+        "from": "other",
+        "ja": "ノリノリだったよ",
+        "zh": "他玩得可开心了"
+      }
+    ]
   },
   {
     "slug": "sutesasetsu",
@@ -153108,7 +153450,19 @@
     ],
     "tags": [],
     "added_in": "wave10b",
-    "nuance_batch_30": "2026-12-13"
+    "nuance_batch_30": "2026-12-13",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "その指、どうしたの",
+        "zh": "你手指怎么了"
+      },
+      {
+        "from": "me",
+        "ja": "ドアに挟んで、あいたー",
+        "zh": "被门夹了，啊疼"
+      }
+    ]
   },
   {
     "slug": "aitata",
@@ -153609,7 +153963,24 @@
     ],
     "tags": [],
     "added_in": "wave10b",
-    "nuance_batch_30": "2026-12-13"
+    "nuance_batch_30": "2026-12-13",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "次の試験、どうするの",
+        "zh": "下次考试怎么办"
+      },
+      {
+        "from": "me",
+        "ja": "ウナギでいける",
+        "zh": "用藏答案那招就行"
+      },
+      {
+        "from": "other",
+        "ja": "バレたら終わりだぞ",
+        "zh": "被抓到就完了"
+      }
+    ]
   },
   {
     "slug": "umisenyamasen",
@@ -156577,7 +156948,24 @@
     ],
     "tags": [],
     "added_in": "wave10b",
-    "nuance_batch_30": "2026-12-13"
+    "nuance_batch_30": "2026-12-13",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "この映画、女優がやけに色っぽい",
+        "zh": "这电影里那女演员真够艳的"
+      },
+      {
+        "from": "me",
+        "ja": "スケ役、ハマってたね",
+        "zh": "演情妇那角色，太合适了"
+      },
+      {
+        "from": "other",
+        "ja": "今なら怒られるやつ",
+        "zh": "放现在得被骂"
+      }
+    ]
   },
   {
     "slug": "seikakubusu",
@@ -156977,7 +157365,19 @@
     "added_in": "wave10b",
     "scope": "slang",
     "pos_sub": "略語",
-    "nuance_batch_30": "2026-12-13"
+    "nuance_batch_30": "2026-12-13",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "次のライブ、誰と出るの",
+        "zh": "下次演出跟谁同台"
+      },
+      {
+        "from": "me",
+        "ja": "タイバンが三組",
+        "zh": "三组同台的乐队"
+      }
+    ]
   },
   {
     "slug": "tachishon",
@@ -157340,7 +157740,24 @@
     ],
     "tags": [],
     "added_in": "wave10b",
-    "nuance_batch_30": "2026-12-13"
+    "nuance_batch_30": "2026-12-13",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "あの人、先輩？",
+        "zh": "那人是前辈吗"
+      },
+      {
+        "from": "me",
+        "ja": "タメ高だよ",
+        "zh": "同一所高中的"
+      },
+      {
+        "from": "other",
+        "ja": "落ち着きすぎでしょ",
+        "zh": "也太沉稳了吧"
+      }
+    ]
   },
   {
     "slug": "tameharu",
@@ -157899,7 +158316,19 @@
     ],
     "tags": [],
     "added_in": "wave10b",
-    "nuance_batch_30": "2026-12-13"
+    "nuance_batch_30": "2026-12-13",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "会社がつぶれるって本当？",
+        "zh": "公司要倒闭是真的吗"
+      },
+      {
+        "from": "me",
+        "ja": "誰かがデマっただけ",
+        "zh": "就是有人瞎传的"
+      }
+    ]
   },
   {
     "slug": "demachi",
@@ -157997,7 +158426,24 @@
     ],
     "tags": [],
     "added_in": "wave10b",
-    "nuance_batch_30": "2026-12-13"
+    "nuance_batch_30": "2026-12-13",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "工事の音、うるさくない？",
+        "zh": "施工声不吵吗"
+      },
+      {
+        "from": "me",
+        "ja": "ドカヘル被って見てた",
+        "zh": "戴了顶安全帽在旁边看"
+      },
+      {
+        "from": "other",
+        "ja": "物好きだね",
+        "zh": "你可真闲"
+      }
+    ]
   },
   {
     "slug": "totokama",
@@ -158835,7 +159281,24 @@
     ],
     "tags": [],
     "added_in": "wave10b",
-    "nuance_batch_30": "2026-12-13"
+    "nuance_batch_30": "2026-12-13",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "ここのおばちゃん、感じいいね",
+        "zh": "这家的阿姨人真好"
+      },
+      {
+        "from": "me",
+        "ja": "ネーちゃんって呼ばれてる",
+        "zh": "大家都叫她大姐"
+      },
+      {
+        "from": "other",
+        "ja": "地元に愛されてる",
+        "zh": "真是本地团宠"
+      }
+    ]
   },
   {
     "slug": "neguru",
@@ -159129,7 +159592,24 @@
     ],
     "tags": [],
     "added_in": "wave10b",
-    "nuance_batch_30": "2026-12-13"
+    "nuance_batch_30": "2026-12-13",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "明日、休みだよね",
+        "zh": "明天休息吧"
+      },
+      {
+        "from": "me",
+        "ja": "ノガミでも行く？",
+        "zh": "去上野逛逛？"
+      },
+      {
+        "from": "other",
+        "ja": "パンダ見たいの？",
+        "zh": "你想看熊猫？"
+      }
+    ]
   },
   {
     "slug": "baito",
@@ -159598,7 +160078,24 @@
     ],
     "tags": [],
     "added_in": "wave10b",
-    "nuance_batch_30": "2026-12-13"
+    "nuance_batch_30": "2026-12-13",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "あの店、男の人ばかりだね",
+        "zh": "那家店全是男的"
+      },
+      {
+        "from": "me",
+        "ja": "バラ族の店らしいよ",
+        "zh": "听说是同性恋的店"
+      },
+      {
+        "from": "other",
+        "ja": "そういう言い方やめなよ",
+        "zh": "别用这种说法"
+      }
+    ]
   },
   {
     "slug": "baria",
@@ -161882,7 +162379,19 @@
     ],
     "tags": [],
     "added_in": "wave10b",
-    "nuance_batch_30": "2026-12-13"
+    "nuance_batch_30": "2026-12-13",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "課長、怒られても笑ってた",
+        "zh": "科长被骂了还在笑"
+      },
+      {
+        "from": "me",
+        "ja": "ルートはちだからな",
+        "zh": "他可是出了名的整天笑眯眯"
+      }
+    ]
   },
   {
     "slug": "runperu",
@@ -161980,7 +162489,24 @@
     ],
     "tags": [],
     "added_in": "wave10b",
-    "nuance_batch_30": "2026-12-13"
+    "nuance_batch_30": "2026-12-13",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "ご注文は？",
+        "zh": "您要点什么"
+      },
+      {
+        "from": "me",
+        "ja": "冷コー一つ",
+        "zh": "冰咖啡一杯"
+      },
+      {
+        "from": "other",
+        "ja": "うち、アイスコーヒーって言うんですけど",
+        "zh": "我们这儿管它叫冰咖啡"
+      }
+    ]
   },
   {
     "slug": "reishoku",
@@ -165280,7 +165806,24 @@
       "ネット用語"
     ],
     "added_in": "wave10b",
-    "nuance_batch_29": "2026-12-13"
+    "nuance_batch_29": "2026-12-13",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "あの二人、付き合ってるの",
+        "zh": "那俩人到底在交往吗"
+      },
+      {
+        "from": "me",
+        "ja": "わけ不明のまま二年",
+        "zh": "不明不白两年了"
+      },
+      {
+        "from": "other",
+        "ja": "周りが疲れるやつ",
+        "zh": "累的是旁边人"
+      }
+    ]
   },
   {
     "slug": "wakeme",
@@ -165973,7 +166516,24 @@
     ],
     "added_in": "wave13",
     "pos_sub": "略語",
-    "nuance_batch_30": "2026-12-13"
+    "nuance_batch_30": "2026-12-13",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "喧嘩、止めに入ったの",
+        "zh": "你去劝架了？"
+      },
+      {
+        "from": "me",
+        "ja": "ブクロにされた",
+        "zh": "被一群人围殴"
+      },
+      {
+        "from": "other",
+        "ja": "病院、行った？",
+        "zh": "去医院了吗"
+      }
+    ]
   },
   {
     "slug": "medakabusu",
@@ -166693,7 +167253,24 @@
     ],
     "tags": [],
     "added_in": "wave13",
-    "nuance_batch_30": "2026-12-13"
+    "nuance_batch_30": "2026-12-13",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "今夜、空いてる？",
+        "zh": "今晚有空吗"
+      },
+      {
+        "from": "me",
+        "ja": "はな金だからね、当然",
+        "zh": "周五狂欢夜，当然有空"
+      },
+      {
+        "from": "other",
+        "ja": "その自信、どこから",
+        "zh": "你这底气哪来的"
+      }
+    ]
   },
   {
     "slug": "habunisuruhabanisuru",
@@ -166742,7 +167319,24 @@
     ],
     "tags": [],
     "added_in": "wave13",
-    "nuance_batch_30": "2026-12-13"
+    "nuance_batch_30": "2026-12-13",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "あの子、最近一人で食べてる",
+        "zh": "那孩子最近都一个人吃饭"
+      },
+      {
+        "from": "me",
+        "ja": "上の学年がはぶにするらしい",
+        "zh": "听说是高年级在排挤她"
+      },
+      {
+        "from": "other",
+        "ja": "ひどすぎない？",
+        "zh": "太过分了吧"
+      }
+    ]
   },
   {
     "slug": "sariichan",
@@ -167141,7 +167735,19 @@
     ],
     "tags": [],
     "added_in": "wave13",
-    "nuance_batch_30": "2026-12-13"
+    "nuance_batch_30": "2026-12-13",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "明日の一限、何の授業",
+        "zh": "明天第一节课是什么"
+      },
+      {
+        "from": "me",
+        "ja": "パンキョー、楽勝だよ",
+        "zh": "通识课，轻松"
+      }
+    ]
   },
   {
     "slug": "shoboi",
@@ -167398,7 +168004,24 @@
     ],
     "tags": [],
     "added_in": "wave13",
-    "nuance_batch_30": "2026-12-13"
+    "nuance_batch_30": "2026-12-13",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "まだ木曜なのにみんな浮かれてる",
+        "zh": "才周四大家就飘了"
+      },
+      {
+        "from": "me",
+        "ja": "はな木だからね",
+        "zh": "周四狂欢夜嘛"
+      },
+      {
+        "from": "other",
+        "ja": "金曜と間違えてない？",
+        "zh": "没把日子记错吧"
+      }
+    ]
   },
   {
     "slug": "komattachan",
@@ -169987,7 +170610,24 @@
     "tags": [],
     "added_in": "wave13",
     "nuance_form": 5,
-    "nuance_batch_22": "2026-12-13"
+    "nuance_batch_22": "2026-12-13",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "浮気がバレたって？",
+        "zh": "听说你出轨被抓了？"
+      },
+      {
+        "from": "me",
+        "ja": "卒論、書く羽目になった",
+        "zh": "这下得写“毕业论文”了"
+      },
+      {
+        "from": "other",
+        "ja": "縁起でもない",
+        "zh": "太不吉利了"
+      }
+    ]
   },
   {
     "slug": "naimenkonkatsu",
