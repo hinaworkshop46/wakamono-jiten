@@ -61,6 +61,8 @@ const ALLOWED_TAGS = new Set([
   'ファッション', 'SNS', 'ネット用語', 'ミーム', '推し活', 'ギャル語', 'JK語', '略語', '方言', '決まり文句',
 ]);
 
+const CHINESE_WORD_RE = /(大叔|姑娘|老板|朋友|帅哥|小姐姐|厉害|可爱|好看|加油|无语|咋|啥|蛮|贼)/;
+
 const ALLOWED_SCOPES = new Set(['slang', 'work', 'person', 'general', 'net', 'sns']);
 const ERA_ORDER = ['1980s', '1990s', '2000s', '2010s', '2020s', '2026'];
 const inferredShifts = [];
@@ -357,6 +359,9 @@ data.forEach((entry, index) => {
         if (length > 30) {
           fail(`${at}: examples[${i}].ja は 30 文字以内（実際: ${length} 文字）`);
         }
+        if (CHINESE_WORD_RE.test(example.ja)) {
+          fail(`${at}: examples[${i}].ja に中国語の混入「${example.ja.match(CHINESE_WORD_RE)[0]}」`);
+        }
         if (japaneseRatio(example.ja) < 0.35) {
           fail(`${at}: examples[${i}].ja が日本語として不自然（英字/記号が多すぎる）`);
         }
@@ -447,6 +452,9 @@ data.forEach((entry, index) => {
           fail(`${at}: dialogue[${i}].ja が空です`);
         } else if (turn.ja.length > 30) {
           fail(`${at}: dialogue[${i}].ja が 30 字超（${turn.ja.length}）`);
+        }
+        if (typeof turn.ja === 'string' && CHINESE_WORD_RE.test(turn.ja)) {
+          fail(`${at}: dialogue[${i}].ja に中国語の混入「${turn.ja.match(CHINESE_WORD_RE)[0]}」`);
         }
         if (typeof turn.zh !== 'string' || turn.zh.trim() === '') {
           fail(`${at}: dialogue[${i}].zh が空です`);
