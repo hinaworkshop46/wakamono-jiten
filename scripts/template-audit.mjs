@@ -1,0 +1,105 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const wordsPath = path.join(root, 'src/data/words.json');
+const outPath = path.join(root, 'scripts/template-audit.json');
+const words = JSON.parse(fs.readFileSync(wordsPath, 'utf8'));
+
+const EXAMPLE_PATTERNS = [
+  { id: 'example-now-still-used', re: /^「?X」?って、今でも使う言葉なの？$/ },
+  { id: 'example-sns-seen', re: /^SNSで「?X」?って見かけたけど、何のこと？$/ },
+  { id: 'example-now-mood', re: /^「?X」?って、まさに今の気分だわ。$/ },
+  { id: 'example-reply', re: /^「?X」?って返せばいい？$/ },
+  { id: 'example-call-resistance', re: /^彼のこと「?X」?って呼ぶの、ちょっと抵抗あるな。$/ },
+  { id: 'example-timeline', re: /^「?X」?、最近タイムラインでよく流れてくる。$/ },
+  { id: 'example-say-becomes', re: /^そんなこと言われたら「?X」?ってなるよ。$/ },
+  { id: 'example-conversation-meaning', re: /^会話で「?X」?が出てきたけど、どういう意味？$/ },
+  { id: 'example-english', re: /^「?X」?を英語で言うと$/ },
+  { id: 'example-call-resistance-short', re: /^「?X」?って呼ぶの、抵抗ある$/ },
+];
+
+const NUANCE_PATTERNS = [
+  { id: 'nuance-anyone-light', text: '谁都能用，语感轻松。' },
+  { id: 'nuance-dead-generic', text: '已基本不用，属于死语，只在怀旧或解释旧词时出现。无明显冒犯性，按普通口语使用即可。' },
+  { id: 'nuance-friends-avoid-formal', text: '朋友之间可用，对上级或正式场合避免。' },
+];
+
+function normalize(text, word) {
+  let value = String(text ?? '');
+  const targets = [word.word, word.kana, word.romaji].filter(Boolean).sort((a, b) => b.length - a.length);
+  for (const target of targets) value = value.split(target).join('X');
+  return value.trim();
+}
+
+const exampleCounts = new Map();
+const nuanceCounts = new Map();
+for (const word of words) {
+  for (const example of word.examples ?? []) {
+    const key = normalize(example.ja, word);
+    if (!exampleCounts.has(key)) exampleCounts.set(key, []);
+    exampleCounts.get(key).push(word.slug);
+  }
+  const nuance = String(word.nuance ?? '').trim();
+  if (!nuanceCounts.has(nuance)) nuanceCounts.set(nuance, []);
+  nuanceCounts.get(nuance).push(word.slug);
+}
+
+const entries = [];
+const bySlug = {};
+const summary = { examples: {}, nuances: {}, hiddenExamples: 0, hiddenNuance: 0, meaningDuplicates: 0 };
+const hiddenExampleSlugs = new Set();
+const hiddenNuanceSlugs = new Set();
+
+for (const word of words) {
+  const slug = word.slug;
+  bySlug[slug] = { hiddenExamples: false, hiddenNuance: false };
+  const hasDialogue = Array.isArray(word.dialogue) && word.dialogue.length > 0;
+
+  for (const [index, example] of (word.examples ?? []).entries()) {
+    const normalized = normalize(example.ja, word);
+    const known = EXAMPLE_PATTERNS.find((pattern) => pattern.re.test(normalized));
+    const duplicates = exampleCounts.get(normalized) ?? [];
+    const templateId = known?.id ?? (duplicates.length >= 2 ? `example-duplicate-${duplicates.length}` : null);
+    if (!templateId) continue;
+    summary.examples[templateId] = (summary.examples[templateId] ?? 0) + 1;
+    const replaced = hasDialogue;
+    entries.push({ slug, field: `examples.${index}`, template: templateId, replaced });
+    if (!replaced) {
+      bySlug[slug].hiddenExamples = true;
+      hiddenExampleSlugs.add(slug);
+    }
+  }
+
+  const nuance = String(word.nuance ?? '').trim();
+  const knownNuance = NUANCE_PATTERNS.find((pattern) => pattern.text === nuance);
+  const nuanceDuplicates = nuanceCounts.get(nuance) ?? [];
+  const nuanceTemplate = knownNuance?.id ?? (nuanceDuplicates.length > 2 ? 'nuance-duplicate' : null);
+  if (nuanceTemplate) {
+    summary.nuances[nuanceTemplate] = (summary.nuances[nuanceTemplate] ?? 0) + 1;
+    const replaced = false;
+    entries.push({ slug, field: 'nuance', template: nuanceTemplate, replaced });
+    bySlug[slug].hiddenNuance = true;
+    hiddenNuanceSlugs.add(slug);
+  }
+}
+
+for (const word of words) {
+  const match = String(word.meaning_zh ?? '').match(/(（[^（）]{2,30}）)\1/);
+  if (match) summary.meaningDuplicates += 1;
+}
+
+const result = {
+  generatedFrom: 'src/data/words.json',
+  summary: {
+    ...summary,
+    hiddenExamples: hiddenExampleSlugs.size,
+    hiddenNuance: hiddenNuanceSlugs.size,
+    entries: entries.length,
+  },
+  bySlug,
+  entries,
+};
+fs.writeFileSync(outPath, `${JSON.stringify(result, null, 2)}\n`);
+console.log(JSON.stringify(result.summary, null, 2));

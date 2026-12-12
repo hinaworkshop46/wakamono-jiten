@@ -6,6 +6,7 @@ import { absoluteUrl, withBase } from '../../lib/site.js';
 import { eraPath, isEra } from '../../lib/eras.js';
 import { kanaPath } from '../../lib/kana.js';
 import { kanaNeighbors } from '../../lib/kana-neighbors.js';
+import templateAudit from '../../../scripts/template-audit.json';
 import { isStatus } from '../../lib/status.js';
 import {
   categoryPath,
@@ -56,6 +57,9 @@ const validDialogue = dialogue.filter(
 
 const lineMessages = examples.slice(0, 2);
 const hasExampleBlock = validDialogue.length > 0 || examples.length > 0;
+const audit = templateAudit.bySlug?.[word.slug] ?? { hiddenExamples: false, hiddenNuance: false };
+const showExamples = hasExampleBlock && !audit.hiddenExamples;
+const showNuance = !audit.hiddenNuance;
 
 const tagPool = (word.tags ?? []).filter((tag) => !isEra(tag) && !isStatus(tag));
 const visibleTags = tagPool.slice(0, 3);
@@ -172,16 +176,14 @@ const jsonLd = [
 
     </header>
 
-    <section class="word-section word-section--examples" aria-labelledby="examples-title">
-      <div class="section-head">
-        <h2 id="examples-title">先看怎么用</h2>
-      </div>
-      {hasExampleBlock ? (
+    {showExamples && (
+      <section class="word-section word-section--examples" aria-labelledby="examples-title">
+        <div class="section-head">
+          <h2 id="examples-title">先看怎么用</h2>
+        </div>
         <LineChat messages={lineMessages} dialogue={validDialogue} seed={word.slug} />
-      ) : (
-        <p class="muted small">这个词条还没有例句。</p>
-      )}
-    </section>
+      </section>
+    )}
 
     <div class="info-grid">
       <section class="info-card" aria-labelledby="meaning-title">
@@ -202,13 +204,15 @@ const jsonLd = [
         <p class="info-note">近似对照，语气和使用场合不一定完全一样。</p>
       </section>
 
-      <section class="info-card" aria-labelledby="nuance-title">
-        <h2 id="nuance-title">
-          <span class="info-index" aria-hidden="true">03</span>
-          什么时候用
-        </h2>
-        <p class="info-main">{word.nuance}</p>
-      </section>
+      {showNuance && (
+        <section class="info-card" aria-labelledby="nuance-title">
+          <h2 id="nuance-title">
+            <span class="info-index" aria-hidden="true">03</span>
+            什么时候用
+          </h2>
+          <p class="info-main">{word.nuance}</p>
+        </section>
+      )}
     </div>
 
     {(kanaPrevNext.previous || kanaPrevNext.next) && (
