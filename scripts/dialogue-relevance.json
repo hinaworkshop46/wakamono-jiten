@@ -11,25 +11,28 @@
     "slug": "frenemy",
     "a": 2,
     "b": 2,
-    "c": 1,
-    "verdict": "pass",
-    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+    "c": 0,
+    "verdict": "fail",
+    "reason": "回应「友達の顔して敵なやつね」只是把词义换个说法，没有新信息。",
+    "type": "复述词义"
   },
   {
     "slug": "metsu",
     "a": 2,
     "b": 2,
-    "c": 1,
-    "verdict": "pass",
-    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+    "c": 0,
+    "verdict": "fail",
+    "reason": "回应「それ、心持ってかれるやつ」只是把词义换个说法，没有新信息。",
+    "type": "复述词义"
   },
   {
     "slug": "gyun",
     "a": 2,
     "b": 2,
-    "c": 1,
-    "verdict": "pass",
-    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+    "c": 0,
+    "verdict": "fail",
+    "reason": "回应「心臓つかまれたね」只是把词义换个说法，没有新信息。",
+    "type": "复述词义"
   },
   {
     "slug": "meroi",
@@ -51,9 +54,10 @@
     "slug": "rebechi",
     "a": 2,
     "b": 2,
-    "c": 1,
-    "verdict": "pass",
-    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+    "c": 0,
+    "verdict": "fail",
+    "reason": "回应「比べる土俵が違う」只是把词义换个说法，没有新信息。",
+    "type": "复述词义"
   },
   {
     "slug": "chappie",
@@ -74,26 +78,29 @@
   {
     "slug": "seyayona",
     "a": 2,
-    "b": 2,
-    "c": 1,
-    "verdict": "pass",
-    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+    "b": 1,
+    "c": 0,
+    "verdict": "fail",
+    "reason": "回应「せやよな」是复读/回声，没有新信息。",
+    "type": "其他"
   },
   {
     "slug": "soui",
     "a": 2,
-    "b": 2,
-    "c": 1,
-    "verdict": "pass",
-    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+    "b": 1,
+    "c": 0,
+    "verdict": "fail",
+    "reason": "回应「総意！」是复读/回声，没有新信息。",
+    "type": "其他"
   },
   {
     "slug": "tagiru",
     "a": 2,
     "b": 2,
-    "c": 1,
-    "verdict": "pass",
-    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+    "c": 0,
+    "verdict": "fail",
+    "reason": "回应「燃えてるね」只是把词义换个说法，没有新信息。",
+    "type": "复述词义"
   },
   {
     "slug": "nantokanare",
@@ -131,9 +138,10 @@
     "slug": "egui",
     "a": 2,
     "b": 2,
-    "c": 1,
-    "verdict": "pass",
-    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+    "c": 0,
+    "verdict": "fail",
+    "reason": "回应「エグい、最高」只是把词义换个说法，没有新信息。",
+    "type": "复述词义"
   },
   {
     "slug": "emoi",
@@ -147,17 +155,19 @@
     "slug": "toutoi",
     "a": 2,
     "b": 2,
-    "c": 1,
-    "verdict": "pass",
-    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+    "c": 0,
+    "verdict": "fail",
+    "reason": "回应「拝むしかない」只是把词义换个说法，没有新信息。",
+    "type": "复述词义"
   },
   {
     "slug": "numa",
     "a": 2,
     "b": 2,
-    "c": 1,
-    "verdict": "pass",
-    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+    "c": 0,
+    "verdict": "fail",
+    "reason": "回应「抜けられないね」只是把词义换个说法，没有新信息。",
+    "type": "复述词义"
   },
   {
     "slug": "sorena",
@@ -227,9 +237,10 @@
     "slug": "nioiwa",
     "a": 2,
     "b": 2,
-    "c": 1,
-    "verdict": "pass",
-    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+    "c": 0,
+    "verdict": "fail",
+    "reason": "回应「バレバレ」只是把词义换个说法，没有新信息。",
+    "type": "复述词义"
   },
   {
     "slug": "bazuru",
@@ -282,10 +293,11 @@
   {
     "slug": "menbure",
     "a": 2,
-    "b": 2,
-    "c": 1,
-    "verdict": "pass",
-    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+    "b": 1,
+    "c": 0,
+    "verdict": "fail",
+    "reason": "回应「それしたのはこっちだわ」是复读/回声，没有新信息。",
+    "type": "其他"
   },
   {
     "slug": "wanchan",
@@ -305,19 +317,21 @@
   },
   {
     "slug": "sukipi",
-    "a": 2,
-    "b": 2,
-    "c": 1,
-    "verdict": "pass",
-    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+    "a": 1,
+    "b": 1,
+    "c": 0,
+    "verdict": "fail",
+    "reason": "回应「会えるといいね」是泛泛附和，没有针对具体内容。",
+    "type": "泛泛附和"
   },
   {
     "slug": "jaika",
     "a": 2,
     "b": 2,
-    "c": 1,
-    "verdict": "pass",
-    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+    "c": 0,
+    "verdict": "fail",
+    "reason": "回应「何しても可愛いやつ」只是把词义换个说法，没有新信息。",
+    "type": "复述词义"
   },
   {
     "slug": "ehoeho",
@@ -331,17 +345,19 @@
     "slug": "moreru",
     "a": 2,
     "b": 2,
-    "c": 1,
-    "verdict": "pass",
-    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+    "c": 0,
+    "verdict": "fail",
+    "reason": "回应「加工も盛れてる」只是把词义换个说法，没有新信息。",
+    "type": "复述词义"
   },
   {
     "slug": "ikemen",
     "a": 2,
     "b": 2,
-    "c": 1,
-    "verdict": "pass",
-    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+    "c": 0,
+    "verdict": "fail",
+    "reason": "回应「顔だけで許されると思うなよ」只是把词义换个说法，没有新信息。",
+    "type": "复述词义"
   },
   {
     "slug": "gal-mama",
@@ -523,9 +539,10 @@
     "slug": "twidol",
     "a": 2,
     "b": 2,
-    "c": 1,
-    "verdict": "pass",
-    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+    "c": 0,
+    "verdict": "fail",
+    "reason": "回应「ツイートだけで人気」只是把词义换个说法，没有新信息。",
+    "type": "复述词义"
   },
   {
     "slug": "burari",
@@ -579,9 +596,10 @@
     "slug": "zannenkei",
     "a": 2,
     "b": 2,
-    "c": 1,
-    "verdict": "pass",
-    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+    "c": 0,
+    "verdict": "fail",
+    "reason": "回应「顔はいいのに」只是把词义换个说法，没有新信息。",
+    "type": "复述词义"
   },
   {
     "slug": "osi-men",
@@ -627,9 +645,10 @@
     "slug": "semigeinin",
     "a": 2,
     "b": 2,
-    "c": 1,
-    "verdict": "pass",
-    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+    "c": 0,
+    "verdict": "fail",
+    "reason": "回应「一発屋」只是把词义换个说法，没有新信息。",
+    "type": "复述词义"
   },
   {
     "slug": "nokio",
@@ -675,9 +694,10 @@
     "slug": "yaguru",
     "a": 2,
     "b": 2,
-    "c": 1,
-    "verdict": "pass",
-    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+    "c": 0,
+    "verdict": "fail",
+    "reason": "回应「浮気はバレる」只是把词义换个说法，没有新信息。",
+    "type": "复述词义"
   },
   {
     "slug": "aiueo",
@@ -699,9 +719,10 @@
     "slug": "ks",
     "a": 2,
     "b": 2,
-    "c": 1,
-    "verdict": "pass",
-    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+    "c": 0,
+    "verdict": "fail",
+    "reason": "回应「それ、既読スルー」只是把词义换个说法，没有新信息。",
+    "type": "复述词义"
   },
   {
     "slug": "supadali",
@@ -835,9 +856,10 @@
     "slug": "usoko",
     "a": 2,
     "b": 2,
-    "c": 1,
-    "verdict": "pass",
-    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+    "c": 0,
+    "verdict": "fail",
+    "reason": "回应「そう言われるの、信用ゼロの証拠だぞ」只是把词义换个说法，没有新信息。",
+    "type": "复述词义"
   },
   {
     "slug": "ranofu",
@@ -851,9 +873,10 @@
     "slug": "shirotoshitsumon",
     "a": 2,
     "b": 2,
-    "c": 2,
-    "verdict": "pass",
-    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+    "c": 0,
+    "verdict": "fail",
+    "reason": "回应「学会の前置き」只是把词义换个说法，没有新信息。",
+    "type": "复述词义"
   },
   {
     "slug": "oshigura",
@@ -875,9 +898,10 @@
     "slug": "aiueongaku",
     "a": 2,
     "b": 2,
-    "c": 2,
-    "verdict": "pass",
-    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+    "c": 0,
+    "verdict": "fail",
+    "reason": "回应「文字遊び」只是把词义换个说法，没有新信息。",
+    "type": "复述词义"
   },
   {
     "slug": "uzaa",
@@ -955,25 +979,28 @@
     "slug": "sotsupuri",
     "a": 2,
     "b": 2,
-    "c": 1,
-    "verdict": "pass",
-    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+    "c": 0,
+    "verdict": "fail",
+    "reason": "回应「卒業記念に撮るやつだろ」只是把词义换个说法，没有新信息。",
+    "type": "复述词义"
   },
   {
     "slug": "meganejoshi",
     "a": 2,
     "b": 2,
-    "c": 1,
-    "verdict": "pass",
-    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+    "c": 0,
+    "verdict": "fail",
+    "reason": "回应「似合う人だけ」只是把词义换个说法，没有新信息。",
+    "type": "复述词义"
   },
   {
     "slug": "meganedanshi",
     "a": 2,
     "b": 2,
-    "c": 1,
-    "verdict": "pass",
-    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+    "c": 0,
+    "verdict": "fail",
+    "reason": "回应「知的に見える」只是把词义换个说法，没有新信息。",
+    "type": "复述词义"
   },
   {
     "slug": "sonnasoubidedaijoubuka",
@@ -995,9 +1022,10 @@
     "slug": "chowayo",
     "a": 2,
     "b": 2,
-    "c": 1,
-    "verdict": "pass",
-    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+    "c": 0,
+    "verdict": "fail",
+    "reason": "回应「ノリ」只是把词义换个说法，没有新信息。",
+    "type": "复述词义"
   },
   {
     "slug": "chowa",
@@ -1011,9 +1039,10 @@
     "slug": "ferichingao",
     "a": 2,
     "b": 2,
-    "c": 1,
-    "verdict": "pass",
-    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+    "c": 0,
+    "verdict": "fail",
+    "reason": "回应「鉄足りてない」只是把词义换个说法，没有新信息。",
+    "type": "复述词义"
   },
   {
     "slug": "kowat",
@@ -1035,9 +1064,10 @@
     "slug": "sutadagao",
     "a": 2,
     "b": 2,
-    "c": 1,
-    "verdict": "pass",
-    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+    "c": 0,
+    "verdict": "fail",
+    "reason": "回应「清潔感で勝負」只是把词义换个说法，没有新信息。",
+    "type": "复述词义"
   },
   {
     "slug": "wisshukoa",
@@ -1107,17 +1137,19 @@
     "slug": "yokatta-kono-kyori-de",
     "a": 2,
     "b": 2,
-    "c": 1,
-    "verdict": "pass",
-    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+    "c": 0,
+    "verdict": "fail",
+    "reason": "回应「距離で生きてる」只是把词义换个说法，没有新信息。",
+    "type": "复述词义"
   },
   {
     "slug": "tanukihamouoshimaidesu",
     "a": 2,
     "b": 2,
-    "c": 2,
-    "verdict": "pass",
-    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+    "c": 0,
+    "verdict": "fail",
+    "reason": "回应「狸猫？」只是把词义换个说法，没有新信息。",
+    "type": "复述词义"
   },
   {
     "slug": "reishougakkou",
@@ -1155,17 +1187,19 @@
     "slug": "owairaihahayattenai",
     "a": 2,
     "b": 2,
-    "c": 1,
-    "verdict": "pass",
-    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+    "c": 0,
+    "verdict": "fail",
+    "reason": "回应「自嘲」只是把词义换个说法，没有新信息。",
+    "type": "复述词义"
   },
   {
     "slug": "serogaki",
     "a": 2,
     "b": 2,
-    "c": 1,
-    "verdict": "pass",
-    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+    "c": 0,
+    "verdict": "fail",
+    "reason": "回应「ドパガキの反対ね」只是把词义换个说法，没有新信息。",
+    "type": "复述词义"
   },
   {
     "slug": "choukaguyahime",
@@ -1195,9 +1229,10 @@
     "slug": "geragera-kaomoji",
     "a": 2,
     "b": 2,
-    "c": 2,
-    "verdict": "pass",
-    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+    "c": 0,
+    "verdict": "fail",
+    "reason": "回应「笑い転げ」只是把词义换个说法，没有新信息。",
+    "type": "复述词义"
   },
   {
     "slug": "bataamochi",
@@ -1243,9 +1278,10 @@
     "slug": "futonkikku",
     "a": 2,
     "b": 2,
-    "c": 1,
-    "verdict": "pass",
-    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+    "c": 0,
+    "verdict": "fail",
+    "reason": "回应「恥ずかしい思い出だな」只是把词义换个说法，没有新信息。",
+    "type": "复述词义"
   },
   {
     "slug": "aibousou",
@@ -1259,9 +1295,10 @@
     "slug": "watashitoku",
     "a": 2,
     "b": 2,
-    "c": 1,
-    "verdict": "pass",
-    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+    "c": 0,
+    "verdict": "fail",
+    "reason": "回应「自分だけ得」只是把词义换个说法，没有新信息。",
+    "type": "复述词义"
   },
   {
     "slug": "mejirushichaamu",
@@ -1315,9 +1352,10 @@
     "slug": "naporeon-dezain",
     "a": 2,
     "b": 2,
-    "c": 1,
-    "verdict": "pass",
-    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+    "c": 0,
+    "verdict": "fail",
+    "reason": "回应「肩幅盛りすぎ」只是把词义换个说法，没有新信息。",
+    "type": "复述词义"
   },
   {
     "slug": "kigaruni-jojo-yondekure",
@@ -1362,26 +1400,29 @@
   {
     "slug": "orunyoja-meiku",
     "a": 2,
-    "b": 2,
-    "c": 1,
-    "verdict": "pass",
-    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+    "b": 1,
+    "c": 0,
+    "verdict": "fail",
+    "reason": "回应「濃すぎるって」是复读/回声，没有新信息。",
+    "type": "其他"
   },
   {
     "slug": "morumoru-meiku",
     "a": 2,
-    "b": 2,
-    "c": 1,
-    "verdict": "pass",
-    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+    "b": 1,
+    "c": 0,
+    "verdict": "fail",
+    "reason": "回应「塗りすぎ」是复读/回声，没有新信息。",
+    "type": "其他"
   },
   {
     "slug": "karakon-chou",
     "a": 2,
     "b": 2,
-    "c": 1,
-    "verdict": "pass",
-    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+    "c": 0,
+    "verdict": "fail",
+    "reason": "回应「それ、捨てるやつ」只是把词义换个说法，没有新信息。",
+    "type": "复述词义"
   },
   {
     "slug": "separeeto-kisei",
@@ -1435,9 +1476,10 @@
     "slug": "ano-hokora-wo-kowashitanka",
     "a": 2,
     "b": 2,
-    "c": 2,
-    "verdict": "pass",
-    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+    "c": 0,
+    "verdict": "fail",
+    "reason": "回应「ホラー定番」只是把词义换个说法，没有新信息。",
+    "type": "复述词义"
   },
   {
     "slug": "inshuu-mura",
@@ -1459,9 +1501,10 @@
     "slug": "dopa-fuudo",
     "a": 2,
     "b": 2,
-    "c": 1,
-    "verdict": "pass",
-    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+    "c": 0,
+    "verdict": "fail",
+    "reason": "回应「食べすぎ注意」只是把词义换个说法，没有新信息。",
+    "type": "复述词义"
   },
   {
     "slug": "umakaku-fuudo",
@@ -1474,26 +1517,29 @@
   {
     "slug": "minto-koa",
     "a": 2,
-    "b": 2,
-    "c": 1,
-    "verdict": "pass",
-    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+    "b": 1,
+    "c": 0,
+    "verdict": "fail",
+    "reason": "回应「冬に着るな」是复读/回声，没有新信息。",
+    "type": "其他"
   },
   {
     "slug": "ai-kusai",
     "a": 2,
     "b": 2,
-    "c": 1,
-    "verdict": "pass",
-    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+    "c": 0,
+    "verdict": "fail",
+    "reason": "回应「普通に、人間味ゼロだな」只是把词义换个说法，没有新信息。",
+    "type": "复述词义"
   },
   {
     "slug": "amerikago",
     "a": 2,
     "b": 2,
-    "c": 1,
-    "verdict": "pass",
-    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+    "c": 0,
+    "verdict": "fail",
+    "reason": "回应「英語のとぼけだろ」只是把词义换个说法，没有新信息。",
+    "type": "复述词义"
   },
   {
     "slug": "menpa",
@@ -1522,10 +1568,11 @@
   {
     "slug": "ao-kippu",
     "a": 2,
-    "b": 2,
-    "c": 1,
-    "verdict": "pass",
-    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+    "b": 1,
+    "c": 0,
+    "verdict": "fail",
+    "reason": "回应「点数は痛いな」是复读/回声，没有新信息。",
+    "type": "其他"
   },
   {
     "slug": "osato",
@@ -1539,9 +1586,10 @@
     "slug": "hokaima",
     "a": 2,
     "b": 2,
-    "c": 1,
-    "verdict": "pass",
-    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+    "c": 0,
+    "verdict": "fail",
+    "reason": "回应「ほかほかただいまの略だろ」只是把词义换个说法，没有新信息。",
+    "type": "复述词义"
   },
   {
     "slug": "zosu-kei",
@@ -1667,9 +1715,10 @@
     "slug": "nakenakute-shinu",
     "a": 2,
     "b": 2,
-    "c": 1,
-    "verdict": "pass",
-    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+    "c": 0,
+    "verdict": "fail",
+    "reason": "回应「それ、笑えない」只是把词义换个说法，没有新信息。",
+    "type": "复述词义"
   },
   {
     "slug": "inochi-no-sunadokei",
@@ -1683,9 +1732,10 @@
     "slug": "rifando-houshiki",
     "a": 2,
     "b": 2,
-    "c": 1,
-    "verdict": "pass",
-    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+    "c": 0,
+    "verdict": "fail",
+    "reason": "回应「手間が増える」只是把词义换个说法，没有新信息。",
+    "type": "复述词义"
   },
   {
     "slug": "nagaoshi-shite-yonkee",
@@ -1699,17 +1749,19 @@
     "slug": "gimu-kyouiku-no-haiboku",
     "a": 2,
     "b": 2,
-    "c": 2,
-    "verdict": "pass",
-    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+    "c": 0,
+    "verdict": "fail",
+    "reason": "回应「常識知らず」只是把词义换个说法，没有新信息。",
+    "type": "复述词义"
   },
   {
     "slug": "otsu-ari",
     "a": 2,
     "b": 2,
-    "c": 1,
-    "verdict": "pass",
-    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+    "c": 0,
+    "verdict": "fail",
+    "reason": "回应「便利」只是把词义换个说法，没有新信息。",
+    "type": "复述词义"
   },
   {
     "slug": "watashi-ni-uso-wa-tsukanaide",
@@ -1722,10 +1774,11 @@
   {
     "slug": "bakuretsu-aishiteru",
     "a": 2,
-    "b": 2,
-    "c": 1,
-    "verdict": "pass",
-    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+    "b": 1,
+    "c": 0,
+    "verdict": "fail",
+    "reason": "回应「音割れてるぞ」是复读/回声，没有新信息。",
+    "type": "其他"
   },
   {
     "slug": "dopa-oya",
@@ -1763,9 +1816,10 @@
     "slug": "faboru",
     "a": 2,
     "b": 2,
-    "c": 1,
-    "verdict": "pass",
-    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+    "c": 0,
+    "verdict": "fail",
+    "reason": "回应「それ？もう「いいね」だろ」只是把词义换个说法，没有新信息。",
+    "type": "复述词义"
   },
   {
     "slug": "adogaki",
@@ -1787,9 +1841,10 @@
     "slug": "irechigaigujjobu",
     "a": 2,
     "b": 2,
-    "c": 1,
-    "verdict": "pass",
-    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+    "c": 0,
+    "verdict": "fail",
+    "reason": "回应「入れ違いが味」只是把词义换个说法，没有新信息。",
+    "type": "复述词义"
   },
   {
     "slug": "egushugi",
@@ -1930,10 +1985,11 @@
   {
     "slug": "deshinuu",
     "a": 2,
-    "b": 2,
-    "c": 1,
-    "verdict": "pass",
-    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+    "b": 1,
+    "c": 0,
+    "verdict": "fail",
+    "reason": "回应「しぬう」是复读/回声，没有新信息。",
+    "type": "其他"
   },
   {
     "slug": "tountountounsafuuru",
@@ -2075,9 +2131,10 @@
     "slug": "inpure",
     "a": 2,
     "b": 2,
-    "c": 1,
-    "verdict": "pass",
-    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+    "c": 0,
+    "verdict": "fail",
+    "reason": "回应「それなのに、のために嘘つくのやめろ」只是把词义换个说法，没有新信息。",
+    "type": "复述词义"
   },
   {
     "slug": "uragane",
@@ -2106,10 +2163,11 @@
   {
     "slug": "ottamagettodaun",
     "a": 2,
-    "b": 2,
-    "c": 2,
-    "verdict": "pass",
-    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+    "b": 1,
+    "c": 0,
+    "verdict": "fail",
+    "reason": "回应「驚いてる」是复读/回声，没有新信息。",
+    "type": "其他"
   },
   {
     "slug": "kaitenkaiwai",
@@ -2163,9 +2221,10 @@
     "slug": "girihappii",
     "a": 2,
     "b": 2,
-    "c": 1,
-    "verdict": "pass",
-    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+    "c": 0,
+    "verdict": "fail",
+    "reason": "回应「ハッピー」只是把词义换个说法，没有新信息。",
+    "type": "复述词义"
   },
   {
     "slug": "kuuringusherutaa",
@@ -2235,17 +2294,19 @@
     "slug": "sentakugeemu",
     "a": 2,
     "b": 2,
-    "c": 1,
-    "verdict": "pass",
-    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+    "c": 0,
+    "verdict": "fail",
+    "reason": "回应「選ばないと進まないの、地味にしんどい」只是把词义换个说法，没有新信息。",
+    "type": "复述词义"
   },
   {
     "slug": "sofutorougai",
     "a": 2,
     "b": 2,
-    "c": 1,
-    "verdict": "pass",
-    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+    "c": 0,
+    "verdict": "fail",
+    "reason": "回应「それ、私の上司」只是把词义换个说法，没有新信息。",
+    "type": "复述词义"
   },
   {
     "slug": "chiimutomodachi",
@@ -2259,9 +2320,10 @@
     "slug": "chipichapa",
     "a": 2,
     "b": 2,
-    "c": 1,
-    "verdict": "pass",
-    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+    "c": 0,
+    "verdict": "fail",
+    "reason": "回应「猫の音、可愛い」只是把词义换个说法，没有新信息。",
+    "type": "复述词义"
   },
   {
     "slug": "chaan",
@@ -2371,9 +2433,10 @@
     "slug": "biyonsekaramamoru",
     "a": 2,
     "b": 2,
-    "c": 1,
-    "verdict": "pass",
-    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+    "c": 0,
+    "verdict": "fail",
+    "reason": "回应「都合いい」只是把词义换个说法，没有新信息。",
+    "type": "复述词义"
   },
   {
     "slug": "fifutiififutii",
@@ -2427,17 +2490,19 @@
     "slug": "howaitoanken",
     "a": 2,
     "b": 2,
-    "c": 1,
-    "verdict": "pass",
-    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+    "c": 0,
+    "verdict": "fail",
+    "reason": "回应「ちょっと、白って書いて黒って、詐欺かよ」只是把词义换个说法，没有新信息。",
+    "type": "复述词义"
   },
   {
     "slug": "honmanii",
     "a": 2,
     "b": 2,
-    "c": 1,
-    "verdict": "pass",
-    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+    "c": 0,
+    "verdict": "fail",
+    "reason": "回应「語呂悪い」只是把词义换个说法，没有新信息。",
+    "type": "复述词义"
   },
   {
     "slug": "majimajimajingaa",
@@ -2459,17 +2524,19 @@
     "slug": "maruhara",
     "a": 2,
     "b": 2,
-    "c": 2,
-    "verdict": "pass",
-    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+    "c": 0,
+    "verdict": "fail",
+    "reason": "回应「じゃあ今のも？」只是把词义换个说法，没有新信息。",
+    "type": "复述词义"
   },
   {
     "slug": "marumarukyanserukaiwai",
     "a": 2,
     "b": 2,
-    "c": 1,
-    "verdict": "pass",
-    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+    "c": 0,
+    "verdict": "fail",
+    "reason": "回应「それ、私」只是把词义换个说法，没有新信息。",
+    "type": "复述词义"
   },
   {
     "slug": "moueedeshou",
@@ -2499,9 +2566,10 @@
     "slug": "wakanno",
     "a": 2,
     "b": 2,
-    "c": 1,
-    "verdict": "pass",
-    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+    "c": 0,
+    "verdict": "fail",
+    "reason": "回应「わかるの崩れだから、深く考えすぎ」只是把词义换个说法，没有新信息。",
+    "type": "复述词义"
   },
   {
     "slug": "aabanbea",
@@ -2667,9 +2735,10 @@
     "slug": "shizukanataishoku",
     "a": 2,
     "b": 2,
-    "c": 1,
-    "verdict": "pass",
-    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+    "c": 0,
+    "verdict": "fail",
+    "reason": "回应「それ？辞めずに手抜くだけだろ」只是把词义换个说法，没有新信息。",
+    "type": "复述词义"
   },
   {
     "slug": "sushitero",
@@ -2811,9 +2880,10 @@
     "slug": "hisukoubun",
     "a": 2,
     "b": 2,
-    "c": 1,
-    "verdict": "pass",
-    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+    "c": 0,
+    "verdict": "fail",
+    "reason": "回应「怖い」只是把词义换个说法，没有新信息。",
+    "type": "复述词义"
   },
   {
     "slug": "fukihara",
@@ -2979,17 +3049,19 @@
     "slug": "jiiekkusu",
     "a": 2,
     "b": 2,
-    "c": 1,
-    "verdict": "pass",
-    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+    "c": 0,
+    "verdict": "fail",
+    "reason": "回应「環境版のDX、業界用語っぽい」只是把词义换个说法，没有新信息。",
+    "type": "复述词义"
   },
   {
     "slug": "shurinkufureeshon",
     "a": 2,
     "b": 2,
-    "c": 1,
-    "verdict": "pass",
-    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+    "c": 0,
+    "verdict": "fail",
+    "reason": "回应「ステルス値上げ、気づいた時には慣れてる」只是把词义换个说法，没有新信息。",
+    "type": "复述词义"
   },
   {
     "slug": "junyokumeiku",
@@ -3027,9 +3099,10 @@
     "slug": "chuki",
     "a": 2,
     "b": 2,
-    "c": 1,
-    "verdict": "pass",
-    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+    "c": 0,
+    "verdict": "fail",
+    "reason": "回应「照れる」只是把词义换个说法，没有新信息。",
+    "type": "复述词义"
   },
   {
     "slug": "chounettaiya",
@@ -3051,9 +3124,10 @@
     "slug": "tenshikaiwai",
     "a": 2,
     "b": 2,
-    "c": 1,
-    "verdict": "pass",
-    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+    "c": 0,
+    "verdict": "fail",
+    "reason": "回应「可愛い」只是把词义换个说法，没有新信息。",
+    "type": "复述词义"
   },
   {
     "slug": "denshichoubohozonhou",
@@ -3083,9 +3157,10 @@
     "slug": "nendokakou",
     "a": 2,
     "b": 2,
-    "c": 1,
-    "verdict": "pass",
-    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+    "c": 0,
+    "verdict": "fail",
+    "reason": "回应「盛れる」只是把词义换个说法，没有新信息。",
+    "type": "复述词义"
   },
   {
     "slug": "bakurokei",
@@ -3115,9 +3190,10 @@
     "slug": "werubiiingu",
     "a": 2,
     "b": 2,
-    "c": 1,
-    "verdict": "pass",
-    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+    "c": 0,
+    "verdict": "fail",
+    "reason": "回应「全部は無理」只是把词义换个说法，没有新信息。",
+    "type": "复述词义"
   },
   {
     "slug": "oshikatsu",
@@ -3131,9 +3207,10 @@
     "slug": "obasankoubun",
     "a": 2,
     "b": 2,
-    "c": 1,
-    "verdict": "pass",
-    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+    "c": 0,
+    "verdict": "fail",
+    "reason": "回应「気をつける」只是把词义换个说法，没有新信息。",
+    "type": "复述词义"
   },
   {
     "slug": "oyagacha",
@@ -3187,9 +3264,10 @@
     "slug": "kogacha",
     "a": 2,
     "b": 2,
-    "c": 1,
-    "verdict": "pass",
-    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+    "c": 0,
+    "verdict": "fail",
+    "reason": "回应「失礼」只是把词义换个说法，没有新信息。",
+    "type": "复述词义"
   },
   {
     "slug": "serufushashinkan",
@@ -3243,9 +3321,10 @@
     "slug": "bachiboko",
     "a": 2,
     "b": 2,
-    "c": 1,
-    "verdict": "pass",
-    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+    "c": 0,
+    "verdict": "fail",
+    "reason": "回应「強そう」只是把词义换个说法，没有新信息。",
+    "type": "复述词义"
   },
   {
     "slug": "hikamani",
@@ -3379,9 +3458,10 @@
     "slug": "sooranbushijiyuugata",
     "a": 2,
     "b": 2,
-    "c": 1,
-    "verdict": "pass",
-    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+    "c": 0,
+    "verdict": "fail",
+    "reason": "回应「定番が崩れてる」只是把词义换个说法，没有新信息。",
+    "type": "复述词义"
   },
   {
     "slug": "dodopagaki",
@@ -3395,9 +3475,10 @@
     "slug": "dopai",
     "a": 2,
     "b": 2,
-    "c": 1,
-    "verdict": "pass",
-    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+    "c": 0,
+    "verdict": "fail",
+    "reason": "回应「脳汁出た」只是把词义换个说法，没有新信息。",
+    "type": "复述词义"
   },
   {
     "slug": "dobaichokomochi",
@@ -3418,10 +3499,11 @@
   {
     "slug": "tomokore",
     "a": 2,
-    "b": 2,
-    "c": 1,
-    "verdict": "pass",
-    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+    "b": 1,
+    "c": 0,
+    "verdict": "fail",
+    "reason": "回应「それなのに、で友達作ってる」是复读/回声，没有新信息。",
+    "type": "其他"
   },
   {
     "slug": "nafusabusoku",
@@ -3443,17 +3525,19 @@
     "slug": "honmayadenandeyanenshirankedo",
     "a": 2,
     "b": 2,
-    "c": 2,
-    "verdict": "pass",
-    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+    "c": 0,
+    "verdict": "fail",
+    "reason": "回应「ノリだけ」只是把词义换个说法，没有新信息。",
+    "type": "复述词义"
   },
   {
     "slug": "merojoi",
     "a": 2,
     "b": 2,
-    "c": 1,
-    "verdict": "pass",
-    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+    "c": 0,
+    "verdict": "fail",
+    "reason": "回应「癒やしってそういうこと」只是把词义换个说法，没有新信息。",
+    "type": "复述词义"
   },
   {
     "slug": "rikuryuu",
@@ -3499,9 +3583,10 @@
     "slug": "hanakotoisshonihanawakunsagasou",
     "a": 2,
     "b": 2,
-    "c": 2,
-    "verdict": "pass",
-    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+    "c": 0,
+    "verdict": "fail",
+    "reason": "回应「YouTubeの曲」只是把词义换个说法，没有新信息。",
+    "type": "复述词义"
   },
   {
     "slug": "gaarameiku",
@@ -3523,9 +3608,10 @@
     "slug": "ganbattedoundoun",
     "a": 2,
     "b": 2,
-    "c": 2,
-    "verdict": "pass",
-    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+    "c": 0,
+    "verdict": "fail",
+    "reason": "回应「轟はじめの口癖」只是把词义换个说法，没有新信息。",
+    "type": "复述词义"
   },
   {
     "slug": "kyuuto",
@@ -3547,9 +3633,10 @@
     "slug": "kuroukyanserukaiwai",
     "a": 2,
     "b": 2,
-    "c": 2,
-    "verdict": "pass",
-    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+    "c": 0,
+    "verdict": "fail",
+    "reason": "回应「お金で時短」只是把词义换个说法，没有新信息。",
+    "type": "复述词义"
   },
   {
     "slug": "genzaikononamaehatsukawareteimasen",
@@ -3586,10 +3673,11 @@
   {
     "slug": "tennyokaiwai",
     "a": 2,
-    "b": 2,
-    "c": 2,
-    "verdict": "pass",
-    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+    "b": 1,
+    "c": 0,
+    "verdict": "fail",
+    "reason": "回应「まじで、肩が寒くない？」是复读/回声，没有新信息。",
+    "type": "其他"
   },
   {
     "slug": "tenjineiru",
@@ -3658,10 +3746,11 @@
   {
     "slug": "hakanaionna",
     "a": 2,
-    "b": 2,
-    "c": 1,
-    "verdict": "pass",
-    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+    "b": 1,
+    "c": 0,
+    "verdict": "fail",
+    "reason": "回应「声でかいな」是复读/回声，没有新信息。",
+    "type": "其他"
   },
   {
     "slug": "imakore",
@@ -3707,9 +3796,10 @@
     "slug": "airisuauto",
     "a": 2,
     "b": 2,
-    "c": 1,
-    "verdict": "pass",
-    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+    "c": 0,
+    "verdict": "fail",
+    "reason": "回应「古いアニメみたい」只是把词义换个说法，没有新信息。",
+    "type": "复述词义"
   },
   {
     "slug": "umakaku",
@@ -3747,9 +3837,10 @@
     "slug": "sasukyuu",
     "a": 2,
     "b": 2,
-    "c": 1,
-    "verdict": "pass",
-    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+    "c": 0,
+    "verdict": "fail",
+    "reason": "回应「それ？九割がた終わってるって意味だろ」只是把词义换个说法，没有新信息。",
+    "type": "复述词义"
   },
   {
     "slug": "shiiruchou",
@@ -3787,9 +3878,10 @@
     "slug": "supikatsu",
     "a": 2,
     "b": 2,
-    "c": 1,
-    "verdict": "pass",
-    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+    "c": 0,
+    "verdict": "fail",
+    "reason": "回应「願うだけ」只是把词义换个说法，没有新信息。",
+    "type": "复述词义"
   },
   {
     "slug": "sumahokaokakushi",
@@ -3819,9 +3911,10 @@
     "slug": "dopajita",
     "a": 2,
     "b": 2,
-    "c": 1,
-    "verdict": "pass",
-    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+    "c": 0,
+    "verdict": "fail",
+    "reason": "回应「濃い味ばかりだと舌がバカになるぞ」只是把词义换个说法，没有新信息。",
+    "type": "复述词义"
   },
   {
     "slug": "nisekeisatsusagi",
@@ -3843,9 +3936,10 @@
     "slug": "bamo",
     "a": 2,
     "b": 2,
-    "c": 1,
-    "verdict": "pass",
-    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+    "c": 0,
+    "verdict": "fail",
+    "reason": "回应「スペイン語の「行こう」」只是把词义换个说法，没有新信息。",
+    "type": "复述词义"
   },
   {
     "slug": "banbikoa",
@@ -3859,9 +3953,10 @@
     "slug": "bijuii",
     "a": 2,
     "b": 2,
-    "c": 1,
-    "verdict": "pass",
-    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+    "c": 0,
+    "verdict": "fail",
+    "reason": "回应「顔がいいって意味」只是把词义换个说法，没有新信息。",
+    "type": "复述词义"
   },
   {
     "slug": "bijuiijan",
@@ -3875,9 +3970,10 @@
     "slug": "bureinrotto",
     "a": 2,
     "b": 2,
-    "c": 1,
-    "verdict": "pass",
-    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+    "c": 0,
+    "verdict": "fail",
+    "reason": "回应「動画見すぎ」只是把词义换个说法，没有新信息。",
+    "type": "复述词义"
   },
   {
     "slug": "furendofureeshon",
@@ -3923,9 +4019,10 @@
     "slug": "momechin",
     "a": 2,
     "b": 2,
-    "c": 1,
-    "verdict": "pass",
-    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+    "c": 0,
+    "verdict": "fail",
+    "reason": "回应「それ、上がってるだけ」只是把词义换个说法，没有新信息。",
+    "type": "复述词义"
   },
   {
     "slug": "yaru",
@@ -3945,11 +4042,12 @@
   },
   {
     "slug": "rabutaipushindan",
-    "a": 2,
-    "b": 2,
-    "c": 1,
-    "verdict": "pass",
-    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+    "a": 1,
+    "b": 1,
+    "c": 0,
+    "verdict": "fail",
+    "reason": "回应「当たってる」是泛泛附和，没有针对具体内容。",
+    "type": "泛泛附和"
   },
   {
     "slug": "ikuseikyanserukaiwai",
@@ -3971,9 +4069,10 @@
     "slug": "jinin",
     "a": 2,
     "b": 2,
-    "c": 1,
-    "verdict": "pass",
-    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+    "c": 0,
+    "verdict": "fail",
+    "reason": "回应「自由」只是把词义换个说法，没有新信息。",
+    "type": "复述词义"
   },
   {
     "slug": "shokujikyanserukaiwai",
@@ -4003,9 +4102,10 @@
     "slug": "tengokukaiwai",
     "a": 2,
     "b": 2,
-    "c": 2,
-    "verdict": "pass",
-    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+    "c": 0,
+    "verdict": "fail",
+    "reason": "回应「踊ってる」只是把词义换个说法，没有新信息。",
+    "type": "复述词义"
   },
   {
     "slug": "heiseiribaibaru",
@@ -4098,10 +4198,11 @@
   {
     "slug": "makehiroin",
     "a": 2,
-    "b": 2,
-    "c": 1,
-    "verdict": "pass",
-    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+    "b": 1,
+    "c": 0,
+    "verdict": "fail",
+    "reason": "回应「まじで、報われないから推せる」是复读/回声，没有新信息。",
+    "type": "其他"
   },
   {
     "slug": "hakakosu",
@@ -4163,9 +4264,10 @@
     "slug": "beppan",
     "a": 2,
     "b": 2,
-    "c": 1,
-    "verdict": "pass",
-    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+    "c": 0,
+    "verdict": "fail",
+    "reason": "回应「いや、急に消えるから怖い」只是把词义换个说法，没有新信息。",
+    "type": "复述词义"
   },
   {
     "slug": "ikiru",
@@ -4187,25 +4289,28 @@
     "slug": "shitemorote",
     "a": 2,
     "b": 2,
-    "c": 2,
-    "verdict": "pass",
-    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+    "c": 0,
+    "verdict": "fail",
+    "reason": "回应「関西の頼み方」只是把词义换个说法，没有新信息。",
+    "type": "复述词义"
   },
   {
     "slug": "koubun",
     "a": 2,
     "b": 2,
-    "c": 2,
-    "verdict": "pass",
-    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+    "c": 0,
+    "verdict": "fail",
+    "reason": "回应「おじさん構文の仲間」只是把词义换个说法，没有新信息。",
+    "type": "复述词义"
   },
   {
     "slug": "marumarushindan",
     "a": 2,
     "b": 2,
-    "c": 2,
-    "verdict": "pass",
-    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+    "c": 0,
+    "verdict": "fail",
+    "reason": "回应「骨格とかMBTI」只是把词义换个说法，没有新信息。",
+    "type": "复述词义"
   },
   {
     "slug": "sanmitsu",
@@ -4323,9 +4428,10 @@
     "slug": "paon",
     "a": 2,
     "b": 2,
-    "c": 1,
-    "verdict": "pass",
-    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+    "c": 0,
+    "verdict": "fail",
+    "reason": "回应「けっこう重い」只是把词义换个说法，没有新信息。",
+    "type": "复述词义"
   },
   {
     "slug": "madamisu",
@@ -4443,9 +4549,10 @@
     "slug": "osusumeran",
     "a": 2,
     "b": 2,
-    "c": 1,
-    "verdict": "pass",
-    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+    "c": 0,
+    "verdict": "fail",
+    "reason": "回应「好みバレる」只是把词义换个说法，没有新信息。",
+    "type": "复述词义"
   },
   {
     "slug": "otakukoubun",
@@ -4553,11 +4660,12 @@
   },
   {
     "slug": "nanyo",
-    "a": 2,
-    "b": 2,
-    "c": 1,
-    "verdict": "pass",
-    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+    "a": 1,
+    "b": 1,
+    "c": 0,
+    "verdict": "fail",
+    "reason": "回应「〜なんよ、わかる」是泛泛附和，没有针对具体内容。",
+    "type": "泛泛附和"
   },
   {
     "slug": "biiesuesu",
@@ -4587,17 +4695,19 @@
     "slug": "ojisankoubun",
     "a": 2,
     "b": 2,
-    "c": 1,
-    "verdict": "pass",
-    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+    "c": 0,
+    "verdict": "fail",
+    "reason": "回应「それ?絵文字多すぎだろ」只是把词义换个说法，没有新信息。",
+    "type": "复述词义"
   },
   {
     "slug": "otsumarumaru",
     "a": 2,
-    "b": 2,
-    "c": 1,
-    "verdict": "pass",
-    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+    "b": 1,
+    "c": 0,
+    "verdict": "fail",
+    "reason": "回应「おつまるまる、可愛い」是复读/回声，没有新信息。",
+    "type": "其他"
   },
   {
     "slug": "supacha",
@@ -4643,9 +4753,10 @@
     "slug": "heraru",
     "a": 2,
     "b": 2,
-    "c": 1,
-    "verdict": "pass",
-    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+    "c": 0,
+    "verdict": "fail",
+    "reason": "回应「それ?それ、普通に傷つくやつ」只是把词义换个说法，没有新信息。",
+    "type": "复述词义"
   },
   {
     "slug": "ruumutsuaa",
@@ -4683,9 +4794,10 @@
     "slug": "gyakubari",
     "a": 2,
     "b": 2,
-    "c": 1,
-    "verdict": "pass",
-    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+    "c": 0,
+    "verdict": "fail",
+    "reason": "回应「流行りが嫌い」只是把词义换个说法，没有新信息。",
+    "type": "复述词义"
   },
   {
     "slug": "zatsudanwaku",
@@ -4755,9 +4867,10 @@
     "slug": "kawaiinobouryoku",
     "a": 2,
     "b": 2,
-    "c": 1,
-    "verdict": "pass",
-    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+    "c": 0,
+    "verdict": "fail",
+    "reason": "回应「倒れる」只是把词义换个说法，没有新信息。",
+    "type": "复述词义"
   },
   {
     "slug": "shindomi",
@@ -4779,9 +4892,10 @@
     "slug": "pawaawaado",
     "a": 2,
     "b": 2,
-    "c": 1,
-    "verdict": "pass",
-    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+    "c": 0,
+    "verdict": "fail",
+    "reason": "回应「忘れない」只是把词义换个说法，没有新信息。",
+    "type": "复述词义"
   },
   {
     "slug": "kyuunisuruna",
@@ -4931,9 +5045,10 @@
     "slug": "tiibii",
     "a": 2,
     "b": 2,
-    "c": 1,
-    "verdict": "pass",
-    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+    "c": 0,
+    "verdict": "fail",
+    "reason": "回应「それ?古いネット用語だろ」只是把词义换个说法，没有新信息。",
+    "type": "复述词义"
   },
   {
     "slug": "kusounei",
