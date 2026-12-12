@@ -25,12 +25,8 @@
     "dialogueFragments": 0,
     "dialogueRelevance": {
       "total": 620,
-      "fail": 35,
-      "byType": {
-        "复述词义": 29,
-        "其他": 4,
-        "泛泛附和": 2
-      }
+      "fail": 0,
+      "byType": {}
     }
   },
   "bySlug": {
