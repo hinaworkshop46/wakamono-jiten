@@ -5,6 +5,7 @@
 export const STATUSES = [
   {
     slug: '旬',
+    alias: 'shun',
     label: '旬',
     name: '旬',
     description: '现在还在用',
@@ -13,6 +14,7 @@ export const STATUSES = [
   },
   {
     slug: '定番',
+    alias: 'teiban',
     label: '定番',
     name: '定番',
     description: '长期稳定使用',
@@ -21,6 +23,7 @@ export const STATUSES = [
   },
   {
     slug: '死語',
+    alias: 'shigo',
     label: '死語',
     name: '死語',
     description: '已经过时',
@@ -39,4 +42,14 @@ export function getStatus(slug) {
 
 export function isStatus(value) {
   return STATUS_BY_SLUG.has(value);
+}
+
+const STATUS_BY_ALIAS = new Map(STATUSES.map((status) => [status.alias, status]));
+
+export function statusPath(alias) {
+  return `/status/${alias}/`;
+}
+
+export function getStatusByAlias(alias) {
+  return STATUS_BY_ALIAS.get(alias) ?? null;
 }

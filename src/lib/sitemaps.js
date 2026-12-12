@@ -1,9 +1,10 @@
 import { absoluteUrl } from './site.js';
 import { KANA_ROWS } from './kana.js';
+import { STATUSES, statusPath } from './status.js';
 import { CATEGORIES } from './categories.js';
 import { ERAS } from './eras.js';
 import { TAGS, tagPath } from './tags.js';
-import { wordPath, words, wordsByCategory, wordsByEra, wordsByKanaRow, wordsByTag } from './words.js';
+import { wordPath, words, wordsByCategory, wordsByEra, wordsByKanaRow, wordsByStatus, wordsByTag } from './words.js';
 import { paginate, pagerPath } from './pagination.js';
 
 /**
@@ -58,6 +59,16 @@ function eraUrls() {
   return urls;
 }
 
+function statusUrls() {
+  const urls = [];
+  for (const status of STATUSES) {
+    const entries = wordsByStatus(status.slug);
+    if (entries.length === 0) continue;
+    urls.push(...lastPageUrl(statusPath(status.alias), paginate(entries).length));
+  }
+  return urls;
+}
+
 function tagUrls() {
   const urls = [];
   for (const tag of TAGS) {
@@ -75,6 +86,7 @@ export function sitemapSections() {
     { id: 'categories', urls: categoryUrls() },
     { id: 'eras', urls: eraUrls() },
     { id: 'tags', urls: tagUrls() },
+    { id: 'status', urls: statusUrls() },
   ];
 
   wordDetailChunks().forEach((chunk, index) => {
