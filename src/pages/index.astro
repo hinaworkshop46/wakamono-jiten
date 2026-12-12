@@ -8,6 +8,7 @@ import {
   primaryCategory,
   primaryStatus,
   shortDefinition,
+  usageWarning,
   wordPath,
   words,
 } from '../lib/words.js';
@@ -31,7 +32,7 @@ const jsonLd = [
 
 <BaseLayout
   title={`${SITE_NAME}｜看不懂的日本流行语，这里都有`}
-  description={`${SITE_NAME_ZH}，收录 ${words.length} 个词条。`}
+  description={`${SITE_NAME_ZH}，收录 ${words.length} 个词条。查假名读音、中文意思和使用场合，读日中双语例句。`}
   canonicalPath="/"
   current="home"
   jsonLd={jsonLd}
@@ -68,7 +69,8 @@ const jsonLd = [
           </span>
         </span>
         <span class="today-side">
-          <span class="today-meaning">{shortDefinition(today.meaning_zh)}</span>
+          <span class="today-meaning">{shortDefinition(today)}</span>
+          {usageWarning(today) && <span class="usage-warning">{usageWarning(today)}</span>}
           <span class="today-cta">看词条 →</span>
         </span>
       </a>

@@ -39,7 +39,7 @@ const ListTag = ranked ? 'ol' : 'ul';
                   <span class="hot-word" lang="ja">{word.word}</span>
                   <span class="hot-kana" lang="ja">{word.kana}</span>
                 </span>
-                <span class="hot-meaning">{shortDefinition(word.meaning_zh)}</span>
+                <span class="hot-meaning">{shortDefinition(word)}</span>
                 <span class="hot-meta meta-line">
                   <span class="meta-status" data-status={status.slug} title={status.description}>
                     <span class="meta-status-dot" aria-hidden="true"></span>{status.label}

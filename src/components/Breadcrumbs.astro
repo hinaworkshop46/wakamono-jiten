@@ -1,5 +1,6 @@
 ---
-import { withBase } from '../lib/site.js';
+import JsonLd from './JsonLd.astro';
+import { absoluteUrl, withBase } from '../lib/site.js';
 
 // items: [{ label, path }] — 最後の要素が現在ページ（path 省略可）
 const { items = [], showCurrent = true } = Astro.props;
@@ -21,3 +22,14 @@ const { items = [], showCurrent = true } = Astro.props;
     })}
   </ol>
 </nav>
+
+<JsonLd data={{
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: items.map(({ label, path }, index) => ({
+    '@type': 'ListItem',
+    position: index + 1,
+    name: label,
+    item: absoluteUrl(path ?? Astro.url.pathname),
+  })),
+}} />

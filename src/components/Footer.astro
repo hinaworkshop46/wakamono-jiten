@@ -1,13 +1,14 @@
 ---
-import { BUILD_DATE, SITE_NAME, SITE_NAME_ZH } from '../lib/site.js';
+import { DICTIONARY_UPDATED, withBase, SITE_NAME, SITE_NAME_ZH } from '../lib/site.js';
 import FeedbackDialog from './FeedbackDialog.astro';
 ---
 
 <footer class="site-footer">
   <div class="container">
     <p class="footer-name" lang="ja">{SITE_NAME}（{SITE_NAME_ZH}）</p>
-    <p class="footer-updated">最后更新：{BUILD_DATE}</p>
+    <p class="footer-updated">词库最近更新：<time datetime={DICTIONARY_UPDATED}>{DICTIONARY_UPDATED}</time></p>
     <p class="footer-feedback">
+      <noscript><a href={withBase('/about/#contact')}>联系站主纠错</a></noscript>
       <button class="footer-feedback-trigger" type="button" data-feedback-open>问题反馈</button>
     </p>
   </div>

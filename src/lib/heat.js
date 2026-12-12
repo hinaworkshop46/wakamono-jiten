@@ -1,5 +1,4 @@
 import { eraRank } from './eras.js';
-import { BUILD_DATE } from './site.js';
 import { words, wordsBySlug } from './words.js';
 
 /**
@@ -24,7 +23,6 @@ export const HEAT_MAX = 20;
 
 export const HEAT_PATH = '/hot/';
 
-export const HEAT_UPDATED_FALLBACK = BUILD_DATE;
 
 /** first_seen（「2025年頃」「2010年代後半」など）を比較用の年号に落とす。 */
 export function firstSeenYear(value) {
@@ -119,9 +117,9 @@ const source =
 
 export const heat = {
   updated:
-    typeof data?.updated === 'string' && data.updated.trim() !== ''
+    source === 'file' && typeof data?.updated === 'string' && data.updated.trim() !== ''
       ? data.updated.trim()
-      : HEAT_UPDATED_FALLBACK,
+      : null,
   latest: latest.entries,
   popular: popular.entries,
   source,
