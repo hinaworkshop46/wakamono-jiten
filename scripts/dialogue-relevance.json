@@ -977,11 +977,11 @@
   },
   {
     "slug": "sonnasoubidedaijoubuka",
-    "a": 1,
-    "b": 1,
-    "c": 0,
-    "verdict": "fail",
-    "reason": "「ですよね」纯附和，没有针对「大丈夫じゃない」的具体内容。"
+    "a": 2,
+    "b": 2,
+    "c": 2,
+    "verdict": "pass",
+    "reason": "已修：原「ですよね」是纯附和，现改「何が足りないんだよ」追问具体缺口。"
   },
   {
     "slug": "haitokugurume",
@@ -2361,11 +2361,11 @@
   },
   {
     "slug": "hachibandeguchi",
-    "a": 1,
-    "b": 1,
-    "c": 0,
-    "verdict": "fail",
-    "reason": "「頑張れ」是泛泛鼓励，对「まだ異変見つからない」没有具体承接。"
+    "a": 2,
+    "b": 2,
+    "c": 2,
+    "verdict": "pass",
+    "reason": "已修：原「頑張れ」是泛泛鼓励，现改「じゃあまだ平和ってことだろ」给出判断。"
   },
   {
     "slug": "biyonsekaramamoru",
@@ -2873,11 +2873,11 @@
   },
   {
     "slug": "wassaa",
-    "a": 1,
-    "b": 1,
-    "c": 0,
-    "verdict": "fail",
-    "reason": "「ノリいい」是泛泛评价，没接住「What's up の日本語」这个点。"
+    "a": 2,
+    "b": 2,
+    "c": 2,
+    "verdict": "pass",
+    "reason": "已修：原「ノリいい」是泛泛评价，现改「それ、日本語になってなくね？」吐槽具体点。"
   },
   {
     "slug": "wanhonneiru",
@@ -2929,11 +2929,11 @@
   },
   {
     "slug": "kataomoihaato",
-    "a": 1,
-    "b": 1,
-    "c": 0,
-    "verdict": "fail",
-    "reason": "「切ない」只是情绪评价，没解释「半分のハートとグー」哪里切ない。"
+    "a": 2,
+    "b": 2,
+    "c": 2,
+    "verdict": "pass",
+    "reason": "已修：原「切ない」只说情绪，现改「グーが余ってるの草」指出具体的荒诞。"
   },
   {
     "slug": "kawachii-2",
@@ -3161,11 +3161,11 @@
   },
   {
     "slug": "gyarumaindo",
-    "a": 1,
-    "b": 1,
-    "c": 0,
-    "verdict": "fail",
-    "reason": "「強い」只是泛泛夸奖，没接「人目気にしない」的具体内容，也没有新信息。"
+    "a": 2,
+    "b": 2,
+    "c": 2,
+    "verdict": "pass",
+    "reason": "已修：原「強い」是泛泛夸奖，现改「それ、慣れないと無理だろ」补出难度。"
   },
   {
     "slug": "kunigacha",
@@ -3225,11 +3225,11 @@
   },
   {
     "slug": "totonou",
-    "a": 1,
-    "b": 1,
-    "c": 0,
-    "verdict": "fail",
-    "reason": "「いいな」是万能羡慕，换掉「サウナ後、最高」也成立。"
+    "a": 2,
+    "b": 2,
+    "c": 2,
+    "verdict": "pass",
+    "reason": "已修：原「いいな」是万能羡慕，现改「何回くらいでととのうんだ？」追问细节。"
   },
   {
     "slug": "haizokugacha",
@@ -4697,11 +4697,11 @@
   },
   {
     "slug": "jibunnokigenhajibundetoru",
-    "a": 1,
-    "b": 1,
-    "c": 0,
-    "verdict": "fail",
-    "reason": "「偉い」只是评价，没有回应「自分の機嫌は自分でとる」的具体做法。"
+    "a": 2,
+    "b": 2,
+    "c": 2,
+    "verdict": "pass",
+    "reason": "已修：原「偉い」只评价，现改「それ、具体的に何してるんだ？」追问做法。"
   },
   {
     "slug": "joucho",
@@ -4833,11 +4833,11 @@
   },
   {
     "slug": "shindo",
-    "a": 1,
-    "b": 1,
-    "c": 0,
-    "verdict": "fail",
-    "reason": "「お疲れ」是万能附和，换成任何抱怨都成立。"
+    "a": 2,
+    "b": 2,
+    "c": 2,
+    "verdict": "pass",
+    "reason": "已修：原「お疲れ」是万能附和，现改「何があったの」追问原因。"
   },
   {
     "slug": "mashisso",

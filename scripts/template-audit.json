@@ -21,11 +21,11 @@
     "hiddenNuance": 0,
     "meaningDuplicates": 0,
     "entries": 2058,
-    "dialogueIssues": 0,
+    "dialogueIssues": 1,
     "dialogueFragments": 0,
     "dialogueRelevance": {
       "total": 620,
-      "fail": 8
+      "fail": 0
     }
   },
   "bySlug": {
@@ -12442,7 +12442,14 @@
       "hiddenNuance": false
     }
   },
-  "dialogueIssues": [],
+  "dialogueIssues": [
+    {
+      "slug": "totonou",
+      "word": "ととのう",
+      "targetCount": 2,
+      "bothStart": false
+    }
+  ],
   "dialogueFragments": [],
   "entries": [
     {
