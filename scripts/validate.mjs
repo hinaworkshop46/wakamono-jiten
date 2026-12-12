@@ -32,6 +32,7 @@ import { kanaToRomaji } from './lib/romaji.mjs';
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const DATA_PATH = resolve(__dirname, '../src/data/words.json');
 const HEAT_PATH = resolve(__dirname, '../src/data/heat.json');
+const RELEVANCE_PATH = resolve(__dirname, 'dialogue-relevance.json');
 
 const SLUG_RE = /^[a-z0-9-]+$/;
 const URL_RE = /^https?:\/\/\S+$/i;
@@ -522,6 +523,17 @@ data.forEach((entry, index) => {
 });
 
 // heat.json: 存在する場合のみ検証する（無ければ heat.js が fallback でビルド）。
+if (existsSync(RELEVANCE_PATH)) {
+  try {
+    const rel = JSON.parse(readFileSync(RELEVANCE_PATH, 'utf8'));
+    const rows = Array.isArray(rel) ? rel : rel.rows ?? [];
+    const fails = rows.filter((r) => r.verdict === 'fail').length;
+    console.log(`  対話 relevance: ${fails} fail / ${rows.length} audited（不阻断）`);
+  } catch {
+    // JSON エラーは上の検証で報告済み
+  }
+}
+
 if (existsSync(HEAT_PATH)) {
   let heat;
   try {

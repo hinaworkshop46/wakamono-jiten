@@ -1,0 +1,4962 @@
+[
+  {
+    "slug": "dopagaki",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "frenemy",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "metsu",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "gyun",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "meroi",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "biju",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "rebechi",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "chappie",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "kamigatou",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "seyayona",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "soui",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "tagiru",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "nantokanare",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "reishou",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "sukinahitofilter",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "kigakikunenee",
+    "a": 2,
+    "b": 2,
+    "c": 2,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "egui",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "emoi",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "toutoi",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "numa",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "sorena",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "kusa",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "pien",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "oshi",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "youkya",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "inkya",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "riajuu",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "kaeruka",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "nioiwa",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "bazuru",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "maunto",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "kaiwai",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "chirui",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "shabai",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "taipa",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "menbure",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "wanchan",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "ryo",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "sukipi",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "jaika",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "ehoeho",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "moreru",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "ikemen",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "gal-mama",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "kosupure",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "itai",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "garuo",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "haniwa-look",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "otai",
+    "a": 2,
+    "b": 2,
+    "c": 2,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "ganmise",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "amakarakei",
+    "a": 2,
+    "b": 2,
+    "c": 2,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "ukemin",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "enjyou",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "uratomo",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "oranyan",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "itasha",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "age-jyou",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "nau",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "gdgd",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "upari",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "upotu",
+    "a": 2,
+    "b": 2,
+    "c": 2,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "ohaari",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "oyaari",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "gandash",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "kirin",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "twidol",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "burari",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "agepoyo",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "encyotu",
+    "a": 2,
+    "b": 2,
+    "c": 2,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "garakee",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "twitteru",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "mamiru",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "zannenkei",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "osi-men",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "sewaniku",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "totu-machi",
+    "a": 2,
+    "b": 2,
+    "c": 2,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "oko",
+    "a": 2,
+    "b": 2,
+    "c": 2,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "kamacho",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "semigeinin",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "nokio",
+    "a": 2,
+    "b": 2,
+    "c": 2,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "pocyari-girl",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "owakon",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "satorisedai",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "bakatter",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "yaguru",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "aiueo",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "kidoku-through",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "ks",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "supadali",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "bocchi-kei",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "masyumaro-girl",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "reatotu",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "nhk",
+    "a": 2,
+    "b": 2,
+    "c": 2,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "often",
+    "a": 2,
+    "b": 2,
+    "c": 2,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "sima-pat",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "turatan",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "bakuretsu",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "bikkurishita",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "bondoro",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "tagosaku",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "watashii",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "aau",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "iiyokoi",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "bokaronenrei",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "usoko",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "ranofu",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "shirotoshitsumon",
+    "a": 2,
+    "b": 2,
+    "c": 2,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "oshigura",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "choe",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "aiueongaku",
+    "a": 2,
+    "b": 2,
+    "c": 2,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "uzaa",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "gojiraeruniinyo",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "chikinbanana",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "doramakuin",
+    "a": 2,
+    "b": 2,
+    "c": 2,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "yes-tokyo",
+    "a": 2,
+    "b": 2,
+    "c": 2,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "paapurukigyou",
+    "a": 2,
+    "b": 2,
+    "c": 2,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "shanhaiganidansu",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "nihonoodebuneko",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "kappurupuri",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "sotsupuri",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "meganejoshi",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "meganedanshi",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "sonnasoubidedaijoubuka",
+    "a": 1,
+    "b": 1,
+    "c": 0,
+    "verdict": "fail",
+    "reason": "「ですよね」纯附和，没有针对「大丈夫じゃない」的具体内容。"
+  },
+  {
+    "slug": "haitokugurume",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "chowayo",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "chowa",
+    "a": 2,
+    "b": 2,
+    "c": 2,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "ferichingao",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "kowat",
+    "a": 2,
+    "b": 2,
+    "c": 2,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "kowa",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "sutadagao",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "wisshukoa",
+    "a": 2,
+    "b": 2,
+    "c": 2,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "makaronshiriaru",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "otokokorogashi",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "shigamitsukishain",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "dannourakoubun",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "moshitora",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "chokubi",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "saigonogyouzaka",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "yokatta-kono-kyori-de",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "tanukihamouoshimaidesu",
+    "a": 2,
+    "b": 2,
+    "c": 2,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "reishougakkou",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "banzai-kaomoji",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "shinchaan",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "koredokukamo",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "owairaihahayattenai",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "serogaki",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "choukaguyahime",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "dopaoba",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "uow",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "geragera-kaomoji",
+    "a": 2,
+    "b": 2,
+    "c": 2,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "bataamochi",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "shigoowa",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "dorokan",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "suridi-furutsu-aisu",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "oshipi",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "futonkikku",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "aibousou",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "watashitoku",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "mejirushichaamu",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "shirokuropotechi",
+    "a": 2,
+    "b": 2,
+    "c": 2,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "akuyakukaigishitsu",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "suikansukuiizu",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "kubishita-kaiwai",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "nijuuissai-kyabajou-vlog",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "已修：原回应「いや、それ今日の服だけ」与 Vlog 设定无承接，现改为「お前、大学生だろ」直接接住身份梗。"
+  },
+  {
+    "slug": "naporeon-dezain",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "kigaruni-jojo-yondekure",
+    "a": 2,
+    "b": 2,
+    "c": 2,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "yamanotesen-isshuu-wookingu",
+    "a": 2,
+    "b": 2,
+    "c": 2,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "pakipaki-sukuiizu",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "uutan-sanrinsha",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "earopikurusu",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "orunyoja-meiku",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "morumoru-meiku",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "karakon-chou",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "separeeto-kisei",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "buruu-matcha",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "sero",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "tategata-shooto-dorama",
+    "a": 2,
+    "b": 2,
+    "c": 2,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "dopa",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "konro-kyanseru-kaiwai",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "ano-hokora-wo-kowashitanka",
+    "a": 2,
+    "b": 2,
+    "c": 2,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "inshuu-mura",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "eguchi",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "dopa-fuudo",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "umakaku-fuudo",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "minto-koa",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "ai-kusai",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "amerikago",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "menpa",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "nise-kichikyoku",
+    "a": 2,
+    "b": 2,
+    "c": 2,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "saize-nomi",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "ao-kippu",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "osato",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "hokaima",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "zosu-kei",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "fijikaru-ai",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "chiikawa",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "cho-moreteru",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "zaurusu",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "akari-shinjiteru-karana",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "koe-no-kenri",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "giruti",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "yoichomaru",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "bari-kimazui",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "oi-nige",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "nyasu",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "kazoku-jimai",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "joutou-kaiwai",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "yoko-baunsu",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "nakenakute-shinu",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "inochi-no-sunadokei",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "rifando-houshiki",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "nagaoshi-shite-yonkee",
+    "a": 2,
+    "b": 2,
+    "c": 2,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "gimu-kyouiku-no-haiboku",
+    "a": 2,
+    "b": 2,
+    "c": 2,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "otsu-ari",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "watashi-ni-uso-wa-tsukanaide",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "bakuretsu-aishiteru",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "dopa-oya",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "nani-warotennen",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "mosi-mosi",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "anone-unun-sorede-unun",
+    "a": 2,
+    "b": 2,
+    "c": 2,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "faboru",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "adogaki",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "itarianbureinrotto",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "irechigaigujjobu",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "egushugi",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "oiragaikushikaneena",
+    "a": 2,
+    "b": 2,
+    "c": 2,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "oorudomedia",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "okomeken",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "otokokeshi",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "onkaji",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "kaijidana",
+    "a": 2,
+    "b": 2,
+    "c": 2,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "kinkyuujuuryou",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "kenryokukoubai",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "kouhatsujishinchuuijouhou",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "kokokomai",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "shiguma",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "jitsuryokunobouryoku",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "jiburifuu",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "shouwahyakunen",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "zuiikeiyaku",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "taikenkakusa",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "deshinuu",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "tountountounsafuuru",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "dokautsu",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "tomozure",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "nagasodeokudasai",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "natsumoude",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "narutodansu",
+    "a": 2,
+    "b": 2,
+    "c": 2,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "hataraitehataraitehataraitehataraitehataraitemairimasu",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "bichikumai",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "figyuaka",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "hoitarane",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "maitaipu",
+    "a": 2,
+    "b": 2,
+    "c": 2,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "myakumyaku",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "rabubu",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "rikabariiuea",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "ryouteniotokodeesu",
+    "a": 2,
+    "b": 2,
+    "c": 2,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "atarimaekaiwai",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "inbaundon",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "inpure",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "uragane",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "eeaieejento",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "eeekkusu",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "ottamagettodaun",
+    "a": 2,
+    "b": 2,
+    "c": 2,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "kaitenkaiwai",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "kaonai",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "kikikanmottahougaii",
+    "a": 2,
+    "b": 2,
+    "c": 2,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "kikuchifuumakoubun",
+    "a": 2,
+    "b": 2,
+    "c": 2,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "kibishiitte",
+    "a": 2,
+    "b": 2,
+    "c": 2,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "kyodaijishinchuui",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "girihappii",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "kuuringusherutaa",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "komochisama",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "shizenkaiwai",
+    "a": 2,
+    "b": 2,
+    "c": 2,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "jiburikaiwai",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "jarazuke",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "shinshihei",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "shinniisa",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "suimakurippu",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "sentakugeemu",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "sofutorougai",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "chiimutomodachi",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "chipichapa",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "chaan",
+    "a": 2,
+    "b": 2,
+    "c": 2,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "teiidooorora",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "teigakugenzei",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "dokaguikizetsubu",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "dokushinzei",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "tokuryuu",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "dobaichoko",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "nankaitorafujishinrinjijouhou",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "nijuukakaku",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "nekomiimu",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "necchuushoutokubetsukeikaiaraato",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "bakugaibuirogu",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "hachibandeguchi",
+    "a": 1,
+    "b": 1,
+    "c": 0,
+    "verdict": "fail",
+    "reason": "「頑張れ」是泛泛鼓励，对「まだ異変見つからない」没有具体承接。"
+  },
+  {
+    "slug": "biyonsekaramamoru",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "fifutiififutii",
+    "a": 2,
+    "b": 2,
+    "c": 2,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "pukupukukaiwai",
+    "a": 2,
+    "b": 2,
+    "c": 2,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "futehodo",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "furokyan",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "furokyanserukaiwai",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "heiseijoji",
+    "a": 2,
+    "b": 2,
+    "c": 2,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "howaitoanken",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "honmanii",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "majimajimajingaa",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "mamakaiwai",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "maruhara",
+    "a": 2,
+    "b": 2,
+    "c": 2,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "marumarukyanserukaiwai",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "moueedeshou",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "riage",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "reiwanokomesoudou",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "wakanno",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "aabanbea",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "akogarerunooyamemashou",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "itadakijoshi",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "inpukasegi",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "inpurezonbi",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "inboisu",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "urikake",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "eeaikakou",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "esuenuesugatatoushisagi",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "outen",
+    "a": 2,
+    "b": 2,
+    "c": 2,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "oorudokondeji",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "kaeruka-2",
+    "a": 2,
+    "b": 2,
+    "c": 2,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "kawaikutegomen",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "kyuushokumushouka",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "kubifuridansu",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "gengoka",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "kokusaidenwasagi",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "komyuno",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "shigodeki",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "shijintaihokei",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "shizukanataishoku",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "sushitero",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "sutogura",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "sutoriitosunappu",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "supepa",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "surikkubakku",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "seiseieeai",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "chikyuufuttouka",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "chattojiipiitii",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "douinmeiku",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "naazenaaze",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "nisennijuuyonenmondai",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "neochimochimochi",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "nenshuunokabe",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "nonderi",
+    "a": 2,
+    "b": 2,
+    "c": 2,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "harushineeshon",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "bareekoa",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "hikinikudesu",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "hisukoubun",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "fukihara",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "purui",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "puronputo",
+    "a": 2,
+    "b": 2,
+    "c": 2,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "mainahokenshou",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "miimu",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "yakuzen",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "riposuto",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "wassaa",
+    "a": 1,
+    "b": 1,
+    "c": 0,
+    "verdict": "fail",
+    "reason": "「ノリいい」是泛泛评价，没接住「What's up の日本語」这个点。"
+  },
+  {
+    "slug": "wanhonneiru",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "ichiihakomeran",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "eeaieshi",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "emubiitiiai",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "kaiwaikyoku",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "gasorinhojokin",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "kataomoihaato",
+    "a": 1,
+    "b": 1,
+    "c": 0,
+    "verdict": "fail",
+    "reason": "「切ない」只是情绪评价，没解释「半分のハートとグー」哪里切ない。"
+  },
+  {
+    "slug": "kawachii-2",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "kankokupuri",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "kitsunedansu",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "kyapai",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "gyarupiisu",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "jiiekkusu",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "shurinkufureeshon",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "junyokumeiku",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "sukimabaito",
+    "a": 2,
+    "b": 2,
+    "c": 2,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "sutosaba",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "sumahoshorudaa",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "chuki",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "chounettaiya",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "temaedori",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "tenshikaiwai",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "denshichoubohozonhou",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "tokkyuujubutsu",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "naunau",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "nendokakou",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "bakurokei",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "hannoushuu",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "bukkadaka",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "werubiiingu",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "oshikatsu",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "obasankoubun",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "oyagacha",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "kimazu",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "kimazetto",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "gyarumaindo",
+    "a": 1,
+    "b": 1,
+    "c": 0,
+    "verdict": "fail",
+    "reason": "「強い」只是泛泛夸奖，没接「人目気にしない」的具体内容，也没有新信息。"
+  },
+  {
+    "slug": "kunigacha",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "gurishita",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "kogacha",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "serufushashinkan",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "soretteanatanokansoudesuyone",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "tasekishikou",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "chiikawakoubun",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "totonou",
+    "a": 1,
+    "b": 1,
+    "c": 0,
+    "verdict": "fail",
+    "reason": "「いいな」是万能羡慕，换掉「サウナ後、最高」也成立。"
+  },
+  {
+    "slug": "haizokugacha",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "bachiboko",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "hikamani",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "bijubakuhatsu",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "niki-2",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "yonsennihyakuhachijuuen",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "uruuji",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "gyurareru",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "kuiya",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "kukkiimeiku",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "kumadamasashikoode",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "kojeyahhoo",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "shiirukoukan",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "shootosuriipaa",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "supiki",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "sumahonoujou",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "sekubo",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "serokatsu",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "sooranbushijiyuugata",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "dodopagaki",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "dopai",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "dobaichokomochi",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "doparu",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "tomokore",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "nafusabusoku",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "nyaodane",
+    "a": 2,
+    "b": 2,
+    "c": 2,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "honmayadenandeyanenshirankedo",
+    "a": 2,
+    "b": 2,
+    "c": 2,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "merojoi",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "rikuryuu",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "ribuuto",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "rukkizumufuushiga",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "roatorippingu",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "ronjebiti",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "hanakotoisshonihanawakunsagasou",
+    "a": 2,
+    "b": 2,
+    "c": 2,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "gaarameiku",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "gaikokujinsettou",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "ganbattedoundoun",
+    "a": 2,
+    "b": 2,
+    "c": 2,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "kyuuto",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "naiteruinumiimu",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "kuroukyanserukaiwai",
+    "a": 2,
+    "b": 2,
+    "c": 2,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "genzaikononamaehatsukawareteimasen",
+    "a": 2,
+    "b": 2,
+    "c": 2,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "kokushobi",
+    "a": 2,
+    "b": 2,
+    "c": 2,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "shourinjireeshingu",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "tamagawadekoishitai",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "tennyokaiwai",
+    "a": 2,
+    "b": 2,
+    "c": 2,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "tenjineiru",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "beppangireikyoku",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "houchoukyanserukaiwai",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "bokuranokachidaomaenomakeda",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "metsupoozu",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "yorunoodoriko",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "reishoukei",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "koitoki",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "hakanaionna",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "imakore",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "hyakkinsaifukaiwai",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "hyakunanajuuhachimanennokabe",
+    "a": 2,
+    "b": 2,
+    "c": 2,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "suriidiiaisu",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "eiru",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "airisuauto",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "umakaku",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "oiragaikushikaneena-2",
+    "a": 2,
+    "b": 2,
+    "c": 2,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "gyarutogyarunoyuri",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "kori",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "sasukyuu",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "shiiruchou",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "jenerikkumarumaru",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "shirukatsu",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "sutoriiku",
+    "a": 2,
+    "b": 2,
+    "c": 2,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "supikatsu",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "sumahokaokakushi",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "zonbitabako",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "dopaoji",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "dopajita",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "nisekeisatsusagi",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "nuikatsu",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "bamo",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "banbikoa",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "bijuii",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "bijuiijan",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "bureinrotto",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "furendofureeshon",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "hobi",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "hobiaka",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "mejirushiakuse",
+    "a": 2,
+    "b": 2,
+    "c": 2,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "mocchurin",
+    "a": 2,
+    "b": 2,
+    "c": 2,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "momechin",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "yaru",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "yoajon",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "rabutaipushindan",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "ikuseikyanserukaiwai",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "zangyoukyanserukaiwai",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "jinin",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "shokujikyanserukaiwai",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "suikoukarakon",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "suiminkyanserukaiwai",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "tengokukaiwai",
+    "a": 2,
+    "b": 2,
+    "c": 2,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "heiseiribaibaru",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "maaraatan",
+    "a": 2,
+    "b": 2,
+    "c": 2,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "nagoyaraido",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "renaikyanserukaiwai",
+    "a": 2,
+    "b": 2,
+    "c": 2,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "gokigenryoku",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "sun",
+    "a": 2,
+    "b": 2,
+    "c": 2,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "taaji",
+    "a": 2,
+    "b": 2,
+    "c": 2,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "tekisutohippu",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "makishingu",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "miho",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "inoutadatakakaiwai",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "makehiroin",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "hakakosu",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "yogowarui",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "marumarudoriru",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "bijihonomi",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "menkea",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "nanioshitennou",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "gainennui",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "beppan",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "ikiru",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "heiseigyaru",
+    "a": 2,
+    "b": 2,
+    "c": 2,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "shitemorote",
+    "a": 2,
+    "b": 2,
+    "c": 2,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "koubun",
+    "a": 2,
+    "b": 2,
+    "c": 2,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "marumarushindan",
+    "a": 2,
+    "b": 2,
+    "c": 2,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "sanmitsu",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "amabie",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "ouchikafe",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "oshapiku",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "oji",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "ondema",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "kyundesu",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "jobugata",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "soosharudisutansu",
+    "a": 2,
+    "b": 2,
+    "c": 2,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "teetee",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "douumusukurooringu",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "tooyoko",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "nui",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "nuidori",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "paon",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "madamisu",
+    "a": 2,
+    "b": 2,
+    "c": 2,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "yuruburakku",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "ribenjiyofukashi",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "rimohara",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "rukkizumu",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "kimetsu",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "kyuufukin",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "tokiomodosou",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "shafu",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "jodoru",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "oshizukare",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "kirinuki",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "sensaisan",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "reiwagyaru",
+    "a": 2,
+    "b": 2,
+    "c": 2,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "osusumeran",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "otakukoubun",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "kasuhara",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "kawaiitasukaru",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "kusetsuyo",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "saunaa",
+    "a": 2,
+    "b": 2,
+    "c": 2,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "naisupa",
+    "a": 2,
+    "b": 2,
+    "c": 2,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "hokansu",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "romansusagi",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "jibunjiku",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "nushisan",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "shinfure",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "taninjiku",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "shirankedo",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "nanyo",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "biiesuesu",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "ekechen",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "emomi",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "ojisankoubun",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "otsumarumaru",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "supacha",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "serufukea",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "chincha",
+    "a": 2,
+    "b": 2,
+    "c": 2,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "firumukakou",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "fotona",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "heraru",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "ruumutsuaa",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "utawaku",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "kankokuppo",
+    "a": 2,
+    "b": 2,
+    "c": 2,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "kaofan",
+    "a": 2,
+    "b": 2,
+    "c": 2,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "gyakubari",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "zatsudanwaku",
+    "a": 2,
+    "b": 2,
+    "c": 2,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "jibunnokigenhajibundetoru",
+    "a": 1,
+    "b": 1,
+    "c": 0,
+    "verdict": "fail",
+    "reason": "「偉い」只是评价，没有回应「自分の機嫌は自分でとる」的具体做法。"
+  },
+  {
+    "slug": "joucho",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "gasugiru",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "deshikanai",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "pi",
+    "a": 2,
+    "b": 2,
+    "c": 2,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "wanonwan",
+    "a": 2,
+    "b": 2,
+    "c": 2,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "okimochihyoumei",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "kawaiinobouryoku",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "shindomi",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "chokomintou",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "pawaawaado",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "kyuunisuruna",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "karepippi",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "kanojokan",
+    "a": 2,
+    "b": 2,
+    "c": 2,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "dekusa",
+    "a": 2,
+    "b": 2,
+    "c": 2,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "suko",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "nandaga",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "shindo",
+    "a": 1,
+    "b": 1,
+    "c": 0,
+    "verdict": "fail",
+    "reason": "「お疲れ」是万能附和，换成任何抱怨都成立。"
+  },
+  {
+    "slug": "mashisso",
+    "a": 2,
+    "b": 2,
+    "c": 2,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "zatsudanhaishin",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "oirain",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "kawayo",
+    "a": 2,
+    "b": 2,
+    "c": 2,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "gomengo",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "sukuiizu",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "tsunagaritai",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "akukin",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "niiso",
+    "a": 2,
+    "b": 2,
+    "c": 2,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "netoge",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "nefure",
+    "a": 2,
+    "b": 2,
+    "c": 2,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "tiibii",
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "kusounei",
+    "a": 2,
+    "b": 2,
+    "c": 2,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "netatsui",
+    "a": 2,
+    "b": 2,
+    "c": 2,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  },
+  {
+    "slug": "kouhyouka",
+    "a": 2,
+    "b": 2,
+    "c": 2,
+    "verdict": "pass",
+    "reason": "回应承接上一句的具体内容，并有新信息或明确反应。"
+  }
+]

@@ -5,6 +5,8 @@ import { fileURLToPath } from 'node:url';
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const wordsPath = path.join(root, 'src/data/words.json');
 const outPath = path.join(root, 'scripts/template-audit.json');
+const relevancePath = path.join(root, 'scripts/dialogue-relevance.json');
+const relevance = fs.existsSync(relevancePath) ? JSON.parse(fs.readFileSync(relevancePath, 'utf8')) : [];
 const words = JSON.parse(fs.readFileSync(wordsPath, 'utf8'));
 
 const EXAMPLE_PATTERNS = [
@@ -138,6 +140,10 @@ const result = {
     entries: entries.length,
     dialogueIssues: dialogueIssues.length,
     dialogueFragments: dialogueFragments.length,
+    dialogueRelevance: {
+      total: Array.isArray(relevance) ? relevance.length : 0,
+      fail: Array.isArray(relevance) ? relevance.filter((row) => row.verdict === 'fail').length : 0,
+    },
   },
   bySlug,
   dialogueIssues,
