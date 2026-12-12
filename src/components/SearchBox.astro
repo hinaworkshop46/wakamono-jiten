@@ -9,12 +9,12 @@ import { withBase } from '../lib/site.js';
   data-base={withBase('/')}
 >
   <form role="search" aria-label="词条搜索">
-    <label class="search-label" for="word-search">查词</label>
     <div class="search-row">
       <input
         id="word-search"
         name="q"
         type="search"
+        aria-label="搜索词条"
         placeholder="日文原词 / 假名 / 罗马字 / 中文"
         autocomplete="off"
         spellcheck="false"
