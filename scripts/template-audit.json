@@ -17,16 +17,16 @@
       "example-duplicate-5": 5
     },
     "nuances": {
-      "nuance-duplicate": 198,
-      "nuance-anyone-light": 933,
-      "nuance-friends-avoid-formal": 154,
+      "nuance-duplicate": 196,
+      "nuance-anyone-light": 909,
+      "nuance-friends-avoid-formal": 142,
       "nuance-dead-generic": 700
     },
     "hiddenExamples": 1031,
-    "hiddenNuance": 1985,
+    "hiddenNuance": 1947,
     "meaningDuplicates": 0,
-    "entries": 4043,
-    "dialogueIssues": 71,
+    "entries": 4005,
+    "dialogueIssues": 31,
     "dialogueFragments": 290
   },
   "bySlug": {
@@ -3752,7 +3752,7 @@
     },
     "taikenkakusa": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "deshinuu": {
       "hiddenExamples": false,
@@ -3808,7 +3808,7 @@
     },
     "rabubu": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "rikabariiuea": {
       "hiddenExamples": false,
@@ -3904,7 +3904,7 @@
     },
     "shinniisa": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "suimakurippu": {
       "hiddenExamples": false,
@@ -3912,7 +3912,7 @@
     },
     "sentakugeemu": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "sofutorougai": {
       "hiddenExamples": false,
@@ -4052,7 +4052,7 @@
     },
     "wakanno": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "aabanbea": {
       "hiddenExamples": false,
@@ -4088,7 +4088,7 @@
     },
     "urikake": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "eeaikakou": {
       "hiddenExamples": false,
@@ -4100,7 +4100,7 @@
     },
     "outen": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "oorudokondeji": {
       "hiddenExamples": false,
@@ -4140,19 +4140,19 @@
     },
     "shigodeki": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "shijintaihokei": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "shizukanataishoku": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "sushitero": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "sutogura": {
       "hiddenExamples": false,
@@ -4252,7 +4252,7 @@
     },
     "riposuto": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "wassaa": {
       "hiddenExamples": false,
@@ -4324,11 +4324,11 @@
     },
     "sukimabaito": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "sutosaba": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "sumahoshorudaa": {
       "hiddenExamples": false,
@@ -4356,7 +4356,7 @@
     },
     "tokkyuujubutsu": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "naunau": {
       "hiddenExamples": false,
@@ -4436,7 +4436,7 @@
     },
     "oyagacha": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "ongenka": {
       "hiddenExamples": false,
@@ -4520,7 +4520,7 @@
     },
     "serufushashinkan": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "sobaakyuriasu": {
       "hiddenExamples": false,
@@ -4528,11 +4528,11 @@
     },
     "soretteanatanokansoudesuyone": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "tasekishikou": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "chiikawakoubun": {
       "hiddenExamples": false,
@@ -5072,7 +5072,7 @@
     },
     "sasukyuu": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "shiiruchou": {
       "hiddenExamples": false,
@@ -5164,7 +5164,7 @@
     },
     "yaru": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "yoajon": {
       "hiddenExamples": false,
@@ -5180,7 +5180,7 @@
     },
     "zangyoukyanserukaiwai": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "jinin": {
       "hiddenExamples": false,
@@ -5192,7 +5192,7 @@
     },
     "suikoukarakon": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "suiminkyanserukaiwai": {
       "hiddenExamples": false,
@@ -5216,7 +5216,7 @@
     },
     "renaikyanserukaiwai": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "gokigenryoku": {
       "hiddenExamples": false,
@@ -5228,7 +5228,7 @@
     },
     "taaji": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "tekisutohippu": {
       "hiddenExamples": false,
@@ -5352,7 +5352,7 @@
     },
     "sanmitsu": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "azatojoshi": {
       "hiddenExamples": false,
@@ -5376,7 +5376,7 @@
     },
     "ouchikafe": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "ouchijikan": {
       "hiddenExamples": false,
@@ -5384,15 +5384,15 @@
     },
     "oshapiku": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "oji": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "ondema": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "kameraofu": {
       "hiddenExamples": false,
@@ -5440,7 +5440,7 @@
     },
     "teetee": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "terewaaku": {
       "hiddenExamples": false,
@@ -5452,7 +5452,7 @@
     },
     "tooyoko": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "tooyokokizzu": {
       "hiddenExamples": false,
@@ -5552,7 +5552,7 @@
     },
     "yuruburakku": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "yonton": {
       "hiddenExamples": false,
@@ -5564,7 +5564,7 @@
     },
     "ribenjiyofukashi": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "rimooto": {
       "hiddenExamples": false,
@@ -5580,7 +5580,7 @@
     },
     "rukkizumu": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "rookoodo": {
       "hiddenExamples": false,
@@ -5648,7 +5648,7 @@
     },
     "tokiomodosou": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "jishukukeisatsu": {
       "hiddenExamples": false,
@@ -5656,7 +5656,7 @@
     },
     "shafu": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "shussha": {
       "hiddenExamples": false,
@@ -5688,7 +5688,7 @@
     },
     "oshizukare": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "seigichuudoku": {
       "hiddenExamples": false,
@@ -12445,246 +12445,6 @@
   },
   "dialogueIssues": [
     {
-      "slug": "nani-warotennen",
-      "word": "何わろてんねん",
-      "targetCount": 2,
-      "bothStart": true
-    },
-    {
-      "slug": "faboru",
-      "word": "ふぁぼる",
-      "targetCount": 2,
-      "bothStart": false
-    },
-    {
-      "slug": "taikenkakusa",
-      "word": "体験格差",
-      "targetCount": 2,
-      "bothStart": true
-    },
-    {
-      "slug": "rabubu",
-      "word": "ラブブ",
-      "targetCount": 2,
-      "bothStart": true
-    },
-    {
-      "slug": "shinniisa",
-      "word": "新NISA",
-      "targetCount": 2,
-      "bothStart": true
-    },
-    {
-      "slug": "sentakugeemu",
-      "word": "選択ゲーム",
-      "targetCount": 2,
-      "bothStart": true
-    },
-    {
-      "slug": "wakanno",
-      "word": "わかんの",
-      "targetCount": 2,
-      "bothStart": false
-    },
-    {
-      "slug": "urikake",
-      "word": "売掛",
-      "targetCount": 2,
-      "bothStart": true
-    },
-    {
-      "slug": "outen",
-      "word": "横転",
-      "targetCount": 2,
-      "bothStart": true
-    },
-    {
-      "slug": "shigodeki",
-      "word": "しごでき",
-      "targetCount": 2,
-      "bothStart": false
-    },
-    {
-      "slug": "shijintaihokei",
-      "word": "私人逮捕系",
-      "targetCount": 2,
-      "bothStart": true
-    },
-    {
-      "slug": "shizukanataishoku",
-      "word": "静かな退職",
-      "targetCount": 2,
-      "bothStart": true
-    },
-    {
-      "slug": "sushitero",
-      "word": "寿司テロ",
-      "targetCount": 2,
-      "bothStart": true
-    },
-    {
-      "slug": "riposuto",
-      "word": "リポスト",
-      "targetCount": 2,
-      "bothStart": true
-    },
-    {
-      "slug": "sukimabaito",
-      "word": "スキマバイト",
-      "targetCount": 2,
-      "bothStart": true
-    },
-    {
-      "slug": "sutosaba",
-      "word": "スト鯖",
-      "targetCount": 2,
-      "bothStart": true
-    },
-    {
-      "slug": "tokkyuujubutsu",
-      "word": "特級呪物",
-      "targetCount": 2,
-      "bothStart": false
-    },
-    {
-      "slug": "oyagacha",
-      "word": "親ガチャ",
-      "targetCount": 2,
-      "bothStart": true
-    },
-    {
-      "slug": "serufushashinkan",
-      "word": "セルフ写真館",
-      "targetCount": 2,
-      "bothStart": true
-    },
-    {
-      "slug": "soretteanatanokansoudesuyone",
-      "word": "それってあなたの感想ですよね",
-      "targetCount": 2,
-      "bothStart": true
-    },
-    {
-      "slug": "tasekishikou",
-      "word": "他責思考",
-      "targetCount": 2,
-      "bothStart": true
-    },
-    {
-      "slug": "sasukyuu",
-      "word": "さす九",
-      "targetCount": 2,
-      "bothStart": true
-    },
-    {
-      "slug": "yaru",
-      "word": "ヤル",
-      "targetCount": 2,
-      "bothStart": true
-    },
-    {
-      "slug": "zangyoukyanserukaiwai",
-      "word": "残業キャンセル界隈",
-      "targetCount": 2,
-      "bothStart": true
-    },
-    {
-      "slug": "suikoukarakon",
-      "word": "水光カラコン",
-      "targetCount": 2,
-      "bothStart": true
-    },
-    {
-      "slug": "renaikyanserukaiwai",
-      "word": "恋愛キャンセル界隈",
-      "targetCount": 2,
-      "bothStart": true
-    },
-    {
-      "slug": "taaji",
-      "word": "タージ",
-      "targetCount": 2,
-      "bothStart": true
-    },
-    {
-      "slug": "sanmitsu",
-      "word": "3密",
-      "targetCount": 2,
-      "bothStart": true
-    },
-    {
-      "slug": "ouchikafe",
-      "word": "おうちカフェ",
-      "targetCount": 2,
-      "bothStart": true
-    },
-    {
-      "slug": "oshapiku",
-      "word": "おしゃピク",
-      "targetCount": 2,
-      "bothStart": true
-    },
-    {
-      "slug": "oji",
-      "word": "おぢ",
-      "targetCount": 2,
-      "bothStart": true
-    },
-    {
-      "slug": "ondema",
-      "word": "オンデマ",
-      "targetCount": 2,
-      "bothStart": true
-    },
-    {
-      "slug": "teetee",
-      "word": "てぇてぇ",
-      "targetCount": 2,
-      "bothStart": true
-    },
-    {
-      "slug": "tooyoko",
-      "word": "トー横",
-      "targetCount": 2,
-      "bothStart": true
-    },
-    {
-      "slug": "yuruburakku",
-      "word": "ゆるブラック",
-      "targetCount": 2,
-      "bothStart": true
-    },
-    {
-      "slug": "ribenjiyofukashi",
-      "word": "リベンジ夜更かし",
-      "targetCount": 2,
-      "bothStart": true
-    },
-    {
-      "slug": "rukkizumu",
-      "word": "ルッキズム",
-      "targetCount": 2,
-      "bothStart": true
-    },
-    {
-      "slug": "tokiomodosou",
-      "word": "時を戻そう",
-      "targetCount": 2,
-      "bothStart": true
-    },
-    {
-      "slug": "shafu",
-      "word": "社不",
-      "targetCount": 2,
-      "bothStart": true
-    },
-    {
-      "slug": "oshizukare",
-      "word": "推し疲れ",
-      "targetCount": 2,
-      "bothStart": true
-    },
-    {
       "slug": "sensaisan",
       "word": "繊細さん",
       "targetCount": 2,
@@ -13430,12 +13190,7 @@
     {
       "slug": "nani-warotennen",
       "field": "dialogue.0",
-      "ja": "何わろてんねん"
-    },
-    {
-      "slug": "nani-warotennen",
-      "field": "dialogue.2",
-      "ja": "関西のツッコミ"
+      "ja": "何わろてんねん、そんな冗談通じへんで"
     },
     {
       "slug": "mosi-mosi",
@@ -13523,6 +13278,11 @@
       "ja": "まじで、標準語で言うと変"
     },
     {
+      "slug": "rabubu",
+      "field": "dialogue.0",
+      "ja": "ラブブの牙のぬい、欲しいんだけど"
+    },
+    {
       "slug": "rikabariiuea",
       "field": "dialogue.0",
       "ja": "リカバリーウエア着て寝たら朝が違う"
@@ -13571,11 +13331,6 @@
       "slug": "suimakurippu",
       "field": "dialogue.0",
       "ja": "水膜リップ、塗りすぎると食堂のおばちゃん感"
-    },
-    {
-      "slug": "sentakugeemu",
-      "field": "dialogue.0",
-      "ja": "選択ゲーム、迷う"
     },
     {
       "slug": "sofutorougai",
@@ -13648,6 +13403,11 @@
       "ja": "もうええでしょう、その話三回目"
     },
     {
+      "slug": "wakanno",
+      "field": "dialogue.1",
+      "ja": "わかるの崩れだから、深く考えすぎ"
+    },
+    {
       "slug": "inpukasegi",
       "field": "dialogue.1",
       "ja": "ミュートでいいけど、災害時は通報案件"
@@ -13666,11 +13426,6 @@
       "slug": "kyuushokumushouka",
       "field": "dialogue.1",
       "ja": "子どもに投資するのは賛成、でも自治体丸投げはやめて"
-    },
-    {
-      "slug": "shigodeki",
-      "field": "dialogue.0",
-      "ja": "あの人、しごでき"
     },
     {
       "slug": "sutogura",
@@ -13773,11 +13528,6 @@
       "ja": "経費精算のルール、毎年変わりすぎ"
     },
     {
-      "slug": "tokkyuujubutsu",
-      "field": "dialogue.0",
-      "ja": "この写真、特級呪物"
-    },
-    {
       "slug": "werubiiingu",
       "field": "dialogue.0",
       "ja": "ウェルビーイング、大事"
@@ -13793,6 +13543,11 @@
       "ja": "おばさん構文、やめて"
     },
     {
+      "slug": "oyagacha",
+      "field": "dialogue.0",
+      "ja": "親ガチャ、外れたって言うけど"
+    },
+    {
       "slug": "kimazetto",
       "field": "dialogue.1",
       "ja": "それなのに、空気までZ"
@@ -13806,6 +13561,11 @@
       "slug": "kogacha",
       "field": "dialogue.1",
       "ja": "親から見た子ども"
+    },
+    {
+      "slug": "serufushashinkan",
+      "field": "dialogue.1",
+      "ja": "それ？盛れすぎて別人"
     },
     {
       "slug": "chiikawakoubun",
@@ -14073,6 +13833,11 @@
       "ja": "それ、上がってるだけ"
     },
     {
+      "slug": "yaru",
+      "field": "dialogue.0",
+      "ja": "ヤル！今から行く"
+    },
+    {
       "slug": "ikuseikyanserukaiwai",
       "field": "dialogue.0",
       "ja": "育成キャンセル界隈の上司"
@@ -14081,11 +13846,6 @@
       "slug": "ikuseikyanserukaiwai",
       "field": "dialogue.1",
       "ja": "それ、ただの放置"
-    },
-    {
-      "slug": "zangyoukyanserukaiwai",
-      "field": "dialogue.0",
-      "ja": "残業キャンセル界隈、賛成"
     },
     {
       "slug": "shokujikyanserukaiwai",
@@ -14105,7 +13865,7 @@
     {
       "slug": "renaikyanserukaiwai",
       "field": "dialogue.0",
-      "ja": "恋愛キャンセル界隈、です"
+      "ja": "恋愛キャンセル界隈、今日も平和"
     },
     {
       "slug": "makishingu",
@@ -14148,19 +13908,19 @@
       "ja": "骨格とかMBTI"
     },
     {
+      "slug": "ouchikafe",
+      "field": "dialogue.0",
+      "ja": "おうちカフェ、今日は本気"
+    },
+    {
       "slug": "soosharudisutansu",
       "field": "dialogue.0",
       "ja": "ソーシャルディスタンス、取って"
     },
     {
-      "slug": "ribenjiyofukashi",
-      "field": "dialogue.2",
-      "ja": "昼の分を取り返す"
-    },
-    {
-      "slug": "tokiomodosou",
-      "field": "dialogue.2",
-      "ja": "ぺこぱのギャグ"
+      "slug": "tooyoko",
+      "field": "dialogue.1",
+      "ja": "それ？危ないって聞くけど"
     },
     {
       "slug": "sensaisan",
@@ -17355,12 +17115,6 @@
       "replaced": false
     },
     {
-      "slug": "taikenkakusa",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
-      "replaced": false
-    },
-    {
       "slug": "deshinuu",
       "field": "nuance",
       "template": "nuance-friends-avoid-formal",
@@ -17380,12 +17134,6 @@
     },
     {
       "slug": "maitaipu",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
-      "replaced": false
-    },
-    {
-      "slug": "rabubu",
       "field": "nuance",
       "template": "nuance-anyone-light",
       "replaced": false
@@ -17454,18 +17202,6 @@
       "slug": "shoroujapan",
       "field": "nuance",
       "template": "nuance-duplicate",
-      "replaced": false
-    },
-    {
-      "slug": "shinniisa",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
-      "replaced": false
-    },
-    {
-      "slug": "sentakugeemu",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
       "replaced": false
     },
     {
@@ -17559,12 +17295,6 @@
       "replaced": false
     },
     {
-      "slug": "wakanno",
-      "field": "nuance",
-      "template": "nuance-friends-avoid-formal",
-      "replaced": false
-    },
-    {
       "slug": "atarashiisenzen",
       "field": "nuance",
       "template": "nuance-duplicate",
@@ -17574,18 +17304,6 @@
       "slug": "uchukushii",
       "field": "nuance",
       "template": "nuance-duplicate",
-      "replaced": false
-    },
-    {
-      "slug": "urikake",
-      "field": "nuance",
-      "template": "nuance-friends-avoid-formal",
-      "replaced": false
-    },
-    {
-      "slug": "outen",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
       "replaced": false
     },
     {
@@ -17616,30 +17334,6 @@
       "slug": "gorui",
       "field": "nuance",
       "template": "nuance-duplicate",
-      "replaced": false
-    },
-    {
-      "slug": "shigodeki",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
-      "replaced": false
-    },
-    {
-      "slug": "shijintaihokei",
-      "field": "nuance",
-      "template": "nuance-friends-avoid-formal",
-      "replaced": false
-    },
-    {
-      "slug": "shizukanataishoku",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
-      "replaced": false
-    },
-    {
-      "slug": "sushitero",
-      "field": "nuance",
-      "template": "nuance-friends-avoid-formal",
       "replaced": false
     },
     {
@@ -17679,12 +17373,6 @@
       "replaced": false
     },
     {
-      "slug": "riposuto",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
-      "replaced": false
-    },
-    {
       "slug": "wassaa",
       "field": "nuance",
       "template": "nuance-friends-avoid-formal",
@@ -17715,18 +17403,6 @@
       "replaced": false
     },
     {
-      "slug": "sukimabaito",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
-      "replaced": false
-    },
-    {
-      "slug": "sutosaba",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
-      "replaced": false
-    },
-    {
       "slug": "chuki",
       "field": "nuance",
       "template": "nuance-friends-avoid-formal",
@@ -17734,12 +17410,6 @@
     },
     {
       "slug": "tenshikaiwai",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
-      "replaced": false
-    },
-    {
-      "slug": "tokkyuujubutsu",
       "field": "nuance",
       "template": "nuance-anyone-light",
       "replaced": false
@@ -17859,12 +17529,6 @@
       "replaced": false
     },
     {
-      "slug": "oyagacha",
-      "field": "nuance",
-      "template": "nuance-friends-avoid-formal",
-      "replaced": false
-    },
-    {
       "slug": "ongenka",
       "field": "nuance",
       "template": "nuance-anyone-light",
@@ -17961,25 +17625,7 @@
       "replaced": false
     },
     {
-      "slug": "serufushashinkan",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
-      "replaced": false
-    },
-    {
       "slug": "sobaakyuriasu",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
-      "replaced": false
-    },
-    {
-      "slug": "soretteanatanokansoudesuyone",
-      "field": "nuance",
-      "template": "nuance-friends-avoid-formal",
-      "replaced": false
-    },
-    {
-      "slug": "tasekishikou",
       "field": "nuance",
       "template": "nuance-anyone-light",
       "replaced": false
@@ -18309,12 +17955,6 @@
       "replaced": false
     },
     {
-      "slug": "sasukyuu",
-      "field": "nuance",
-      "template": "nuance-friends-avoid-formal",
-      "replaced": false
-    },
-    {
       "slug": "shiiruchou",
       "field": "nuance",
       "template": "nuance-anyone-light",
@@ -18435,12 +18075,6 @@
       "replaced": false
     },
     {
-      "slug": "yaru",
-      "field": "nuance",
-      "template": "nuance-friends-avoid-formal",
-      "replaced": false
-    },
-    {
       "slug": "yoajon",
       "field": "nuance",
       "template": "nuance-anyone-light",
@@ -18459,12 +18093,6 @@
       "replaced": false
     },
     {
-      "slug": "zangyoukyanserukaiwai",
-      "field": "nuance",
-      "template": "nuance-friends-avoid-formal",
-      "replaced": false
-    },
-    {
       "slug": "jinin",
       "field": "nuance",
       "template": "nuance-friends-avoid-formal",
@@ -18472,12 +18100,6 @@
     },
     {
       "slug": "shokujikyanserukaiwai",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
-      "replaced": false
-    },
-    {
-      "slug": "suikoukarakon",
       "field": "nuance",
       "template": "nuance-anyone-light",
       "replaced": false
@@ -18501,12 +18123,6 @@
       "replaced": false
     },
     {
-      "slug": "renaikyanserukaiwai",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
-      "replaced": false
-    },
-    {
       "slug": "gokigenryoku",
       "field": "nuance",
       "template": "nuance-anyone-light",
@@ -18514,12 +18130,6 @@
     },
     {
       "slug": "sun",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
-      "replaced": false
-    },
-    {
-      "slug": "taaji",
       "field": "nuance",
       "template": "nuance-anyone-light",
       "replaced": false
@@ -18633,12 +18243,6 @@
       "replaced": false
     },
     {
-      "slug": "sanmitsu",
-      "field": "nuance",
-      "template": "nuance-duplicate",
-      "replaced": false
-    },
-    {
       "slug": "azatojoshi",
       "field": "nuance",
       "template": "nuance-friends-avoid-formal",
@@ -18663,31 +18267,7 @@
       "replaced": false
     },
     {
-      "slug": "ouchikafe",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
-      "replaced": false
-    },
-    {
       "slug": "ouchijikan",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
-      "replaced": false
-    },
-    {
-      "slug": "oshapiku",
-      "field": "nuance",
-      "template": "nuance-duplicate",
-      "replaced": false
-    },
-    {
-      "slug": "oji",
-      "field": "nuance",
-      "template": "nuance-friends-avoid-formal",
-      "replaced": false
-    },
-    {
-      "slug": "ondema",
       "field": "nuance",
       "template": "nuance-anyone-light",
       "replaced": false
@@ -18747,21 +18327,9 @@
       "replaced": false
     },
     {
-      "slug": "teetee",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
-      "replaced": false
-    },
-    {
       "slug": "terewaaku",
       "field": "nuance",
       "template": "nuance-anyone-light",
-      "replaced": false
-    },
-    {
-      "slug": "tooyoko",
-      "field": "nuance",
-      "template": "nuance-friends-avoid-formal",
       "replaced": false
     },
     {
@@ -18891,12 +18459,6 @@
       "replaced": false
     },
     {
-      "slug": "yuruburakku",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
-      "replaced": false
-    },
-    {
       "slug": "yonton",
       "field": "nuance",
       "template": "nuance-anyone-light",
@@ -18904,12 +18466,6 @@
     },
     {
       "slug": "riiru",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
-      "replaced": false
-    },
-    {
-      "slug": "ribenjiyofukashi",
       "field": "nuance",
       "template": "nuance-anyone-light",
       "replaced": false
@@ -18924,12 +18480,6 @@
       "slug": "rimootonomi",
       "field": "nuance",
       "template": "nuance-duplicate",
-      "replaced": false
-    },
-    {
-      "slug": "rukkizumu",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
       "replaced": false
     },
     {
@@ -19017,21 +18567,9 @@
       "replaced": false
     },
     {
-      "slug": "tokiomodosou",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
-      "replaced": false
-    },
-    {
       "slug": "jishukukeisatsu",
       "field": "nuance",
       "template": "nuance-duplicate",
-      "replaced": false
-    },
-    {
-      "slug": "shafu",
-      "field": "nuance",
-      "template": "nuance-friends-avoid-formal",
       "replaced": false
     },
     {
@@ -19066,12 +18604,6 @@
     },
     {
       "slug": "oshishikakatan",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
-      "replaced": false
-    },
-    {
-      "slug": "oshizukare",
       "field": "nuance",
       "template": "nuance-anyone-light",
       "replaced": false
