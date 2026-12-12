@@ -8,11 +8,10 @@ import { eraCounts, wordPath, wordsByEra } from '../lib/words.js';
 const { variant = 'full', current = null, limit = 3 } = Astro.props;
 
 const counts = eraCounts();
-const timelineEras = ERAS.filter((era) => era.slug !== '2026');
 const picks =
   variant === 'full'
     ? new Map(
-        timelineEras.map((era) => [
+        ERAS.map((era) => [
           era.slug,
           wordsByEra(era.slug).slice(0, limit),
         ])
@@ -23,7 +22,7 @@ const picks =
 {variant === 'compact' ? (
   <nav class="era-mini" aria-label="年代">
     <ol class="era-mini-list">
-      {timelineEras.map((era) => {
+      {ERAS.map((era) => {
         const isCurrent = era.slug === current;
         return (
           <li
@@ -44,7 +43,7 @@ const picks =
 ) : (
   <nav class="era-timeline" aria-label="年代时间轴">
     <ol class="era-timeline-list">
-      {timelineEras.map((era) => {
+      {ERAS.map((era) => {
         const eraWords = picks.get(era.slug) ?? [];
         return (
           <li

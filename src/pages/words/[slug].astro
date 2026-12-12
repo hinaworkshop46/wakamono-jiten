@@ -15,7 +15,6 @@ import {
   primaryEra,
   primaryKanaRow,
   primaryStatus,
-  shortDefinition,
   wordPath,
   words,
 } from '../../lib/words.js';
@@ -75,6 +74,62 @@ const breadcrumbItems = [
   { label: word.word },
 ];
 
+const canonicalUrl = absoluteUrl(canonicalPath);
+
+// DefinedTerm は Intangible。citation / inLanguage は CreativeWork 側（WebPage）に置く。
+// citation は词条级来源だけを使い、索引トップ（kind: "index"）は出さない。
+function isConcreteSourceUrl(value) {
+  const url = String(value ?? '').trim();
+  if (!/^https?:\/\//i.test(url)) return false;
+  try {
+    const parsed = new URL(url);
+    const host = parsed.host.replace(/^www\./, '');
+    const path = decodeURIComponent(parsed.pathname);
+    // 与 scripts/validate.mjs 的 sourceIsEntryUrl 一致：站点首页/索引不算具体来源。
+    if (host === 'zokugo-dict.com') return path.split('/').filter(Boolean).length >= 2;
+    if (host === 'haradaeigo.com') {
+      return path.startsWith('/slang/ja/') && path.length > '/slang/ja/'.length + 1;
+    }
+    return true;
+  } catch {
+    return false;
+  }
+}
+
+const citationUrls = [
+  ...new Set(
+    [
+      ...(Array.isArray(word.sources) ? word.sources : [])
+        .filter((source) => source && source.kind !== 'index')
+        .map((source) => source.url),
+      word.sourceUrl,
+    ].filter(isConcreteSourceUrl)
+  ),
+];
+
+const webPage = {
+  '@context': 'https://schema.org',
+  '@type': 'WebPage',
+  '@id': `${canonicalUrl}#page`,
+  url: canonicalUrl,
+  inLanguage: ['zh-CN', 'ja'],
+  mainEntity: {
+    '@type': 'DefinedTerm',
+    name: word.word,
+    alternateName: [word.kana, word.romaji],
+    description: word.meaning_zh,
+    inDefinedTermSet: {
+      '@type': 'DefinedTermSet',
+      name: '若者言葉ミニ辞典',
+      url: absoluteUrl('/'),
+    },
+  },
+};
+
+if (citationUrls.length > 0) {
+  webPage.citation = citationUrls;
+}
+
 const jsonLd = [
   {
     '@context': 'https://schema.org',
@@ -95,21 +150,7 @@ const jsonLd = [
       },
     ],
   },
-  {
-    '@context': 'https://schema.org',
-    '@type': 'DefinedTerm',
-    name: word.word,
-    alternateName: [word.kana, word.romaji],
-    description: word.meaning_zh,
-    inDefinedTermSet: {
-      '@type': 'DefinedTermSet',
-      name: '若者言葉ミニ辞典',
-      url: absoluteUrl('/'),
-    },
-    url: absoluteUrl(canonicalPath),
-    inLanguage: ['ja', 'zh-CN'],
-    citation: (word.sources ?? []).map((source) => source.url),
-  },
+  webPage,
 ];
 ---
 
@@ -140,7 +181,6 @@ const jsonLd = [
         <span class="dot" aria-hidden="true">·</span>
         <span class="romaji">{word.romaji}</span>
       </p>
-      <p class="word-definition">{shortDefinition(word.meaning_zh)}</p>
     <dl class="word-facts" aria-label="词条信息">
       <div>
         <dt>分类</dt>

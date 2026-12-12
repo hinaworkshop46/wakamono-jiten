@@ -3,7 +3,12 @@ import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import EraTimeline from '../../components/EraTimeline.astro';
 import { absoluteUrl } from '../../lib/site.js';
-import { words } from '../../lib/words.js';
+import { eraCounts, words } from '../../lib/words.js';
+
+const counts = eraCounts();
+const eraTotal = Object.values(counts).reduce((sum, count) => sum + count, 0);
+const count2026 = counts['2026'] ?? 0;
+const count2020s = counts['2020s'] ?? 0;
 
 const jsonLd = [
   {
@@ -31,6 +36,11 @@ const jsonLd = [
     <h1>按年代浏览</h1>
     <p class="page-count">共 {words.length} 个词条</p>
   </header>
+
+  <p class="era-scope-note">
+    2026 年单独成组，与 2020s 不重叠：2020s 只统计 2020–2025 年（{count2020s} 词），2026 年另有 {count2026} 词。
+    6 个年代相加 = {eraTotal} 词，等于全站唯一词条数（{words.length}）。
+  </p>
 
   <EraTimeline />
 
