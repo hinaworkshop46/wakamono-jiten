@@ -6,6 +6,15 @@ import { words } from '../lib/words.js';
 
 const dialogueCount = words.filter((word) => Array.isArray(word.dialogue) && word.dialogue.length > 0).length;
 const era1990sCount = words.filter((word) => word.era === '1990s').length;
+const zokugoSourceCount = words.filter((word) =>
+  (word.sources ?? []).some((source) => String(source.url).includes('zokugo-dict.com'))
+).length;
+const haradaSourceCount = words.filter((word) =>
+  (word.sources ?? []).some((source) => String(source.url).includes('haradaeigo.com'))
+).length;
+const awardMatchCount = words.filter((word) =>
+  (word.sources ?? []).some((source) => /^新語・流行語大賞/.test(source.title ?? ''))
+).length;
 
 const jsonLd = [
   {
@@ -45,11 +54,11 @@ const jsonLd = [
     <div class="table-wrap">
       <table class="about-table">
         <thead>
-          <tr><th>来源</th><th>规模</th><th>用途</th></tr>
+          <tr><th>来源</th><th>来源规模</th><th>用途</th></tr>
         </thead>
         <tbody>
           <tr>
-            <td><a href="https://zokugo-dict.com/" target="_blank" rel="noopener">日本語俗語辞書（zokugo-dict.com）</a></td>
+            <td><a href="http://zokugo-dict.com/" target="_blank" rel="noopener">日本語俗語辞書（zokugo-dict.com）</a></td>
             <td>2,401 词</td>
             <td>主来源，含一言定義・解説・【年代】【種類】；2000–2017 区间为主</td>
           </tr>
@@ -59,23 +68,32 @@ const jsonLd = [
             <td>主来源，覆盖 2010s–2026，含 JK語・ネットスラング・推し活</td>
           </tr>
           <tr>
-            <td>新語・流行語大賞（1984–1999 年度受賞語・トップテン）</td>
-            <td>约 100 词用于交叉核对</td>
-            <td>补 1980s 后半与 1990s，并作为第二来源</td>
+            <td><a href="https://www.jiyu.co.jp/singo/" target="_blank" rel="noopener">新語・流行語大賞（1984–1999 年度受賞語・トップテン）</a></td>
+            <td>1984–1999 年度名单（约 100 词）</td>
+            <td>补 1980s 后半与 1990s；词库中匹配 {awardMatchCount} 词，作第二来源</td>
           </tr>
           <tr>
-            <td>モデルプレス 流行語大賞 年度榜单</td>
+            <td><a href="https://mdpr.jp/" target="_blank" rel="noopener">モデルプレス 流行語大賞 年度榜单</a></td>
             <td>2026 年度词条</td>
             <td>年度新词与入选理由</td>
           </tr>
           <tr>
-            <td><a href="https://lab.weiden-haus.com/" target="_blank" rel="noopener">渋谷トレンドリサーチ / 若者の研究所（lab.weiden-haus.com）</a></td>
+            <td><a href="https://shibuya-trendresearch.jp/" target="_blank" rel="noopener">渋谷トレンドリサーチ（shibuya-trendresearch.jp）</a></td>
+            <td>年度调查</td>
+            <td>若者言葉的鲜度判断（旬 / 定着 / 死語）</td>
+          </tr>
+          <tr>
+            <td><a href="https://lab.weiden-haus.com/" target="_blank" rel="noopener">若者の研究所（lab.weiden-haus.com）</a></td>
             <td>年度调查</td>
             <td>若者言葉的鲜度判断（旬 / 定着 / 死語）</td>
           </tr>
         </tbody>
       </table>
     </div>
+    <p>
+      表中 2,401 / 3,778 是来源站规模；词库中实际带对应域名 <code>sources[]</code> 的词条分别为
+      {zokugoSourceCount.toLocaleString('en-US')} / {haradaSourceCount.toLocaleString('en-US')}。
+    </p>
     <p>
       每条词条都带 <code>sources[]</code>，至少 2 个来源，且至少 1 个是词条级页面；不接受只用榜单/列表页当唯一依据。
     </p>
