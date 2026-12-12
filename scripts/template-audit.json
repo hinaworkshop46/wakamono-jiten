@@ -21,11 +21,16 @@
     "hiddenNuance": 0,
     "meaningDuplicates": 0,
     "entries": 2058,
-    "dialogueIssues": 1,
+    "dialogueIssues": 0,
     "dialogueFragments": 0,
     "dialogueRelevance": {
       "total": 620,
-      "fail": 0
+      "fail": 115,
+      "byType": {
+        "复述词义": 97,
+        "其他": 15,
+        "泛泛附和": 3
+      }
     }
   },
   "bySlug": {
@@ -12442,14 +12447,7 @@
       "hiddenNuance": false
     }
   },
-  "dialogueIssues": [
-    {
-      "slug": "totonou",
-      "word": "ととのう",
-      "targetCount": 2,
-      "bothStart": false
-    }
-  ],
+  "dialogueIssues": [],
   "dialogueFragments": [],
   "entries": [
     {

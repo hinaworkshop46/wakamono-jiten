@@ -143,6 +143,7 @@ const result = {
     dialogueRelevance: {
       total: Array.isArray(relevance) ? relevance.length : 0,
       fail: Array.isArray(relevance) ? relevance.filter((row) => row.verdict === 'fail').length : 0,
+      byType: Array.isArray(relevance) ? relevance.filter((row) => row.verdict === 'fail').reduce((acc, row) => { acc[row.type ?? '其他'] = (acc[row.type ?? '其他'] ?? 0) + 1; return acc; }, {}) : {},
     },
   },
   bySlug,
