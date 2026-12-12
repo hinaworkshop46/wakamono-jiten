@@ -25,7 +25,7 @@ const title =
   totalPages > 1
     ? `「${status.name}」の流行語一覧（1/${totalPages}ページ）｜若者言葉ミニ辞典`
     : `「${status.name}」の流行語一覧｜若者言葉ミニ辞典`;
-const description = `日本流行语中状态为「${status.name}」（${status.description}）的词条，共 ${entries.length} 个。第 ${page} 页收录第 1〜${to} 个，附日文原词、假名、罗马字、中文意思与例文。`;
+const description = `日本流行语中状态为「${status.name}」（${status.description}）的词条，共 ${entries.length} 个。第 ${page} 页收录第 1〜${to} 个，每条含日文原词、假名、中文意思、中文对照、年代、状态与分类。`;
 
 const jsonLd = [
   {

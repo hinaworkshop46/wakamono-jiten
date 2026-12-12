@@ -34,7 +34,6 @@ const kanaRow = primaryKanaRow(word);
 const status = primaryStatus(word);
 const kanaPrevNext = kanaNeighbors(word);
 const canonicalPath = wordPath(word.slug);
-const title = `「${word.word}」の意味は？中文意思・用法・例文 | 若者言葉ミニ辞典`;
 const firstSeen = String(word.first_seen ?? '').trim();
 const eraAriaLabel = firstSeen ? `首次流行年代，初出 ${firstSeen}` : '首次流行年代';
 const eraNote = (() => {
@@ -60,6 +59,11 @@ const hasExampleBlock = validDialogue.length > 0 || examples.length > 0;
 const audit = templateAudit.bySlug?.[word.slug] ?? { hiddenExamples: false, hiddenNuance: false };
 const showExamples = hasExampleBlock && !audit.hiddenExamples;
 const showNuance = !audit.hiddenNuance;
+
+// 例文・会話を実際に表示するページだけ「例文」を約束する。
+const title = showExamples
+  ? `「${word.word}」的中文意思、读音、用法与例文｜若者言葉ミニ辞典`
+  : `「${word.word}」的中文意思、读音与使用场合｜若者言葉ミニ辞典`;
 
 const tagPool = (word.tags ?? []).filter((tag) => !isEra(tag) && !isStatus(tag));
 const visibleTags = tagPool.slice(0, 3);
