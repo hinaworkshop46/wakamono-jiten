@@ -3,7 +3,7 @@ import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import ForumThread from '../../components/ForumThread.astro';
 import LineChat from '../../components/LineChat.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import { absoluteUrl, BUILD_DATE, withBase } from '../../lib/site.js';
+import { absoluteUrl, withBase } from '../../lib/site.js';
 import { eraPath, isEra } from '../../lib/eras.js';
 import { kanaPath } from '../../lib/kana.js';
 import { kanaNeighbors } from '../../lib/kana-neighbors.js';
@@ -254,6 +254,5 @@ const jsonLd = [
       </nav>
     )}
 
-    <p class="page-updated">最后更新：{BUILD_DATE}</p>
   </article>
 </BaseLayout>
