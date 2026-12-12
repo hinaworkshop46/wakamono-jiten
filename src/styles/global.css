@@ -91,6 +91,42 @@ body {
   text-rendering: optimizeLegibility;
 }
 
+/* 背景：斜向渐隐点阵（只做纹理，压在正文与卡片之下） */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background-image: radial-gradient(
+    circle at 1px 1px,
+    color-mix(in srgb, var(--border-strong) 65%, transparent) 1px,
+    transparent 1.4px
+  );
+  background-size: 18px 18px;
+  -webkit-mask-image: linear-gradient(
+    225deg,
+    transparent 0%,
+    rgba(0, 0, 0, 0.14) 26%,
+    rgba(0, 0, 0, 0.5) 68%,
+    transparent 100%
+  );
+  mask-image: linear-gradient(
+    225deg,
+    transparent 0%,
+    rgba(0, 0, 0, 0.14) 26%,
+    rgba(0, 0, 0, 0.5) 68%,
+    transparent 100%
+  );
+}
+
+@media (max-width: 560px) {
+  body::before {
+    background-size: 24px 24px;
+    opacity: 0.6;
+  }
+}
+
 img,
 svg {
   max-width: 100%;
@@ -416,13 +452,6 @@ main {
 .search {
   margin-block: 8px 0;
   max-width: 640px;
-}
-
-.search-label {
-  display: block;
-  font-size: 0.8rem;
-  color: var(--muted);
-  margin-bottom: 8px;
 }
 
 .search-row {
@@ -1559,6 +1588,61 @@ main {
 .prose dd {
   margin: 0;
   color: var(--muted);
+}
+
+.prose ol {
+  padding-left: 1.2rem;
+}
+
+.about-prose {
+  max-width: 58em;
+}
+
+.about-prose .table-wrap {
+  margin: 14px 0 20px;
+}
+
+.about-table {
+  width: 100%;
+  min-width: 560px;
+  border-collapse: collapse;
+  font-size: 0.84rem;
+  line-height: 1.7;
+}
+
+.about-table th,
+.about-table td {
+  padding: 0.62rem 0.8rem;
+  text-align: left;
+  vertical-align: top;
+  border-bottom: 1px solid var(--border);
+}
+
+.about-table th {
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: var(--muted);
+  background: var(--surface-alt);
+  white-space: nowrap;
+}
+
+.about-table tr:last-child td {
+  border-bottom: 0;
+}
+
+.about-table td:first-child {
+  color: var(--text);
+  font-weight: 600;
+}
+
+.about-prose code {
+  padding: 1px 4px;
+  background: var(--surface-alt);
+  border-radius: 4px;
+  color: var(--text);
+  font-size: 0.88em;
+  overflow-wrap: anywhere;
 }
 
 .about-intro {

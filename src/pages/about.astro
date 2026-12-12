@@ -1,8 +1,11 @@
 ---
 import Breadcrumbs from '../components/Breadcrumbs.astro';
 import BaseLayout from '../layouts/BaseLayout.astro';
-import { absoluteUrl, BUILD_DATE, SITE_NAME } from '../lib/site.js';
+import { absoluteUrl, BUILD_DATE, SITE_NAME, SITE_NAME_ZH } from '../lib/site.js';
 import { words } from '../lib/words.js';
+
+const dialogueCount = words.filter((word) => Array.isArray(word.dialogue) && word.dialogue.length > 0).length;
+const era1990sCount = words.filter((word) => word.era === '1990s').length;
 
 const jsonLd = [
   {
@@ -17,8 +20,8 @@ const jsonLd = [
 ---
 
 <BaseLayout
-  title="关于本站｜若者言葉ミニ辞典"
-  description={`日本流行语词典，收录 ${words.length} 个词条。`}
+  title="关于本站｜编辑方针与数据说明｜若者言葉ミニ辞典"
+  description="若者言葉ミニ辞典的编辑方针、词库来源、准入规则、字段说明、对话写法、榜单口径与已知限制。"
   canonicalPath="/about/"
   current="about"
   jsonLd={jsonLd}
@@ -26,23 +29,161 @@ const jsonLd = [
   <Breadcrumbs items={[{ label: '首页', path: '/' }, { label: '关于本站' }]} showCurrent={false} />
 
   <header class="page-header">
+    <p class="page-eyebrow">编辑方针与数据说明</p>
     <h1>关于本站</h1>
   </header>
 
-  <div class="prose">
-    <p>{SITE_NAME}（日本流行语词典）收录 {words.length} 个词条。</p>
+  <div class="prose about-prose">
+    <h2>1. 这个站是什么</h2>
+    <p>
+      {SITE_NAME}（{SITE_NAME_ZH}）是面向中文读者的日本流行语速查站，主标题是「{SITE_NAME}」，副标题是「{SITE_NAME_ZH}」。
+      目前收录 {words.length} 个词条，年代跨度 1980s–2026。它不是学术词典，目标读者是想看懂日推、日剧、音乐、穿搭里的
+      日本年轻人用语的中文读者。
+    </p>
 
-    <h2>标注</h2>
-    <dl>
-      <dt>旬</dt>
-      <dd>现在还在用。</dd>
-      <dt>定番</dt>
-      <dd>长期稳定。</dd>
-      <dt>死語</dt>
-      <dd>已经过时。</dd>
-    </dl>
+    <h2>2. 词库从哪来</h2>
+    <div class="table-wrap">
+      <table class="about-table">
+        <thead>
+          <tr><th>来源</th><th>规模</th><th>用途</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><a href="https://zokugo-dict.com/" target="_blank" rel="noopener">日本語俗語辞書（zokugo-dict.com）</a></td>
+            <td>2,401 词</td>
+            <td>主来源，含一言定義・解説・【年代】【種類】；2000–2017 区间为主</td>
+          </tr>
+          <tr>
+            <td><a href="https://haradaeigo.com/" target="_blank" rel="noopener">原田英語 スラング・新語辞典（haradaeigo.com）</a></td>
+            <td>3,778 词条</td>
+            <td>主来源，覆盖 2010s–2026，含 JK語・ネットスラング・推し活</td>
+          </tr>
+          <tr>
+            <td>新語・流行語大賞（1984–1999 年度受賞語・トップテン）</td>
+            <td>约 100 词用于交叉核对</td>
+            <td>补 1980s 后半与 1990s，并作为第二来源</td>
+          </tr>
+          <tr>
+            <td>モデルプレス 流行語大賞 年度榜单</td>
+            <td>2026 年度词条</td>
+            <td>年度新词与入选理由</td>
+          </tr>
+          <tr>
+            <td><a href="https://lab.weiden-haus.com/" target="_blank" rel="noopener">渋谷トレンドリサーチ / 若者の研究所（lab.weiden-haus.com）</a></td>
+            <td>年度调查</td>
+            <td>若者言葉的鲜度判断（旬 / 定着 / 死語）</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p>
+      每条词条都带 <code>sources[]</code>，至少 2 个来源，且至少 1 个是词条级页面；不接受只用榜单/列表页当唯一依据。
+    </p>
 
-    <p>不收集个人信息。</p>
+    <h2>3. 什么收、什么不收</h2>
+    <ul>
+      <li><strong>收：</strong>若者言葉・俗語・ネット用語・SNS語・JK語・年度流行語・ミーム。</li>
+      <li><strong>不收：</strong>一般名詞・一般動詞・慣用句・社会用語。例：サッカー、団塊の世代、猫を被る、相方、赤点、学祭（这些已从词库移除）。</li>
+      <li>作品名 / 角色名 / 艺人名可以收，但会标 <code>scope</code>，并且不放进「感情」「人际关系」分类。</li>
+      <li>
+        年代规则：<code>era</code> = 首次流行年代，必须与 <code>first_seen</code> 一致。来源只能定位到年代时标
+        <code>eraConfidence: inferred</code>（允许 ±1 个年代的误差，会在条目里标明）；有确切年份标 <code>exact</code>。
+      </li>
+      <li>
+        分级：<code>status</code> 为「旬」（近两年还在扩散）/「定番」（跨圈层仍在使用）/「死語」（已退出日常）；
+        <code>risk_level</code> 为「安全」/「注意」/「失礼」。
+      </li>
+      <li>边界说明：2018–2025 是公开语料最薄的区间，靠年度榜单补；1980 年以前的词不收。</li>
+    </ul>
+
+    <h2>4. 词条里的字段是什么意思</h2>
+    <div class="table-wrap">
+      <table class="about-table">
+        <thead>
+          <tr><th>字段</th><th>说明</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>日文原词 / 假名 / 罗马字</td>
+            <td>罗马字由假名生成；缩写与英文源词会标 <code>romaji_kind</code>。</td>
+          </tr>
+          <tr>
+            <td>中文意思</td>
+            <td>本站整理，<strong>不是机器直译</strong>；括号里的日文原释义来自来源站。</td>
+          </tr>
+          <tr>
+            <td>中文网感说法</td>
+            <td>近似对照，语气与使用场合不一定完全等价。</td>
+          </tr>
+          <tr>
+            <td>什么时候用（nuance）</td>
+            <td>语感、场合、会不会失礼。</td>
+          </tr>
+          <tr>
+            <td>旬 / 定番 / 死語</td>
+            <td>「旬」表示近两年还在扩散；「定番」表示跨圈层仍在使用；「死語」表示已退出日常。</td>
+          </tr>
+          <tr>
+            <td>安全 / 注意 / 失礼</td>
+            <td>「安全」可放心使用；「注意」要看对象与场合；「失礼」带冒犯风险，不要对不熟的人用。</td>
+          </tr>
+          <tr>
+            <td>初出与出处</td>
+            <td><code>sources</code> 链接另开窗口，指向原始资料。</td>
+          </tr>
+          <tr>
+            <td>相关词</td>
+            <td>按「同分类 ∩ 共享 ≥2 个标签」或「同年代 + 同分类」生成的确定性邻词，不是随机推荐。</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>5. 对话是怎么写出来的</h2>
+    <p>
+      {words.length} 条里 <strong>{dialogueCount} 条</strong>有 <code>dialogue</code> 字段（2–4 轮），优先给有真实使用场景的高频词。
+      热词层里有对话场景的 437 条已全部覆盖。
+    </p>
+    <p>写法是编辑按词义逐条手写，<strong>不是模板批量替换</strong>。硬性规则（已写成脚本校验）：</p>
+    <ol>
+      <li>同一句日文不得出现在 2 个及以上词条（跨词条去重，直接挡掉模板）。</li>
+      <li>同一词条内不得出现重复句。</li>
+      <li>目标词至少自然出现在 1 轮里。</li>
+      <li>不得编造事实、新闻、具体人名或品牌。</li>
+      <li><code>risk_level</code> 为注意 / 失礼的词，对话里的用法不得违背自己的 <code>risk_note</code>。</li>
+    </ol>
+    <p>
+      没写对话的词条（约 84%）用 2 条短例句代替，这是<strong>设计</strong>不是欠账：说明性词、只在标题里出现的词，
+      编出来的对话一定是假的，所以不写。掲示板（论坛体）那块用第 1 条例句当帖文，下面的回应只用「それな」「わかる」这类真实会出现的反应，
+      不编信息性内容。
+    </p>
+
+    <h2>6. 热度榜怎么排的</h2>
+    <p>
+      热词榜分 <code>latest</code> 与 <code>popular</code>：<code>latest</code> 按最近入库时间与小红书讨论度，
+      <code>popular</code> 按站内标签覆盖与日常使用频率。<strong>这是编辑热度，不是搜索量、销量或官方排名</strong>，榜单每月更新一次。
+    </p>
+
+    <h2>7. 数据更新与校验</h2>
+    <ul>
+      <li>季度（1 / 4 / 7 / 10 月）补新词；每月更新榜单；每周检查全部来源链接健康度。</li>
+      <li>每批新词必须过 <code>validate</code>（结构 / 年代 / 罗马字 / 来源 / 例句 / 对话去重）+ QA + 10% 人工抽样，全部通过才合并。</li>
+      <li>每条带 <code>added_in</code> 标注属于哪一批。</li>
+      <li>来源链接非 200 时会进巡检清单并替换；数据不删，只换源。</li>
+    </ul>
+
+    <h2>8. 已知限制</h2>
+    <ul>
+      <li>中文释义与语感为本站整理，<strong>以日语原文为准</strong>。</li>
+      <li><code>inferred</code> 年代存在 ±1 个年代的误差。</li>
+      <li>1990s 只有 {era1990sCount} 条（公开可核验语料本身少）；可收池上限约 3,437，所以本站不会宣称「收录全部日语流行语」。</li>
+      <li>来源站改版可能造成链接失效，靠周检修。</li>
+    </ul>
+
+    <h2>9. 隐私</h2>
+    <p>
+      无统计脚本、无 Cookie、无第三方请求（字体与图标全部本地）；搜索在浏览器内完成，查询不会上传。
+    </p>
   </div>
 
   <p class="page-updated">最后更新：{BUILD_DATE}</p>
