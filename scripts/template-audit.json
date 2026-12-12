@@ -18,12 +18,12 @@
     },
     "nuances": {
       "nuance-duplicate": 102,
-      "nuance-dead-generic": 655
+      "nuance-dead-generic": 575
     },
     "hiddenExamples": 1031,
-    "hiddenNuance": 757,
+    "hiddenNuance": 677,
     "meaningDuplicates": 0,
-    "entries": 2815,
+    "entries": 2735,
     "dialogueIssues": 0,
     "dialogueFragments": 294
   },
@@ -8310,7 +8310,7 @@
     },
     "charindaa": {
       "hiddenExamples": true,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "ribaasusuru": {
       "hiddenExamples": true,
@@ -8342,7 +8342,7 @@
     },
     "chougunjou": {
       "hiddenExamples": true,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "tsuyudaku": {
       "hiddenExamples": true,
@@ -8490,19 +8490,19 @@
     },
     "daburuhappiikon": {
       "hiddenExamples": true,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "darukaji": {
       "hiddenExamples": true,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "chiipuri": {
       "hiddenExamples": true,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "chokurusu": {
       "hiddenExamples": true,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "tsundere": {
       "hiddenExamples": true,
@@ -8510,7 +8510,7 @@
     },
     "deisuru": {
       "hiddenExamples": true,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "denshaotoko": {
       "hiddenExamples": true,
@@ -8518,7 +8518,7 @@
     },
     "doruche": {
       "hiddenExamples": true,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "ninshin": {
       "hiddenExamples": true,
@@ -8558,11 +8558,11 @@
     },
     "furage": {
       "hiddenExamples": true,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "furisotsu": {
       "hiddenExamples": true,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "marugariiman": {
       "hiddenExamples": true,
@@ -8626,15 +8626,15 @@
     },
     "ekimoni": {
       "hiddenExamples": true,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "ekogai": {
       "hiddenExamples": true,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "efuwansedai": {
       "hiddenExamples": true,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "otonagui": {
       "hiddenExamples": true,
@@ -8658,11 +8658,11 @@
     },
     "gabai": {
       "hiddenExamples": true,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "ginnotamago": {
       "hiddenExamples": true,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "konbinisuto": {
       "hiddenExamples": true,
@@ -8734,7 +8734,7 @@
     },
     "damenzu": {
       "hiddenExamples": true,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "charaji": {
       "hiddenExamples": true,
@@ -8742,11 +8742,11 @@
     },
     "chuupuri": {
       "hiddenExamples": true,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "choiota": {
       "hiddenExamples": true,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "tsuntere": {
       "hiddenExamples": true,
@@ -8762,11 +8762,11 @@
     },
     "derekake": {
       "hiddenExamples": true,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "dokumo": {
       "hiddenExamples": true,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "naruhaya": {
       "hiddenExamples": true,
@@ -9166,19 +9166,19 @@
     },
     "egoi": {
       "hiddenExamples": true,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "ekkususupootsu": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "emuemu": {
       "hiddenExamples": true,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "emuti": {
       "hiddenExamples": true,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "oobaanii": {
       "hiddenExamples": true,
@@ -9222,7 +9222,7 @@
     },
     "gasshu": {
       "hiddenExamples": true,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "katsuraa": {
       "hiddenExamples": true,
@@ -9230,7 +9230,7 @@
     },
     "ganota": {
       "hiddenExamples": true,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "kamikami": {
       "hiddenExamples": true,
@@ -9254,7 +9254,7 @@
     },
     "gariru": {
       "hiddenExamples": true,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "karepuri": {
       "hiddenExamples": true,
@@ -9266,7 +9266,7 @@
     },
     "ganburon": {
       "hiddenExamples": true,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "kijo": {
       "hiddenExamples": true,
@@ -9278,7 +9278,7 @@
     },
     "gisshu": {
       "hiddenExamples": true,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "kihonookee": {
       "hiddenExamples": true,
@@ -9298,7 +9298,7 @@
     },
     "gyakupanda": {
       "hiddenExamples": true,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "kyangyaru": {
       "hiddenExamples": true,
@@ -9318,7 +9318,7 @@
     },
     "guguru": {
       "hiddenExamples": true,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "kuripa": {
       "hiddenExamples": true,
@@ -9362,7 +9362,7 @@
     },
     "gojidasshu": {
       "hiddenExamples": true,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "kosupa": {
       "hiddenExamples": true,
@@ -9474,15 +9474,15 @@
     },
     "daa": {
       "hiddenExamples": true,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "dainishinsotsu": {
       "hiddenExamples": true,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "dabiru": {
       "hiddenExamples": true,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "tamashii": {
       "hiddenExamples": true,
@@ -9490,11 +9490,11 @@
     },
     "damedashi": {
       "hiddenExamples": true,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "damemoto": {
       "hiddenExamples": true,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "tanchira": {
       "hiddenExamples": true,
@@ -9502,7 +9502,7 @@
     },
     "danna": {
       "hiddenExamples": true,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "tanpa": {
       "hiddenExamples": true,
@@ -9510,11 +9510,11 @@
     },
     "chikin": {
       "hiddenExamples": true,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "chishou": {
       "hiddenExamples": true,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "chakare": {
       "hiddenExamples": true,
@@ -9526,23 +9526,23 @@
     },
     "charao": {
       "hiddenExamples": true,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "chariru": {
       "hiddenExamples": true,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "chuutori": {
       "hiddenExamples": true,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "chozuku": {
       "hiddenExamples": true,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "choppaya": {
       "hiddenExamples": true,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "teka": {
       "hiddenExamples": true,
@@ -9558,11 +9558,11 @@
     },
     "deriru": {
       "hiddenExamples": true,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "denpakei": {
       "hiddenExamples": true,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "tenparu": {
       "hiddenExamples": true,
@@ -9570,11 +9570,11 @@
     },
     "doenu": {
       "hiddenExamples": true,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "dokyun": {
       "hiddenExamples": true,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "totsuru": {
       "hiddenExamples": true,
@@ -9586,7 +9586,7 @@
     },
     "donbiki": {
       "hiddenExamples": true,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "nagomashii": {
       "hiddenExamples": true,
@@ -9678,7 +9678,7 @@
     },
     "figyua": {
       "hiddenExamples": true,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "buijii": {
       "hiddenExamples": true,
@@ -9690,11 +9690,11 @@
     },
     "fechi": {
       "hiddenExamples": true,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "fujoshi": {
       "hiddenExamples": true,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "buranchi": {
       "hiddenExamples": true,
@@ -10170,11 +10170,11 @@
     },
     "dekori": {
       "hiddenExamples": true,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "debusu": {
       "hiddenExamples": true,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "kurashikkupantsu": {
       "hiddenExamples": true,
@@ -10182,11 +10182,11 @@
     },
     "depaoku": {
       "hiddenExamples": true,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "doushi": {
       "hiddenExamples": true,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "poriden": {
       "hiddenExamples": true,
@@ -10206,7 +10206,7 @@
     },
     "geserebu": {
       "hiddenExamples": true,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "saasen": {
       "hiddenExamples": true,
@@ -10294,15 +10294,15 @@
     },
     "eiemu": {
       "hiddenExamples": true,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "eiwai": {
       "hiddenExamples": true,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "efukei": {
       "hiddenExamples": true,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "otaajo": {
       "hiddenExamples": true,
@@ -10314,7 +10314,7 @@
     },
     "gizadon": {
       "hiddenExamples": true,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "kyaradachi": {
       "hiddenExamples": true,
@@ -10342,11 +10342,11 @@
     },
     "gouran": {
       "hiddenExamples": true,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "gohoubibinbou": {
       "hiddenExamples": true,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "komumochi": {
       "hiddenExamples": true,
@@ -10422,11 +10422,11 @@
     },
     "daburyukei": {
       "hiddenExamples": true,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "diikei": {
       "hiddenExamples": true,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "tiibii": {
       "hiddenExamples": false,
@@ -10442,11 +10442,11 @@
     },
     "doyagao": {
       "hiddenExamples": true,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "dondakee": {
       "hiddenExamples": true,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "nanakei": {
       "hiddenExamples": true,
@@ -10510,11 +10510,11 @@
     },
     "funiitaa": {
       "hiddenExamples": true,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "furubokko": {
       "hiddenExamples": true,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "makunouchi": {
       "hiddenExamples": true,
@@ -10614,15 +10614,15 @@
     },
     "dekoraa": {
       "hiddenExamples": true,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "depaben": {
       "hiddenExamples": true,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "dotsukaresama": {
       "hiddenExamples": true,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "naiteichouja": {
       "hiddenExamples": true,
@@ -10746,27 +10746,27 @@
     },
     "dasaizoku": {
       "hiddenExamples": true,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "chaririiman": {
       "hiddenExamples": true,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "chomeru": {
       "hiddenExamples": true,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "chirimon": {
       "hiddenExamples": true,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "dekokuro": {
       "hiddenExamples": true,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "dekofuku": {
       "hiddenExamples": true,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "nikushokujoshi": {
       "hiddenExamples": true,
@@ -10786,7 +10786,7 @@
     },
     "fasutofasshon": {
       "hiddenExamples": true,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "buihosukei": {
       "hiddenExamples": true,
@@ -17492,12 +17492,6 @@
       "replaced": false
     },
     {
-      "slug": "charindaa",
-      "field": "nuance",
-      "template": "nuance-dead-generic",
-      "replaced": false
-    },
-    {
       "slug": "ribaasusuru",
       "field": "examples.0",
       "template": "example-now-still-used",
@@ -17609,12 +17603,6 @@
       "slug": "chougunjou",
       "field": "examples.1",
       "template": "example-call-resistance",
-      "replaced": false
-    },
-    {
-      "slug": "chougunjou",
-      "field": "nuance",
-      "template": "nuance-dead-generic",
       "replaced": false
     },
     {
@@ -18236,12 +18224,6 @@
       "replaced": false
     },
     {
-      "slug": "daburuhappiikon",
-      "field": "nuance",
-      "template": "nuance-dead-generic",
-      "replaced": false
-    },
-    {
       "slug": "darukaji",
       "field": "examples.0",
       "template": "example-now-still-used",
@@ -18254,12 +18236,6 @@
       "replaced": false
     },
     {
-      "slug": "darukaji",
-      "field": "nuance",
-      "template": "nuance-dead-generic",
-      "replaced": false
-    },
-    {
       "slug": "chiipuri",
       "field": "examples.0",
       "template": "example-now-still-used",
@@ -18269,12 +18245,6 @@
       "slug": "chiipuri",
       "field": "examples.1",
       "template": "example-call-resistance",
-      "replaced": false
-    },
-    {
-      "slug": "chiipuri",
-      "field": "nuance",
-      "template": "nuance-dead-generic",
       "replaced": false
     },
     {
@@ -18290,12 +18260,6 @@
       "replaced": false
     },
     {
-      "slug": "chokurusu",
-      "field": "nuance",
-      "template": "nuance-dead-generic",
-      "replaced": false
-    },
-    {
       "slug": "tsundere",
       "field": "examples.0",
       "template": "example-now-still-used",
@@ -18323,12 +18287,6 @@
       "slug": "deisuru",
       "field": "examples.1",
       "template": "example-call-resistance",
-      "replaced": false
-    },
-    {
-      "slug": "deisuru",
-      "field": "nuance",
-      "template": "nuance-dead-generic",
       "replaced": false
     },
     {
@@ -18362,12 +18320,6 @@
       "replaced": false
     },
     {
-      "slug": "doruche",
-      "field": "nuance",
-      "template": "nuance-dead-generic",
-      "replaced": false
-    },
-    {
       "slug": "ninshin",
       "field": "examples.0",
       "template": "example-now-still-used",
@@ -18524,12 +18476,6 @@
       "replaced": false
     },
     {
-      "slug": "furage",
-      "field": "nuance",
-      "template": "nuance-dead-generic",
-      "replaced": false
-    },
-    {
       "slug": "furisotsu",
       "field": "examples.0",
       "template": "example-now-still-used",
@@ -18539,12 +18485,6 @@
       "slug": "furisotsu",
       "field": "examples.1",
       "template": "example-call-resistance",
-      "replaced": false
-    },
-    {
-      "slug": "furisotsu",
-      "field": "nuance",
-      "template": "nuance-dead-generic",
       "replaced": false
     },
     {
@@ -18824,12 +18764,6 @@
       "replaced": false
     },
     {
-      "slug": "ekimoni",
-      "field": "nuance",
-      "template": "nuance-dead-generic",
-      "replaced": false
-    },
-    {
       "slug": "ekogai",
       "field": "examples.0",
       "template": "example-now-still-used",
@@ -18842,12 +18776,6 @@
       "replaced": false
     },
     {
-      "slug": "ekogai",
-      "field": "nuance",
-      "template": "nuance-dead-generic",
-      "replaced": false
-    },
-    {
       "slug": "efuwansedai",
       "field": "examples.0",
       "template": "example-now-still-used",
@@ -18857,12 +18785,6 @@
       "slug": "efuwansedai",
       "field": "examples.1",
       "template": "example-call-resistance",
-      "replaced": false
-    },
-    {
-      "slug": "efuwansedai",
-      "field": "nuance",
-      "template": "nuance-dead-generic",
       "replaced": false
     },
     {
@@ -18968,12 +18890,6 @@
       "replaced": false
     },
     {
-      "slug": "gabai",
-      "field": "nuance",
-      "template": "nuance-dead-generic",
-      "replaced": false
-    },
-    {
       "slug": "ginnotamago",
       "field": "examples.0",
       "template": "example-now-still-used",
@@ -18983,12 +18899,6 @@
       "slug": "ginnotamago",
       "field": "examples.1",
       "template": "example-call-resistance",
-      "replaced": false
-    },
-    {
-      "slug": "ginnotamago",
-      "field": "nuance",
-      "template": "nuance-dead-generic",
       "replaced": false
     },
     {
@@ -19304,12 +19214,6 @@
       "replaced": false
     },
     {
-      "slug": "damenzu",
-      "field": "nuance",
-      "template": "nuance-dead-generic",
-      "replaced": false
-    },
-    {
       "slug": "charaji",
       "field": "examples.0",
       "template": "example-now-still-used",
@@ -19334,12 +19238,6 @@
       "replaced": false
     },
     {
-      "slug": "chuupuri",
-      "field": "nuance",
-      "template": "nuance-dead-generic",
-      "replaced": false
-    },
-    {
       "slug": "choiota",
       "field": "examples.0",
       "template": "example-now-still-used",
@@ -19349,12 +19247,6 @@
       "slug": "choiota",
       "field": "examples.1",
       "template": "example-call-resistance",
-      "replaced": false
-    },
-    {
-      "slug": "choiota",
-      "field": "nuance",
-      "template": "nuance-dead-generic",
       "replaced": false
     },
     {
@@ -19424,12 +19316,6 @@
       "replaced": false
     },
     {
-      "slug": "derekake",
-      "field": "nuance",
-      "template": "nuance-dead-generic",
-      "replaced": false
-    },
-    {
       "slug": "dokumo",
       "field": "examples.0",
       "template": "example-now-still-used",
@@ -19439,12 +19325,6 @@
       "slug": "dokumo",
       "field": "examples.1",
       "template": "example-call-resistance",
-      "replaced": false
-    },
-    {
-      "slug": "dokumo",
-      "field": "nuance",
-      "template": "nuance-dead-generic",
       "replaced": false
     },
     {
@@ -19904,18 +19784,6 @@
       "replaced": false
     },
     {
-      "slug": "egoi",
-      "field": "nuance",
-      "template": "nuance-dead-generic",
-      "replaced": false
-    },
-    {
-      "slug": "ekkususupootsu",
-      "field": "nuance",
-      "template": "nuance-dead-generic",
-      "replaced": false
-    },
-    {
       "slug": "emuemu",
       "field": "examples.0",
       "template": "example-now-still-used",
@@ -19928,12 +19796,6 @@
       "replaced": false
     },
     {
-      "slug": "emuemu",
-      "field": "nuance",
-      "template": "nuance-dead-generic",
-      "replaced": false
-    },
-    {
       "slug": "emuti",
       "field": "examples.0",
       "template": "example-now-still-used",
@@ -19943,12 +19805,6 @@
       "slug": "emuti",
       "field": "examples.1",
       "template": "example-call-resistance",
-      "replaced": false
-    },
-    {
-      "slug": "emuti",
-      "field": "nuance",
-      "template": "nuance-dead-generic",
       "replaced": false
     },
     {
@@ -20144,12 +20000,6 @@
       "replaced": false
     },
     {
-      "slug": "gasshu",
-      "field": "nuance",
-      "template": "nuance-dead-generic",
-      "replaced": false
-    },
-    {
       "slug": "katsuraa",
       "field": "examples.0",
       "template": "example-now-still-used",
@@ -20177,12 +20027,6 @@
       "slug": "ganota",
       "field": "examples.1",
       "template": "example-call-resistance",
-      "replaced": false
-    },
-    {
-      "slug": "ganota",
-      "field": "nuance",
-      "template": "nuance-dead-generic",
       "replaced": false
     },
     {
@@ -20288,12 +20132,6 @@
       "replaced": false
     },
     {
-      "slug": "gariru",
-      "field": "nuance",
-      "template": "nuance-dead-generic",
-      "replaced": false
-    },
-    {
       "slug": "karepuri",
       "field": "examples.0",
       "template": "example-sns-seen",
@@ -20342,12 +20180,6 @@
       "replaced": false
     },
     {
-      "slug": "ganburon",
-      "field": "nuance",
-      "template": "nuance-dead-generic",
-      "replaced": false
-    },
-    {
       "slug": "kijo",
       "field": "examples.0",
       "template": "example-now-still-used",
@@ -20393,12 +20225,6 @@
       "slug": "gisshu",
       "field": "examples.1",
       "template": "example-call-resistance",
-      "replaced": false
-    },
-    {
-      "slug": "gisshu",
-      "field": "nuance",
-      "template": "nuance-dead-generic",
       "replaced": false
     },
     {
@@ -20483,12 +20309,6 @@
       "slug": "gyakupanda",
       "field": "examples.1",
       "template": "example-call-resistance",
-      "replaced": false
-    },
-    {
-      "slug": "gyakupanda",
-      "field": "nuance",
-      "template": "nuance-dead-generic",
       "replaced": false
     },
     {
@@ -20573,12 +20393,6 @@
       "slug": "guguru",
       "field": "examples.1",
       "template": "example-call-resistance",
-      "replaced": false
-    },
-    {
-      "slug": "guguru",
-      "field": "nuance",
-      "template": "nuance-dead-generic",
       "replaced": false
     },
     {
@@ -20771,12 +20585,6 @@
       "slug": "gojidasshu",
       "field": "examples.1",
       "template": "example-call-resistance",
-      "replaced": false
-    },
-    {
-      "slug": "gojidasshu",
-      "field": "nuance",
-      "template": "nuance-dead-generic",
       "replaced": false
     },
     {
@@ -21278,12 +21086,6 @@
       "replaced": false
     },
     {
-      "slug": "daa",
-      "field": "nuance",
-      "template": "nuance-dead-generic",
-      "replaced": false
-    },
-    {
       "slug": "dainishinsotsu",
       "field": "examples.0",
       "template": "example-now-still-used",
@@ -21296,12 +21098,6 @@
       "replaced": false
     },
     {
-      "slug": "dainishinsotsu",
-      "field": "nuance",
-      "template": "nuance-dead-generic",
-      "replaced": false
-    },
-    {
       "slug": "dabiru",
       "field": "examples.0",
       "template": "example-now-still-used",
@@ -21311,12 +21107,6 @@
       "slug": "dabiru",
       "field": "examples.1",
       "template": "example-call-resistance",
-      "replaced": false
-    },
-    {
-      "slug": "dabiru",
-      "field": "nuance",
-      "template": "nuance-dead-generic",
       "replaced": false
     },
     {
@@ -21350,12 +21140,6 @@
       "replaced": false
     },
     {
-      "slug": "damedashi",
-      "field": "nuance",
-      "template": "nuance-dead-generic",
-      "replaced": false
-    },
-    {
       "slug": "damemoto",
       "field": "examples.0",
       "template": "example-now-still-used",
@@ -21365,12 +21149,6 @@
       "slug": "damemoto",
       "field": "examples.1",
       "template": "example-call-resistance",
-      "replaced": false
-    },
-    {
-      "slug": "damemoto",
-      "field": "nuance",
-      "template": "nuance-dead-generic",
       "replaced": false
     },
     {
@@ -21404,12 +21182,6 @@
       "replaced": false
     },
     {
-      "slug": "danna",
-      "field": "nuance",
-      "template": "nuance-dead-generic",
-      "replaced": false
-    },
-    {
       "slug": "tanpa",
       "field": "examples.0",
       "template": "example-now-still-used",
@@ -21440,12 +21212,6 @@
       "replaced": false
     },
     {
-      "slug": "chikin",
-      "field": "nuance",
-      "template": "nuance-dead-generic",
-      "replaced": false
-    },
-    {
       "slug": "chishou",
       "field": "examples.0",
       "template": "example-now-still-used",
@@ -21455,12 +21221,6 @@
       "slug": "chishou",
       "field": "examples.1",
       "template": "example-call-resistance",
-      "replaced": false
-    },
-    {
-      "slug": "chishou",
-      "field": "nuance",
-      "template": "nuance-dead-generic",
       "replaced": false
     },
     {
@@ -21500,12 +21260,6 @@
       "replaced": false
     },
     {
-      "slug": "charao",
-      "field": "nuance",
-      "template": "nuance-dead-generic",
-      "replaced": false
-    },
-    {
       "slug": "chariru",
       "field": "examples.0",
       "template": "example-now-still-used",
@@ -21515,12 +21269,6 @@
       "slug": "chariru",
       "field": "examples.1",
       "template": "example-call-resistance",
-      "replaced": false
-    },
-    {
-      "slug": "chariru",
-      "field": "nuance",
-      "template": "nuance-dead-generic",
       "replaced": false
     },
     {
@@ -21536,12 +21284,6 @@
       "replaced": false
     },
     {
-      "slug": "chuutori",
-      "field": "nuance",
-      "template": "nuance-dead-generic",
-      "replaced": false
-    },
-    {
       "slug": "chozuku",
       "field": "examples.0",
       "template": "example-now-still-used",
@@ -21554,12 +21296,6 @@
       "replaced": false
     },
     {
-      "slug": "chozuku",
-      "field": "nuance",
-      "template": "nuance-dead-generic",
-      "replaced": false
-    },
-    {
       "slug": "choppaya",
       "field": "examples.0",
       "template": "example-now-still-used",
@@ -21569,12 +21305,6 @@
       "slug": "choppaya",
       "field": "examples.1",
       "template": "example-call-resistance",
-      "replaced": false
-    },
-    {
-      "slug": "choppaya",
-      "field": "nuance",
-      "template": "nuance-dead-generic",
       "replaced": false
     },
     {
@@ -21644,12 +21374,6 @@
       "replaced": false
     },
     {
-      "slug": "deriru",
-      "field": "nuance",
-      "template": "nuance-dead-generic",
-      "replaced": false
-    },
-    {
       "slug": "denpakei",
       "field": "examples.0",
       "template": "example-now-still-used",
@@ -21659,12 +21383,6 @@
       "slug": "denpakei",
       "field": "examples.1",
       "template": "example-call-resistance",
-      "replaced": false
-    },
-    {
-      "slug": "denpakei",
-      "field": "nuance",
-      "template": "nuance-dead-generic",
       "replaced": false
     },
     {
@@ -21698,12 +21416,6 @@
       "replaced": false
     },
     {
-      "slug": "doenu",
-      "field": "nuance",
-      "template": "nuance-dead-generic",
-      "replaced": false
-    },
-    {
       "slug": "dokyun",
       "field": "examples.0",
       "template": "example-now-still-used",
@@ -21713,12 +21425,6 @@
       "slug": "dokyun",
       "field": "examples.1",
       "template": "example-call-resistance",
-      "replaced": false
-    },
-    {
-      "slug": "dokyun",
-      "field": "nuance",
-      "template": "nuance-dead-generic",
       "replaced": false
     },
     {
@@ -21767,12 +21473,6 @@
       "slug": "donbiki",
       "field": "examples.1",
       "template": "example-call-resistance",
-      "replaced": false
-    },
-    {
-      "slug": "donbiki",
-      "field": "nuance",
-      "template": "nuance-dead-generic",
       "replaced": false
     },
     {
@@ -22148,12 +21848,6 @@
       "replaced": false
     },
     {
-      "slug": "figyua",
-      "field": "nuance",
-      "template": "nuance-dead-generic",
-      "replaced": false
-    },
-    {
       "slug": "buijii",
       "field": "examples.0",
       "template": "example-now-still-used",
@@ -22190,12 +21884,6 @@
       "replaced": false
     },
     {
-      "slug": "fechi",
-      "field": "nuance",
-      "template": "nuance-dead-generic",
-      "replaced": false
-    },
-    {
       "slug": "fujoshi",
       "field": "examples.0",
       "template": "example-now-still-used",
@@ -22205,12 +21893,6 @@
       "slug": "fujoshi",
       "field": "examples.1",
       "template": "example-call-resistance",
-      "replaced": false
-    },
-    {
-      "slug": "fujoshi",
-      "field": "nuance",
-      "template": "nuance-dead-generic",
       "replaced": false
     },
     {
@@ -22832,12 +22514,6 @@
       "replaced": false
     },
     {
-      "slug": "dekori",
-      "field": "nuance",
-      "template": "nuance-dead-generic",
-      "replaced": false
-    },
-    {
       "slug": "debusu",
       "field": "examples.0",
       "template": "example-now-still-used",
@@ -22847,12 +22523,6 @@
       "slug": "debusu",
       "field": "examples.1",
       "template": "example-call-resistance",
-      "replaced": false
-    },
-    {
-      "slug": "debusu",
-      "field": "nuance",
-      "template": "nuance-dead-generic",
       "replaced": false
     },
     {
@@ -22886,12 +22556,6 @@
       "replaced": false
     },
     {
-      "slug": "depaoku",
-      "field": "nuance",
-      "template": "nuance-dead-generic",
-      "replaced": false
-    },
-    {
       "slug": "doushi",
       "field": "examples.0",
       "template": "example-now-still-used",
@@ -22901,12 +22565,6 @@
       "slug": "doushi",
       "field": "examples.1",
       "template": "example-call-resistance",
-      "replaced": false
-    },
-    {
-      "slug": "doushi",
-      "field": "nuance",
-      "template": "nuance-dead-generic",
       "replaced": false
     },
     {
@@ -22991,12 +22649,6 @@
       "slug": "geserebu",
       "field": "examples.1",
       "template": "example-call-resistance",
-      "replaced": false
-    },
-    {
-      "slug": "geserebu",
-      "field": "nuance",
-      "template": "nuance-dead-generic",
       "replaced": false
     },
     {
@@ -23366,12 +23018,6 @@
       "replaced": false
     },
     {
-      "slug": "eiemu",
-      "field": "nuance",
-      "template": "nuance-dead-generic",
-      "replaced": false
-    },
-    {
       "slug": "eiwai",
       "field": "examples.0",
       "template": "example-now-still-used",
@@ -23384,12 +23030,6 @@
       "replaced": false
     },
     {
-      "slug": "eiwai",
-      "field": "nuance",
-      "template": "nuance-dead-generic",
-      "replaced": false
-    },
-    {
       "slug": "efukei",
       "field": "examples.0",
       "template": "example-now-still-used",
@@ -23399,12 +23039,6 @@
       "slug": "efukei",
       "field": "examples.1",
       "template": "example-call-resistance",
-      "replaced": false
-    },
-    {
-      "slug": "efukei",
-      "field": "nuance",
-      "template": "nuance-dead-generic",
       "replaced": false
     },
     {
@@ -23453,12 +23087,6 @@
       "slug": "gizadon",
       "field": "examples.1",
       "template": "example-call-resistance",
-      "replaced": false
-    },
-    {
-      "slug": "gizadon",
-      "field": "nuance",
-      "template": "nuance-dead-generic",
       "replaced": false
     },
     {
@@ -23582,12 +23210,6 @@
       "replaced": false
     },
     {
-      "slug": "gouran",
-      "field": "nuance",
-      "template": "nuance-dead-generic",
-      "replaced": false
-    },
-    {
       "slug": "gohoubibinbou",
       "field": "examples.0",
       "template": "example-now-mood",
@@ -23597,12 +23219,6 @@
       "slug": "gohoubibinbou",
       "field": "examples.1",
       "template": "example-say-becomes",
-      "replaced": false
-    },
-    {
-      "slug": "gohoubibinbou",
-      "field": "nuance",
-      "template": "nuance-dead-generic",
       "replaced": false
     },
     {
@@ -23942,12 +23558,6 @@
       "replaced": false
     },
     {
-      "slug": "daburyukei",
-      "field": "nuance",
-      "template": "nuance-dead-generic",
-      "replaced": false
-    },
-    {
       "slug": "diikei",
       "field": "examples.0",
       "template": "example-now-still-used",
@@ -23957,12 +23567,6 @@
       "slug": "diikei",
       "field": "examples.1",
       "template": "example-call-resistance",
-      "replaced": false
-    },
-    {
-      "slug": "diikei",
-      "field": "nuance",
-      "template": "nuance-dead-generic",
       "replaced": false
     },
     {
@@ -24026,12 +23630,6 @@
       "replaced": false
     },
     {
-      "slug": "doyagao",
-      "field": "nuance",
-      "template": "nuance-dead-generic",
-      "replaced": false
-    },
-    {
       "slug": "dondakee",
       "field": "examples.0",
       "template": "example-now-still-used",
@@ -24041,12 +23639,6 @@
       "slug": "dondakee",
       "field": "examples.1",
       "template": "example-call-resistance",
-      "replaced": false
-    },
-    {
-      "slug": "dondakee",
-      "field": "nuance",
-      "template": "nuance-dead-generic",
       "replaced": false
     },
     {
@@ -24320,12 +23912,6 @@
       "replaced": false
     },
     {
-      "slug": "funiitaa",
-      "field": "nuance",
-      "template": "nuance-dead-generic",
-      "replaced": false
-    },
-    {
       "slug": "furubokko",
       "field": "examples.0",
       "template": "example-now-still-used",
@@ -24335,12 +23921,6 @@
       "slug": "furubokko",
       "field": "examples.1",
       "template": "example-call-resistance",
-      "replaced": false
-    },
-    {
-      "slug": "furubokko",
-      "field": "nuance",
-      "template": "nuance-dead-generic",
       "replaced": false
     },
     {
@@ -24770,12 +24350,6 @@
       "replaced": false
     },
     {
-      "slug": "dekoraa",
-      "field": "nuance",
-      "template": "nuance-dead-generic",
-      "replaced": false
-    },
-    {
       "slug": "depaben",
       "field": "examples.0",
       "template": "example-now-still-used",
@@ -24788,12 +24362,6 @@
       "replaced": false
     },
     {
-      "slug": "depaben",
-      "field": "nuance",
-      "template": "nuance-dead-generic",
-      "replaced": false
-    },
-    {
       "slug": "dotsukaresama",
       "field": "examples.0",
       "template": "example-now-still-used",
@@ -24803,12 +24371,6 @@
       "slug": "dotsukaresama",
       "field": "examples.1",
       "template": "example-call-resistance",
-      "replaced": false
-    },
-    {
-      "slug": "dotsukaresama",
-      "field": "nuance",
-      "template": "nuance-dead-generic",
       "replaced": false
     },
     {
@@ -25352,12 +24914,6 @@
       "replaced": false
     },
     {
-      "slug": "dasaizoku",
-      "field": "nuance",
-      "template": "nuance-dead-generic",
-      "replaced": false
-    },
-    {
       "slug": "chaririiman",
       "field": "examples.0",
       "template": "example-now-still-used",
@@ -25367,12 +24923,6 @@
       "slug": "chaririiman",
       "field": "examples.1",
       "template": "example-call-resistance",
-      "replaced": false
-    },
-    {
-      "slug": "chaririiman",
-      "field": "nuance",
-      "template": "nuance-dead-generic",
       "replaced": false
     },
     {
@@ -25388,12 +24938,6 @@
       "replaced": false
     },
     {
-      "slug": "chomeru",
-      "field": "nuance",
-      "template": "nuance-dead-generic",
-      "replaced": false
-    },
-    {
       "slug": "chirimon",
       "field": "examples.0",
       "template": "example-now-still-used",
@@ -25403,12 +24947,6 @@
       "slug": "chirimon",
       "field": "examples.1",
       "template": "example-call-resistance",
-      "replaced": false
-    },
-    {
-      "slug": "chirimon",
-      "field": "nuance",
-      "template": "nuance-dead-generic",
       "replaced": false
     },
     {
@@ -25424,12 +24962,6 @@
       "replaced": false
     },
     {
-      "slug": "dekokuro",
-      "field": "nuance",
-      "template": "nuance-dead-generic",
-      "replaced": false
-    },
-    {
       "slug": "dekofuku",
       "field": "examples.0",
       "template": "example-now-still-used",
@@ -25439,12 +24971,6 @@
       "slug": "dekofuku",
       "field": "examples.1",
       "template": "example-call-resistance",
-      "replaced": false
-    },
-    {
-      "slug": "dekofuku",
-      "field": "nuance",
-      "template": "nuance-dead-generic",
       "replaced": false
     },
     {
@@ -25529,12 +25055,6 @@
       "slug": "fasutofasshon",
       "field": "examples.1",
       "template": "example-call-resistance-short",
-      "replaced": false
-    },
-    {
-      "slug": "fasutofasshon",
-      "field": "nuance",
-      "template": "nuance-dead-generic",
       "replaced": false
     },
     {
