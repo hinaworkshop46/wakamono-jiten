@@ -1,0 +1,69 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const words = JSON.parse(fs.readFileSync(path.join(root, 'src/data/words.json'), 'utf8'));
+const audit = JSON.parse(fs.readFileSync(path.join(root, 'scripts/template-audit.json'), 'utf8'));
+
+function normalize(text, word) {
+  let value = String(text ?? '');
+  const targets = [word.word, word.kana, word.romaji].filter(Boolean).sort((a, b) => b.length - a.length);
+  for (const target of targets) value = value.split(target).join('X');
+  return value.trim();
+}
+
+const errors = [];
+const exampleOwners = new Map();
+const legacyDialogue = new Map();
+const batchDialogue = new Map();
+const nuanceOwners = new Map();
+
+for (const word of words) {
+  const flags = audit.bySlug?.[word.slug] ?? {};
+  const hasDialogue = Array.isArray(word.dialogue) && word.dialogue.length > 0;
+
+  if (!hasDialogue && !flags.hiddenExamples) {
+    for (const [index, example] of (word.examples ?? []).entries()) {
+      const key = normalize(example.ja, word);
+      if (!key) continue;
+      if (exampleOwners.has(key)) errors.push(`example duplicate: ${word.slug} examples.${index} == ${exampleOwners.get(key)} :: ${key}`);
+      else exampleOwners.set(key, `${word.slug} examples.${index}`);
+    }
+  }
+
+  for (const [index, turn] of (word.dialogue ?? []).entries()) {
+    const key = normalize(turn.ja, word);
+    if (!key) continue;
+    const owner = `${word.slug} dialogue.${index}`;
+    if (word.rewrite_batch) {
+      if (legacyDialogue.has(key)) errors.push(`new dialogue collides with legacy: ${owner} == ${legacyDialogue.get(key)} :: ${key}`);
+      if (exampleOwners.has(key)) errors.push(`new dialogue collides with visible example: ${owner} == ${exampleOwners.get(key)} :: ${key}`);
+      if (batchDialogue.has(key)) errors.push(`batch dialogue duplicate: ${owner} == ${batchDialogue.get(key)} :: ${key}`);
+      batchDialogue.set(key, owner);
+    } else {
+      if (!legacyDialogue.has(key)) legacyDialogue.set(key, owner);
+    }
+  }
+
+  if (!flags.hiddenNuance) {
+    const key = String(word.nuance ?? '').trim();
+    if (key) {
+      const owners = nuanceOwners.get(key) ?? [];
+      owners.push(word.slug);
+      nuanceOwners.set(key, owners);
+    }
+  }
+}
+
+for (const [key, owners] of nuanceOwners) {
+  if (owners.length > 2) errors.push(`nuance repeated ${owners.length}x: ${owners.slice(0, 5).join(', ')} :: ${key}`);
+}
+
+if (errors.length > 0) {
+  console.error(`template validation failed: ${errors.length} issue(s)`);
+  for (const error of errors.slice(0, 50)) console.error(`- ${error}`);
+  process.exit(1);
+}
+
+console.log(`template validation passed: ${exampleOwners.size} visible examples, ${legacyDialogue.size} legacy dialogue lines, ${batchDialogue.size} new batch lines, ${nuanceOwners.size} visible nuances`);
