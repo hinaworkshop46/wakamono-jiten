@@ -70,7 +70,7 @@ if (errors.length > 0) {
 }
 
 
-for (const batchField of ['nuance_batch_6', 'nuance_batch_7', 'nuance_batch_8', 'nuance_batch_9', 'nuance_batch_10', 'nuance_batch_11', 'nuance_batch_12', 'nuance_batch_13', 'nuance_batch_14', 'nuance_batch_15', 'nuance_batch_16', 'nuance_batch_17', 'nuance_batch_18', 'nuance_batch_19', 'nuance_batch_20', 'nuance_batch_21', 'nuance_batch_22']) {
+for (const batchField of ['nuance_batch_6', 'nuance_batch_7', 'nuance_batch_8', 'nuance_batch_9', 'nuance_batch_10', 'nuance_batch_11', 'nuance_batch_12', 'nuance_batch_13', 'nuance_batch_14', 'nuance_batch_15', 'nuance_batch_16', 'nuance_batch_17', 'nuance_batch_18', 'nuance_batch_19', 'nuance_batch_20', 'nuance_batch_21', 'nuance_batch_22', 'nuance_batch_23']) {
   const nuanceBatch = words.filter((word) => word[batchField]);
   const formulaCount = nuanceBatch.filter((word) => /很.{0,10}，(对|跟).{0,12}会/.test(String(word.nuance ?? ''))).length;
   if (formulaCount > 15) errors.push(`${batchField} formula pattern: ${formulaCount} > 15`);
