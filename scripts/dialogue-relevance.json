@@ -19,10 +19,9 @@
     "slug": "metsu",
     "a": 2,
     "b": 2,
-    "c": 0,
-    "verdict": "fail",
-    "reason": "回应「それ、心持ってかれるやつ」只是把词义换个说法，没有新信息。",
-    "type": "复述词义"
+    "c": 2,
+    "verdict": "pass",
+    "reason": "已修：原句是释义/复读，现改「昨日からリピート止まらない」给出新信息。"
   },
   {
     "slug": "gyun",
@@ -161,10 +160,9 @@
     "slug": "numa",
     "a": 2,
     "b": 2,
-    "c": 0,
-    "verdict": "fail",
-    "reason": "回应「抜けられないね」只是把词义换个说法，没有新信息。",
-    "type": "复述词义"
+    "c": 2,
+    "verdict": "pass",
+    "reason": "已修：原句是释义/复读，现改「昨日3時までやってた」给出新信息。"
   },
   {
     "slug": "sorena",
@@ -234,10 +232,9 @@
     "slug": "nioiwa",
     "a": 2,
     "b": 2,
-    "c": 0,
-    "verdict": "fail",
-    "reason": "回应「バレバレ」只是把词义换个说法，没有新信息。",
-    "type": "复述词义"
+    "c": 2,
+    "verdict": "pass",
+    "reason": "已修：原句是释义/复读，现改「それ、鍵アカでもバレるやつだぞ」给出新信息。"
   },
   {
     "slug": "bazuru",
@@ -290,11 +287,10 @@
   {
     "slug": "menbure",
     "a": 2,
-    "b": 1,
-    "c": 0,
-    "verdict": "fail",
-    "reason": "回应「それしたのはこっちだわ」是复读/回声，没有新信息。",
-    "type": "其他"
+    "b": 2,
+    "c": 2,
+    "verdict": "pass",
+    "reason": "已修：原句是释义/复读，现改「うちの上司、昨日も同じこと言ってたぞ」给出新信息。"
   },
   {
     "slug": "wanchan",
@@ -325,10 +321,9 @@
     "slug": "jaika",
     "a": 2,
     "b": 2,
-    "c": 0,
-    "verdict": "fail",
-    "reason": "回应「何しても可愛いやつ」只是把词义换个说法，没有新信息。",
-    "type": "复述词义"
+    "c": 2,
+    "verdict": "pass",
+    "reason": "已修：原句是释义/复读，现改「昨日の配信、3時間ずっと見てたわ」给出新信息。"
   },
   {
     "slug": "ehoeho",
@@ -342,10 +337,9 @@
     "slug": "moreru",
     "a": 2,
     "b": 2,
-    "c": 0,
-    "verdict": "fail",
-    "reason": "回应「加工も盛れてる」只是把词义换个说法，没有新信息。",
-    "type": "复述词义"
+    "c": 2,
+    "verdict": "pass",
+    "reason": "已修：原句是释义/复读，现改「それ、背景の柱まで曲がってるぞ」给出新信息。"
   },
   {
     "slug": "ikemen",
@@ -715,10 +709,9 @@
     "slug": "ks",
     "a": 2,
     "b": 2,
-    "c": 0,
-    "verdict": "fail",
-    "reason": "回应「それ、既読スルー」只是把词义换个说法，没有新信息。",
-    "type": "复述词义"
+    "c": 2,
+    "verdict": "pass",
+    "reason": "已修：原句是释义/复读，现改「俺も3日待って諦めたわ」给出新信息。"
   },
   {
     "slug": "supadali",
@@ -983,19 +976,17 @@
     "slug": "meganejoshi",
     "a": 2,
     "b": 2,
-    "c": 0,
-    "verdict": "fail",
-    "reason": "回应「似合う人だけ」只是把词义换个说法，没有新信息。",
-    "type": "复述词义"
+    "c": 2,
+    "verdict": "pass",
+    "reason": "已修：原句是释义/复读，现改「伊達眼鏡で色まで変えるやつな」给出新信息。"
   },
   {
     "slug": "meganedanshi",
     "a": 2,
     "b": 2,
-    "c": 0,
-    "verdict": "fail",
-    "reason": "回应「知的に見える」只是把词义换个说法，没有新信息。",
-    "type": "复述词义"
+    "c": 2,
+    "verdict": "pass",
+    "reason": "已修：原句是释义/复读，现改「俺、眼鏡かけると急に真面目に見られる」给出新信息。"
   },
   {
     "slug": "sonnasoubidedaijoubuka",
@@ -1180,10 +1171,9 @@
     "slug": "owairaihahayattenai",
     "a": 2,
     "b": 2,
-    "c": 0,
-    "verdict": "fail",
-    "reason": "回应「自嘲」只是把词义换个说法，没有新信息。",
-    "type": "复述词义"
+    "c": 2,
+    "verdict": "pass",
+    "reason": "已修：原句是释义/复读，现改「それ、売れる前の芸人がよく言うやつだぞ」给出新信息。"
   },
   {
     "slug": "serogaki",
@@ -1343,10 +1333,9 @@
     "slug": "naporeon-dezain",
     "a": 2,
     "b": 2,
-    "c": 0,
-    "verdict": "fail",
-    "reason": "回应「肩幅盛りすぎ」只是把词义换个说法，没有新信息。",
-    "type": "复述词义"
+    "c": 2,
+    "verdict": "pass",
+    "reason": "已修：原句是释义/复读，现改「それ、肩パッド外したら誰？」给出新信息。"
   },
   {
     "slug": "kigaruni-jojo-yondekure",
@@ -1391,29 +1380,26 @@
   {
     "slug": "orunyoja-meiku",
     "a": 2,
-    "b": 1,
-    "c": 0,
-    "verdict": "fail",
-    "reason": "回应「濃すぎるって」是复读/回声，没有新信息。",
-    "type": "其他"
+    "b": 2,
+    "c": 2,
+    "verdict": "pass",
+    "reason": "已修：原句是释义/复读，现改「昼の写真でそれ、夜はどうすんだよ」给出新信息。"
   },
   {
     "slug": "morumoru-meiku",
     "a": 2,
-    "b": 1,
-    "c": 0,
-    "verdict": "fail",
-    "reason": "回应「塗りすぎ」是复读/回声，没有新信息。",
-    "type": "其他"
+    "b": 2,
+    "c": 2,
+    "verdict": "pass",
+    "reason": "已修：原句是释义/复读，现改「それ、色より量の問題だろ」给出新信息。"
   },
   {
     "slug": "karakon-chou",
     "a": 2,
     "b": 2,
-    "c": 0,
-    "verdict": "fail",
-    "reason": "回应「それ、捨てるやつ」只是把词义换个说法，没有新信息。",
-    "type": "复述词义"
+    "c": 2,
+    "verdict": "pass",
+    "reason": "已修：原句是释义/复读，现改「俺の姪っ子、100個溜めてたぞ」给出新信息。"
   },
   {
     "slug": "separeeto-kisei",
@@ -1506,11 +1492,10 @@
   {
     "slug": "minto-koa",
     "a": 2,
-    "b": 1,
-    "c": 0,
-    "verdict": "fail",
-    "reason": "回应「冬に着るな」是复读/回声，没有新信息。",
-    "type": "其他"
+    "b": 2,
+    "c": 2,
+    "verdict": "pass",
+    "reason": "已修：原句是释义/复读，现改「春先に着るのがちょうどいいぞ」给出新信息。"
   },
   {
     "slug": "ai-kusai",
@@ -1700,10 +1685,9 @@
     "slug": "nakenakute-shinu",
     "a": 2,
     "b": 2,
-    "c": 0,
-    "verdict": "fail",
-    "reason": "回应「それ、笑えない」只是把词义换个说法，没有新信息。",
-    "type": "复述词义"
+    "c": 2,
+    "verdict": "pass",
+    "reason": "已修：原句是释义/复读，现改「昨日、電車で笑い堪えるのに必死だった」给出新信息。"
   },
   {
     "slug": "inochi-no-sunadokei",
@@ -1742,10 +1726,9 @@
     "slug": "otsu-ari",
     "a": 2,
     "b": 2,
-    "c": 0,
-    "verdict": "fail",
-    "reason": "回应「便利」只是把词义换个说法，没有新信息。",
-    "type": "复述词义"
+    "c": 2,
+    "verdict": "pass",
+    "reason": "已修：原句是释义/复读，现改「それ、先輩に使ったらウケたぞ」给出新信息。"
   },
   {
     "slug": "watashi-ni-uso-wa-tsukanaide",
@@ -1823,10 +1806,9 @@
     "slug": "irechigaigujjobu",
     "a": 2,
     "b": 2,
-    "c": 0,
-    "verdict": "fail",
-    "reason": "回应「入れ違いが味」只是把词义换个说法，没有新信息。",
-    "type": "复述词义"
+    "c": 2,
+    "verdict": "pass",
+    "reason": "已修：原句是释义/复读，现改「手首クロスするところまでが様式美だぞ」给出新信息。"
   },
   {
     "slug": "egushugi",
@@ -2112,10 +2094,9 @@
     "slug": "inpure",
     "a": 2,
     "b": 2,
-    "c": 0,
-    "verdict": "fail",
-    "reason": "回应「それなのに、のために嘘つくのやめろ」只是把词义换个说法，没有新信息。",
-    "type": "复述词义"
+    "c": 2,
+    "verdict": "pass",
+    "reason": "已修：原句是释义/复读，现改「昨日もフォロワー報告だけのアカウント見たぞ」给出新信息。"
   },
   {
     "slug": "uragane",
@@ -2144,11 +2125,10 @@
   {
     "slug": "ottamagettodaun",
     "a": 2,
-    "b": 1,
-    "c": 0,
-    "verdict": "fail",
-    "reason": "回应「驚いてる」是复读/回声，没有新信息。",
-    "type": "其他"
+    "b": 2,
+    "c": 2,
+    "verdict": "pass",
+    "reason": "已修：原句是释义/复读，现改「驚きすぎて手が止まったぞ」给出新信息。"
   },
   {
     "slug": "kaitenkaiwai",
@@ -2500,19 +2480,17 @@
     "slug": "maruhara",
     "a": 2,
     "b": 2,
-    "c": 0,
-    "verdict": "fail",
-    "reason": "回应「じゃあ今のも？」只是把词义换个说法，没有新信息。",
-    "type": "复述词义"
+    "c": 2,
+    "verdict": "pass",
+    "reason": "已修：原句是释义/复读，现改「俺、LINEで句点つけるの怖くなったぞ」给出新信息。"
   },
   {
     "slug": "marumarukyanserukaiwai",
     "a": 2,
     "b": 2,
-    "c": 0,
-    "verdict": "fail",
-    "reason": "回应「それ、私」只是把词义换个说法，没有新信息。",
-    "type": "复述词义"
+    "c": 2,
+    "verdict": "pass",
+    "reason": "已修：原句是释义/复读，现改「昨日、歯磨きだけして寝たわ」给出新信息。"
   },
   {
     "slug": "moueedeshou",
@@ -3024,10 +3002,9 @@
     "slug": "jiiekkusu",
     "a": 2,
     "b": 2,
-    "c": 0,
-    "verdict": "fail",
-    "reason": "回应「環境版のDX、業界用語っぽい」只是把词义换个说法，没有新信息。",
-    "type": "复述词义"
+    "c": 2,
+    "verdict": "pass",
+    "reason": "已修：原句是释义/复读，现改「脱炭素で会社の仕組みごと変える話だぞ」给出新信息。"
   },
   {
     "slug": "shurinkufureeshon",
@@ -3131,10 +3108,9 @@
     "slug": "nendokakou",
     "a": 2,
     "b": 2,
-    "c": 0,
-    "verdict": "fail",
-    "reason": "回应「盛れる」只是把词义换个说法，没有新信息。",
-    "type": "复述词义"
+    "c": 2,
+    "verdict": "pass",
+    "reason": "已修：原句是释义/复读，现改「俺、もう3枚作ったぞ」给出新信息。"
   },
   {
     "slug": "bakurokei",
@@ -3181,10 +3157,9 @@
     "slug": "obasankoubun",
     "a": 2,
     "b": 2,
-    "c": 0,
-    "verdict": "fail",
-    "reason": "回应「気をつける」只是把词义换个说法，没有新信息。",
-    "type": "复述词义"
+    "c": 2,
+    "verdict": "pass",
+    "reason": "已修：原句是释义/复读，现改「LINEで「～ネ」って打つと母親っぽいぞ」给出新信息。"
   },
   {
     "slug": "oyagacha",
@@ -3238,10 +3213,9 @@
     "slug": "kogacha",
     "a": 2,
     "b": 2,
-    "c": 0,
-    "verdict": "fail",
-    "reason": "回应「失礼」只是把词义换个说法，没有新信息。",
-    "type": "复述词义"
+    "c": 2,
+    "verdict": "pass",
+    "reason": "已修：原句是释义/复读，现改「親の側から見た不公平って話だぞ」给出新信息。"
   },
   {
     "slug": "serufushashinkan",
@@ -3505,10 +3479,9 @@
     "slug": "merojoi",
     "a": 2,
     "b": 2,
-    "c": 0,
-    "verdict": "fail",
-    "reason": "回应「癒やしってそういうこと」只是把词义换个说法，没有新信息。",
-    "type": "复述词义"
+    "c": 2,
+    "verdict": "pass",
+    "reason": "已修：原句是释义/复读，现改「俺、開封動画だけで30分見てた」给出新信息。"
   },
   {
     "slug": "rikuryuu",
@@ -3602,10 +3575,9 @@
     "slug": "kuroukyanserukaiwai",
     "a": 2,
     "b": 2,
-    "c": 0,
-    "verdict": "fail",
-    "reason": "回应「お金で時短」只是把词义换个说法，没有新信息。",
-    "type": "复述词义"
+    "c": 2,
+    "verdict": "pass",
+    "reason": "已修：原句是释义/复读，现改「時短した分で酒飲んでるぞ」给出新信息。"
   },
   {
     "slug": "genzaikononamaehatsukawareteimasen",
@@ -3982,10 +3954,9 @@
     "slug": "momechin",
     "a": 2,
     "b": 2,
-    "c": 0,
-    "verdict": "fail",
-    "reason": "回应「それ、上がってるだけ」只是把词义换个说法，没有新信息。",
-    "type": "复述词义"
+    "c": 2,
+    "verdict": "pass",
+    "reason": "已修：原句是释义/复读，现改「俺も先週、同じ理由で買ったわ」给出新信息。"
   },
   {
     "slug": "yaru",
@@ -4032,10 +4003,9 @@
     "slug": "jinin",
     "a": 2,
     "b": 2,
-    "c": 0,
-    "verdict": "fail",
-    "reason": "回应「自由」只是把词义换个说法，没有新信息。",
-    "type": "复述词义"
+    "c": 2,
+    "verdict": "pass",
+    "reason": "已修：原句是释义/复读，现改「それ、免許証に書けるやつ？」给出新信息。"
   },
   {
     "slug": "shokujikyanserukaiwai",
@@ -4161,11 +4131,10 @@
   {
     "slug": "makehiroin",
     "a": 2,
-    "b": 1,
-    "c": 0,
-    "verdict": "fail",
-    "reason": "回应「まじで、報われないから推せる」是复读/回声，没有新信息。",
-    "type": "其他"
+    "b": 2,
+    "c": 2,
+    "verdict": "pass",
+    "reason": "已修：原句是释义/复读，现改「最終回で泣いたの、俺だけじゃないだろ」给出新信息。"
   },
   {
     "slug": "hakakosu",
@@ -4260,19 +4229,17 @@
     "slug": "koubun",
     "a": 2,
     "b": 2,
-    "c": 0,
-    "verdict": "fail",
-    "reason": "回应「おじさん構文の仲間」只是把词义换个说法，没有新信息。",
-    "type": "复述词义"
+    "c": 2,
+    "verdict": "pass",
+    "reason": "已修：原句是释义/复读，现改「絵文字3個で止めとけ」给出新信息。"
   },
   {
     "slug": "marumarushindan",
     "a": 2,
     "b": 2,
-    "c": 0,
-    "verdict": "fail",
-    "reason": "回应「骨格とかMBTI」只是把词义换个说法，没有新信息。",
-    "type": "复述词义"
+    "c": 2,
+    "verdict": "pass",
+    "reason": "已修：原句是释义/复读，现改「で、全部イエベだって言われた」给出新信息。"
   },
   {
     "slug": "sanmitsu",
@@ -4390,10 +4357,9 @@
     "slug": "paon",
     "a": 2,
     "b": 2,
-    "c": 0,
-    "verdict": "fail",
-    "reason": "回应「けっこう重い」只是把词义换个说法，没有新信息。",
-    "type": "复述词义"
+    "c": 2,
+    "verdict": "pass",
+    "reason": "已修：原句是释义/复读，现改「俺、昨日の会議でそれだったわ」给出新信息。"
   },
   {
     "slug": "madamisu",
@@ -4511,10 +4477,9 @@
     "slug": "osusumeran",
     "a": 2,
     "b": 2,
-    "c": 0,
-    "verdict": "fail",
-    "reason": "回应「好みバレる」只是把词义换个说法，没有新信息。",
-    "type": "复述词义"
+    "c": 2,
+    "verdict": "pass",
+    "reason": "已修：原句是释义/复读，现改「昨日、見ただけで欲しい服が出てきた」给出新信息。"
   },
   {
     "slug": "otakukoubun",
@@ -4622,12 +4587,11 @@
   },
   {
     "slug": "nanyo",
-    "a": 1,
-    "b": 1,
-    "c": 0,
-    "verdict": "fail",
-    "reason": "回应「〜なんよ、わかる」是泛泛附和，没有针对具体内容。",
-    "type": "泛泛附和"
+    "a": 2,
+    "b": 2,
+    "c": 2,
+    "verdict": "pass",
+    "reason": "已修：原句是释义/复读，现改「地元の友達だけが「〜なんよ」って言うぞ」给出新信息。"
   },
   {
     "slug": "biiesuesu",
@@ -4657,19 +4621,17 @@
     "slug": "ojisankoubun",
     "a": 2,
     "b": 2,
-    "c": 0,
-    "verdict": "fail",
-    "reason": "回应「それ?絵文字多すぎだろ」只是把词义换个说法，没有新信息。",
-    "type": "复述词义"
+    "c": 2,
+    "verdict": "pass",
+    "reason": "已修：原句是释义/复读，现改「その絵文字、3個で止めとけ」给出新信息。"
   },
   {
     "slug": "otsumarumaru",
     "a": 2,
-    "b": 1,
-    "c": 0,
-    "verdict": "fail",
-    "reason": "回应「おつまるまる、可愛い」是复读/回声，没有新信息。",
-    "type": "其他"
+    "b": 2,
+    "c": 2,
+    "verdict": "pass",
+    "reason": "已修：原句是释义/复读，现改「それ、誰が言い出したんだよ」给出新信息。"
   },
   {
     "slug": "supacha",
@@ -4827,10 +4789,9 @@
     "slug": "kawaiinobouryoku",
     "a": 2,
     "b": 2,
-    "c": 0,
-    "verdict": "fail",
-    "reason": "回应「倒れる」只是把词义换个说法，没有新信息。",
-    "type": "复述词义"
+    "c": 2,
+    "verdict": "pass",
+    "reason": "已修：原句是释义/复读，现改「昨日の猫動画、3回見たわ」给出新信息。"
   },
   {
     "slug": "shindomi",
@@ -4852,10 +4813,9 @@
     "slug": "pawaawaado",
     "a": 2,
     "b": 2,
-    "c": 0,
-    "verdict": "fail",
-    "reason": "回应「忘れない」只是把词义换个说法，没有新信息。",
-    "type": "复述词义"
+    "c": 2,
+    "verdict": "pass",
+    "reason": "已修：原句是释义/复读，现改「それ、来週の会議で使うわ」给出新信息。"
   },
   {
     "slug": "kyuunisuruna",

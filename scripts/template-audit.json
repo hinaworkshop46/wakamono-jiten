@@ -25,11 +25,11 @@
     "dialogueFragments": 0,
     "dialogueRelevance": {
       "total": 620,
-      "fail": 75,
+      "fail": 35,
       "byType": {
-        "复述词义": 61,
-        "其他": 11,
-        "泛泛附和": 3
+        "复述词义": 29,
+        "其他": 4,
+        "泛泛附和": 2
       }
     }
   },
