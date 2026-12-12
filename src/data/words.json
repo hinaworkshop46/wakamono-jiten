@@ -35329,7 +35329,19 @@
     "tags": [
       "人間関係"
     ],
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "昨夜、バイクの音がうるさかった",
+        "zh": "昨晚摩托车声音吵死了。"
+      },
+      {
+        "from": "me",
+        "ja": "ゾクでも走ってたんじゃない",
+        "zh": "八成是暴走族在飙车。"
+      }
+    ]
   },
   {
     "slug": "takenokozoku",
@@ -35427,7 +35439,19 @@
       "hikarimono"
     ],
     "tags": [],
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "店員さんにタメ口きいてたの、うちの弟",
+        "zh": "对店员用平辈口气说话的，是我弟。"
+      },
+      {
+        "from": "me",
+        "ja": "中坊でそれ、親の顔が見たい",
+        "zh": "初中生就这态度，真想看看他爸妈什么样。"
+      }
+    ]
   },
   {
     "slug": "bakkureru",
@@ -35652,7 +35676,19 @@
     "tags": [
       "人間関係"
     ],
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "正月から食べてばかり",
+        "zh": "从过年就一直吃个不停。"
+      },
+      {
+        "from": "me",
+        "ja": "このままだとブタるぞ",
+        "zh": "再这样下去要胖成猪了。"
+      }
+    ]
   },
   {
     "slug": "burikko",
@@ -35702,7 +35738,24 @@
     "tags": [
       "人間関係"
     ],
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "彼氏の前でだけ声のトーン変わるのやめて",
+        "zh": "别只在男朋友面前变声线行吗。"
+      },
+      {
+        "from": "me",
+        "ja": "ぶりっ子って言いたいの？",
+        "zh": "你是想说我在装可爱？"
+      },
+      {
+        "from": "other",
+        "ja": "自覚あるならいいけど",
+        "zh": "你自己有数就行。"
+      }
+    ]
   },
   {
     "slug": "maji",
@@ -36147,7 +36200,24 @@
       "dakkochan"
     ],
     "tags": [],
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "あの二人、また揉めてる",
+        "zh": "那俩又吵起来了。"
+      },
+      {
+        "from": "me",
+        "ja": "タイマンでも張るつもり？",
+        "zh": "还想单挑不成？"
+      },
+      {
+        "from": "other",
+        "ja": "止めるの面倒くさい",
+        "zh": "去劝架太麻烦了。"
+      }
+    ]
   },
   {
     "slug": "dachikou",
@@ -36198,7 +36268,24 @@
       "人間関係"
     ],
     "added_in": "wave3",
-    "pos_sub": "略語"
+    "pos_sub": "略語",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "昔のダチ公に駅で会った",
+        "zh": "在车站碰到以前的哥们了。"
+      },
+      {
+        "from": "me",
+        "ja": "まだ生きてたのか、あいつ",
+        "zh": "那家伙居然还活着。"
+      },
+      {
+        "from": "other",
+        "ja": "元気そうだったよ",
+        "zh": "看着挺精神的。"
+      }
+    ]
   },
   {
     "slug": "ncha",
@@ -36978,7 +37065,24 @@
       "感情"
     ],
     "added_in": "wave3",
-    "pos_sub": "略語"
+    "pos_sub": "略語",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "そのネイル、派手すぎない？",
+        "zh": "那美甲是不是太夸张了？"
+      },
+      {
+        "from": "me",
+        "ja": "ケバいって言いたいんでしょ",
+        "zh": "你就是想说俗气吧。"
+      },
+      {
+        "from": "other",
+        "ja": "否定はしない",
+        "zh": "我不否认。"
+      }
+    ]
   },
   {
     "slug": "dasasa",
@@ -37094,7 +37198,24 @@
     ],
     "tags": [],
     "added_in": "wave3",
-    "nuance_batch_32": "2026-12-13"
+    "nuance_batch_32": "2026-12-13",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "落ち込んでるのに次の日には笑ってる",
+        "zh": "明明很低落，第二天就又在笑。"
+      },
+      {
+        "from": "me",
+        "ja": "ネアカすぎて損してる気がする",
+        "zh": "太乐天了我都觉得自己吃亏。"
+      },
+      {
+        "from": "other",
+        "ja": "その切り替え、羨ましいよ",
+        "zh": "那种切换能力，真羡慕。"
+      }
+    ]
   },
   {
     "slug": "nekura",
@@ -37142,7 +37263,24 @@
       "ippanpiipuru"
     ],
     "tags": [],
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "なんか暗い顔してるけど",
+        "zh": "你脸色怎么这么阴沉。"
+      },
+      {
+        "from": "me",
+        "ja": "ネクラだから放っといて",
+        "zh": "我天生阴暗，别管我。"
+      },
+      {
+        "from": "other",
+        "ja": "いや、心配くらいさせて",
+        "zh": "不行，至少让我担心一下。"
+      }
+    ]
   },
   {
     "slug": "hokoten",
@@ -38048,7 +38186,19 @@
     "tags": [
       "感情"
     ],
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "今月、財布がもう空",
+        "zh": "这个月钱包已经空了。"
+      },
+      {
+        "from": "me",
+        "ja": "もうビンバーじゃん",
+        "zh": "都穷出新高度了。"
+      }
+    ]
   },
   {
     "slug": "fajii",
@@ -39115,7 +39265,19 @@
     "tags": [
       "人間関係"
     ],
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "結婚式、どこで挙げるの？",
+        "zh": "婚礼在哪里办？"
+      },
+      {
+        "from": "me",
+        "ja": "ハデ婚はやめておく",
+        "zh": "大操大办那种就算了。"
+      }
+    ]
   },
   {
     "slug": "haburu",
@@ -39297,7 +39459,19 @@
     "tags": [
       "ギャル語"
     ],
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "妹が髪を金に染めた",
+        "zh": "妹妹把头发染成金色了。"
+      },
+      {
+        "from": "me",
+        "ja": "マゴギャルに目覚めたの？",
+        "zh": "她觉醒成初中辣妹了？"
+      }
+    ]
   },
   {
     "slug": "risuhara",
@@ -39710,7 +39884,19 @@
       "yanegu"
     ],
     "tags": [],
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "眉毛剃りすぎじゃない？",
+        "zh": "眉毛是不是剃太狠了？"
+      },
+      {
+        "from": "me",
+        "ja": "麻呂すぎて笑う",
+        "zh": "太公家眉了，笑死。"
+      }
+    ]
   },
   {
     "slug": "merutomo",
@@ -40951,7 +41137,24 @@
     "tags": [
       "相づち"
     ],
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "この前の合コン、どうだった？",
+        "zh": "上次那个联谊怎么样？"
+      },
+      {
+        "from": "me",
+        "ja": "つーか、あれ合コンじゃない",
+        "zh": "话说回来，那根本不算联谊。"
+      },
+      {
+        "from": "other",
+        "ja": "じゃあ何だったの",
+        "zh": "那算什么？"
+      }
+    ]
   },
   {
     "slug": "depachika",
@@ -41857,7 +42060,19 @@
       "regee-2"
     ],
     "tags": [],
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "携帯の充電切れた",
+        "zh": "手机没电了。"
+      },
+      {
+        "from": "me",
+        "ja": "イエデンからかけ直して",
+        "zh": "用家里座机打回来吧。"
+      }
+    ]
   },
   {
     "slug": "gachinko",
@@ -42131,7 +42346,19 @@
       "感情"
     ],
     "added_in": "wave3",
-    "nuance_batch_32": "2026-12-13"
+    "nuance_batch_32": "2026-12-13",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "昨日の飲み会、覚えてる？",
+        "zh": "昨天的酒局你还记得吗？"
+      },
+      {
+        "from": "me",
+        "ja": "はっちゃけすぎて記憶ない",
+        "zh": "玩太疯了，完全不记得。"
+      }
+    ]
   },
   {
     "slug": "haniwasutairu",
@@ -42231,7 +42458,24 @@
     "tags": [
       "ギャル語"
     ],
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "今度のライブ、遠征するの？",
+        "zh": "下次的 live 你要远征吗？"
+      },
+      {
+        "from": "me",
+        "ja": "バンギャ歴10年、当然でしょ",
+        "zh": "我可是十年老粉，当然去。"
+      },
+      {
+        "from": "other",
+        "ja": "その情熱、他に回してほしい",
+        "zh": "这股热情能不能用到别处。"
+      }
+    ]
   },
   {
     "slug": "butabako",
@@ -42279,7 +42523,24 @@
       "busamen"
     ],
     "tags": [],
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "あの先輩、補導されたらしいよ",
+        "zh": "听说那个前辈被警察辅导了。"
+      },
+      {
+        "from": "me",
+        "ja": "まさかブタ箱行き？",
+        "zh": "不至于进局子吧？"
+      },
+      {
+        "from": "other",
+        "ja": "一晩で済んだって",
+        "zh": "据说关了一晚就放了。"
+      }
+    ]
   },
   {
     "slug": "purichou",
@@ -42452,7 +42713,24 @@
       "fushigichan"
     ],
     "tags": [],
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "告白すらできないの？",
+        "zh": "连告白都不敢？"
+      },
+      {
+        "from": "me",
+        "ja": "ヘタレで悪かったな",
+        "zh": "对不起啊我就是怂。"
+      },
+      {
+        "from": "other",
+        "ja": "いや、そこは謝るとこじゃない",
+        "zh": "不是，这不是该道歉的地方。"
+      }
+    ]
   },
   {
     "slug": "maiuu",
@@ -42853,7 +43131,24 @@
       "人間関係"
     ],
     "added_in": "wave3",
-    "era_basis": "天然と略した形では1990年代末辺りから使われるようになり、同時に仲間内など一般の身近な人を対象にしても使われるようになる http://zokugo-dict.com/19te/tennen.htm"
+    "era_basis": "天然と略した形では1990年代末辺りから使われるようになり、同時に仲間内など一般の身近な人を対象にしても使われるようになる http://zokugo-dict.com/19te/tennen.htm",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "駅で反対方向の電車に乗ってた",
+        "zh": "在车站坐上了反方向的车。"
+      },
+      {
+        "from": "me",
+        "ja": "天然ボケもここまで来ると才能",
+        "zh": "天然呆到这份上也算天赋了。"
+      },
+      {
+        "from": "other",
+        "ja": "それ、褒め言葉？",
+        "zh": "你这是在夸我？"
+      }
+    ]
   },
   {
     "slug": "dokuhara",
@@ -43882,7 +44177,19 @@
     "tags": [
       "SNS"
     ],
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "元カレから電話が止まらない",
+        "zh": "前男友电话打个不停。"
+      },
+      {
+        "from": "me",
+        "ja": "チャッキョすれば？",
+        "zh": "拒接不就行了？"
+      }
+    ]
   },
   {
     "slug": "dekoden",
@@ -44056,7 +44363,19 @@
     "tags": [
       "人間関係"
     ],
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "息子さん、今何してるの？",
+        "zh": "你儿子现在在做什么？"
+      },
+      {
+        "from": "me",
+        "ja": "ニートやってます、堂々と",
+        "zh": "在家啃老，还挺理直气壮。"
+      }
+    ]
   },
   {
     "slug": "pakeshi",
@@ -48915,7 +49234,24 @@
       "maccho"
     ],
     "tags": [],
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "後輩に飯おごってもらった",
+        "zh": "让后辈请我吃饭了。"
+      },
+      {
+        "from": "me",
+        "ja": "それカモる側じゃん、最低",
+        "zh": "那你是占便宜那一方啊，太差劲了。"
+      },
+      {
+        "from": "other",
+        "ja": "向こうがいいって言ったんだよ",
+        "zh": "是人家自己说可以的。"
+      }
+    ]
   },
   {
     "slug": "karakon",
@@ -118879,7 +119215,24 @@
     ],
     "added_in": "wave7",
     "scope": "slang",
-    "nuance_batch_26": "2026-12-13"
+    "nuance_batch_26": "2026-12-13",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "ゲームで知り合った人と付き合ってる",
+        "zh": "我在和游戏里认识的人交往。"
+      },
+      {
+        "from": "me",
+        "ja": "ハンカレってやつ？",
+        "zh": "就是网游男友那种？"
+      },
+      {
+        "from": "other",
+        "ja": "そう、でも会ったことない",
+        "zh": "对，但还没见过面。"
+      }
+    ]
   },
   {
     "slug": "bimi",
@@ -122038,7 +122391,24 @@
     "tags": [],
     "added_in": "wave7",
     "scope": "slang",
-    "nuance_batch_28": "2026-12-13"
+    "nuance_batch_28": "2026-12-13",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "最近、オーガニックに目覚めた",
+        "zh": "最近迷上有机食品了。"
+      },
+      {
+        "from": "me",
+        "ja": "ロハスな生活、続くの？",
+        "zh": "这种乐活生活你能坚持？"
+      },
+      {
+        "from": "other",
+        "ja": "三日で終わる自信ある",
+        "zh": "我有三天就放弃的自信。"
+      }
+    ]
   },
   {
     "slug": "azasu",
@@ -122857,7 +123227,24 @@
     "added_in": "wave7",
     "pos_sub": "略語",
     "scope": "slang",
-    "nuance_batch_28": "2026-12-13"
+    "nuance_batch_28": "2026-12-13",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "キャンプで飯盒使った？",
+        "zh": "露营用饭盒煮饭了吗？"
+      },
+      {
+        "from": "me",
+        "ja": "サバメシやってみた",
+        "zh": "试了下生存炊饭。"
+      },
+      {
+        "from": "other",
+        "ja": "意外とうまく炊けた？",
+        "zh": "意外地煮得不错？"
+      }
+    ]
   },
   {
     "slug": "samuraiburuu",
@@ -130008,7 +130395,19 @@
     "tags": [],
     "added_in": "wave8",
     "scope": "slang",
-    "nuance_batch_28": "2026-12-13"
+    "nuance_batch_28": "2026-12-13",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "結婚式、自分たちで企画するんだ",
+        "zh": "婚礼打算自己策划。"
+      },
+      {
+        "from": "me",
+        "ja": "オリ婚ってやつ？ 大変そう",
+        "zh": "就是原创婚礼那种？听着就累。"
+      }
+    ]
   },
   {
     "slug": "oriden",
@@ -132737,7 +133136,19 @@
     "tags": [],
     "added_in": "wave8",
     "scope": "slang",
-    "nuance_batch_26": "2026-12-13"
+    "nuance_batch_26": "2026-12-13",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "あの人、ずっと髪気にしてる",
+        "zh": "那个人一直在意自己的头发。"
+      },
+      {
+        "from": "me",
+        "ja": "自過剰すぎて痛い",
+        "zh": "自我意识过剩过头了，有点难看。"
+      }
+    ]
   },
   {
     "slug": "shikattingu",
@@ -134278,7 +134689,24 @@
     "tags": [],
     "added_in": "wave8",
     "scope": "slang",
-    "nuance_batch_24": "2026-12-13"
+    "nuance_batch_24": "2026-12-13",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "チャットで知り合った彼、どうなった？",
+        "zh": "聊天认识的那个他，后来呢？"
+      },
+      {
+        "from": "me",
+        "ja": "チャカレのまま、まだ会ってない",
+        "zh": "还是网恋男友，一直没见。"
+      },
+      {
+        "from": "other",
+        "ja": "それ恋愛って言うの？",
+        "zh": "那也算恋爱？"
+      }
+    ]
   },
   {
     "slug": "chatto",
@@ -134846,7 +135274,24 @@
     "tags": [],
     "added_in": "wave8",
     "scope": "slang",
-    "nuance_batch_25": "2026-12-13"
+    "nuance_batch_25": "2026-12-13",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "あの人、ずっと独り言言ってる",
+        "zh": "那个人一直在自言自语。"
+      },
+      {
+        "from": "me",
+        "ja": "電波系ってやつ？",
+        "zh": "就是所谓电波系？"
+      },
+      {
+        "from": "other",
+        "ja": "近づかない方がいいよ",
+        "zh": "最好别靠近。"
+      }
+    ]
   },
   {
     "slug": "tenparu",
@@ -135010,7 +135455,19 @@
     ],
     "added_in": "wave8",
     "scope": "slang",
-    "nuance_batch_25": "2026-12-13"
+    "nuance_batch_25": "2026-12-13",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "信号無視して舌打ちされた",
+        "zh": "有人闯红灯还冲我咂嘴。"
+      },
+      {
+        "from": "me",
+        "ja": "DQNかよ、近づくな",
+        "zh": "什么素质啊，离远点。"
+      }
+    ]
   },
   {
     "slug": "totsuru",
@@ -137168,7 +137625,19 @@
     "added_in": "wave8",
     "scope": "slang",
     "pos_sub": "略語",
-    "nuance_batch_27": "2026-12-13"
+    "nuance_batch_27": "2026-12-13",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "終電逃した",
+        "zh": "没赶上末班车。"
+      },
+      {
+        "from": "me",
+        "ja": "マン喫で朝までいたら？",
+        "zh": "在漫画咖啡店待到期早呗。"
+      }
+    ]
   },
   {
     "slug": "mikkii",
@@ -137683,7 +138152,24 @@
     "tags": [],
     "added_in": "wave8",
     "scope": "slang",
-    "nuance_batch_29": "2026-12-13"
+    "nuance_batch_29": "2026-12-13",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "ベランダで煙草吸ってたの誰？",
+        "zh": "在阳台抽烟的是谁？"
+      },
+      {
+        "from": "me",
+        "ja": "ヤニるなら外にして",
+        "zh": "要抽去外面抽。"
+      },
+      {
+        "from": "other",
+        "ja": "換気したから平気だって",
+        "zh": "他说通过风了没事。"
+      }
+    ]
   },
   {
     "slug": "yafuru",
@@ -138139,7 +138625,19 @@
     "tags": [],
     "added_in": "wave8",
     "scope": "slang",
-    "nuance_batch_28": "2026-12-13"
+    "nuance_batch_28": "2026-12-13",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "金曜、飲み会あるって聞いた？",
+        "zh": "听说周五有酒局？"
+      },
+      {
+        "from": "me",
+        "ja": "またラチるつもり？",
+        "zh": "又打算硬拉我去？"
+      }
+    ]
   },
   {
     "slug": "rabukasa",
@@ -138189,7 +138687,19 @@
     "tags": [],
     "added_in": "wave8",
     "scope": "slang",
-    "nuance_batch_28": "2026-12-13"
+    "nuance_batch_28": "2026-12-13",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "雨なのに二人で一本の傘",
+        "zh": "下雨天两个人却撑一把伞。"
+      },
+      {
+        "from": "me",
+        "ja": "ラブ傘じゃん、暑苦しい",
+        "zh": "情侣伞嘛，腻得慌。"
+      }
+    ]
   },
   {
     "slug": "rabumeeru",
@@ -138244,7 +138754,24 @@
     ],
     "added_in": "wave8",
     "scope": "slang",
-    "nuance_batch_28": "2026-12-13"
+    "nuance_batch_28": "2026-12-13",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "昔の携帯、まだ残してある",
+        "zh": "以前的手机我还留着。"
+      },
+      {
+        "from": "me",
+        "ja": "ラブメール読み返してるの？",
+        "zh": "还在翻看当年的情书短信？"
+      },
+      {
+        "from": "other",
+        "ja": "黒歴史として保管してる",
+        "zh": "是当黑历史封存的。"
+      }
+    ]
   },
   {
     "slug": "rafuransu",
@@ -138344,7 +138871,19 @@
     "tags": [],
     "added_in": "wave8",
     "scope": "slang",
-    "nuance_batch_28": "2026-12-13"
+    "nuance_batch_28": "2026-12-13",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "ネットの彼氏、もう会った？",
+        "zh": "网上的男朋友，见过了吗？"
+      },
+      {
+        "from": "me",
+        "ja": "リアカレになったよ、先月",
+        "zh": "上个月转正成现实男友了。"
+      }
+    ]
   },
   {
     "slug": "riatomo",
@@ -151659,7 +152198,19 @@
     "tags": [],
     "added_in": "wave9",
     "scope": "slang",
-    "nuance_batch_28": "2026-12-13"
+    "nuance_batch_28": "2026-12-13",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "友達が離婚の準備始めた",
+        "zh": "朋友开始准备离婚了。"
+      },
+      {
+        "from": "me",
+        "ja": "離活か、行動が早いね",
+        "zh": "都开始离活了啊，动作真快。"
+      }
+    ]
   },
   {
     "slug": "rikiishi",
@@ -157822,7 +158373,24 @@
     ],
     "tags": [],
     "added_in": "wave10b",
-    "nuance_batch_30": "2026-12-13"
+    "nuance_batch_30": "2026-12-13",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "駅前で声かけられちゃって",
+        "zh": "在车站前被人搭讪了。"
+      },
+      {
+        "from": "me",
+        "ja": "ナンパされるなんて、モテるね",
+        "zh": "还能被搭讪，挺受欢迎嘛。"
+      },
+      {
+        "from": "other",
+        "ja": "断るのに疲れた",
+        "zh": "拒绝得我都累了。"
+      }
+    ]
   },
   {
     "slug": "nanpaotoko",
@@ -160705,7 +161273,24 @@
     "added_in": "wave10b",
     "scope": "slang",
     "pos_sub": "略語",
-    "nuance_batch_30": "2026-12-13"
+    "nuance_batch_30": "2026-12-13",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "別れたって言ってたのに",
+        "zh": "你不是说分手了吗。"
+      },
+      {
+        "from": "me",
+        "ja": "元サヤに戻ったの、知らなかった？",
+        "zh": "复合了，你不知道？"
+      },
+      {
+        "from": "other",
+        "ja": "報告くらいしてよ",
+        "zh": "至少跟我说一声啊。"
+      }
+    ]
   },
   {
     "slug": "motobura",
