@@ -441,6 +441,15 @@ data.forEach((entry, index) => {
       let mentioned = false;
       const placeholder = entry.word.includes('〇〇');
       const parts = placeholder ? entry.word.split('〇〇').filter((part) => part.length >= 2) : [];
+      // 「・」で並列した表記（例: ブリッコ・ぶりっ子）は、会話文にどれか 1 つの
+      // 変体（2 文字以上）が出ていれば目標語として認める。比較前に trim する。
+      // 1 文字変体まで許すと「族」等が普通の会話に紛れて誤通過するため、〇〇 の
+      // parts と同じく 2 文字以上に限定する。該当が無ければ完全一致に回落する。
+      const variants =
+        !placeholder && entry.word.includes('・')
+          ? entry.word.split('・').map((part) => part.trim()).filter((part) => part.length >= 2)
+          : [];
+      const targets = placeholder ? parts : variants.length > 0 ? variants : [entry.word];
       entry.dialogue.forEach((turn, i) => {
         if (!turn || typeof turn !== 'object') {
           fail(`${at}: dialogue[${i}] がオブジェクトではありません`);
@@ -460,12 +469,10 @@ data.forEach((entry, index) => {
         if (typeof turn.zh !== 'string' || turn.zh.trim() === '') {
           fail(`${at}: dialogue[${i}].zh が空です`);
         }
-        if (typeof turn.ja === 'string' && placeholder) {
-          if (turn.ja.includes('〇〇')) {
-            fail(`${at}: dialogue[${i}].ja に「〇〇」が残っています`);
-          }
-          if (parts.some((part) => turn.ja.includes(part))) mentioned = true;
-        } else if (typeof turn.ja === 'string' && entry.word && turn.ja.includes(entry.word)) {
+        if (typeof turn.ja === 'string' && placeholder && turn.ja.includes('〇〇')) {
+          fail(`${at}: dialogue[${i}].ja に「〇〇」が残っています`);
+        }
+        if (typeof turn.ja === 'string' && targets.some((target) => target !== '' && turn.ja.includes(target))) {
           mentioned = true;
         }
       });
