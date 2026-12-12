@@ -38407,7 +38407,24 @@
     ],
     "tags": [],
     "added_in": "wave3",
-    "pos_sub": "略語"
+    "pos_sub": "略語",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "大学の同級生、26で役員になったって",
+        "zh": "大学同学26岁就当董事了。"
+      },
+      {
+        "from": "me",
+        "ja": "ヤンエグかよ、眩しすぎる",
+        "zh": "青年精英啊，闪瞎我了。"
+      },
+      {
+        "from": "other",
+        "ja": "当の本人は寝不足で死んでた",
+        "zh": "本人倒是缺觉缺得快死了。"
+      }
+    ]
   },
   {
     "slug": "ranchinanmin",
@@ -39867,7 +39884,24 @@
       "otakara"
     ],
     "tags": [],
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "隣の席の人がずっとモバリーマンしてる",
+        "zh": "旁边的人一直在车上办公。"
+      },
+      {
+        "from": "me",
+        "ja": "電車で仕事、捗るのかな",
+        "zh": "在电车上工作真的有效率吗？"
+      },
+      {
+        "from": "other",
+        "ja": "降りる駅で慌てて閉じてた",
+        "zh": "到站时慌慌张张合上了电脑。"
+      }
+    ]
   },
   {
     "slug": "yayoigao",
@@ -39915,7 +39949,19 @@
       "itameshi"
     ],
     "tags": [],
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "新しいメイク、なんか顔が濃くなった？",
+        "zh": "新妆容是不是显得脸变浓了？"
+      },
+      {
+        "from": "me",
+        "ja": "弥生顔目指してるのに",
+        "zh": "我明明想走淡颜路线的。"
+      }
+    ]
   },
   {
     "slug": "rankon",
@@ -40274,7 +40320,24 @@
       "外見"
     ],
     "added_in": "wave3",
-    "pos_sub": "略語"
+    "pos_sub": "略語",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "駅前にメガコンできるらしいよ",
+        "zh": "听说车站前要开大型影院了。"
+      },
+      {
+        "from": "me",
+        "ja": "全然行かない映画館が増えるだけ",
+        "zh": "不过是多一家我不会去的电影院。"
+      },
+      {
+        "from": "other",
+        "ja": "ポイント貯まるなら行く",
+        "zh": "能攒积分我就去。"
+      }
+    ]
   },
   {
     "slug": "yarikon",
@@ -41004,7 +41067,24 @@
       "biniru"
     ],
     "tags": [],
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "今日、自炊する気ゼロ",
+        "zh": "今天完全不想做饭。"
+      },
+      {
+        "from": "me",
+        "ja": "デリバる？ピザにする？",
+        "zh": "叫外卖？吃披萨？"
+      },
+      {
+        "from": "other",
+        "ja": "もう3日連続だよ",
+        "zh": "已经连吃三天了。"
+      }
+    ]
   },
   {
     "slug": "nichan",
@@ -43120,7 +43200,24 @@
     "tags": [
       "人間関係"
     ],
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "昨日、2時間待ったんだけど",
+        "zh": "昨天我等了你两个小时。"
+      },
+      {
+        "from": "me",
+        "ja": "ブチるつもりじゃなかった、寝落ちした",
+        "zh": "我不是故意放你鸽子，是睡过去了。"
+      },
+      {
+        "from": "other",
+        "ja": "言い訳が一番腹立つ",
+        "zh": "你这解释最气人。"
+      }
+    ]
   },
   {
     "slug": "reiyaa",
@@ -43897,7 +43994,19 @@
     ],
     "tags": [],
     "added_in": "wave3",
-    "nuance_batch_32": "2026-12-13"
+    "nuance_batch_32": "2026-12-13",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "そのスマホケース、すごいキラキラ",
+        "zh": "你手机壳好闪。"
+      },
+      {
+        "from": "me",
+        "ja": "自分でデコるの好きなんだ",
+        "zh": "我喜欢自己贴钻装饰。"
+      }
+    ]
   },
   {
     "slug": "niito",
@@ -45022,7 +45131,24 @@
       "semigeinin"
     ],
     "tags": [],
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "あの人、働いてないのにいい暮らししてる",
+        "zh": "那人不上班却过得挺滋润。"
+      },
+      {
+        "from": "me",
+        "ja": "セレブニートの見本じゃん",
+        "zh": "这不就是富贵尼特的样板吗。"
+      },
+      {
+        "from": "other",
+        "ja": "本人は投資で食ってるって言ってた",
+        "zh": "他说是靠投资吃饭。"
+      }
+    ]
   },
   {
     "slug": "mononofu",
@@ -45260,7 +45386,24 @@
       "SNS"
     ],
     "added_in": "wave3",
-    "nuance_batch_32": "2026-12-13"
+    "nuance_batch_32": "2026-12-13",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "就活、もう始めた？",
+        "zh": "求职开始了吗？"
+      },
+      {
+        "from": "me",
+        "ja": "ソー活ばかりで疲れた",
+        "zh": "光在社交网络上折腾，累死了。"
+      },
+      {
+        "from": "other",
+        "ja": "手当たり次第にDM送るのやめなよ",
+        "zh": "别逮着谁都私信啊。"
+      }
+    ]
   },
   {
     "slug": "soragaaru",
@@ -45309,7 +45452,24 @@
     ],
     "tags": [],
     "added_in": "wave3",
-    "nuance_batch_32": "2026-12-13"
+    "nuance_batch_32": "2026-12-13",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "週末、プラネタリウム行かない？",
+        "zh": "周末去天文馆吗？"
+      },
+      {
+        "from": "me",
+        "ja": "宙ガールって呼ばれそう",
+        "zh": "感觉要被叫宇宙女孩了。"
+      },
+      {
+        "from": "other",
+        "ja": "呼ばれる前に予約した",
+        "zh": "趁被叫之前我已经预约好了。"
+      }
+    ]
   },
   {
     "slug": "nashikon",
@@ -46891,7 +47051,19 @@
       "serebuniito"
     ],
     "tags": [],
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "最近、朝7時に出社してる",
+        "zh": "最近早上七点就到公司。"
+      },
+      {
+        "from": "me",
+        "ja": "ゆう活でもしてるの？",
+        "zh": "你这是在搞傍晚活跃？"
+      }
+    ]
   },
   {
     "slug": "amoore",
@@ -48611,7 +48783,24 @@
       "sonomonozubari"
     ],
     "tags": [],
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "駅でカニ族に遭遇した",
+        "zh": "在车站碰见螃蟹族了。"
+      },
+      {
+        "from": "me",
+        "ja": "まだいるんだ、横歩きの人",
+        "zh": "还有这种人啊，横着走的。"
+      },
+      {
+        "from": "other",
+        "ja": "リュックが扉に挟まってた",
+        "zh": "背包卡在车门里了。"
+      }
+    ]
   },
   {
     "slug": "kapoo",
@@ -48661,7 +48850,24 @@
     "tags": [
       "人間関係"
     ],
-    "added_in": "wave3"
+    "added_in": "wave3",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "最近、あの二人よく一緒にいるね",
+        "zh": "最近那俩人总在一块儿。"
+      },
+      {
+        "from": "me",
+        "ja": "カポーなの？初耳",
+        "zh": "情侣？头回听说。"
+      },
+      {
+        "from": "other",
+        "ja": "手つないで歩いてたよ",
+        "zh": "看见他俩牵手走了。"
+      }
+    ]
   },
   {
     "slug": "kamoru",
@@ -121882,7 +122088,19 @@
     "tags": [],
     "added_in": "wave7",
     "scope": "slang",
-    "nuance_batch_32": "2026-12-13"
+    "nuance_batch_32": "2026-12-13",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "傘、明日返すね",
+        "zh": "伞明天还你。"
+      },
+      {
+        "from": "me",
+        "ja": "アザス、助かった",
+        "zh": "谢啦，帮大忙了。"
+      }
+    ]
   },
   {
     "slug": "uubaasekusharu",
@@ -124529,7 +124747,24 @@
     "tags": [],
     "added_in": "wave7",
     "scope": "slang",
-    "nuance_batch_24": "2026-12-13"
+    "nuance_batch_24": "2026-12-13",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "今からビニるけど何かいる？",
+        "zh": "我现在去趟便利店，要带什么吗？"
+      },
+      {
+        "from": "me",
+        "ja": "アイス買ってきて",
+        "zh": "帮我买个冰淇淋。"
+      },
+      {
+        "from": "other",
+        "ja": "財布に500円しかない",
+        "zh": "钱包里只有五百日元。"
+      }
+    ]
   },
   {
     "slug": "himonoonna",
@@ -128820,7 +129055,19 @@
     "added_in": "wave8",
     "scope": "slang",
     "pos_sub": "略語",
-    "nuance_batch_24": "2026-12-13"
+    "nuance_batch_24": "2026-12-13",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "面接で自分の強み、どう伝える？",
+        "zh": "面试时怎么讲自己的优势？"
+      },
+      {
+        "from": "me",
+        "ja": "とりあえず笑顔でアピるしかない",
+        "zh": "反正只能笑着自我推销了。"
+      }
+    ]
   },
   {
     "slug": "iomifu",
@@ -130182,7 +130429,19 @@
     "tags": [],
     "added_in": "wave8",
     "scope": "slang",
-    "nuance_batch_26": "2026-12-13"
+    "nuance_batch_26": "2026-12-13",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "配信で名前めっちゃ噛んだ",
+        "zh": "直播时把名字念得磕磕巴巴。"
+      },
+      {
+        "from": "me",
+        "ja": "カミカミで草",
+        "zh": "咬舌咬得笑死。"
+      }
+    ]
   },
   {
     "slug": "kameko",
@@ -130860,7 +131119,24 @@
     "tags": [],
     "added_in": "wave8",
     "scope": "slang",
-    "nuance_batch_26": "2026-12-13"
+    "nuance_batch_26": "2026-12-13",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "この前、元カノに会った",
+        "zh": "前几天碰见前女友了。"
+      },
+      {
+        "from": "me",
+        "ja": "きまい空気になった？",
+        "zh": "气氛很尴尬吧？"
+      },
+      {
+        "from": "other",
+        "ja": "目逸らして逃げた",
+        "zh": "我移开眼就溜了。"
+      }
+    ]
   },
   {
     "slug": "kimutako",
@@ -131010,7 +131286,24 @@
     "tags": [],
     "added_in": "wave8",
     "scope": "slang",
-    "nuance_batch_25": "2026-12-13"
+    "nuance_batch_25": "2026-12-13",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "海行ったら顔がすごいことになった",
+        "zh": "去了趟海边，脸变成这样了。"
+      },
+      {
+        "from": "me",
+        "ja": "逆パンダじゃん、目だけ白い",
+        "zh": "这不是反熊猫吗，就眼睛白。"
+      },
+      {
+        "from": "other",
+        "ja": "サングラス外すの忘れてた",
+        "zh": "忘了摘墨镜。"
+      }
+    ]
   },
   {
     "slug": "kyangyaru",
@@ -131378,7 +131671,24 @@
     "added_in": "wave8",
     "scope": "slang",
     "era_basis": "ちなみにナンパ族は1980年代末、クルクル族は1990年代に入ってから普及 http://zokugo-dict.com/08ku/kurukuruzoku.htm",
-    "nuance_batch_31": "2026-12-13"
+    "nuance_batch_31": "2026-12-13",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "駅前ぐるぐるしてる車、うざくない？",
+        "zh": "车站前转来转去那车不烦吗？"
+      },
+      {
+        "from": "me",
+        "ja": "クルクル族まだいるんだ",
+        "zh": "竟然还有这种转悠搭讪的人。"
+      },
+      {
+        "from": "other",
+        "ja": "ナンパ待ちらしいよ",
+        "zh": "听说是在等搭讪。"
+      }
+    ]
   },
   {
     "slug": "kurubushi",
@@ -131705,7 +132015,24 @@
     "added_in": "wave8",
     "scope": "slang",
     "era_basis": "コギャル語とは1990年代後半にコギャルの間で使われた独特の言葉のこと http://zokugo-dict.com/10ko/kogal_go.htm",
-    "nuance_batch_32": "2026-12-13"
+    "nuance_batch_32": "2026-12-13",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "職場の子が「チョベリバ」って言ってた",
+        "zh": "公司的小孩说了句“超糟糕”。"
+      },
+      {
+        "from": "me",
+        "ja": "今どきコギャル語かよ",
+        "zh": "现在还能听到辣妹语啊。"
+      },
+      {
+        "from": "other",
+        "ja": "本人は本気で使ってたらしい",
+        "zh": "据说她是认真在用的。"
+      }
+    ]
   },
   {
     "slug": "kokui",
@@ -131856,7 +132183,19 @@
     "tags": [],
     "added_in": "wave8",
     "scope": "slang",
-    "nuance_batch_25": "2026-12-13"
+    "nuance_batch_25": "2026-12-13",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "今日、定時で帰れる？",
+        "zh": "今天能准时下班吗？"
+      },
+      {
+        "from": "me",
+        "ja": "5時ダッシュで帰るよ",
+        "zh": "我五点一到就冲。"
+      }
+    ]
   },
   {
     "slug": "kosupa",
@@ -133547,7 +133886,24 @@
     ],
     "added_in": "wave8",
     "scope": "slang",
-    "nuance_batch_25": "2026-12-13"
+    "nuance_batch_25": "2026-12-13",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "資料、部長にダメ出しされた",
+        "zh": "资料被部长挑毛病了。"
+      },
+      {
+        "from": "me",
+        "ja": "どこ直せって言われた？",
+        "zh": "说让改哪里？"
+      },
+      {
+        "from": "other",
+        "ja": "全部だって",
+        "zh": "说全部。"
+      }
+    ]
   },
   {
     "slug": "damemoto",
@@ -134228,7 +134584,19 @@
     "tags": [],
     "added_in": "wave8",
     "scope": "slang",
-    "nuance_batch_25": "2026-12-13"
+    "nuance_batch_25": "2026-12-13",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "この書類、今日中に欲しい",
+        "zh": "这份文件今天之内要。"
+      },
+      {
+        "from": "me",
+        "ja": "ちょっぱやで仕上げる",
+        "zh": "我火速搞定。"
+      }
+    ]
   },
   {
     "slug": "teka",
@@ -134860,7 +135228,24 @@
     "added_in": "wave8",
     "scope": "slang",
     "era_basis": "和ましいは「和ましい光景」「和ましい親子」といった形で1990年代後半から使われるようになる http://zokugo-dict.com/21na/nagomasi.htm",
-    "nuance_batch_31": "2026-12-13"
+    "nuance_batch_31": "2026-12-13",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "この喫茶店、店主が和ましい人でさ",
+        "zh": "这家咖啡店老板人特别温和。"
+      },
+      {
+        "from": "me",
+        "ja": "長居したくなるやつだ",
+        "zh": "是那种让人想赖着不走的店。"
+      },
+      {
+        "from": "other",
+        "ja": "気づいたら2時間いた",
+        "zh": "回过神来已经坐了两小时。"
+      }
+    ]
   },
   {
     "slug": "nayoi",
@@ -135543,7 +135928,19 @@
     "added_in": "wave8",
     "scope": "slang",
     "era_basis": "ねぼるとは「寝坊する」の略としても使われるが、1990年代末辺りから、若者の間で「寝坊」と「サボる」の合成語として使われるようになり、寝坊してそのままサボるという意味で使われる http://zokugo-dict.com/24ne/neboru.htm",
-    "nuance_batch_31": "2026-12-13"
+    "nuance_batch_31": "2026-12-13",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "今日ねぼるつもりだったのに起きた",
+        "zh": "今天本来打算睡过头翘班的，结果醒了。"
+      },
+      {
+        "from": "me",
+        "ja": "もったいない、二度寝しなよ",
+        "zh": "多可惜，接着睡啊。"
+      }
+    ]
   },
   {
     "slug": "nomisaa",
@@ -144764,7 +145161,19 @@
     ],
     "added_in": "wave9",
     "scope": "slang",
-    "nuance_batch_26": "2026-12-13"
+    "nuance_batch_26": "2026-12-13",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "スマホ見ながら歩くと危ないよ",
+        "zh": "边看手机边走路很危险。"
+      },
+      {
+        "from": "me",
+        "ja": "ケーチューだから仕方ない",
+        "zh": "我手机中毒，没办法。"
+      }
+    ]
   },
   {
     "slug": "kougousei",
@@ -146312,7 +146721,19 @@
     ],
     "added_in": "wave9",
     "scope": "slang",
-    "nuance_batch_25": "2026-12-13"
+    "nuance_batch_25": "2026-12-13",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "新しいゲーム、12時間やってた",
+        "zh": "新游戏我玩了十二个小时。"
+      },
+      {
+        "from": "me",
+        "ja": "どんだけー、目は大丈夫？",
+        "zh": "至于吗，眼睛没事吧？"
+      }
+    ]
   },
   {
     "slug": "nanakei",
@@ -150921,7 +151342,19 @@
     "tags": [],
     "added_in": "wave9",
     "scope": "slang",
-    "nuance_batch_24": "2026-12-13"
+    "nuance_batch_24": "2026-12-13",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "お昼、また手作り？",
+        "zh": "午饭又是自己做的？"
+      },
+      {
+        "from": "me",
+        "ja": "弁当男子だからね",
+        "zh": "我可是便当男子。"
+      }
+    ]
   },
   {
     "slug": "misoru",
@@ -153963,7 +154396,24 @@
     ],
     "tags": [],
     "added_in": "wave10b",
-    "nuance_batch_30": "2026-12-13"
+    "nuance_batch_30": "2026-12-13",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "新作アニメのキャラソン、神曲だった",
+        "zh": "新番的角色歌简直神曲。"
+      },
+      {
+        "from": "me",
+        "ja": "それだけで円盤買うの？",
+        "zh": "你就为这个买碟？"
+      },
+      {
+        "from": "other",
+        "ja": "推しの声で3分聴けるなら安い",
+        "zh": "能听三分钟推的声音，值了。"
+      }
+    ]
   },
   {
     "slug": "kyoumiminichiyoubi",
@@ -154061,7 +154511,24 @@
     ],
     "tags": [],
     "added_in": "wave10b",
-    "nuance_batch_30": "2026-12-13"
+    "nuance_batch_30": "2026-12-13",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "週末ひさびさ銀ブラしない？",
+        "zh": "周末久违地去银座逛逛？"
+      },
+      {
+        "from": "me",
+        "ja": "銀座で何見るの",
+        "zh": "银座有什么好看的？"
+      },
+      {
+        "from": "other",
+        "ja": "ウィンドウショッピングだけで満足する",
+        "zh": "光逛橱窗我就满足了。"
+      }
+    ]
   },
   {
     "slug": "ginmakunosutaa",
@@ -154306,7 +154773,24 @@
     ],
     "tags": [],
     "added_in": "wave10b",
-    "nuance_batch_30": "2026-12-13"
+    "nuance_batch_30": "2026-12-13",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "搬入6時間ぶっ通しでグロッキーだわ",
+        "zh": "搬东西连轴转了六个小时，累瘫了。"
+      },
+      {
+        "from": "me",
+        "ja": "とりあえず風呂入って寝な",
+        "zh": "先去泡个澡睡吧。"
+      },
+      {
+        "from": "other",
+        "ja": "風呂入る気力もない",
+        "zh": "连泡澡的力气都没了。"
+      }
+    ]
   },
   {
     "slug": "gunshikin",
@@ -154759,7 +155243,19 @@
     ],
     "tags": [],
     "added_in": "wave10b",
-    "nuance_batch_30": "2026-12-13"
+    "nuance_batch_30": "2026-12-13",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "今月ボーナス出たから飯おごるよ",
+        "zh": "这个月发奖金了，我请客。"
+      },
+      {
+        "from": "me",
+        "ja": "マジで？ゴチになります",
+        "zh": "真的？那我可蹭饭了。"
+      }
+    ]
   },
   {
     "slug": "gobouashi",
@@ -158363,7 +158859,19 @@
     ],
     "tags": [],
     "added_in": "wave10b",
-    "nuance_batch_30": "2026-12-13"
+    "nuance_batch_30": "2026-12-13",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "子どものテスト、初めて100点だった",
+        "zh": "孩子考试第一次拿了一百分。"
+      },
+      {
+        "from": "me",
+        "ja": "花丸どころか金メダルだね",
+        "zh": "何止小红花，得给金牌了。"
+      }
+    ]
   },
   {
     "slug": "babiru",
@@ -158461,7 +158969,19 @@
     ],
     "tags": [],
     "added_in": "wave10b",
-    "nuance_batch_30": "2026-12-13"
+    "nuance_batch_30": "2026-12-13",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "カラオケでこの曲、一緒に歌おうよ",
+        "zh": "KTV这首歌一起唱嘛。"
+      },
+      {
+        "from": "me",
+        "ja": "サビだけハモるから合わせて",
+        "zh": "我只在副歌和声，你配合我。"
+      }
+    ]
   },
   {
     "slug": "barazoku",
@@ -160005,7 +160525,19 @@
     ],
     "tags": [],
     "added_in": "wave10b",
-    "nuance_batch_30": "2026-12-13"
+    "nuance_batch_30": "2026-12-13",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "明日の飲み会、来るよね？",
+        "zh": "明天的酒局你来吧？"
+      },
+      {
+        "from": "me",
+        "ja": "もち行くよ",
+        "zh": "当然去啊。"
+      }
+    ]
   },
   {
     "slug": "moteo",
@@ -160103,7 +160635,24 @@
     ],
     "tags": [],
     "added_in": "wave10b",
-    "nuance_batch_30": "2026-12-13"
+    "nuance_batch_30": "2026-12-13",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "合コンで3人から連絡来た",
+        "zh": "联谊有三个人联系我了。"
+      },
+      {
+        "from": "me",
+        "ja": "モテモテじゃん、どれにするの",
+        "zh": "这么受欢迎，你选哪个？"
+      },
+      {
+        "from": "other",
+        "ja": "全員とりあえず返す",
+        "zh": "先全都回一遍呗。"
+      }
+    ]
   },
   {
     "slug": "motosaya",
@@ -165133,7 +165682,24 @@
     ],
     "tags": [],
     "added_in": "wave13",
-    "nuance_batch_30": "2026-12-13"
+    "nuance_batch_30": "2026-12-13",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "駅前で知らない人にメンチ切る奴いた",
+        "zh": "车站前有个陌生人瞪我。"
+      },
+      {
+        "from": "me",
+        "ja": "怖っ、絡まれなかった？",
+        "zh": "吓人，没被缠上吧？"
+      },
+      {
+        "from": "other",
+        "ja": "目逸らして走った",
+        "zh": "我移开视线就跑了。"
+      }
+    ]
   },
   {
     "slug": "yokohama",
@@ -165429,7 +165995,19 @@
     ],
     "tags": [],
     "added_in": "wave13",
-    "nuance_batch_30": "2026-12-13"
+    "nuance_batch_30": "2026-12-13",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "あの先輩、髪金にしてピアス増やした",
+        "zh": "那个前辈染了金发还多打了耳洞。"
+      },
+      {
+        "from": "me",
+        "ja": "チャラい方向に全振りしてる",
+        "zh": "这是把轻浮路线走到底了。"
+      }
+    ]
   },
   {
     "slug": "torakichi",
@@ -166284,7 +166862,19 @@
     ],
     "tags": [],
     "added_in": "wave13",
-    "nuance_batch_30": "2026-12-13"
+    "nuance_batch_30": "2026-12-13",
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "新人がまた締切破った",
+        "zh": "新人又把截止日期搞砸了。"
+      },
+      {
+        "from": "me",
+        "ja": "困ったちゃん過ぎるでしょ",
+        "zh": "这也太让人头疼了吧。"
+      }
+    ]
   },
   {
     "slug": "sakusesusuutsu",
