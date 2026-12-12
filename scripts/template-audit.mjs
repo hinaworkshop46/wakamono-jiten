@@ -48,6 +48,8 @@ for (const word of words) {
 
 const entries = [];
 const bySlug = {};
+const dialogueIssues = [];
+const dialogueFragments = [];
 const summary = { examples: {}, nuances: {}, hiddenExamples: 0, hiddenNuance: 0, meaningDuplicates: 0 };
 const hiddenExampleSlugs = new Set();
 const hiddenNuanceSlugs = new Set();
@@ -55,6 +57,25 @@ const hiddenNuanceSlugs = new Set();
 for (const word of words) {
   const slug = word.slug;
   bySlug[slug] = { hiddenExamples: false, hiddenNuance: false };
+  if (Array.isArray(word.dialogue) && word.dialogue.length > 0) {
+    const targetCount = word.dialogue.reduce(
+      (total, turn) => total + String(turn.ja ?? '').split(word.word).length - 1,
+      0
+    );
+    const bothStart =
+      word.dialogue.length >= 2 &&
+      String(word.dialogue[0].ja ?? '').startsWith(word.word) &&
+      String(word.dialogue[1].ja ?? '').startsWith(word.word);
+    if (targetCount > 1 || bothStart) {
+      dialogueIssues.push({ slug, word: word.word, targetCount, bothStart });
+    }
+    for (const [index, turn] of word.dialogue.entries()) {
+      const ja = String(turn.ja ?? '');
+      if (ja.length > 6 && !/[。？!！]$/.test(ja) && !/(よ|ね|だ|だよ|だな|か|の|わ|ぞ|ぜ|ろ|な|た|る|い|っ)$/.test(ja)) {
+        dialogueFragments.push({ slug, field: `dialogue.${index}`, ja });
+      }
+    }
+  }
   const hasDialogue = Array.isArray(word.dialogue) && word.dialogue.length > 0;
 
   for (const [index, example] of (word.examples ?? []).entries()) {
@@ -97,8 +118,12 @@ const result = {
     hiddenExamples: hiddenExampleSlugs.size,
     hiddenNuance: hiddenNuanceSlugs.size,
     entries: entries.length,
+    dialogueIssues: dialogueIssues.length,
+    dialogueFragments: dialogueFragments.length,
   },
   bySlug,
+  dialogueIssues,
+  dialogueFragments,
   entries,
 };
 fs.writeFileSync(outPath, `${JSON.stringify(result, null, 2)}\n`);
