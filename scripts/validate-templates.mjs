@@ -49,7 +49,7 @@ for (const word of words) {
   }
 
   if (!flags.hiddenNuance) {
-    if (/^在.{1,12}里用/.test(String(word.nuance ?? ''))) errors.push(`nuance template: ${word.slug} :: ${word.nuance}`);
+    if (/^在.{1,12}里用|对正在|对[^。]{0,20}的人说|里用，对/.test(String(word.nuance ?? ''))) errors.push(`nuance template: ${word.slug} :: ${word.nuance}`);
     const key = String(word.nuance ?? '').trim();
     if (key) {
       const owners = nuanceOwners.get(key) ?? [];
