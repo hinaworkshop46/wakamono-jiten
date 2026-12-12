@@ -163,11 +163,33 @@ export function shortDefinition(meaningZh) {
   return first.trim();
 }
 
-/** meta description 用：meaning_zh の先頭 80 文字 + 語。 */
+/**
+ * meta description 用：文末で切る。
+ * 文字数上限でぶった切ると語の途中で終わるため、上限以内の最後の句点まで戻す。
+ * 上限より後ろにしか句点がない場合は、その句点まで含めて 1 文を完結させる。
+ */
+export function truncateDescription(text, max = 100) {
+  const chars = Array.from(String(text ?? ''));
+  if (chars.length <= max) return chars.join('');
+  const head = chars.slice(0, max).join('');
+  const sentenceEnd = /[。！？；]/;
+  for (let index = head.length - 1; index >= 0; index -= 1) {
+    if (sentenceEnd.test(head[index])) return head.slice(0, index + 1);
+  }
+  const rest = chars.slice(max).join('');
+  const next = rest.match(sentenceEnd);
+  if (next) return chars.slice(0, max + next.index + 1).join('');
+  // 句末标点が一切ない場合は読点で止め、省略記号を付ける（語中では切らない）。
+  const clauseEnd = /[，、：]/;
+  for (let index = head.length - 1; index >= 0; index -= 1) {
+    if (clauseEnd.test(head[index])) return `${head.slice(0, index)}…`;
+  }
+  return chars.join('');
+}
+
+/** meta description 用：語 + 文末で切った meaning_zh。 */
 export function metaDescription(entry) {
-  const chars = Array.from(entry.meaning_zh);
-  const head = chars.slice(0, 80).join('');
-  return `「${entry.word}」${head}`;
+  return `「${entry.word}」${truncateDescription(entry.meaning_zh, 100)}`;
 }
 
 /** 語の分類オブジェクト（先頭 1 件）。 */
