@@ -1,0 +1,121 @@
+---
+/**
+ * 页脚「问题反馈」弹窗。
+ * 原生 <dialog>：带焦点陷阱与 Esc 关闭；提交只打开新窗口 / 邮件客户端，不发后台请求。
+ */
+---
+
+<dialog
+  class="feedback-dialog"
+  data-feedback-dialog
+  aria-labelledby="feedback-title"
+  aria-describedby="feedback-desc feedback-page feedback-note"
+>
+  <form class="feedback-form" method="dialog" data-feedback-form>
+    <h2 class="feedback-title" id="feedback-title">问题反馈</h2>
+    <p class="feedback-desc" id="feedback-desc">这页哪里不对？告诉我们。</p>
+    <p class="feedback-page" id="feedback-page">
+      <span class="feedback-page-label">当前页面</span>
+      <span class="feedback-page-url" data-feedback-page-url></span>
+    </p>
+
+    <div class="feedback-field">
+      <label class="feedback-label" for="feedback-message">反馈内容</label>
+      <textarea
+        id="feedback-message"
+        data-feedback-message
+        name="message"
+        rows="5"
+        required
+        placeholder="释义错误 / 例句别扭 / 站点问题，可附页面链接"></textarea>
+    </div>
+
+    <div class="feedback-field">
+      <label class="feedback-label" for="feedback-contact">
+        联系方式<span class="feedback-optional">（选填）</span>
+      </label>
+      <input
+        id="feedback-contact"
+        data-feedback-contact
+        name="contact"
+        type="text"
+        autocomplete="email"
+        placeholder="邮箱 / SNS，留空也能提交"
+      />
+    </div>
+
+    <p class="feedback-note" id="feedback-note">发送后会打开你的邮件客户端</p>
+
+    <div class="feedback-actions">
+      <button class="feedback-cancel" type="button" data-feedback-cancel>取消</button>
+      <button class="feedback-send" type="submit" value="send">发送</button>
+    </div>
+  </form>
+</dialog>
+
+<script>
+  import { FEEDBACK_CHANNEL, buildFeedbackUrl } from '../lib/feedback.js';
+
+  const dialog = document.querySelector('[data-feedback-dialog]');
+  const trigger = document.querySelector('[data-feedback-open]');
+
+  if (dialog instanceof HTMLElement && trigger instanceof HTMLElement) {
+    const form = dialog.querySelector('[data-feedback-form]');
+    const message = dialog.querySelector('[data-feedback-message]');
+    const contact = dialog.querySelector('[data-feedback-contact]');
+    const pageUrlEl = dialog.querySelector('[data-feedback-page-url]');
+    const cancel = dialog.querySelector('[data-feedback-cancel]');
+
+    function closeDialog() {
+      if (typeof dialog.close === 'function') dialog.close();
+      else dialog.removeAttribute('open');
+    }
+
+    function openDialog() {
+      if (dialog.hasAttribute('open')) return;
+      if (pageUrlEl) pageUrlEl.textContent = window.location.href;
+      if (typeof dialog.showModal === 'function') dialog.showModal();
+      else dialog.setAttribute('open', '');
+      // 打开即把焦点放进 textarea，键盘用户可以直接开始写。
+      if (message instanceof HTMLTextAreaElement) message.focus({ preventScroll: true });
+    }
+
+    trigger.addEventListener('click', openDialog);
+
+    cancel?.addEventListener('click', closeDialog);
+
+    // 点遮罩关闭：只有点在 <dialog> 自身（内容之外）时才关。
+    dialog.addEventListener('click', (event) => {
+      if (event.target === dialog) closeDialog();
+    });
+
+    form?.addEventListener('submit', (event) => {
+      event.preventDefault();
+      if (!(message instanceof HTMLTextAreaElement)) return;
+
+      const url = buildFeedbackUrl({
+        pageUrl: window.location.href,
+        pageTitle: document.title,
+        message: message.value,
+        contact: contact instanceof HTMLInputElement ? contact.value : '',
+      });
+      if (url === '') {
+        message.focus();
+        return;
+      }
+
+      if (FEEDBACK_CHANNEL === 'mailto') {
+        window.location.href = url;
+      } else {
+        const link = document.createElement('a');
+        link.href = url;
+        link.target = '_blank';
+        link.rel = 'noopener noreferrer';
+        link.click();
+      }
+
+      form.reset();
+      closeDialog();
+    });
+  }
+</script>

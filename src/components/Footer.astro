@@ -1,10 +1,16 @@
 ---
 import { BUILD_DATE, SITE_NAME, SITE_NAME_ZH } from '../lib/site.js';
+import FeedbackDialog from './FeedbackDialog.astro';
 ---
 
 <footer class="site-footer">
   <div class="container">
     <p class="footer-name" lang="ja">{SITE_NAME}（{SITE_NAME_ZH}）</p>
     <p class="footer-updated">最后更新：{BUILD_DATE}</p>
+    <p class="footer-feedback">
+      <button class="footer-feedback-trigger" type="button" data-feedback-open>问题反馈</button>
+    </p>
   </div>
 </footer>
+
+<FeedbackDialog />
