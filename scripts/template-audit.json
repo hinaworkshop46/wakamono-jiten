@@ -17,15 +17,15 @@
       "example-duplicate-5": 5
     },
     "nuances": {
-      "nuance-duplicate": 128,
-      "nuance-anyone-light": 225,
-      "nuance-friends-avoid-formal": 26,
+      "nuance-duplicate": 124,
+      "nuance-anyone-light": 174,
+      "nuance-friends-avoid-formal": 21,
       "nuance-dead-generic": 698
     },
     "hiddenExamples": 1031,
-    "hiddenNuance": 1077,
+    "hiddenNuance": 1017,
     "meaningDuplicates": 0,
-    "entries": 3135,
+    "entries": 3075,
     "dialogueIssues": 0,
     "dialogueFragments": 294
   },
@@ -5868,7 +5868,7 @@
     },
     "paasonarukaraa": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "basuchii": {
       "hiddenExamples": false,
@@ -5876,7 +5876,7 @@
     },
     "papa": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "burubenatsu": {
       "hiddenExamples": false,
@@ -5904,15 +5904,15 @@
     },
     "rajiohaishin": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "rouryu": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "romansusagi": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "waakumanjoshi": {
       "hiddenExamples": false,
@@ -6096,15 +6096,15 @@
     },
     "ryousangata": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "reiwa": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "rougonisenmanenmondai": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "nanyo": {
       "hiddenExamples": false,
@@ -6244,7 +6244,7 @@
     },
     "sabusuku": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "samaataimu": {
       "hiddenExamples": false,
@@ -6348,7 +6348,7 @@
     },
     "puremiakoukai": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "heraru": {
       "hiddenExamples": false,
@@ -6356,7 +6356,7 @@
     },
     "poikatsu": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "hosuguru": {
       "hiddenExamples": false,
@@ -6404,19 +6404,19 @@
     },
     "raibaa": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "rantore": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "riako": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "rinkukoode": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "ruumutsuaa": {
       "hiddenExamples": false,
@@ -6496,7 +6496,7 @@
     },
     "saigaikyuunoatsusa": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "zatsudanwaku": {
       "hiddenExamples": false,
@@ -6616,7 +6616,7 @@
     },
     "pi": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "setsuaru": {
       "hiddenExamples": false,
@@ -6756,7 +6756,7 @@
     },
     "pawaawaado": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "fiido": {
       "hiddenExamples": false,
@@ -6772,7 +6772,7 @@
     },
     "puremiamufuraidee": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "bodimeiku": {
       "hiddenExamples": false,
@@ -6784,7 +6784,7 @@
     },
     "riguma": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "wantoonkoode": {
       "hiddenExamples": false,
@@ -7012,7 +7012,7 @@
     },
     "piipiieepii": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "azamaru": {
       "hiddenExamples": false,
@@ -7124,11 +7124,11 @@
     },
     "pensa": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "porikore": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "mainanbaakaado": {
       "hiddenExamples": false,
@@ -7164,7 +7164,7 @@
     },
     "rooringusutokku": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "wakarimi": {
       "hiddenExamples": false,
@@ -7232,11 +7232,11 @@
     },
     "saidan": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "sagyouhaishin": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "yamanohi": {
       "hiddenExamples": false,
@@ -7512,7 +7512,7 @@
     },
     "sabasabakei": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "zamaa": {
       "hiddenExamples": false,
@@ -7688,7 +7688,7 @@
     },
     "paripi": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "hantaazumuun": {
       "hiddenExamples": false,
@@ -7708,7 +7708,7 @@
     },
     "pinkumuun": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "fanneemu": {
       "hiddenExamples": false,
@@ -7724,7 +7724,7 @@
     },
     "puraimudee": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "furawaamuun": {
       "hiddenExamples": false,
@@ -7740,7 +7740,7 @@
     },
     "peaiko": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "bodoge": {
       "hiddenExamples": false,
@@ -7812,19 +7812,19 @@
     },
     "rankuma": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "rankatsu": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "rifararusaiyou": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "resuba": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "waamumuun": {
       "hiddenExamples": false,
@@ -7944,7 +7944,7 @@
     },
     "saikyoukaiunbi": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "toredaka": {
       "hiddenExamples": false,
@@ -8168,11 +8168,11 @@
     },
     "rishuu": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "ryoukataomoi": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "namidabukuromeiku": {
       "hiddenExamples": false,
@@ -8864,7 +8864,7 @@
     },
     "sabuchan": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "samunesagi": {
       "hiddenExamples": false,
@@ -8912,7 +8912,7 @@
     },
     "patahara": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "buraddomuun": {
       "hiddenExamples": false,
@@ -8944,11 +8944,11 @@
     },
     "riatai": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "rejendo": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "waira": {
       "hiddenExamples": false,
@@ -9032,7 +9032,7 @@
     },
     "saiandokou": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "jizenshuuroku": {
       "hiddenExamples": false,
@@ -9968,7 +9968,7 @@
     },
     "penmi": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "mauntingu": {
       "hiddenExamples": false,
@@ -9980,15 +9980,15 @@
     },
     "riakau": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "risemara": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "rogubo": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "wai": {
       "hiddenExamples": false,
@@ -10032,7 +10032,7 @@
     },
     "saioshi": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "jisshitsu": {
       "hiddenExamples": false,
@@ -10116,7 +10116,7 @@
     },
     "ruikatsu": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "nandakedo": {
       "hiddenExamples": false,
@@ -11708,7 +11708,7 @@
     },
     "sairentooinori": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "shinu": {
       "hiddenExamples": false,
@@ -11788,7 +11788,7 @@
     },
     "pakutsui": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "hapiba": {
       "hiddenExamples": false,
@@ -12100,7 +12100,7 @@
     },
     "pihanki": {
       "hiddenExamples": true,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "hebigaodanshi": {
       "hiddenExamples": true,
@@ -12132,7 +12132,7 @@
     },
     "roorukyabetsudanshi": {
       "hiddenExamples": true,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "ofisupo": {
       "hiddenExamples": true,
@@ -12204,7 +12204,7 @@
     },
     "rekishoku": {
       "hiddenExamples": true,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "wagamamakinmu": {
       "hiddenExamples": true,
@@ -12308,15 +12308,15 @@
     },
     "randamuguzzu": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "riakoi": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "rokkuga": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "wairudodaroo": {
       "hiddenExamples": false,
@@ -12412,15 +12412,15 @@
     },
     "saienefukakin": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "sainetsu": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "sagyoutsuuwa": {
       "hiddenExamples": false,
-      "hiddenNuance": true
+      "hiddenNuance": false
     },
     "sarashiaka": {
       "hiddenExamples": false,
@@ -17068,36 +17068,6 @@
       "replaced": false
     },
     {
-      "slug": "paasonarukaraa",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
-      "replaced": false
-    },
-    {
-      "slug": "papa",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
-      "replaced": false
-    },
-    {
-      "slug": "rajiohaishin",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
-      "replaced": false
-    },
-    {
-      "slug": "rouryu",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
-      "replaced": false
-    },
-    {
-      "slug": "romansusagi",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
-      "replaced": false
-    },
-    {
       "slug": "waakumanjoshi",
       "field": "nuance",
       "template": "nuance-anyone-light",
@@ -17176,33 +17146,9 @@
       "replaced": false
     },
     {
-      "slug": "ryousangata",
-      "field": "nuance",
-      "template": "nuance-friends-avoid-formal",
-      "replaced": false
-    },
-    {
-      "slug": "reiwa",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
-      "replaced": false
-    },
-    {
-      "slug": "rougonisenmanenmondai",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
-      "replaced": false
-    },
-    {
       "slug": "anfe",
       "field": "nuance",
       "template": "nuance-duplicate",
-      "replaced": false
-    },
-    {
-      "slug": "sabusuku",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
       "replaced": false
     },
     {
@@ -17269,48 +17215,6 @@
       "slug": "bachikuso",
       "field": "nuance",
       "template": "nuance-duplicate",
-      "replaced": false
-    },
-    {
-      "slug": "puremiakoukai",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
-      "replaced": false
-    },
-    {
-      "slug": "poikatsu",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
-      "replaced": false
-    },
-    {
-      "slug": "raibaa",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
-      "replaced": false
-    },
-    {
-      "slug": "rantore",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
-      "replaced": false
-    },
-    {
-      "slug": "riako",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
-      "replaced": false
-    },
-    {
-      "slug": "rinkukoode",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
-      "replaced": false
-    },
-    {
-      "slug": "saigaikyuunoatsusa",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
       "replaced": false
     },
     {
@@ -17392,12 +17296,6 @@
       "replaced": false
     },
     {
-      "slug": "pi",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
-      "replaced": false
-    },
-    {
       "slug": "setsuaru",
       "field": "nuance",
       "template": "nuance-anyone-light",
@@ -17458,25 +17356,7 @@
       "replaced": false
     },
     {
-      "slug": "pawaawaado",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
-      "replaced": false
-    },
-    {
-      "slug": "puremiamufuraidee",
-      "field": "nuance",
-      "template": "nuance-duplicate",
-      "replaced": false
-    },
-    {
       "slug": "yosami",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
-      "replaced": false
-    },
-    {
-      "slug": "riguma",
       "field": "nuance",
       "template": "nuance-anyone-light",
       "replaced": false
@@ -17572,12 +17452,6 @@
       "replaced": false
     },
     {
-      "slug": "piipiieepii",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
-      "replaced": false
-    },
-    {
       "slug": "ureshimi",
       "field": "nuance",
       "template": "nuance-duplicate",
@@ -17638,18 +17512,6 @@
       "replaced": false
     },
     {
-      "slug": "pensa",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
-      "replaced": false
-    },
-    {
-      "slug": "porikore",
-      "field": "nuance",
-      "template": "nuance-friends-avoid-formal",
-      "replaced": false
-    },
-    {
       "slug": "yabatanien",
       "field": "nuance",
       "template": "nuance-duplicate",
@@ -17674,12 +17536,6 @@
       "replaced": false
     },
     {
-      "slug": "rooringusutokku",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
-      "replaced": false
-    },
-    {
       "slug": "wakarimi",
       "field": "nuance",
       "template": "nuance-friends-avoid-formal",
@@ -17695,18 +17551,6 @@
       "slug": "usomatsu",
       "field": "nuance",
       "template": "nuance-friends-avoid-formal",
-      "replaced": false
-    },
-    {
-      "slug": "saidan",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
-      "replaced": false
-    },
-    {
-      "slug": "sagyouhaishin",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
       "replaced": false
     },
     {
@@ -17791,12 +17635,6 @@
       "slug": "sateraitoofisu",
       "field": "nuance",
       "template": "nuance-anyone-light",
-      "replaced": false
-    },
-    {
-      "slug": "sabasabakei",
-      "field": "nuance",
-      "template": "nuance-friends-avoid-formal",
       "replaced": false
     },
     {
@@ -17968,30 +17806,6 @@
       "replaced": false
     },
     {
-      "slug": "paripi",
-      "field": "nuance",
-      "template": "nuance-friends-avoid-formal",
-      "replaced": false
-    },
-    {
-      "slug": "pinkumuun",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
-      "replaced": false
-    },
-    {
-      "slug": "puraimudee",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
-      "replaced": false
-    },
-    {
-      "slug": "peaiko",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
-      "replaced": false
-    },
-    {
       "slug": "majimanji",
       "field": "nuance",
       "template": "nuance-duplicate",
@@ -18040,30 +17854,6 @@
       "replaced": false
     },
     {
-      "slug": "rankuma",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
-      "replaced": false
-    },
-    {
-      "slug": "rankatsu",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
-      "replaced": false
-    },
-    {
-      "slug": "rifararusaiyou",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
-      "replaced": false
-    },
-    {
-      "slug": "resuba",
-      "field": "nuance",
-      "template": "nuance-friends-avoid-formal",
-      "replaced": false
-    },
-    {
       "slug": "waamumuun",
       "field": "nuance",
       "template": "nuance-anyone-light",
@@ -18101,12 +17891,6 @@
     },
     {
       "slug": "tsuyobi",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
-      "replaced": false
-    },
-    {
-      "slug": "saikyoukaiunbi",
       "field": "nuance",
       "template": "nuance-anyone-light",
       "replaced": false
@@ -18223,18 +18007,6 @@
       "slug": "yamikawaii",
       "field": "nuance",
       "template": "nuance-duplicate",
-      "replaced": false
-    },
-    {
-      "slug": "rishuu",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
-      "replaced": false
-    },
-    {
-      "slug": "ryoukataomoi",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
       "replaced": false
     },
     {
@@ -20878,12 +20650,6 @@
       "replaced": false
     },
     {
-      "slug": "sabuchan",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
-      "replaced": false
-    },
-    {
       "slug": "samunesagi",
       "field": "nuance",
       "template": "nuance-anyone-light",
@@ -20915,24 +20681,6 @@
     },
     {
       "slug": "taguzuke",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
-      "replaced": false
-    },
-    {
-      "slug": "patahara",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
-      "replaced": false
-    },
-    {
-      "slug": "riatai",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
-      "replaced": false
-    },
-    {
-      "slug": "rejendo",
       "field": "nuance",
       "template": "nuance-anyone-light",
       "replaced": false
@@ -20981,12 +20729,6 @@
     },
     {
       "slug": "sukibare",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
-      "replaced": false
-    },
-    {
-      "slug": "saiandokou",
       "field": "nuance",
       "template": "nuance-anyone-light",
       "replaced": false
@@ -24310,30 +24052,6 @@
       "replaced": false
     },
     {
-      "slug": "penmi",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
-      "replaced": false
-    },
-    {
-      "slug": "riakau",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
-      "replaced": false
-    },
-    {
-      "slug": "risemara",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
-      "replaced": false
-    },
-    {
-      "slug": "rogubo",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
-      "replaced": false
-    },
-    {
       "slug": "wai",
       "field": "nuance",
       "template": "nuance-friends-avoid-formal",
@@ -24349,12 +24067,6 @@
       "slug": "gekiokopunpunmaru",
       "field": "nuance",
       "template": "nuance-duplicate",
-      "replaced": false
-    },
-    {
-      "slug": "saioshi",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
       "replaced": false
     },
     {
@@ -24401,12 +24113,6 @@
     },
     {
       "slug": "yuunou",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
-      "replaced": false
-    },
-    {
-      "slug": "ruikatsu",
       "field": "nuance",
       "template": "nuance-anyone-light",
       "replaced": false
@@ -30844,12 +30550,6 @@
       "replaced": false
     },
     {
-      "slug": "sairentooinori",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
-      "replaced": false
-    },
-    {
       "slug": "shinu",
       "field": "nuance",
       "template": "nuance-friends-avoid-formal",
@@ -30893,12 +30593,6 @@
     },
     {
       "slug": "torendoiri",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
-      "replaced": false
-    },
-    {
-      "slug": "pakutsui",
       "field": "nuance",
       "template": "nuance-anyone-light",
       "replaced": false
@@ -32038,12 +31732,6 @@
       "replaced": false
     },
     {
-      "slug": "pihanki",
-      "field": "nuance",
-      "template": "nuance-duplicate",
-      "replaced": false
-    },
-    {
       "slug": "hebigaodanshi",
       "field": "examples.0",
       "template": "example-now-still-used",
@@ -32143,12 +31831,6 @@
       "slug": "roorukyabetsudanshi",
       "field": "examples.1",
       "template": "example-duplicate-5",
-      "replaced": false
-    },
-    {
-      "slug": "roorukyabetsudanshi",
-      "field": "nuance",
-      "template": "nuance-duplicate",
       "replaced": false
     },
     {
@@ -32389,12 +32071,6 @@
       "slug": "rekishoku",
       "field": "examples.1",
       "template": "example-call-resistance",
-      "replaced": false
-    },
-    {
-      "slug": "rekishoku",
-      "field": "nuance",
-      "template": "nuance-duplicate",
       "replaced": false
     },
     {
@@ -32638,24 +32314,6 @@
       "replaced": false
     },
     {
-      "slug": "randamuguzzu",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
-      "replaced": false
-    },
-    {
-      "slug": "riakoi",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
-      "replaced": false
-    },
-    {
-      "slug": "rokkuga",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
-      "replaced": false
-    },
-    {
       "slug": "wairudodaroo",
       "field": "nuance",
       "template": "nuance-duplicate",
@@ -32695,24 +32353,6 @@
       "slug": "kanba",
       "field": "examples.0",
       "template": "example-duplicate-4",
-      "replaced": false
-    },
-    {
-      "slug": "saienefukakin",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
-      "replaced": false
-    },
-    {
-      "slug": "sainetsu",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
-      "replaced": false
-    },
-    {
-      "slug": "sagyoutsuuwa",
-      "field": "nuance",
-      "template": "nuance-anyone-light",
       "replaced": false
     },
     {
