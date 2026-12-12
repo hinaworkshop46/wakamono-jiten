@@ -1,0 +1,38 @@
+name: Push key URLs to Baidu
+
+# push 到 main 后站点自动构建，这里向百度搜索资源平台推送重点 URL。
+# 配额约 10 条/天，故固定推 8 条枢纽页，靠内链带动全站抓取。
+on:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  baidu-push:
+    runs-on: ubuntu-latest
+    env:
+      SITE: https://wakamono-jiten.com
+      # secrets 不能直接用在 step 的 if 里，先暴露为 job 级 env 再判断是否为空。
+      BAIDU_TOKEN: ${{ secrets.BAIDU_TOKEN }}
+    steps:
+      - name: Push key URLs to Baidu
+        # 失败不阻塞发布；token 未配置时直接跳过。
+        continue-on-error: true
+        if: ${{ env.BAIDU_TOKEN != '' }}
+        run: |
+          printf '%s\n' \
+            "https://wakamono-jiten.com/" \
+            "https://wakamono-jiten.com/hot/" \
+            "https://wakamono-jiten.com/words/" \
+            "https://wakamono-jiten.com/about/" \
+            "https://wakamono-jiten.com/status/shun/" \
+            "https://wakamono-jiten.com/era/2026/" \
+            "https://wakamono-jiten.com/c/relation/" \
+            "https://wakamono-jiten.com/words/dopagaki/" \
+            | curl -sS --max-time 30 -X POST \
+                -H 'Content-Type: text/plain' \
+                --data-binary @- \
+                "http://data.zz.baidu.com/urls?site=${SITE}&token=${BAIDU_TOKEN}"
+          echo
