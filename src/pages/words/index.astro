@@ -30,8 +30,8 @@ const rangeText = meta.from === meta.to ? `第 ${meta.from}` : `第 ${meta.from}
 ---
 
 <BaseLayout
-  title={`全部词条（共 ${words.length} 词·按五十音行分组）｜若者言葉ミニ辞典`}
-  description={`日本流行语辞典全部 ${words.length} 个词条，按五十音行分组，每页 ${PAGE_SIZE} 条。本页收录${rangeLabel}的 ${entries.length} 个词条（${rangeText} / 共 ${meta.total} 词，第 ${page}/${wordPageTotal} 页），每条含日文原词、假名、中文意思、中文对照、年代、状态与分类。`}
+  title={`日本流行语全部词条（${words.length.toLocaleString('en-US')} 词·按五十音行分组）｜若者言葉ミニ辞典`}
+  description={`日本流行语词典全部 ${words.length.toLocaleString('en-US')} 个日本年轻人用语词条，按五十音行分组，每页 ${PAGE_SIZE} 条。本页收录${rangeLabel}的 ${entries.length} 个词条（${rangeText} / 共 ${meta.total} 词，第 ${page}/${wordPageTotal} 页），每条含日文原词、假名、中文意思、中文对照、年代、状态与分类。`}
   canonicalPath="/words/"
   current="words"
 >

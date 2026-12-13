@@ -4,6 +4,7 @@ import { ERAS, getEra, isEra } from './eras.js';
 import { STATUSES, getStatus, isStatus } from './status.js';
 import { KANA_ROWS, getKanaRow, rowForKana } from './kana.js';
 import { TAGS, getTag, tagByName } from './tags.js';
+import { metaDescription, wordTitle } from './word-seo.js';
 
 /**
  * 旧 schema（era/status なし）でもビルドできるよう、first_seen と tags から
@@ -160,10 +161,7 @@ export function truncateDescription(text, max = 100) {
   return summary;
 }
 
-/** meta description 用：語 + 文末で切った meaning_zh。 */
-export function metaDescription(entry) {
-  return `「${entry.word}」${truncateDescription(entry.meaning_zh, 100)}`;
-}
+export { metaDescription, wordTitle };
 
 /** 語の分類オブジェクト（先頭 1 件）。 */
 export function primaryCategory(entry) {

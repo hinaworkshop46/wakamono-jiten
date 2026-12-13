@@ -36,6 +36,7 @@ function pageUrls() {
   }
   urls.push(absoluteUrl('/era/'));
   urls.push(absoluteUrl('/hot/'));
+  urls.push(absoluteUrl('/cn/'));
   urls.push(absoluteUrl('/about/'));
   return urls;
 }
