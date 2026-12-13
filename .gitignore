@@ -3,3 +3,8 @@ dist/
 .DS_Store
 .astro/
 .npm-cache/
+
+# 脚本自动生成的审计产物（跑 merge / qa-check 时重建，不入库）
+/scripts/merge-conflicts.json
+/scripts/qa-fails.json
+/scripts/related-report.json

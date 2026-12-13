@@ -6,7 +6,6 @@ import { words } from './words.js';
  * /words/ の全量一覧ページ（五十音順・100 語/ページ）。
  * ページ 1 は /words/、2 ページ目以降は /words/page/<n>/。
  */
-export const WORD_PAGE_SIZE = PAGE_SIZE;
 export const wordPages = paginate(words);
 export const wordPageTotal = wordPages.length;
 

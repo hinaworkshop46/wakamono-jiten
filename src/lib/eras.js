@@ -56,8 +56,6 @@ export const ERAS = [
 const ERA_BY_SLUG = new Map(ERAS.map((era) => [era.slug, era]));
 const ERA_ORDER = new Map(ERAS.map((era, index) => [era.slug, index]));
 
-export const ERA_SLUGS = ERAS.map((era) => era.slug);
-
 export function getEra(slug) {
   return ERA_BY_SLUG.get(slug) ?? null;
 }
