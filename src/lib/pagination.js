@@ -15,6 +15,10 @@ export function paginate(items, pageSize = PAGE_SIZE) {
   return pages;
 }
 
+export function pageCount(total, pageSize = PAGE_SIZE) {
+  return total > 0 ? Math.ceil(total / pageSize) : 0;
+}
+
 /** basePath（末尾 / 付き）とページ番号から URL パスを作る。 */
 export function pagerPath(basePath, page) {
   const normalized = basePath.endsWith('/') ? basePath : `${basePath}/`;

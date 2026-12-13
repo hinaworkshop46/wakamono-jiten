@@ -39,6 +39,10 @@ export function getKanaRow(slug) {
   return ROW_BY_SLUG.get(slug) ?? ROW_BY_SLUG.get('other');
 }
 
+export function isKanaRow(value) {
+  return ROW_BY_SLUG.has(value);
+}
+
 export function kanaPath(slug) {
   return `/kana/${slug}/`;
 }

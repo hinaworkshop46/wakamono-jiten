@@ -36,6 +36,10 @@ export function tagByName(name) {
   return TAG_BY_NAME.get(name) ?? null;
 }
 
+export function isTag(slug) {
+  return TAG_BY_SLUG.has(slug);
+}
+
 export function tagPath(slug) {
   return `/tag/${slug}/`;
 }
