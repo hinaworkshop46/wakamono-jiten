@@ -31,8 +31,8 @@ const jsonLd = [
 ---
 
 <BaseLayout
-  title={`${SITE_NAME}｜看不懂的日本流行语，这里都有`}
-  description={`${SITE_NAME_ZH}，收录 ${words.length} 个词条。查假名读音、中文意思和使用场合，读日中双语例句。`}
+  title={`${SITE_NAME}｜日本流行语·日本年轻人用语，看不懂的这里都有`}
+  description={`${SITE_NAME_ZH}，收录 ${words.length.toLocaleString('en-US')} 个日本年轻人用语。查日文原词、假名读音、中文意思和使用场合，读真实 LINE 聊天例句。`}
   canonicalPath="/"
   current="home"
   jsonLd={jsonLd}
@@ -99,6 +99,7 @@ const jsonLd = [
     </div>
     <div class="cta-actions">
       <a class="btn btn-primary" href={withBase('/words/')}>全部词条 →</a>
+      <a class="btn btn-ghost" href={withBase('/cn/')}>中文场景入口</a>
       <a class="btn btn-ghost" href={withBase('/hot/')}>热度榜</a>
     </div>
   </section>
