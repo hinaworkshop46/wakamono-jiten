@@ -715,6 +715,90 @@ body > footer {
 }
 
 /* --------------------------------------------------------------------------
+   Category cards（/cn/ 分类入口）
+   -------------------------------------------------------------------------- */
+
+.category-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.category-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 3px;
+  height: 100%;
+  padding: 18px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  text-decoration: none;
+  color: var(--text);
+  overflow: hidden;
+  transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+}
+
+.category-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--border-strong);
+  box-shadow: var(--shadow-hover);
+  color: var(--text);
+}
+
+.category-index {
+  display: block;
+  width: fit-content;
+  margin-bottom: 5px;
+  padding-bottom: 2px;
+  border-bottom: 1px solid var(--border-strong);
+  color: var(--muted);
+  font-family: var(--font-sans);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+}
+
+.category-name {
+  position: relative;
+  display: block;
+  font-family: var(--font-round);
+  font-weight: 700;
+  font-size: 1.06rem;
+}
+
+.category-name-ja {
+  position: relative;
+  display: block;
+  font-size: 0.72rem;
+  color: var(--muted);
+  letter-spacing: 0.05em;
+}
+
+.category-count {
+  position: relative;
+  display: block;
+  margin-top: 1px;
+  font-size: 0.74rem;
+  color: var(--muted);
+}
+
+.category-desc {
+  position: relative;
+  display: block;
+  margin-top: 5px;
+  font-size: 0.86rem;
+  color: var(--text);
+  line-height: 1.6;
+}
+
+/* --------------------------------------------------------------------------
    Heat ranking
    -------------------------------------------------------------------------- */
 
@@ -1113,6 +1197,22 @@ body > footer {
 /* --------------------------------------------------------------------------
    CTA band
    -------------------------------------------------------------------------- */
+
+.cta-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  width: fit-content;
+  margin: 0;
+  padding: 0;
+  background: none;
+  border: 0;
+  border-radius: 0;
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  color: var(--muted);
+}
 
 .cta-band {
   display: grid;
@@ -1806,6 +1906,9 @@ body > footer {
     grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
   }
 
+  .category-grid {
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  }
 }
 
 @media (min-width: 680px) {
