@@ -7,8 +7,11 @@ import { eraPath, isEra } from '../../lib/eras.js';
 import { kanaPath } from '../../lib/kana.js';
 import { kanaNeighbors } from '../../lib/kana-neighbors.js';
 import templateAudit from '../../../scripts/template-audit.json';
+import { tagByName, tagPath } from '../../lib/tags.js';
 import { isStatus } from '../../lib/status.js';
 import {
+  shortDefinition,
+  usageWarning,
   categoryPath,
   metaDescription,
   primaryCategory,
@@ -53,8 +56,8 @@ const validDialogue = dialogue.filter(
     turn.zh.trim() !== ''
 );
 
-const lineMessages = examples.slice(0, 2);
-const hasExampleBlock = validDialogue.length > 0 || examples.length > 0;
+const lineMessages = examples.filter((example) => example?.ja?.trim() && example?.zh?.trim()).slice(0, 2);
+const hasExampleBlock = validDialogue.length > 0 || lineMessages.length > 0;
 const audit = templateAudit.bySlug?.[word.slug] ?? { hiddenExamples: false, hiddenNuance: false };
 const showExamples = hasExampleBlock && !audit.hiddenExamples;
 const showNuance = !audit.hiddenNuance;
@@ -65,8 +68,7 @@ const title = showExamples
   : `「${word.word}」的中文意思、读音与使用场合｜若者言葉ミニ辞典`;
 
 const tagPool = (word.tags ?? []).filter((tag) => !isEra(tag) && !isStatus(tag));
-const visibleTags = tagPool.slice(0, 3);
-const hiddenTags = tagPool.slice(3);
+const warning = usageWarning(word);
 
 const breadcrumbItems = [
   { label: '首页', path: '/' },
@@ -75,37 +77,6 @@ const breadcrumbItems = [
 ];
 
 const canonicalUrl = absoluteUrl(canonicalPath);
-
-// DefinedTerm は Intangible。citation / inLanguage は CreativeWork 側（WebPage）に置く。
-// citation は词条级来源だけを使い、索引トップ（kind: "index"）は出さない。
-function isConcreteSourceUrl(value) {
-  const url = String(value ?? '').trim();
-  if (!/^https?:\/\//i.test(url)) return false;
-  try {
-    const parsed = new URL(url);
-    const host = parsed.host.replace(/^www\./, '');
-    const path = decodeURIComponent(parsed.pathname);
-    // 与 scripts/validate.mjs 的 sourceIsEntryUrl 一致：站点首页/索引不算具体来源。
-    if (host === 'zokugo-dict.com') return path.split('/').filter(Boolean).length >= 2;
-    if (host === 'haradaeigo.com') {
-      return path.startsWith('/slang/ja/') && path.length > '/slang/ja/'.length + 1;
-    }
-    return true;
-  } catch {
-    return false;
-  }
-}
-
-const citationUrls = [
-  ...new Set(
-    [
-      ...(Array.isArray(word.sources) ? word.sources : [])
-        .filter((source) => source && source.kind !== 'index')
-        .map((source) => source.url),
-      word.sourceUrl,
-    ].filter(isConcreteSourceUrl)
-  ),
-];
 
 const webPage = {
   '@context': 'https://schema.org',
@@ -126,32 +97,7 @@ const webPage = {
   },
 };
 
-if (citationUrls.length > 0) {
-  webPage.citation = citationUrls;
-}
-
-const jsonLd = [
-  {
-    '@context': 'https://schema.org',
-    '@type': 'BreadcrumbList',
-    itemListElement: [
-      { '@type': 'ListItem', position: 1, name: '首页', item: absoluteUrl('/') },
-      {
-        '@type': 'ListItem',
-        position: 2,
-        name: category.name,
-        item: absoluteUrl(categoryPath(category.slug)),
-      },
-      {
-        '@type': 'ListItem',
-        position: 3,
-        name: word.word,
-        item: absoluteUrl(canonicalPath),
-      },
-    ],
-  },
-  webPage,
-];
+const jsonLd = [webPage];
 ---
 
 <BaseLayout
@@ -181,43 +127,41 @@ const jsonLd = [
         <span class="dot" aria-hidden="true">·</span>
         <span class="romaji">{word.romaji}</span>
       </p>
-    <dl class="word-facts" aria-label="词条信息">
-      <div>
-        <dt>分类</dt>
-        <dd><a href={withBase(categoryPath(category.slug))}>{category.nameZh}</a></dd>
-      </div>
-      <div>
-        <dt>年代</dt>
-        <dd>
-          <a
-            href={withBase(eraPath(word.era))}
-            title={firstSeen ? `初出：${firstSeen}` : undefined}
-            aria-label={eraAriaLabel}
-          >{era.name}</a>{eraNote && <span class="word-facts-note">{eraNote}</span>}
-        </dd>
-      </div>
-      <div>
-        <dt>五十音行</dt>
-        <dd><a href={withBase(kanaPath(word.kanaRow))} lang="ja">{kanaRow.label}</a></dd>
-      </div>
-      <div>
-        <dt>词性</dt>
-        <dd>{word.pos}</dd>
-      </div>
-      <div>
-        <dt>标签</dt>
-        <dd>
-          {visibleTags.length > 0 ? visibleTags.join('、') : '—'}
-          {hiddenTags.length > 0 && (
-            <span class="meta-more" title={`其他标签：${hiddenTags.join('、')}`}>
-              {' '}+{hiddenTags.length}
-              <span class="visually-hidden">（其余标签：{hiddenTags.join('、')}）</span>
-            </span>
-          )}
-        </dd>
-      </div>
-    </dl>
-
+      <p class="word-answer">{shortDefinition(word)}</p>
+      {warning && <p class="usage-warning">{warning}</p>}
+      <dl class="word-facts" aria-label="词条信息">
+        <div>
+          <dt>分类</dt>
+          <dd><a href={withBase(categoryPath(category.slug))}>{category.nameZh}</a></dd>
+        </div>
+        <div>
+          <dt>年代</dt>
+          <dd>
+            <a
+              href={withBase(eraPath(word.era))}
+              title={firstSeen ? `初出：${firstSeen}` : undefined}
+              aria-label={eraAriaLabel}
+            >{era.name}</a>{eraNote && <span class="word-facts-note">{eraNote}</span>}
+          </dd>
+        </div>
+        <div>
+          <dt>五十音行</dt>
+          <dd><a href={withBase(kanaPath(word.kanaRow))} lang="ja">{kanaRow.label}</a></dd>
+        </div>
+        <div>
+          <dt>词性</dt>
+          <dd>{word.pos}</dd>
+        </div>
+        <div>
+          <dt>标签</dt>
+          <dd>
+            {tagPool.length === 0 ? '—' : tagPool.map((name, index) => {
+              const tag = tagByName(name);
+              return <>{index > 0 && '、'}{tag ? <a href={withBase(tagPath(tag.slug))}>{name}</a> : name}</>;
+            })}
+          </dd>
+        </div>
+      </dl>
     </header>
 
     {showExamples && (
@@ -226,6 +170,9 @@ const jsonLd = [
           <h2 id="examples-title">先看怎么用</h2>
         </div>
         <LineChat messages={lineMessages} dialogue={validDialogue} seed={word.slug} />
+        {word.slug === 'egui' && (
+          <p>批评别人说话太狠时也能用，例如 <span lang="ja">みんなの前であんなこと言うの、さすがにエグいよ。</span>（当着大家的面说那种话，实在太过分了。）</p>
+        )}
       </section>
     )}
 
@@ -236,6 +183,10 @@ const jsonLd = [
           什么意思
         </h2>
         <p class="info-main">{word.meaning_zh}</p>
+        {word.slug === 'oshi' && <p>「推し」是你支持的对象，<a href={withBase(wordPath('oshikatsu'))}>「推し活」</a>是你为支持对方做的事。</p>}
+        {word.slug === 'oshikatsu' && <p>去看演唱会是「推し活」，你专程去看的那个人就是<a href={withBase(wordPath('oshi'))}>「推し」</a>。</p>}
+        {word.slug === 'kusa' && <p>如果想说「这谁忍得住不笑」，可以用<a href={withBase(wordPath('kusafukahi'))}>「草不可避」</a>。</p>}
+        {word.slug === 'kusafukahi' && <p>单发一个<a href={withBase(wordPath('kusa'))}>「草」</a>就表示好笑，加上「不可避」更强调忍不住。</p>}
         <p class="info-note" lang="ja">日文释义：{word.meaning_ja}</p>
       </section>
 

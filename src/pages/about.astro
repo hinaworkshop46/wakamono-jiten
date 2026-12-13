@@ -1,21 +1,12 @@
 ---
+import { FEEDBACK_EMAIL } from '../lib/feedback.js';
 import Breadcrumbs from '../components/Breadcrumbs.astro';
 import BaseLayout from '../layouts/BaseLayout.astro';
-import { absoluteUrl, BUILD_DATE, SITE_NAME, SITE_NAME_ZH } from '../lib/site.js';
+import { SITE_NAME, SITE_NAME_ZH } from '../lib/site.js';
 import { words } from '../lib/words.js';
 
 const era1990sCount = words.filter((word) => word.era === '1990s').length;
 
-const jsonLd = [
-  {
-    '@context': 'https://schema.org',
-    '@type': 'BreadcrumbList',
-    itemListElement: [
-      { '@type': 'ListItem', position: 1, name: '首页', item: absoluteUrl('/') },
-      { '@type': 'ListItem', position: 2, name: '关于本站', item: absoluteUrl('/about/') },
-    ],
-  },
-];
 ---
 
 <BaseLayout
@@ -23,7 +14,6 @@ const jsonLd = [
   description="若者言葉ミニ辞典的编辑方针、准入规则、字段说明、榜单口径与已知限制。"
   canonicalPath="/about/"
   current="about"
-  jsonLd={jsonLd}
 >
   <Breadcrumbs items={[{ label: '首页', path: '/' }, { label: '关于本站' }]} showCurrent={false} />
 
@@ -47,7 +37,7 @@ const jsonLd = [
       <li>作品名 / 角色名 / 艺人名可以收，但会标 <code>scope</code>，并且不放进「感情」「人际关系」分类。</li>
       <li>
         年代规则：<code>era</code> = 首次流行年代，必须与 <code>first_seen</code> 一致。来源只能定位到年代时标
-        <code>eraConfidence: inferred</code>（允许 ±1 个年代的误差，会在条目里标明）；有确切年份标 <code>exact</code>。
+        <code>eraConfidence: inferred</code>（允许 ±1 个年代的误差）；有确切年份标 <code>exact</code>。
       </li>
       <li>
         分级：<code>status</code> 为「旬」（近两年还在扩散）/「定番」（跨圈层仍在使用）/「死語」（已退出日常）；
@@ -93,31 +83,24 @@ const jsonLd = [
 
     <h2>4. 热度榜怎么排的</h2>
     <p>
-      热词榜分 <code>latest</code> 与 <code>popular</code>：<code>latest</code> 按最近入库时间与小红书讨论度，
-      <code>popular</code> 按站内标签覆盖与日常使用频率。<strong>这是编辑热度，不是搜索量、销量或官方排名</strong>，榜单每月更新一次。
+      最新热词榜侧重近期收录和讨论的说法，常用热词榜侧重日常使用的说法。<strong>这是编辑热度，不是搜索量、销量或官方排名</strong>。
     </p>
 
     <h2>5. 数据更新与校验</h2>
-    <ul>
-      <li>季度（1 / 4 / 7 / 10 月）补新词；每月更新榜单；每周检查全部来源链接健康度。</li>
-      <li>每批新词必须过 <code>validate</code>（结构 / 年代 / 罗马字 / 来源 / 例句 / 对话去重）+ QA + 10% 人工抽样，全部通过才合并。</li>
-      <li>每条带 <code>added_in</code> 标注属于哪一批。</li>
-      <li>来源链接非 200 时会进巡检清单并替换；数据不删，只换源。</li>
-    </ul>
+    <p>本站由站主独立运营，负责词条整理和纠错。构建时检查字段、例句和对话格式。示例用于演示用法，不能作为最早用例的证据。页脚日期指词库整体更新，单条词的流行年代不代表本站收录或核验时间。</p>
+    <p id="contact">发现错误，请用页脚的“问题反馈”，或发邮件到 {FEEDBACK_EMAIL.replace('@', '（@）')}（去掉括号）。请附词条链接、建议改法和可查的依据，方便站主核对后修订。</p>
 
     <h2>6. 已知限制</h2>
     <ul>
       <li>中文释义与语感为本站整理，<strong>以日语原文为准</strong>。</li>
       <li><code>inferred</code> 年代存在 ±1 个年代的误差。</li>
       <li>1990s 只有 {era1990sCount} 条（公开可核验语料本身少）；可收池上限约 3,437，所以本站不会宣称「收录全部日语流行语」。</li>
-      <li>来源站改版可能造成链接失效，靠周检修。</li>
+      <li>来源站改版可能造成链接失效，欢迎反馈。</li>
     </ul>
 
     <h2>7. 隐私</h2>
     <p>
-      使用 Cloudflare 提供的匿名访问统计（无 Cookie、不跨站追踪、不收集个人身份信息），用来了解哪些页面有人看。除此之外没有第三方脚本：字体与图标全部本地，搜索在浏览器内完成，查询不会上传。
+      站点可能通过 Cloudflare 统计页面访问量。词条搜索在浏览器内完成，加载搜索索引时不会附上查询词。反馈功能会打开邮件客户端，是否发送由你决定。请勿在反馈中填写不必要的个人信息。
     </p>
   </div>
-
-  <p class="page-updated">最后更新：{BUILD_DATE}</p>
 </BaseLayout>

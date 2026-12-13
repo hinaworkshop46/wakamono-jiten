@@ -25,8 +25,8 @@ export function absoluteUrl(path = '/') {
   return SITE_URL + withBase(path);
 }
 
-/** ビルド日（YYYY-MM-DD）。ページ下部の「最后更新」に使う。 */
-export const BUILD_DATE = new Date().toISOString().slice(0, 10);
+// 词库有实质编辑时随数据维护，不能使用构建时间。
+export const DICTIONARY_UPDATED = '2026-12-13';
 
 export const SITE_NAME = '若者言葉ミニ辞典';
 export const SITE_NAME_ZH = '日本流行语词典';

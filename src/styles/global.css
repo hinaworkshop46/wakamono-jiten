@@ -3865,6 +3865,10 @@ a.row-index-page:hover,
     padding: 8px 12px 0;
   }
 
+  .filter-groups:not(:has(details[open])) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
   main:has(.filter-index) .filter-group summary {
     min-height: 30px;
   }
@@ -3896,4 +3900,33 @@ a.row-index-page:hover,
     content: "↓";
     color: var(--coral-deep);
   }
+}
+
+.word-answer {
+  margin: 0 0 8px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  line-height: 1.6;
+}
+
+.usage-warning {
+  margin: 0 0 10px;
+  padding-inline-start: 10px;
+  border-inline-start: 3px solid var(--coral-deep);
+  font-size: 0.92rem;
+  line-height: 1.6;
+}
+
+.hot-tabpanel {
+  scroll-margin-top: 8rem;
+}
+
+@media (scripting: none) {
+  .footer-feedback-trigger, .hot-tablist, .search form { display: none; }
+}
+
+.pager-more summary {
+  cursor: pointer;
+  text-align: center;
+  padding: 12px;
 }

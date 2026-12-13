@@ -49,15 +49,12 @@ export function shardKeyForChar(char) {
   return row ? ROW_TO_SHARD.get(row.slug) ?? null : null;
 }
 
-/** インデックスに載せる最小フィールド。meaning_zh は 60 字で切る。 */
-const clip = (value, max = 60) => Array.from(String(value ?? '')).slice(0, max).join('');
-
 export function toSearchEntry(word) {
   return {
     slug: word.slug,
     word: word.word,
     kana: word.kana,
     romaji: word.romaji,
-    meaning_zh: clip(word.meaning_zh),
+    meaning_zh: word.meaning_zh,
   };
 }

@@ -191,6 +191,9 @@ data.forEach((entry, index) => {
 
   // 中文释义: 非空 + 4 文字以上（記号だけ・コピペ 1 文字を弾く）
   if (typeof entry.meaning_zh === 'string') {
+    if (/。的意思，是日本年轻人用语|（日本年轻人用语）$/.test(entry.meaning_zh)) {
+      fail(`${at}: meaning_zh 含机械拼接的尾句`);
+    }
     const length = Array.from(entry.meaning_zh.trim()).length;
     if (length < 4) {
       fail(`${at}: meaning_zh は 4 文字以上必要です（実際: ${length} 文字）`);

@@ -157,34 +157,36 @@ export function sameCategoryWords(entry, limit = 6) {
     .slice(0, limit);
 }
 
-/** meaning_zh の最初の 1 文を短い定義として使う。 */
-export function shortDefinition(meaningZh) {
-  const first = String(meaningZh).split(/(?<=。)/)[0] ?? String(meaningZh);
-  return first.trim();
+/** Prefer an edited gloss. Avoid repeating an untranslated headword or placeholder. */
+export function shortDefinition(entry) {
+  if (entry.short_definition_zh) return entry.short_definition_zh;
+  const equivalent = entry.zh_equivalent?.trim();
+  if (equivalent && equivalent !== entry.word && /\p{Unified_Ideograph}/u.test(equivalent)) {
+    return equivalent;
+  }
+  return entry.meaning_zh.split(/(?<=。)/)[0].trim();
 }
 
-/**
- * meta description 用：文末で切る。
- * 文字数上限でぶった切ると語の途中で終わるため、上限以内の最後の句点まで戻す。
- * 上限より後ろにしか句点がない場合は、その句点まで含めて 1 文を完結させる。
- */
+export function usageWarning(entry) {
+  if (entry.usage_warning_zh) return entry.usage_warning_zh;
+  if (entry.risk_note) return entry.risk_note;
+  if (entry.risk_level === '失礼') return '容易冒犯对方，别用来称呼不熟的人。';
+  if (entry.risk_level === '注意') return '使用时请留意对象和场合。';
+  return '';
+}
+
+/** Stop at a complete Chinese sentence, never at punctuation inside quoted examples. */
 export function truncateDescription(text, max = 100) {
-  const chars = Array.from(String(text ?? ''));
-  if (chars.length <= max) return chars.join('');
-  const head = chars.slice(0, max).join('');
-  const sentenceEnd = /[。！？；]/;
-  for (let index = head.length - 1; index >= 0; index -= 1) {
-    if (sentenceEnd.test(head[index])) return head.slice(0, index + 1);
+  const meaning = String(text ?? '').trim();
+  if (meaning.length <= max) return meaning;
+  const sentences = meaning.match(/(?:「[^」]*」|“[^”]*”|[^。「“])+。/gu);
+  if (!sentences || !meaning.startsWith(sentences[0])) return meaning;
+  let summary = sentences[0];
+  for (const sentence of sentences.slice(1)) {
+    if (summary.length + sentence.length > max || !meaning.startsWith(summary + sentence)) break;
+    summary += sentence;
   }
-  const rest = chars.slice(max).join('');
-  const next = rest.match(sentenceEnd);
-  if (next) return chars.slice(0, max + next.index + 1).join('');
-  // 句末标点が一切ない場合は読点で止め、省略記号を付ける（語中では切らない）。
-  const clauseEnd = /[，、：]/;
-  for (let index = head.length - 1; index >= 0; index -= 1) {
-    if (clauseEnd.test(head[index])) return `${head.slice(0, index)}…`;
-  }
-  return chars.join('');
+  return summary;
 }
 
 /** meta description 用：語 + 文末で切った meaning_zh。 */
