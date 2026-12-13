@@ -34,6 +34,8 @@ export const STATUSES = [
 
 const STATUS_BY_SLUG = new Map(STATUSES.map((status) => [status.slug, status]));
 
+export const STATUS_SLUGS = STATUSES.map((status) => status.slug);
+
 export function getStatus(slug) {
   return STATUS_BY_SLUG.get(slug) ?? STATUS_BY_SLUG.get('旬');
 }
@@ -42,7 +44,12 @@ export function isStatus(value) {
   return STATUS_BY_SLUG.has(value);
 }
 
+const STATUS_BY_ALIAS = new Map(STATUSES.map((status) => [status.alias, status]));
+
 export function statusPath(alias) {
   return `/status/${alias}/`;
 }
 
+export function getStatusByAlias(alias) {
+  return STATUS_BY_ALIAS.get(alias) ?? null;
+}

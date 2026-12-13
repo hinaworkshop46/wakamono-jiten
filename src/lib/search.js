@@ -1,4 +1,4 @@
-import { getKanaRow, rowForKana } from './kana.js';
+import { KANA_ROWS, getKanaRow, rowForKana, toHiragana } from './kana.js';
 
 /**
  * 検索インデックスの分割規則。
@@ -39,6 +39,14 @@ export function shardKeyForWord(word) {
   if (/^[a-z0-9]/i.test(String(word.word ?? ''))) return LATIN_SHARD;
   const row = word.kanaRow ?? rowForKana(word.kana);
   return ROW_TO_SHARD.get(row) ?? LATIN_SHARD;
+}
+
+/** 入力の先頭文字からシャードを引く（フロント側 manifest と同じ規則）。 */
+export function shardKeyForChar(char) {
+  const first = Array.from(toHiragana(String(char ?? '')))[0];
+  if (!first) return null;
+  const row = KANA_ROWS.find((candidate) => candidate.chars.includes(first));
+  return row ? ROW_TO_SHARD.get(row.slug) ?? null : null;
 }
 
 export function toSearchEntry(word) {

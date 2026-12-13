@@ -10,7 +10,7 @@ Astro 5 静态站，无 React/Vue/Svelte 集成，无 CSS 框架，零外部请�
 
 - Node.js 24 + npm
 - Astro 5（`output: "static"`）
-- sitemap 由 `src/pages/sitemap-*.xml.js` 自前生成（按 45,000 URL/文件分段，不依赖插件）
+- `@astrojs/sitemap` 生成 sitemap
 - 手写 CSS（CSS 变量 + 单个 `src/styles/global.css`）
 
 ## 本地开发
@@ -32,8 +32,7 @@ BASE_PATH= npm run dev
 npm run build
 ```
 
-构建前会自动运行 `prebuild`：`scripts/template-audit.mjs` → `scripts/validate-templates.mjs` → `scripts/validate.mjs`，
-生成模板审计数据并校验 `src/data/words.json`；不通过则构建失败并指出具体词条与字段。
+构建前会自动运行 `scripts/validate.mjs`（即 `prebuild`），校验 `src/data/words.json`；不通过则构建失败并指出具体词条与字段。
 
 > 本机 Astro telemetry 会尝试写 `~/Library/Preferences/astro`。如果构建报 `EPERM`，用
 > `ASTRO_TELEMETRY_DISABLED=1 npm run build`。
@@ -81,18 +80,14 @@ SITE_URL=https://example.com BASE_PATH= npm run build
 | 路径 | 内容 |
 | --- | --- |
 | `/` | 首页：搜索、今日热词、最新 / 常用热词榜、分类与年代入口 |
-| `/words/` | 全部词条列表：按五十音行分组、每页 100 条分页；顶部有搜索与分类/状态/年代/五十音筛选 |
+| `/words/` | 全部词条入口：按五十音行分组，显示词条数与代表词；顶部有搜索 |
 | `/words/<slug>/` | 词条页（读音、中文意思、网络语对照、语感、例文、出处、相关词） |
 | `/kana/<row>/` | 五十音行页：`a` / `ka` / `sa` / `ta` / `na` / `ha` / `ma` / `ya` / `ra` / `wa` / `other` |
 | `/era/<era>/` | 年代页：`1980s` / `1990s` / `2000s` / `2010s` / `2020s` / `2026` |
 | `/c/<category>/` | 分类页，固定 4 个：`emotion` / `aizuchi` / `sns` / `relation` |
-| `/2026/` | 跳转存根（`noindex, follow`），canonical 指向 `/era/2026/` |
-| `/hot/` | 热词榜：最新 / 定番两个标签页 |
-| `/status/<alias>/` | 状态页：`shun` / `teiban` / `shigo` |
-| `/tag/<tag>/` | 标签页：20 个固定标签 |
+| `/2026/` | 初出年代为 2026 的词条集合与「モデルプレス流行語大賞2026」出处说明 |
 | `/about/` | 关于本站、编辑方针、数据说明 |
-| `/search-index/manifest.json` | 构建时生成的搜索分片清单；分片在 `/search-index/<shard>.json`（含 `all.json`） |
-| `/sitemap-index.xml` | sitemap 索引；各分区 sitemap 由 `src/lib/sitemaps.js` 生成 |
+| `/search-index.json` | 构建时生成的搜索索引 |
 | `/robots.txt` | 允许全部抓取，指向 sitemap |
 
 ## 如何扩充词条
@@ -203,6 +198,6 @@ public/favicon.svg           站点图标（内联 SVG，无外部请求）
 ## 说明
 
 - 站点界面语言为中文（`<html lang="zh-CN">`），日文原文标 `lang="ja"`。
-- 搜索为纯前端：构建时生成 `/search-index/manifest.json` 与各分片 JSON，页面按首字懒加载对应分片、必要时回退 `all.json`，支持日文、假名、罗马字和中文，不依赖第三方搜索服务。
-- 首页只渲染精选与入口；全量词条在 `/words/` 按五十音行分组、每页 100 条分页，五十音行另有独立分页页，避免一次性渲染上千个卡片拖慢首屏。
+- 搜索为纯前端：构建时生成 `/search-index.json`，首页 fetch 后在本地过滤，支持日文、假名、罗马字和中文，不依赖第三方搜索服务。
+- 首页只渲染精选与入口；全量词条按五十音行拆到 `/kana/<row>/`，`/words/` 只放行入口卡，避免一次性渲染上千个卡片拖慢首屏。
 - 全站不加载 CDN 字体、图标或统计脚本。

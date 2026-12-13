@@ -19,7 +19,6 @@ import {
   primaryKanaRow,
   primaryStatus,
   wordPath,
-  wordTitle,
   words,
 } from '../../lib/words.js';
 
@@ -63,8 +62,10 @@ const audit = templateAudit.bySlug?.[word.slug] ?? { hiddenExamples: false, hidd
 const showExamples = hasExampleBlock && !audit.hiddenExamples;
 const showNuance = !audit.hiddenNuance;
 
-// 中文查询优先：标题先回答「是什么意思」，站点信息放在最后。
-const title = wordTitle(word);
+// 例文・会話を実際に表示するページだけ「例文」を約束する。
+const title = showExamples
+  ? `「${word.word}」的中文意思、读音、用法与例文｜若者言葉ミニ辞典`
+  : `「${word.word}」的中文意思、读音与使用场合｜若者言葉ミニ辞典`;
 
 const tagPool = (word.tags ?? []).filter((tag) => !isEra(tag) && !isStatus(tag));
 const warning = usageWarning(word);
@@ -159,10 +160,6 @@ const jsonLd = [webPage];
               return <>{index > 0 && '、'}{tag ? <a href={withBase(tagPath(tag.slug))}>{name}</a> : name}</>;
             })}
           </dd>
-        </div>
-        <div data-cn-entry>
-          <dt>中文索引</dt>
-          <dd><a href={withBase('/cn/')}>日本流行语词典</a></dd>
         </div>
       </dl>
     </header>

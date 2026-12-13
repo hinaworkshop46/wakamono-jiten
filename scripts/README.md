@@ -22,7 +22,7 @@ scripts/
   tags-mapping.json       旧 tag → 新 tag / dropped 映射与分布
   tags-report.md          tags 最终分布报告
   rebuild-related.mjs     related 全库重算（语义 tags / 同年代+分类，cap 50）
-  related-report.json     related 分布检查报告（自动生成，已 gitignore，不入库）
+  related-report.json     related 分布检查报告
   wave4-report.md         wave4 250 条统计/抽样/可收池报告
   wave5-report.md         wave5 250 条统计/可收池报告
   wave6-report.md         wave6 250 条统计/可收池报告
@@ -84,8 +84,8 @@ scripts/
     wave10b-hara.json     50 条原田新词条
   validate-words.mjs      旧路径兼容 wrapper（内部 import validate.mjs）
   batch-template.md       「新增 200 条」的操作手册
-  merge-conflicts.json    最近一次 merge 的冲突记录（自动生成，已 gitignore，不入库）
-  qa-fails.json           最近一次 QA 的不通过清单（自动生成，已 gitignore，不入库）
+  merge-conflicts.json    最近一次 merge 的冲突记录（自动生成）
+  qa-fails.json           最近一次 QA 的不通过清单（自动生成）
 ```
 
 ## 依赖与语料路径

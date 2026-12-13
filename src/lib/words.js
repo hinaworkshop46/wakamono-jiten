@@ -1,10 +1,9 @@
 import rawWords from '../data/words.json';
 import { CATEGORIES, getCategory, toCategorySlug } from './categories.js';
-import { ERAS, getEra, isEra } from './eras.js';
+import { ERAS, eraRank, getEra, isEra } from './eras.js';
 import { STATUSES, getStatus, isStatus } from './status.js';
 import { KANA_ROWS, getKanaRow, rowForKana } from './kana.js';
 import { TAGS, getTag, tagByName } from './tags.js';
-import { metaDescription, wordTitle } from './word-seo.js';
 
 /**
  * 旧 schema（era/status なし）でもビルドできるよう、first_seen と tags から
@@ -54,6 +53,10 @@ export const words = rawWords
   .sort((a, b) => a.kana.localeCompare(b.kana, 'ja'));
 
 export const wordsBySlug = new Map(words.map((entry) => [entry.slug, entry]));
+
+export function getWord(slug) {
+  return wordsBySlug.get(slug) ?? null;
+}
 
 export function wordsByCategory(slug) {
   return words.filter((entry) => entry.categorySlugs.includes(slug));
@@ -121,12 +124,37 @@ export function kanaRowCounts() {
   return counts;
 }
 
+/** 最新収録：年代の新しい順、同年代内は五十音順。 */
+export function latestWords(limit = 12) {
+  return [...words]
+    .sort(
+      (a, b) =>
+        eraRank(b.era) - eraRank(a.era) || a.kana.localeCompare(b.kana, 'ja')
+    )
+    .slice(0, limit);
+}
+
 export function wordPath(slug) {
   return `/words/${slug}/`;
 }
 
 export function categoryPath(slug) {
   return `/c/${slug}/`;
+}
+
+/**
+ * 同分類の語を 3〜6 件返す（related と自分自身は除外）。
+ * 同分類が足りない場合は 0 件のこともある。
+ */
+export function sameCategoryWords(entry, limit = 6) {
+  const exclude = new Set([entry.slug, ...(entry.related ?? [])]);
+  return words
+    .filter(
+      (candidate) =>
+        !exclude.has(candidate.slug) &&
+        candidate.categorySlugs.some((slug) => entry.categorySlugs.includes(slug))
+    )
+    .slice(0, limit);
 }
 
 /** Prefer an edited gloss. Avoid repeating an untranslated headword or placeholder. */
@@ -161,7 +189,10 @@ export function truncateDescription(text, max = 100) {
   return summary;
 }
 
-export { metaDescription, wordTitle };
+/** meta description 用：語 + 文末で切った meaning_zh。 */
+export function metaDescription(entry) {
+  return `「${entry.word}」${truncateDescription(entry.meaning_zh, 100)}`;
+}
 
 /** 語の分類オブジェクト（先頭 1 件）。 */
 export function primaryCategory(entry) {
