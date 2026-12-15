@@ -5,13 +5,14 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import { SITE_NAME, SITE_NAME_ZH } from '../lib/site.js';
 import { words } from '../lib/words.js';
 
+const introduction = `${SITE_NAME}（${SITE_NAME_ZH}）收录了 3,000 多个日本流行语和网络用语。你可以查读音和中文释义，也能通过日中对照例句了解这些词在什么场合用、怎么说。`;
 const era1990sCount = words.filter((word) => word.era === '1990s').length;
 
 ---
 
 <BaseLayout
   title="关于本站｜编辑方针与数据说明｜若者言葉ミニ辞典"
-  description="若者言葉ミニ辞典的编辑方针、准入规则、字段说明、榜单口径与已知限制。"
+  description={introduction}
   canonicalPath="/about/"
   current="about"
 >
@@ -24,10 +25,10 @@ const era1990sCount = words.filter((word) => word.era === '1990s').length;
 
   <div class="prose about-prose">
     <h2>1. 这个站是什么</h2>
+    <p>{introduction}</p>
     <p>
-      {SITE_NAME}（{SITE_NAME_ZH}）是面向中文读者的日本流行语速查站，主标题是「{SITE_NAME}」，副标题是「{SITE_NAME_ZH}」。
-      目前收录 {words.length} 个词条，年代跨度 1980s–2026。它不是学术词典，目标读者是想看懂日推、日剧、音乐、穿搭里的
-      日本年轻人用语的中文读者。
+      本站面向想看懂日推、日剧、音乐和穿搭中年轻人用语的中文读者，供日常速查，不是学术词典。
+      目前共 {words.length} 个词条，年代跨度 1980s–2026。
     </p>
 
     <h2>2. 什么收、什么不收</h2>
