@@ -10,8 +10,16 @@ import FeedbackDialog from './FeedbackDialog.astro';
     <p class="footer-feedback">
       <noscript><a href={withBase('/about/#contact')}>联系站主纠错</a></noscript>
       <button class="footer-feedback-trigger" type="button" data-feedback-open>问题反馈</button>
+      {Astro.props.analytics && (
+        <button hidden class="footer-feedback-trigger" type="button" id="analytics-settings">统计设置</button>
+      )}
     </p>
   </div>
 </footer>
 
 <FeedbackDialog />
+
+<style>
+  #analytics-settings { margin-inline-start: 1rem; }
+  #analytics-settings[hidden] { display: none; }
+</style>
