@@ -55,19 +55,27 @@ const canonical = canonicalPath ? absoluteUrl(canonicalPath) : null;
     <main id="main" class="container">
       <slot />
     </main>
+    <Footer analytics={!!pvuvSite} />
     {pvuvSite && (
-      <aside hidden id="analytics-choice" class="container" data-site={pvuvSite}>
-        <label><input type="checkbox" /> 允许 PVUV.ai 使用 Cookie 和本地存储统计我的访问</label>
+      <aside hidden id="analytics-choice" aria-label="访问统计" data-site={pvuvSite}>
+        <span>本站使用访问统计来改善词典体验。</span>
+        <button type="button" value="yes">允许统计</button>
+        <button type="button" value="no">拒绝</button>
         <a href="/about/#privacy">隐私说明</a>
+        <span role="alert" hidden>无法保存设置，请检查浏览器存储权限。</span>
       </aside>
       <script is:inline>
         (() => {
           if (location.origin !== 'https://wakamono-jiten.com' || window.top !== window) return;
           const choice = document.getElementById('analytics-choice');
-          const input = choice.querySelector('input');
+          const settings = document.getElementById('analytics-settings');
+          const error = choice.querySelector('[role="alert"]');
+          settings.hidden = false;
+          let loaded = false;
           const key = 'pvuv-opt-in';
           function load() {
-            if (document.querySelector('script[data-site]')) return;
+            if (loaded) return;
+            loaded = true;
             const script = document.createElement('script');
             script.defer = true;
             script.src = 'https://www.pvuv.ai/f.js';
@@ -77,28 +85,87 @@ const canonical = canonicalPath ? absoluteUrl(canonicalPath) : null;
             });
             document.head.append(script);
           }
-          try {
-            input.checked = localStorage.getItem(key) === 'yes';
-          } catch { return; }
-          choice.hidden = false;
-          input.onchange = () => {
+          function readConsent() {
             try {
-              if (input.checked) localStorage.setItem(key, 'yes');
-              else localStorage.removeItem(key);
-            } catch { input.checked = !input.checked; return; }
-            if (input.checked) load();
-            else location.reload();
-          };
-          // Recheck consent when returning from the back/forward cache or another tab.
+              const value = localStorage.getItem(key);
+              // Fail closed when an old opt-in is readable but storage is read-only.
+              if (value === 'yes' && !loaded) localStorage.setItem(key, value);
+              return value;
+            }
+            catch { return null; }
+          }
           function syncConsent() {
-            if (input.checked && localStorage.getItem(key) !== 'yes') location.reload();
+            const value = readConsent();
+            choice.hidden = value === 'yes' || value === 'no';
+            if (value === 'yes') load();
+            else if (loaded) location.reload();
+          }
+          settings.onclick = () => {
+            choice.hidden = false;
+            choice.querySelector('button').focus();
+          };
+          for (const button of choice.querySelectorAll('button')) {
+            button.onclick = () => {
+              if (choice.hidden) return;
+              try {
+                localStorage.setItem(key, button.value);
+                if (readConsent() !== button.value) throw new Error();
+              } catch {
+                // A failed withdrawal must not leave a stale opt-in if removal works.
+                try { localStorage.removeItem(key); } catch {}
+                error.hidden = false;
+                if (loaded) location.reload();
+                return;
+              }
+              error.hidden = true;
+              settings.focus({ preventScroll: true });
+              syncConsent();
+            };
           }
           window.addEventListener('pageshow', syncConsent);
-          window.addEventListener('storage', syncConsent);
-          if (input.checked) load();
+          window.addEventListener('storage', (event) => {
+            if (event.key === key || event.key === null) syncConsent();
+          });
+          syncConsent();
         })();
       </script>
     )}
-    <Footer />
   </body>
 </html>
+
+<style>
+  :global(html:has(#analytics-choice:not([hidden]))) {
+    scroll-padding-bottom: calc(7rem + env(safe-area-inset-bottom));
+  }
+  #analytics-choice:not([hidden]) {
+    position: sticky;
+    bottom: 0;
+    z-index: 51;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 6px 12px;
+    padding: 10px 8px calc(10px + env(safe-area-inset-bottom));
+    border-top: 1px solid var(--border);
+    background: var(--surface);
+    font-size: 14px;
+  }
+  #analytics-choice button {
+    min-width: 84px;
+    min-height: 44px;
+    border: 1px solid var(--text);
+    border-radius: 8px;
+    background: var(--bg);
+    color: var(--text);
+    font: inherit;
+    cursor: pointer;
+  }
+  #analytics-choice button:hover { background: var(--surface-soft); }
+  @media (max-width: 560px) {
+    #analytics-choice span { width: 100%; text-align: center; }
+  }
+  @media print {
+    #analytics-choice:not([hidden]) { display: none; }
+  }
+</style>
