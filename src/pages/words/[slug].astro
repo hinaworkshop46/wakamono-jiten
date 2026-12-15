@@ -182,7 +182,13 @@ const jsonLd = [webPage];
           <span class="info-index" aria-hidden="true">01</span>
           什么意思
         </h2>
-        <p class="info-main">{word.meaning_zh}</p>
+        <p class="info-main">{word.slug === 'dodopagaki'
+          ? word.meaning_zh.split(/(ドパガキ)(?=（多巴胺小鬼）)/).map((part, index) =>
+              index === 1 ? <a href={withBase(wordPath('dopagaki'))}>{part}</a> : part
+            )
+          : word.meaning_zh}</p>{word.slug === 'chikuri' && (
+          <p>向老师告状可以说「チクリ」，向警方或媒体提供线索则常说<a href={withBase(wordPath('tarekomi'))}>「タレコミ」</a>。</p>
+        )}
         {word.slug === 'oshi' && <p>「推し」是你支持的对象，<a href={withBase(wordPath('oshikatsu'))}>「推し活」</a>是你为支持对方做的事。</p>}
         {word.slug === 'oshikatsu' && <p>去看演唱会是「推し活」，你专程去看的那个人就是<a href={withBase(wordPath('oshi'))}>「推し」</a>。</p>}
         {word.slug === 'kusa' && <p>如果想说「这谁忍得住不笑」，可以用<a href={withBase(wordPath('kusafukahi'))}>「草不可避」</a>。</p>}
