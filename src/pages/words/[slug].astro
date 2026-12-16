@@ -5,6 +5,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import { absoluteUrl, withBase } from '../../lib/site.js';
 import { eraPath, isEra } from '../../lib/eras.js';
 import { kanaPath } from '../../lib/kana.js';
+import { recommendations } from '../../lib/word-recommendations.js';
 import { kanaNeighbors } from '../../lib/kana-neighbors.js';
 import templateAudit from '../../../scripts/template-audit.json';
 import { tagByName, tagPath } from '../../lib/tags.js';
@@ -35,6 +36,7 @@ const era = primaryEra(word);
 const kanaRow = primaryKanaRow(word);
 const status = primaryStatus(word);
 const kanaPrevNext = kanaNeighbors(word);
+const relatedWords = recommendations(word, kanaPrevNext);
 const canonicalPath = wordPath(word.slug);
 const firstSeen = String(word.first_seen ?? '').trim();
 const eraAriaLabel = firstSeen ? `首次流行年代，初出 ${firstSeen}` : '首次流行年代';
@@ -216,7 +218,16 @@ const jsonLd = [webPage];
       )}
     </div>
 
-    {(kanaPrevNext.previous || kanaPrevNext.next) && (
+    {relatedWords.length > 0 && (
+      <section class="word-section" id="related" aria-labelledby="related-title">
+        <h2 id="related-title">相关说法</h2>
+        <ul class="chip-row">
+          {relatedWords.map((entry) => (
+            <li><a class="kana-sample" lang="ja" href={withBase(wordPath(entry.slug))}>{entry.word}</a></li>
+          ))}
+        </ul>
+      </section>
+    )}{(kanaPrevNext.previous || kanaPrevNext.next) && (
       <nav class="kana-neighbors" aria-label="五十音前后">
         {kanaPrevNext.previous && (
           <a
