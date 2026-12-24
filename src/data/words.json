@@ -141,59 +141,75 @@
     "categories": [
       "emotion"
     ],
-    "meaning_zh": "把「滅」当成「死」的替代词，表示喜欢或感动到极点、自己像要消失了。来源是 M!LK 的歌曲「好きすぎて滅！」，2026 年经电视和 SNS 扩散到各年龄层。",
-    "meaning_ja": "好きが限界を超えて自分が消えそうな状態。M!LKの楽曲「好きすぎて滅！」から広がった。",
-    "zh_equivalent": "喜欢到原地升天",
-    "nuance": "旬の感情语，粉丝语境里最自然；成年人硬用会显得刻意，正式场合不用。",
+    "meaning_zh": "在「〇〇すぎて滅」里换上自己的感受，夸张地说“太……了，我不行了”。多用来夸可爱、说开心，也能感叹累得受不了。源自 M!LK 的歌名《好きすぎて滅！》。",
+    "meaning_ja": "M!LKの曲名「好きすぎて滅！」から広がった強調表現。「〇〇すぎて滅」の形で、かわいさや喜び、時にはしんどさが限界に達した気持ちを表す。",
+    "zh_equivalent": "太……了，我不行了",
+    "nuance": "「〇〇で滅」是这类说法的统称。跟朋友聊追星或日常小事时，句尾的「滅」就像中文的“我没了”。",
     "examples": [
       {
-        "ja": "新衣装が好きすぎて滅。",
-        "zh": "新服装我太喜欢了，喜欢到要原地升天。"
+        "ja": "寝起きの子猫、かわいすぎて滅。",
+        "zh": "刚睡醒的小猫也太可爱了，我没了。"
       },
       {
-        "ja": "その曲、聴くたびに滅する。",
-        "zh": "那首歌我每次听都要原地升天。"
+        "ja": "今日の坂道、きつすぎて滅。",
+        "zh": "今天这坡爬得我人都没了。"
       }
     ],
-    "first_seen": "2026年",
+    "first_seen": "未详，2025年末已有用例",
     "sources": [
       {
-        "title": "モデルプレス流行語大賞2026（全30語）",
-        "url": "https://mdpr.jp/news/detail/4882097"
+        "title": "MERY「○○で滅」",
+        "url": "https://mery.jp/2495223",
+        "kind": "entry"
       },
       {
-        "title": "日本語俗語辞書（トップ）",
-        "url": "http://zokugo-dict.com/",
+        "title": "みかん「寒すぎて滅」（note、2025年12月31日）",
+        "url": "https://note.com/msc_2525mican/n/nccd00f84911d",
+        "kind": "index"
+      },
+      {
+        "title": "自由国民社 第43回「好きすぎて滅！」",
+        "url": "https://www.jiyu.co.jp/singo/index.php?eid=00043",
+        "kind": "index"
+      },
+      {
+        "title": "モデルプレス流行語大賞2026（全30語）",
+        "url": "https://mdpr.jp/news/detail/4882097",
         "kind": "index"
       }
     ],
     "related": [
+      "metsupoozu",
       "nantokanare",
-      "sooranbushijiyuugata",
       "tagiru"
     ],
     "tags": [
       "感情"
     ],
-    "era": "2026",
+    "era": "2020s",
     "status": "旬",
-    "sourceUrl": "https://mdpr.jp/news/detail/4882097",
+    "sourceUrl": "https://mery.jp/2495223",
     "eraConfidence": "exact",
     "pos_sub": "感情表現（造語）",
     "dialogue": [
       {
+        "from": "me",
+        "ja": "席どこだった？",
+        "zh": "咱们坐哪儿啊？"
+      },
+      {
         "from": "other",
-        "ja": "推しの新曲で滅した",
-        "zh": "被推的新曲弄得要灭了。"
+        "ja": "待って、最前列で滅…",
+        "zh": "等等，居然是第一排，我没了……"
       },
       {
         "from": "me",
-        "ja": "昨日からリピート止まらない",
-        "zh": "从昨天开始单曲循环停不下来。"
+        "ja": "え、ど真ん中じゃん！",
+        "zh": "天啊，还是正中间！"
       }
     ],
     "risk_level": "注意",
-    "risk_note": "夸张自嘲；对不熟的人别用"
+    "risk_note": "只适合熟人间夸张地说自己的感受，别拿别人的难处开玩笑。"
   },
   {
     "slug": "gyun",
@@ -17732,22 +17748,22 @@
       "relation",
       "sns"
     ],
-    "meaning_zh": "指看起来像星尘传播（スターダストプロモーション，简称スタダ）旗下年轻演员、偶像那种清爽干净、有透明感的长相。说「タイプはスタダ顔」是在讲自己喜欢的类型，指的不是某个人，而是气质的类别。2026 年 11 月 30 日发表的「JC・JK流行語大賞2026」里，它拿到コトバ部门第 5 名。",
-    "meaning_ja": "芸能事務所スターダストプロモーションの若手俳優・アイドルに多いとされる、さわやかで清潔感のある顔立ち。",
-    "zh_equivalent": "清透爱豆脸",
-    "nuance": "夸人或说自己的喜好时用；拿它说别人「不是スタダ顔」就变成贬低长相了。",
+    "meaning_zh": "指像星尘传播旗下演员、偶像那样清爽、有透明感的长相。聊到自己喜欢哪一款时，也会用这个词来概括。",
+    "meaning_ja": "スターダストプロモーションの俳優やアイドルに多いとされる、清潔感や透明感のある顔立ち。好みのタイプを伝えるときにも使う。",
+    "zh_equivalent": "清透系星尘脸",
+    "nuance": "粉丝聊审美时的主观说法，单凭长相判断不了艺人签在哪家公司。2026 年又入选日本初高中女生流行语榜。",
     "examples": [
       {
-        "ja": "推しの系統？完全にスタダ顔",
-        "zh": "我推的类型？完全是清透爱豆脸"
+        "ja": "歴代の推し並べたら、みんなスタダ顔だった。",
+        "zh": "把我历任推的照片摆一起，清一色都是星尘脸。"
       },
       {
-        "ja": "スタダ顔すぎて、事務所どこか一発でわかった",
-        "zh": "太有星尘脸的味道了，事务所一眼就看出来"
+        "ja": "私、やっぱスタダ顔に弱いわ。",
+        "zh": "我果然对清透挂的星尘脸没抵抗力。"
       }
     ],
-    "first_seen": "2026",
-    "era": "2026",
+    "first_seen": "2024年以前",
+    "era": "2020s",
     "status": "定番",
     "tags": [
       "外見",
@@ -17755,13 +17771,19 @@
     ],
     "sources": [
       {
-        "title": "原田英語 スラング辞典",
-        "url": "https://www.haradaeigo.com/slang/ja/%E3%82%B9%E3%82%BF%E3%83%80%E9%A1%94"
+        "title": "原田英語「スタダ顔」",
+        "url": "https://www.haradaeigo.com/slang/ja/%E3%82%B9%E3%82%BF%E3%83%80%E9%A1%94",
+        "kind": "entry"
       },
       {
-        "title": "原田英語（トップ）",
-        "url": "https://www.haradaeigo.com/",
+        "title": "AMF「JC・JK流行語大賞2026」コトバ部門",
+        "url": "https://prtimes.jp/main/html/rd/p/000000035.000017469.html",
         "kind": "index"
+      },
+      {
+        "title": "Mola「スタダ顔とは！？」",
+        "url": "https://mo-la.jp/trend/134515/",
+        "kind": "entry"
       }
     ],
     "related": [
@@ -17771,21 +17793,22 @@
     ],
     "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%82%B9%E3%82%BF%E3%83%80%E9%A1%94",
     "buzz": "毎日見る",
-    "eraConfidence": "exact",
+    "eraConfidence": "inferred",
     "dialogue": [
       {
         "from": "other",
-        "ja": "タイプはスタダ顔",
-        "zh": "我的类型是星尘脸。"
+        "ja": "またこの子推すの？ほんとスタダ顔好きだね",
+        "zh": "又看上他啦？你是真爱星尘脸啊。"
       },
       {
         "from": "me",
-        "ja": "俺、昨日スタダの舞台見てきた",
-        "zh": "我昨天去看了星尘的舞台。"
+        "ja": "笑ったときの爽やかさにやられた",
+        "zh": "他笑起来太清爽了，我一下就沦陷了。"
       }
     ],
-    "risk_level": "安全",
-    "risk_note": "聊长相；对当事人别用"
+    "risk_level": "注意",
+    "risk_note": "聊自己的偏好就好，别当面给人划分长相等级。",
+    "era_basis": "Mola 在 2024 年 8 月已记载 TikTok 再度流行，首次用例未定。"
   },
   {
     "slug": "wisshukoa",
@@ -19080,18 +19103,18 @@
       "relation",
       "sns"
     ],
-    "meaning_zh": "「セロトニン中毒のガキ」（血清素上瘾的小鬼）的缩略，指早起晒太阳、好好吃早饭、去散步这类作息健康的人，正好是追逐短刺激的「ドパガキ」的反面。多用于「セロガキになりたい」这种想把生活调回来的语境。血清素、多巴胺都只是网上的比喻，不是医学分类。",
-    "meaning_ja": "朝日と散歩で整う健やかな生活を好む人。",
-    "zh_equivalent": "「养生系小孩」「血清素上头」",
-    "nuance": "含「ガキ」，只能说自己或平辈，对长辈用会失礼。",
+    "meaning_zh": "跟追求即时刺激的「ドパガキ」相对，指喜欢晒晒早晨的太阳、散散步、好好吃饭的人。偶尔放下手机过一天慢生活，也可以这样说自己。",
+    "meaning_ja": "「ドパガキ」と対照的に、スマホから離れて朝日を浴びたり、散歩や食事をゆっくり楽しんだりする人。そんなふうに過ごす日にも使う。",
+    "zh_equivalent": "慢生活小孩",
+    "nuance": "借血清素打趣自己的生活节奏。说自己今天想这么过就行，不用真有早起的习惯。",
     "examples": [
       {
-        "ja": "「明日は6時に起きて散歩してセロガキになる」",
-        "zh": "「明天六点起去散步，开始当养生小孩。」"
+        "ja": "朝から川沿い歩いて、今日の私セロガキじゃん。",
+        "zh": "一早就沿河散步，我今天还挺会过慢生活的嘛。"
       },
       {
-        "ja": "休みに朝からパン屋→公園コーヒー。完全にセロガキ",
-        "zh": "休息日一早面包店→公园咖啡。完全养生小孩。"
+        "ja": "明日はスマホ置いてセロガキになるわ。",
+        "zh": "明天我把手机一放，过一天慢日子。"
       }
     ],
     "first_seen": "2026年頃",
@@ -19102,37 +19125,43 @@
     ],
     "sources": [
       {
-        "title": "原田英語 スラング辞典",
-        "url": "https://www.haradaeigo.com/slang/ja/%E3%82%BB%E3%83%AD%E3%82%AC%E3%82%AD"
+        "title": "WE LABO「セロガキとは？意味とドパガキとの違い」",
+        "url": "https://labo.wego.jp/serogaki/",
+        "kind": "entry"
       },
       {
-        "title": "原田英語（トップ）",
-        "url": "https://www.haradaeigo.com/",
+        "title": "AMF「JC・JK流行語大賞2026」コトバ部門",
+        "url": "https://prtimes.jp/main/html/rd/p/000000035.000017469.html",
         "kind": "index"
+      },
+      {
+        "title": "LASISA「ドパガキ」と対極の存在「セロガキ」とは？",
+        "url": "https://lasisa.net/post/172260",
+        "kind": "entry"
       }
     ],
     "related": [
-      "watashi-ni-uso-wa-tsukanaide",
-      "dopaoba",
-      "nihonoodebuneko"
+      "dopagaki",
+      "serokatsu",
+      "dopaoba"
     ],
-    "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E3%82%BB%E3%83%AD%E3%82%AC%E3%82%AD",
+    "sourceUrl": "https://labo.wego.jp/serogaki/",
     "buzz": "今バズり中",
     "eraConfidence": "exact",
     "dialogue": [
       {
         "from": "other",
-        "ja": "朝散歩してる、セロガキだから",
-        "zh": "早上在散步，因为我是血清素小鬼。"
+        "ja": "今朝は動画見ずにパン焼いた。セロガキかも",
+        "zh": "今早没刷视频，烤了面包。我好像开始过慢生活了。"
       },
       {
         "from": "me",
-        "ja": "俺も朝ラン始めたら3日で辞めた",
-        "zh": "我也试过晨跑，3天就放弃了。"
+        "ja": "いいな、焼きたて食べたい",
+        "zh": "真好啊，我也想吃刚出炉的。"
       }
     ],
-    "risk_level": "安全",
-    "risk_note": "自嘲健康；对别人说教别用"
+    "risk_level": "注意",
+    "risk_note": "「ガキ」有小鬼的意思，别拿来称呼长辈或不熟的人。"
   },
   {
     "slug": "choukaguyahime",
@@ -183970,5 +183999,344 @@
     "added_in": "wave13b",
     "nuance_form": 5,
     "nuance_batch_16": "2026-12-13"
+  },
+  {
+    "slug": "kamikodomo",
+    "word": "神こども",
+    "kana": "かみこども",
+    "romaji": "kamikodomo",
+    "pos": "名詞",
+    "categories": [
+      "sns"
+    ],
+    "first_seen": "2026年",
+    "era": "2026",
+    "eraConfidence": "exact",
+    "status": "定番",
+    "scope": "slang",
+    "added_in": "maintenance-191",
+    "risk_level": "注意",
+    "meaning_ja": "あどけなさが残るのに歌やダンスに光るものがあり、これからの活躍が楽しみな若手アイドルや練習生をファンがほめる言葉。",
+    "meaning_zh": "粉丝夸年轻偶像或练习生用的词。看着还稚气未脱，唱歌或跳舞却很亮眼，让人期待以后的表现。",
+    "zh_equivalent": "宝藏小孩",
+    "nuance": "带着看好后辈的亲昵感。也能用来夸一群年纪小的成员。",
+    "risk_note": "别当面把不熟的人叫作小孩，容易显得居高临下。",
+    "tags": [
+      "推し活"
+    ],
+    "related": [
+      "manne",
+      "oshi"
+    ],
+    "buzz": "毎日見る",
+    "examples": [
+      {
+        "ja": "あの高音さらっと出すの、神こどもすぎる。",
+        "zh": "那么高的音随口就唱上去了，这小孩也太强了。"
+      },
+      {
+        "ja": "神こどもたち、次のステージも楽しみ！",
+        "zh": "这帮宝藏小孩，下次舞台也好期待！"
+      }
+    ],
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "神こども、ダンスだけじゃなくて歌もうまいの？",
+        "zh": "这宝藏小孩不光跳得好，唱歌也这么强？"
+      },
+      {
+        "from": "me",
+        "ja": "ね、最後のソロで鳥肌立った",
+        "zh": "是啊，最后那段独唱听得我起鸡皮疙瘩。"
+      }
+    ],
+    "sources": [
+      {
+        "title": "原田英語「神こども」",
+        "url": "https://www.haradaeigo.com/slang/ja/%E7%A5%9E%E3%81%93%E3%81%A9%E3%82%82",
+        "kind": "entry"
+      },
+      {
+        "title": "モデルプレス流行語大賞2026（全30語）",
+        "url": "https://mdpr.jp/news/detail/4882097",
+        "kind": "index"
+      }
+    ],
+    "sourceUrl": "https://www.haradaeigo.com/slang/ja/%E7%A5%9E%E3%81%93%E3%81%A9%E3%82%82"
+  },
+  {
+    "slug": "wahoo",
+    "word": "ワホー",
+    "kana": "わほー",
+    "romaji": "wahoo",
+    "pos": "感動詞",
+    "categories": [
+      "sns"
+    ],
+    "first_seen": "2014年",
+    "era": "2010s",
+    "eraConfidence": "exact",
+    "status": "旬",
+    "scope": "slang",
+    "added_in": "maintenance-191",
+    "risk_level": "安全",
+    "meaning_ja": "SEIKINがミント菓子の強い清涼感をシロクマの鳴きまねで表した声。2014年の動画が元で、2026年に短い動画の音源として再び広まった。",
+    "meaning_zh": "模仿北极熊叫的一声“哇吼”。出自 SEIKIN 在 2014 年的视频里形容薄荷糖凉劲儿的声音，2026 年又作为短视频配音走红。",
+    "zh_equivalent": "哇吼",
+    "nuance": "重点在模仿原视频的腔调。发消息玩这个梗时，有人会在后面加个熊的表情。",
+    "risk_note": "适合跟懂梗的朋友玩，正式场合别突然喊。",
+    "status_basis": "2026 年短视频音源回热，12 月小学馆年度调查列流行语第二。",
+    "tags": [
+      "ミーム"
+    ],
+    "related": [
+      "ongen",
+      "miimu"
+    ],
+    "examples": [
+      {
+        "ja": "ミント強っ。ワホーって声出た。",
+        "zh": "这薄荷味好冲，凉得我直接哇吼一声。"
+      },
+      {
+        "ja": "この動画にワホーの音源つけようよ。",
+        "zh": "给这视频配上那声“哇吼”吧。"
+      }
+    ],
+    "dialogue": [
+      {
+        "from": "me",
+        "ja": "動画の音、どうした？",
+        "zh": "视频配了什么音啊？"
+      },
+      {
+        "from": "other",
+        "ja": "犬があくびするとこにワホー入れてみた",
+        "zh": "我给狗打哈欠那段配了声“哇吼”。"
+      },
+      {
+        "from": "me",
+        "ja": "口開けるタイミングぴったりじゃん笑",
+        "zh": "跟它张嘴的时机对得也太准了哈哈。"
+      }
+    ],
+    "sources": [
+      {
+        "title": "MERY「ワホー」",
+        "url": "https://mery.jp/?p=2495697",
+        "kind": "entry"
+      },
+      {
+        "title": "小学館 ちゃおプラス「2026年年間トレンド」",
+        "url": "https://ciao.shogakukan.co.jp/topics/210589/",
+        "kind": "index"
+      }
+    ],
+    "sourceUrl": "https://mery.jp/?p=2495697"
+  },
+  {
+    "slug": "wabisabiniki",
+    "word": "ワビサビニキ",
+    "kana": "わびさびにき",
+    "romaji": "wabisabiniki",
+    "pos": "名詞",
+    "categories": [
+      "sns"
+    ],
+    "first_seen": "2026年",
+    "era": "2026",
+    "eraConfidence": "exact",
+    "status": "旬",
+    "scope": "person",
+    "added_in": "maintenance-191",
+    "risk_level": "注意",
+    "meaning_ja": "EBiDANの曲「Yes! 東京」で「WABI SABI」のパートを歌うONE N’ ONLYの高尾颯斗（HAYATO）にファンが付けた愛称。",
+    "meaning_zh": "粉丝给 ONE N’ ONLY 成员高尾飒斗（HAYATO）起的外号。他在 EBiDAN 的歌《Yes! 東京》里唱的“WABI SABI”那句特别抓耳。",
+    "zh_equivalent": "侘寂哥",
+    "nuance": "这里的「ニキ」相当于网友口中的“哥”。在这首歌的评论区看到这个称呼，说的就是唱那句的人。",
+    "risk_note": "粉丝昵称，对本人或正式介绍时用艺名更稳妥。",
+    "tags": [
+      "推し活"
+    ],
+    "related": [
+      "yes-tokyo",
+      "niki"
+    ],
+    "examples": [
+      {
+        "ja": "ワビサビニキのとこだけ何回も見ちゃう。",
+        "zh": "侘寂哥那段我忍不住来回看。"
+      },
+      {
+        "ja": "ワビサビニキ、ダンスもキレッキレじゃん。",
+        "zh": "侘寂哥跳舞也太利落了吧。"
+      }
+    ],
+    "dialogue": [
+      {
+        "from": "me",
+        "ja": "さっきの動画、私にも送って！",
+        "zh": "刚刚那个视频也发我一份！"
+      },
+      {
+        "from": "other",
+        "ja": "ワビサビニキのダンス動画送ったよ",
+        "zh": "我把侘寂哥跳舞的视频发你了。"
+      },
+      {
+        "from": "me",
+        "ja": "待って、もう三周目なんだけど",
+        "zh": "等下，我都看第三遍了。"
+      }
+    ],
+    "sources": [
+      {
+        "title": "coki「ワビサビニキって何？」",
+        "url": "https://coki.jp/article/column/98272/",
+        "kind": "entry"
+      },
+      {
+        "title": "THE FIRST TIMES「ワビサビニキ」ことHAYATO（高尾颯斗）",
+        "url": "https://www.thefirsttimes.jp/news/0000899077/",
+        "kind": "index"
+      },
+      {
+        "title": "モデルプレス流行語大賞2026（全30語）",
+        "url": "https://mdpr.jp/news/detail/4882097",
+        "kind": "index"
+      }
+    ],
+    "sourceUrl": "https://coki.jp/article/column/98272/"
+  },
+  {
+    "slug": "yamatonoyumeshousetsu",
+    "word": "やまとの夢小説",
+    "kana": "やまとのゆめしょうせつ",
+    "romaji": "yamatonoyumeshousetsu",
+    "pos": "名詞",
+    "categories": [
+      "sns"
+    ],
+    "first_seen": "2026年",
+    "era": "2026",
+    "eraConfidence": "exact",
+    "status": "旬",
+    "scope": "slang",
+    "added_in": "maintenance-191",
+    "risk_level": "注意",
+    "meaning_ja": "コムドットのやまとが恋人だったらどんな彼氏かを想像して書く、Xで広まった一連の投稿。本人も動画で反応した。",
+    "meaning_zh": "在 X 上流行的一类脑洞帖，设想视频创作者组合 Comdot 的成员やまと当男朋友会是什么样。本人也在视频里回应过这些想象。",
+    "zh_equivalent": "やまと男友脑洞帖",
+    "nuance": "这里的「夢小説」可以短到只有一个假想场景。聊的是大家脑补的男友形象。",
+    "risk_note": "涉及真人，转述时要说明是虚构，别当成恋情爆料。",
+    "tags": [
+      "SNS",
+      "ミーム"
+    ],
+    "related": [
+      "meroi",
+      "miimu"
+    ],
+    "examples": [
+      {
+        "ja": "やまとの夢小説、また新作流れてきた。",
+        "zh": "又刷到一篇新的やまと男友脑洞帖。"
+      },
+      {
+        "ja": "やまとの夢小説、みんな設定細かすぎ笑",
+        "zh": "大家写やまと当男友的脑洞，细节也太多了哈哈。"
+      }
+    ],
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "やまとの夢小説、本人が読んでるよ",
+        "zh": "やまと本人在读那些拿他当男友的脑洞帖哎。"
+      },
+      {
+        "from": "me",
+        "ja": "書いた人、今ごろ顔真っ赤だろうな",
+        "zh": "写的人这会儿估计脸都红透了。"
+      }
+    ],
+    "sources": [
+      {
+        "title": "ユーチュラ「コムドットやまとの夢小説がXで流行」",
+        "url": "https://yutura.net/news/archives/166978",
+        "kind": "entry"
+      },
+      {
+        "title": "モデルプレス流行語大賞2026（全30語）",
+        "url": "https://mdpr.jp/news/detail/4882097",
+        "kind": "index"
+      }
+    ],
+    "sourceUrl": "https://yutura.net/news/archives/166978"
+  },
+  {
+    "slug": "shinjiroukoubun",
+    "word": "進次郎構文",
+    "kana": "しんじろうこうぶん",
+    "romaji": "shinjiroukoubun",
+    "pos": "名詞",
+    "categories": [
+      "sns"
+    ],
+    "first_seen": "2019年頃",
+    "era": "2010s",
+    "eraConfidence": "exact",
+    "status": "定番",
+    "scope": "slang",
+    "added_in": "maintenance-191",
+    "risk_level": "注意",
+    "meaning_ja": "「小泉構文」とも。小泉進次郎氏の話し方をまね、同じ内容を結論めかして繰り返すネット上の言葉遊び。本人が言っていない創作も多い。",
+    "meaning_zh": "又叫「小泉構文」。网友模仿小泉进次郎的说话方式，把同一件事换个说法再讲一遍，听着像得出了什么重要结论，其实没多说什么。",
+    "zh_equivalent": "一本正经的废话文学",
+    "nuance": "笑点在于“所以”“也就是说”后面又绕回了原话。例句里的台词都是自拟戏仿。",
+    "risk_note": "别把网友编的段子当成本人原话。拿它点评别人的发言也容易显得刻薄。",
+    "tags": [
+      "ミーム"
+    ],
+    "related": [
+      "koubun",
+      "kikuchifuumakoubun"
+    ],
+    "era_basis": "構文辞典将网上模仿追溯到 2019 年前后。",
+    "examples": [
+      {
+        "ja": "「寝坊したのは起きるのが遅かったから」って進次郎構文じゃん。",
+        "zh": "“睡过头是因为起晚了”，这不就是进次郎句式嘛。"
+      },
+      {
+        "ja": "「休みの日は休日です」って小泉構文っぽい。",
+        "zh": "“休息的日子就是休息日”，好有小泉句式那味儿。"
+      }
+    ],
+    "dialogue": [
+      {
+        "from": "other",
+        "ja": "「遅刻を防ぐには、遅れないことです」",
+        "zh": "“要想避免迟到，就得做到不迟到。”"
+      },
+      {
+        "from": "me",
+        "ja": "急に進次郎構文で来たな笑",
+        "zh": "怎么突然玩起进次郎句式了哈哈。"
+      }
+    ],
+    "sources": [
+      {
+        "title": "構文辞典「小泉構文とは？」",
+        "url": "https://koubun-jiten.com/koizumi-kobun/",
+        "kind": "entry"
+      },
+      {
+        "title": "PRESIDENT Online 松浦光「進次郎構文」の知られざる効果",
+        "url": "https://president.jp/articles/-/123187",
+        "kind": "entry"
+      }
+    ],
+    "sourceUrl": "https://koubun-jiten.com/koizumi-kobun/"
   }
 ]
