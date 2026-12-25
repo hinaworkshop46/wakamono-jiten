@@ -27,11 +27,11 @@ import { dirname, resolve } from 'node:path';
 import { ERAS } from '../src/lib/eras.js';
 import { STATUSES } from '../src/lib/status.js';
 import { canonicalKey } from './normalize.mjs';
+import { validateRankings } from './lib/validate-rankings.mjs';
 import { kanaToRomaji } from './lib/romaji.mjs';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const DATA_PATH = resolve(__dirname, '../src/data/words.json');
-const HEAT_PATH = resolve(__dirname, '../src/data/heat.json');
 const RELEVANCE_PATH = resolve(__dirname, 'dialogue-relevance.json');
 
 const SLUG_RE = /^[a-z0-9-]+$/;
@@ -532,7 +532,6 @@ data.forEach((entry, index) => {
   }
 });
 
-// heat.json: 存在する場合のみ検証する（無ければ heat.js が fallback でビルド）。
 if (existsSync(RELEVANCE_PATH)) {
   try {
     const rel = JSON.parse(readFileSync(RELEVANCE_PATH, 'utf8'));
@@ -544,54 +543,13 @@ if (existsSync(RELEVANCE_PATH)) {
   }
 }
 
-if (existsSync(HEAT_PATH)) {
-  let heat;
-  try {
-    heat = JSON.parse(readFileSync(HEAT_PATH, 'utf8'));
-  } catch (err) {
-    fail(`heat.json が JSON として不正です: ${err.message}`);
-  }
-
-  if (heat !== undefined) {
-    if (heat === null || typeof heat !== 'object' || Array.isArray(heat)) {
-      fail('heat.json のルートはオブジェクトである必要があります');
-    } else {
-      if (typeof heat.updated !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(heat.updated)) {
-        warn('heat.json の "updated" が YYYY-MM-DD 形式ではありません。');
-      }
-      if (typeof heat.method !== 'string' || heat.method.trim() === '') {
-        warn('heat.json の "method" が空です。');
-      }
-
-      for (const key of ['latest', 'popular']) {
-        const list = heat[key];
-        if (!Array.isArray(list)) {
-          fail(`heat.json の "${key}" は配列である必要があります`);
-          continue;
-        }
-        if (list.length === 0) {
-          warn(`heat.json の "${key}" が空です。fallback でビルドします。`);
-        }
-        const seen = new Set();
-        list.forEach((slug, index) => {
-          const at = `heat.json ${key}[${index}]`;
-          if (typeof slug !== 'string' || !SLUG_RE.test(slug)) {
-            fail(`${at}: slug は [a-z0-9-] のみ使用できます（実際: "${slug}"）`);
-            return;
-          }
-          if (!slugs.has(slug)) {
-            fail(`${at}: "${slug}" は words.json に存在しない slug です`);
-            return;
-          }
-          if (seen.has(slug)) {
-            fail(`${at}: slug "${slug}" が "${key}" 内で重複しています`);
-            return;
-          }
-          seen.add(slug);
-        });
-      }
-    }
-  }
+let rankings;
+try {
+  const readList = name => JSON.parse(readFileSync(resolve(__dirname, '../src/data', name), 'utf8'));
+  rankings = validateRankings(readList('heat.json'), readList('trends.json'),
+    new Map(data.map(word => [word?.slug, word])));
+} catch (error) {
+  fail('榜单校验失败 (heat.json / trends.json): ' + error.message);
 }
 
 if (inferredShifts.length > 0) {
@@ -648,14 +606,6 @@ console.log(
   `  status ${[...statusCount.entries()].map(([slug, count]) => `${slug}:${count}`).join(', ')}`
 );
 
-if (existsSync(HEAT_PATH)) {
-  try {
-    const heat = JSON.parse(readFileSync(HEAT_PATH, 'utf8'));
-    const count = (list) => (Array.isArray(list) ? list.length : 0);
-    console.log(
-      `✓ heat.json OK: latest ${count(heat.latest)} / popular ${count(heat.popular)}`
-    );
-  } catch {
-    // JSON エラーは上の検証で報告済み
-  }
+for (const [label, list] of [['trends.json 最新热词', rankings.latest], ['heat.json 常用热词', rankings.popular]]) {
+  console.log(`✓ ${label} 预计展示 ${list.length} 条：${list.map(word => word.slug).join(', ')}`);
 }

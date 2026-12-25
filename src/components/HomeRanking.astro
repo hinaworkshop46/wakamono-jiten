@@ -16,7 +16,7 @@ const titleId = `home-hot-${id}`;
     <ol class="home-hot-list">
       {entries.map((word, index) => (
         <li class="home-hot-item">
-          <a class="home-hot-link" href={withBase(wordPath(word.slug))}>
+          <a class:list={['home-hot-link', { 'latest-entry': id === 'latest' }]} href={withBase(wordPath(word.slug))}>
             <span class="home-hot-rank" aria-hidden="true">{index + 1}</span>
             <span class="home-hot-word" lang="ja">{word.word}</span>
             <span class="home-hot-kana" lang="ja">{word.kana}</span>
@@ -29,3 +29,18 @@ const titleId = `home-hot-${id}`;
     <p class="muted small">榜单正在整理中，稍后补充。</p>
   )}
 </section>
+
+<style>
+  .latest-entry .home-hot-word {
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+
+  @media (max-width: 700px) {
+    .latest-entry .home-hot-word, .latest-entry .home-hot-meaning {
+      grid-column: 2 / -1;
+    }
+    .latest-entry .home-hot-kana { display: none; }
+    .latest-entry { row-gap: 3px; }
+  }
+</style>

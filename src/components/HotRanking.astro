@@ -7,6 +7,7 @@ const {
   title,
   words: entries = [],
   ranked = false,
+  showEra = true,
   href = null,
   note = null,
   layout = 'grid',
@@ -45,8 +46,12 @@ const ListTag = ranked ? 'ol' : 'ul';
                     <span class="meta-status-dot" aria-hidden="true"></span>{status.label}
                     <span class="visually-hidden">（{status.description}）</span>
                   </span>
-                  <span class="meta-sep" aria-hidden="true">·</span>
-                  <span class="meta-plain" title={`初出：${word.first_seen}`}>{word.era}</span>
+                  {showEra && (
+                    <>
+                      <span class="meta-sep" aria-hidden="true">·</span>
+                      <span class="meta-plain" title={`初出：${word.first_seen}`}>{word.era}</span>
+                    </>
+                  )}
                   <span class="meta-sep" aria-hidden="true">·</span>
                   <span class="meta-plain">{category.nameZh}</span>
                 </span>

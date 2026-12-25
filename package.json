@@ -5,7 +5,8 @@
   "type": "module",
   "scripts": {
     "dev": "astro dev",
-    "prebuild": "node scripts/template-audit.mjs && node scripts/validate-templates.mjs && node scripts/validate.mjs",
+    "prebuild": "node scripts/template-audit.mjs && node scripts/validate-templates.mjs && node scripts/validate.mjs && node --test scripts/trends.test.mjs",
+    "postbuild": "node scripts/check-ranking-pages.mjs",
     "build": "astro build",
     "preview": "astro preview",
     "validate": "node scripts/validate.mjs",
@@ -15,6 +16,9 @@
     "qa": "node scripts/qa-check.mjs",
     "build:wave3": "node scripts/batches/build-wave3.mjs",
     "scope-review": "node scripts/scope-review.mjs"
+  },
+  "devDependencies": {
+    "parse5": "^8.1.1"
   },
   "dependencies": {
     "astro": "^5.1.1"
