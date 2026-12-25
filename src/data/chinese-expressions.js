@@ -53,4 +53,58 @@ export const expressions = [
     japanese: 'ごめん、つい食べちゃった。一番大きいの、どうぞ。',
     tone: '模仿的是「すみません」的读音。跟室友说声「ごめん」更亲近。真把人惹恼了，就别拿谐音逗了。',
   },
+  {
+    id: 'oshi',
+    title: '我推 / 你推',
+    kind: '圈内说法',
+    meaning: '在部分追星、二次元圈子里，“我推”是我喜欢、支持的偶像或角色。换成你的那位，就是“你推”。',
+    scene: '和小夏拆完两包随机卡，你俩对视一眼：“我抽到你推了！你手里那张是我推，换不换？”',
+    japanese: '夏ちゃんの推し、出たよ！ それ、私の推しだ。交換しない？',
+    tone: '日语里说「推し（おし）」。都知道对方喜欢谁的话，亮出卡来问一句「交換しない？」就够了。',
+    note: {
+      source: '小红书上的周边分享',
+      url: 'https://www.rednote.com/zh/discovery/item/68f463a30000000003022241',
+      text: '把“我推”和“你推”换着用。这是圈内玩梗的例子，不代表追星的朋友都这么说。',
+    },
+    readings: [
+      { label: 'FUN! JAPAN：我推和推活', url: 'https://www.fun-japan.jp/hk/articles/13309' },
+      { label: 'Weblio「推し」', url: 'https://www.weblio.jp/content/推し' },
+    ],
+  },
+  {
+    id: 'shachiku',
+    title: '社畜',
+    kind: '借用',
+    meaning: '忙到下了班还满脑子都是工作，拿自己开个涮。',
+    scene: '周六早上闹钟一响，你在群里发：“救命，周六都差点出门上班，我真是社畜本畜。”',
+    japanese: 'やばい、土曜なのに会社行くとこだった。もう完全に社畜じゃん。',
+    tone: '「社畜（しゃちく）」是中文从日语借来的职场吐槽词。自嘲可以，喊同事“社畜”就有点扎人了。',
+    note: {
+      source: '小红书《9连休后的心情》',
+      url: 'https://www.rednote.com/zh/discovery/item/6ab9538d000000001c01cc32',
+      text: '发帖人吐槽不想加班，并在“#东京社畜”标签中使用这个词。日本网的文章解释了“会社+家畜”这个比喻；日语的用法有来源说明，不代表能据此断定词的首创。',
+    },
+    readings: [
+      { label: '日本网：别叫我“社畜”', url: 'https://www.nippon.com/hk/articles/-/28935' },
+      { label: '维基词典：中文借用与自嘲用法', url: 'https://zh.wiktionary.org/wiki/社畜' },
+    ],
+  },
+  {
+    id: 'tsundere',
+    title: '傲娇',
+    kind: '译称',
+    meaning: '嘴上说“才没特意给你买”，手里拎的偏偏是你最爱吃的那款。',
+    scene: '和朋友一起追剧，男主又说自己只是顺路。你忍不住发弹幕：“好傲娇啊，顺路能绕半个城？”',
+    japanese: 'ツンデレだなあ。ついでにしては遠回りしすぎでしょ。',
+    tone: '聊角色时，“傲娇”是「ツンデレ」的中文译称，不是照搬日语汉字。好笑就好笑在，越是嘴硬，越藏不住那点在意。',
+    note: {
+      source: '小红书《傲娇男主立绘二选一》',
+      url: 'https://www.rednote.com/zh/discovery/item/68da936600000000130070c0',
+      text: '拿两张图比“傲娇感”。这是在聊角色气质，可别把现实里的冷淡也当成暗恋信号。',
+    },
+    readings: [
+      { label: '萌娘百科：傲娇与ツンデレ', url: 'https://zh.moegirl.org.cn/傲娇' },
+      { label: 'Weblio「ツンデレ」', url: 'https://www.weblio.jp/content/ツンデレ' },
+    ],
+  },
 ];
