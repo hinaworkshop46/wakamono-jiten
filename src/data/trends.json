@@ -1,0 +1,261 @@
+{
+  "sources": {
+    "annual": {
+      "title": "モデルプレス流行語大賞2026（全30語）",
+      "published": "2026-11-25",
+      "url": "https://mdpr.jp/news/detail/4882097"
+    },
+    "half": {
+      "title": "モデルプレス流行語大賞2026上半期（全20語）",
+      "published": "2026-05-29",
+      "url": "https://mdpr.jp/news/detail/4784512"
+    },
+    "vivant": {
+      "title": "MANTANWEB｜VIVANT 第16話・リュウの衝撃",
+      "published": "2026-08-31",
+      "url": "https://mantan-web.jp/article/20260830dog00m200038000a.html"
+    },
+    "filter": {
+      "title": "WEBザテレビジョン｜Ｔシャツが乾くまで 初回の反響",
+      "published": "2026-07-16",
+      "url": "https://thetv.jp/news/detail/1424907/"
+    },
+    "observe": {
+      "title": "すずき そうた。｜ドパガキ観測報告（X 投稿の日別推移）",
+      "published": "2026-11-29",
+      "url": "https://note.com/st_szk/n/nf2aa9001f047"
+    },
+    "amf": {
+      "title": "AMF｜JC・JK流行語大賞2026",
+      "published": "2026-11-30",
+      "url": "https://prtimes.com/main/html/rd/p/000000035.000017469.html"
+    },
+    "wego": {
+      "title": "WE LABO｜セロガキとは？",
+      "published": "2026-12-19",
+      "url": "https://labo.wego.jp/serogaki/"
+    },
+    "keen": {
+      "title": "KEEN｜フレネミー発話6.7万件を分析",
+      "published": "2026-12-22",
+      "url": "https://prtimes.com/main/html/rd/p/000000042.000089988.html"
+    },
+    "snow": {
+      "title": "WEBザテレビジョン｜Snow Manの間で「たぎる」が流行語に（第1頁）",
+      "published": "2026-10-17",
+      "url": "https://thetv.jp/news/detail/1449600/"
+    },
+    "snow2": {
+      "title": "WEBザテレビジョン｜「たぎる」が流行語になる（第2頁）",
+      "published": "2026-10-17",
+      "url": "https://thetv.jp/news/detail/1449600/p2/"
+    },
+    "dream": {
+      "title": "ライブドアニュース｜夢小説で大バズりのコムドット・やまとさん",
+      "published": "2026-11-25",
+      "url": "https://news.livedoor.com/article/detail/32836795/"
+    },
+    "simeji": {
+      "title": "Simeji｜2026年上半期トレンドランキング",
+      "published": "2026-06-18",
+      "url": "https://prtimes.com/main/html/rd/p/000000970.000006410.html"
+    },
+    "mery": {
+      "title": "MERY｜ワホー",
+      "published": "2026-09-15",
+      "url": "https://mery.jp/?p=2495697"
+    },
+    "ebidan": {
+      "title": "EBiDAN｜Yes! 東京 MUSIC VIDEO 公開",
+      "published": "2026-07-02",
+      "url": "https://ebidan.jp/news/detail/3002409"
+    },
+    "hayato": {
+      "title": "THE FIRST TIMES｜ワビサビニキこと HAYATO",
+      "published": "2026-10-18",
+      "url": "https://www.thefirsttimes.jp/news/0000899077/"
+    },
+    "shibuya": {
+      "title": "SHIBUYA109 lab.トレンド大賞2026",
+      "published": "2026-11-10",
+      "url": "https://www.shibuya109.co.jp/shibuya109lab/reports/261110/"
+    },
+    "vlog": {
+      "title": "原田英語｜21歳キャバ嬢Vlog",
+      "updated": "2026-11-19",
+      "url": "https://www.haradaeigo.com/slang/ja/21%E6%AD%B3%E3%82%AD%E3%83%A3%E3%83%90%E5%AC%A2Vlog"
+    }
+  },
+  "waves": [
+    {
+      "slug": "bakuretsu",
+      "period": "2026-H1",
+      "sources": [
+        "half"
+      ],
+      "basis": "上半年调查中，ば・く・れ・つ♡ 一节明确描述 TikTok 上舞蹈和四字替换模仿大量传播。"
+    },
+    {
+      "slug": "bikkurishita",
+      "period": "2026-H1",
+      "sources": [
+        "half"
+      ],
+      "basis": "上半年调查中，びっくりした、〇〇かと思った 一节明确指出图文接梗在多个社交平台流行。"
+    },
+    {
+      "slug": "kamigatou",
+      "period": "2026",
+      "sources": [
+        "annual"
+      ],
+      "basis": "年度调查神がとう一节记录在 X 上作为加强感谢的表达广泛传播，只支持年度粒度。"
+    },
+    {
+      "slug": "nantokanare",
+      "period": "2026-H2",
+      "revival": true,
+      "sources": [
+        "annual"
+      ],
+      "basis": "なんとかなれーッ一节明确说漫画旧台词随七月上映的电影重新受到关注，有应援场及 SNS 广泛使用。只定位下半年。"
+    },
+    {
+      "slug": "seyayona",
+      "period": "2026-05",
+      "sources": [
+        "half",
+        "annual"
+      ],
+      "basis": "上半年正文确认大阪演出后在粉丝间流行，年度せやよな一节读者回忆五月现场及随即在 SNS 快速扩散。"
+    },
+    {
+      "slug": "sukinahitofilter",
+      "period": "2026-07",
+      "sources": [
+        "filter",
+        "annual"
+      ],
+      "basis": "七月首集播后报道记录结尾台词引发大量讨论及 X 相关热搜，年度好きな人フィルター一节确认该句引发解读和趋势。"
+    },
+    {
+      "slug": "watashi-ni-uso-wa-tsukanaide",
+      "period": "2026-08",
+      "sources": [
+        "vivant",
+        "annual"
+      ],
+      "basis": "MANTANWEB 记录八月三十日第16集台词引发 SNS 热议，年度私に嘘はつかないで～！一节确认随后成为模仿梗。"
+    },
+    {
+      "slug": "serogaki",
+      "period": "2026-11",
+      "sources": [
+        "observe",
+        "wego",
+        "amf"
+      ],
+      "basis": "11 月 21 日对比帖传播后，次日 X 相关帖量骤增，WE LABO 明述 11 月迅速扩散。此处不判定首创。"
+    },
+    {
+      "slug": "yamatonoyumeshousetsu",
+      "period": "2026-10",
+      "sources": [
+        "dream",
+        "annual"
+      ],
+      "basis": "访谈回顾明确记载 10 月上旬 X 上以やまと为对象的梦小说接连投稿并扩散。"
+    },
+    {
+      "slug": "tagiru",
+      "period": "2026-10",
+      "sources": [
+        "snow",
+        "snow2",
+        "annual"
+      ],
+      "basis": "10 月 16 日节目里 Snow Man 成员相继模仿綾野剛的说法，年度回顾确认传入粉丝圈。月份指节目内群体跟用，未推定全网峰值。"
+    },
+    {
+      "slug": "dopagaki",
+      "period": "2026-08",
+      "sources": [
+        "observe",
+        "amf"
+      ],
+      "basis": "X 逐日观察显示 8 月达到月峰值并向音乐等领域扩散，AMF 也记载 8 月大量使用。统计口径有差异，11 月报道集中带来的单日峰值不作新一轮。"
+    },
+    {
+      "slug": "frenemy",
+      "period": "2026-08",
+      "sources": [
+        "keen",
+        "annual"
+      ],
+      "basis": "KEEN 的 X 分析显示 8 月提及量较上月约翻倍，9 至 11 月连续高位。年度回顾也描述从上半年延续的使用，未见中断后再起。"
+    },
+    {
+      "slug": "wabisabiniki",
+      "period": "2026-H2",
+      "sources": [
+        "ebidan",
+        "hayato",
+        "annual"
+      ],
+      "basis": "7 月发布的 MV 中特定唱段衍生昵称，10 月已有昵称引发关注的记录，年度正文确认粉丝固定使用。只能确定下半年，不能直接用发行月。"
+    },
+    {
+      "slug": "wahoo",
+      "period": "2026-H1",
+      "sources": [
+        "simeji",
+        "mery"
+      ],
+      "basis": "上半年调查记录短视频跨类型扩散，MERY 确认是 2014 年旧视频台词于 2026 年借 TikTok 音源再流行。",
+      "revival": true
+    },
+    {
+      "slug": "metsu",
+      "period": "2026-H1",
+      "sources": [
+        "half",
+        "simeji",
+        "annual"
+      ],
+      "basis": "上半年正文明确记载〇〇で滅的 SNS 传播和模因化，Simeji 记录〇〇すぎて滅变体扩散。2025 年末已有用例，年度回顾为持续流行。"
+    },
+    {
+      "slug": "kamikodomo",
+      "period": "2026",
+      "sources": [
+        "annual"
+      ],
+      "basis": "年度神こども一节明确记录由选秀节目粉丝扩散到其他偶像团体粉丝，未确定跨圈月份。"
+    },
+    {
+      "slug": "sutadagao",
+      "period": "2026",
+      "sources": [
+        "amf"
+      ],
+      "basis": "AMF 年度调查记载随 EBiDAN 走红扩展到初高中女生群体。旧词在新人群流行，未确认先冷却再回潮。"
+    },
+    {
+      "slug": "soui",
+      "period": "2026",
+      "sources": [
+        "annual"
+      ],
+      "basis": "年度総意！一节说明歌曲问答段引起反响并扩展为粉丝表达赞同的用语，不拿歌曲发行时间代替。"
+    },
+    {
+      "slug": "nijuuissai-kyabajou-vlog",
+      "period": "2026-summer",
+      "sources": [
+        "vlog",
+        "shibuya"
+      ],
+      "basis": "原田英语正文明确写明 2026 年夏季在 TikTok 扩散，SHIBUYA109 调查确认模仿者更换年龄职业的传播形式。8 月艺人合作不是起点。"
+    }
+  ]
+}

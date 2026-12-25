@@ -1,52 +1,18 @@
 import { eraRank } from './eras.js';
 import { words, wordsBySlug } from './words.js';
+import trends from '../data/trends.json';
+import { HEAT_MAX, rankTrends } from './trends.js';
 
-/**
- * 首页・/hot/ 用のヒートランキング。
- *
- * データは src/data/heat.json（編集部が更新）。ファイルが無い、または
- * latest / popular が空のときは words.json から機械的に fallback を組む。
- *   - latest  : era が 2026 / 2020s の語を first_seen の新しい順に 20 件
- *   - popular : status が「定番」の語を era の新しい順に 20 件
- *
- * JSON は import.meta.glob でビルド時に取り込む。readFileSync + import.meta.url
- * だと本番ビルドでモジュールがバンドルされた場所を指してしまい、fallback に
- * 落ちるため。
- */
-
+// Only the popular list uses heat.json.
 const heatModules = import.meta.glob('../data/heat.json', {
   eager: true,
   import: 'default',
 });
 
-export const HEAT_MAX = 20;
+export { HEAT_MAX };
 
 export const HEAT_PATH = '/hot/';
 
-
-/** first_seen（「2025年頃」「2010年代後半」など）を比較用の年号に落とす。 */
-export function firstSeenYear(value) {
-  const text = String(value ?? '');
-  const year = text.match(/(?:19|20)\d{2}/)?.[0];
-  if (year) return Number(year);
-  if (text.includes('2020年代')) return 2020;
-  if (text.includes('2010年代')) return 2015;
-  if (text.includes('2000年代')) return 2005;
-  if (text.includes('1990年代')) return 1995;
-  return 0;
-}
-
-/** fallback: 新しい年代の語を first_seen の新しい順に。 */
-export function fallbackLatest(limit = HEAT_MAX) {
-  return [...words]
-    .filter((word) => word.era === '2026' || word.era === '2020s')
-    .sort(
-      (a, b) =>
-        firstSeenYear(b.first_seen) - firstSeenYear(a.first_seen) ||
-        a.kana.localeCompare(b.kana, 'ja')
-    )
-    .slice(0, limit);
-}
 
 /** fallback: 定番の語を年代の新しい順に。 */
 export function fallbackPopular(limit = HEAT_MAX) {
@@ -105,22 +71,16 @@ function resolveList(rawSlugs, fallback, label, warnings) {
 
 const warnings = [];
 const data = readHeatFile(warnings);
-const latest = resolveList(data?.latest, fallbackLatest, 'latest', warnings);
+const latest = rankTrends(trends, wordsBySlug, HEAT_MAX);
 const popular = resolveList(data?.popular, fallbackPopular, 'popular', warnings);
-
-const source =
-  latest.source === 'file' && popular.source === 'file'
-    ? 'file'
-    : latest.source === 'fallback' && popular.source === 'fallback'
-      ? 'fallback'
-      : 'mixed';
+const source = popular.source;
 
 export const heat = {
   updated:
     source === 'file' && typeof data?.updated === 'string' && data.updated.trim() !== ''
       ? data.updated.trim()
       : null,
-  latest: latest.entries,
+  latest,
   popular: popular.entries,
   source,
   isFallback: source !== 'file',

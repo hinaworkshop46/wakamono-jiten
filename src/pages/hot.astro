@@ -20,6 +20,7 @@ const itemList = (name, entries) => ({
   })),
 });
 
+// 最新榜包含节目、粉丝等特定圈层。内部日期仅指有据可查的传播时段，不代表全网峰值。
 const jsonLd = [
   itemList('最新热词榜', heat.latest),
   itemList('常用热词榜', heat.popular),
@@ -39,7 +40,6 @@ const jsonLd = [
     <h1>热度榜</h1>
     <p class="page-count">
       最新热词 {heat.latest.length} 个 · 常用热词 {heat.popular.length} 个
-      {heat.updated && <> · 榜单更新于 <time datetime={heat.updated}>{heat.updated}</time></>}
     </p>
   </header>
 
@@ -77,6 +77,8 @@ const jsonLd = [
       <HotRanking
         id="latest-full"
         title="最新热词榜"
+        note="这里也收录在节目、粉丝圈里走红的词，名次不代表全网热度。"
+        showEra={false}
         words={heat.latest}
         ranked
         layout="list"
@@ -94,6 +96,7 @@ const jsonLd = [
         id="popular-full"
         title="常用热词榜"
         words={heat.popular}
+        note={heat.updated ? `常用榜更新于 ${heat.updated}` : null}
         ranked
         layout="list"
       />
